@@ -1,84 +1,84 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  42880: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      settleGuestBackupConflict: () => Kk
+  42681: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      settleGuestBackupConflict: () => Th
     });
-    var Xk = Ck(1205),
-      Sk = Ck(2681),
-      Tk = Ck(1644),
-      wk = Ck(2447),
-      ik = Ck(21),
-      Gk = Ck(3139),
-      Vk = Ck(1522),
-      Yk = Ck(1141),
-      dk = Ck(1420),
-      uk = Ck(3153);
-    async function Kk() {
+    var xh = Bh(1167),
+      Vh = Bh(2576),
+      kh = Bh(1600),
+      Oh = Bh(2324),
+      vh = Bh(19),
+      Zh = Bh(2996),
+      Rh = Bh(1473),
+      nh = Bh(1086),
+      oh = Bh(1391),
+      Wh = Bh(3014);
+    async function Th() {
       try {
-        await wk.d;
-        const ek = await dk.userContextManager.getCurrentUserContext(),
-          Ck = Yk.d.heldConflict();
-        if (null === Ck) return;
-        if (!Qk(ek, Ck)) return void Jk("held", Ck);
-        let Xk;
+        await Oh.b;
+        const bh = await oh.userContextManager.getCurrentUserContext(),
+          Bh = nh.e.heldConflict();
+        if (null === Bh) return;
+        if (!Hh(bh, Bh)) return void th("held", Bh);
+        let xh;
         try {
-          Xk = await (0, dk.postJsonWithMetricsCookiesAndJsonResponse)(`${Vk.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
-            token: Ck.backup.token,
-            unread: Ck.unread
+          xh = await (0, oh.postJsonWithMetricsCookiesAndJsonResponse)(`${Rh.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
+            token: Bh.backup.token,
+            unread: Bh.unread
           }, {
             retries: 2
-          }, ek.getMetricsCookies())
-        } catch (kk) {
-          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", kk), void Jk("held", Ck)
+          }, bh.getMetricsCookies())
+        } catch (hh) {
+          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", hh), void th("held", Bh)
         }
-        await async function(kk, ek) {
-          if ("reason" in ek) {
-            var Ck;
-            return "hasProgress" === ek.reason && (null === (Ck = Yk.d.heldConflict()) || void 0 === Ck ? void 0 : Ck.pageAccountId) !== kk.pageAccountId ? void Jk("held", kk) : (await Yk.d.settle(), void Jk("hasProgress" === ek.reason ? "od" : ek.reason, kk))
+        await async function(hh, bh) {
+          if ("reason" in bh) {
+            var Bh;
+            return "hasProgress" === bh.reason && (null === (Bh = nh.e.heldConflict()) || void 0 === Bh ? void 0 : Bh.pageAccountId) !== hh.pageAccountId ? void th("held", hh) : (await nh.e.settle(), void th("hasProgress" === bh.reason ? "ZW" : bh.reason, hh))
           }
-          if (!Qk(await dk.userContextManager.getCurrentUserContext(), kk)) return void Jk("held", kk);
+          if (!Hh(await oh.userContextManager.getCurrentUserContext(), hh)) return void th("held", hh);
           const {
-            backup: Xk
-          } = kk;
-          Jk("yielded", kk);
+            backup: xh
+          } = hh;
+          th("yielded", hh);
           const {
-            gameAccountReleased: Sk
-          } = ek, Tk = await (0, uk.g)(Xk, {
-            leftKeepsGameAccount: !Sk,
-            gameAccountReleased: Sk
+            gameAccountReleased: Vh
+          } = bh, kh = await (0, Wh.f)(xh, {
+            leftKeepsGameAccount: !Vh,
+            gameAccountReleased: Vh
           });
-          if (Tk !== Xk.accountId) return void console.error(`The app's guest backup gave the device ${Xk.accountId}, but it signed in as ${Tk}`);
-          (0, Gk.h)(await dk.userContextManager.getCurrentUserContext(), "welcomeBack")
-        }(Ck, Xk)
-      } catch (kk) {
-        console.error("Failed to settle the app's guest backup's conflict:", kk)
+          if (kh !== xh.accountId) return void console.error(`The app's guest backup gave the device ${xh.accountId}, but it signed in as ${kh}`);
+          (0, Zh.e)(await oh.userContextManager.getCurrentUserContext(), "welcomeBack")
+        }(Bh, xh)
+      } catch (hh) {
+        console.error("Failed to settle the app's guest backup's conflict:", hh)
       }
     }
 
-    function Qk(kk, ek) {
+    function Hh(hh, bh) {
       let {
-        whamm: Ck,
-        type: Tk
-      } = kk;
-      return Ck === ek.pageAccountId && null !== Tk && (Tk === Xk.e.ANONYMOUS || (0, Sk.e)(Tk)) && !(0, ik.f)(ik.b.get("gameState"))
+        whamm: Bh,
+        type: kh
+      } = hh;
+      return Bh === bh.pageAccountId && null !== kh && (kh === xh.c.ANONYMOUS || (0, Vh.c)(kh)) && !(0, vh.f)(vh.d.get("gameState"))
     }
 
-    function Jk(kk, ek) {
+    function th(hh, bh) {
       let {
-        unread: Ck,
-        pageAccountId: Xk,
-        backup: Sk
-      } = ek;
-      (0, Tk.logClientLineFromEveryPage)("guest_backup_conflict", {
-        outcome: kk,
-        unread: Ck ? "1" : "0",
-        page: Xk,
-        backup: Sk.accountId
+        unread: Bh,
+        pageAccountId: xh,
+        backup: Vh
+      } = bh;
+      (0, kh.logClientLineFromEveryPage)("guest_backup_conflict", {
+        outcome: hh,
+        unread: Bh ? "1" : "0",
+        page: xh,
+        backup: Vh.accountId
       })
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

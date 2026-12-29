@@ -1,591 +1,591 @@
 export const id = 233;
 export const ids = [233];
 export const modules = {
-  40339: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Rk,
-      g: () => pk,
-      j: () => lk
+  39982: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Ch,
+      i: () => Yh,
+      m: () => ih
     });
-    var Xk = Ck(62),
-      Sk = Ck(447),
-      Tk = Ck(4762),
-      wk = Ck(1579),
-      ik = Ck(2007),
-      Gk = Ck(1917),
-      Vk = Ck(1510),
-      Yk = Ck(21),
-      dk = Ck(1386),
-      uk = Ck(40345),
-      Kk = Ck(10958),
-      Qk = Ck(40350);
-    const Jk = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var xh = Bh(52),
+      Vh = Bh(429),
+      kh = Bh(4869),
+      Oh = Bh(1546),
+      vh = Bh(1924),
+      Zh = Bh(1835),
+      Rh = Bh(1467),
+      nh = Bh(19),
+      oh = Bh(1342),
+      Wh = Bh(39988),
+      Th = Bh(10680),
+      Hh = Bh(39993);
+    const th = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function Pk(kk, ek) {
-      const Ck = 0 === kk.kills ? null : ek(1 === kk.kills && kk.finalKill ? "postMatch:potgFinalKill" : Jk[Math.min(kk.kills, Jk.length - 1)]);
-      if (0 === kk.beds) return null !== Ck && void 0 !== Ck ? Ck : "";
-      if (null === Ck) return 1 === kk.beds ? ek("postMatch:potgBedBreak") : ek("postMatch:potgBedBreaks", {
-        count: String(kk.beds)
+    function fh(hh, bh) {
+      const Bh = 0 === hh.kills ? null : bh(1 === hh.kills && hh.finalKill ? "postMatch:potgFinalKill" : th[Math.min(hh.kills, th.length - 1)]);
+      if (0 === hh.beds) return null !== Bh && void 0 !== Bh ? Bh : "";
+      if (null === Bh) return 1 === hh.beds ? bh("postMatch:potgBedBreak") : bh("postMatch:potgBedBreaks", {
+        count: String(hh.beds)
       });
-      const Xk = 1 === kk.beds ? ek("postMatch:potgBedBreakJoined") : ek("postMatch:potgBedBreaks", {
-        count: String(kk.beds)
+      const xh = 1 === hh.beds ? bh("postMatch:potgBedBreakJoined") : bh("postMatch:potgBedBreaks", {
+        count: String(hh.beds)
       });
-      return ek("postMatch:potgKillsAndBeds", {
-        kills: Ck,
-        beds: Xk
+      return bh("postMatch:potgKillsAndBeds", {
+        kills: Bh,
+        beds: xh
       })
     }
-    var xk = Ck(40356),
-      ck = Ck(1402);
-    let Ak = null;
-    const yk = new Set;
+    var Xh = Bh(39995),
+      Kh = Bh(1364);
+    let mh = null;
+    const wh = new Set;
 
-    function Uk() {
-      const kk = lk(),
-        ek = function() {
-          const [kk, ek] = (0, Xk.useState)(Ak);
-          return (0, Xk.useEffect)((() => {
-            const kk = () => {
-              ek(Ak)
+    function lh() {
+      const hh = ih(),
+        bh = function() {
+          const [hh, bh] = (0, xh.useState)(mh);
+          return (0, xh.useEffect)((() => {
+            const hh = () => {
+              bh(mh)
             };
-            return yk.add(kk), kk(), () => {
-              yk.delete(kk)
+            return wh.add(hh), hh(), () => {
+              wh.delete(hh)
             }
-          }), []), kk
+          }), []), hh
         }(),
-        Ck = (0, xk.j)(),
-        Sk = (0, uk.e)(),
+        Bh = (0, Xh.h)(),
+        Vh = (0, Wh.c)(),
         {
-          isUiHidden: Tk
-        } = (0, Yk.r)(["isUiHidden"]);
-      return null === kk || ek === kk.key || Ck || Sk || Tk ? null : kk
+          isUiHidden: kh
+        } = (0, nh.m)(["isUiHidden"]);
+      return null === hh || bh === hh.key || Bh || Vh || kh ? null : hh
     }
 
-    function Rk() {
-      const kk = Uk(),
-        ek = function() {
+    function Ch() {
+      const hh = lh(),
+        bh = function() {
           const {
-            isTouchScreen: kk,
-            menuStack: ek
-          } = (0, Yk.r)(["isTouchScreen", "menuStack"]);
-          return !kk && (0, dk.e)(ek) && !(0, dk.k)(ek, Sk.q.SHOP) && !(0, dk.k)(ek, Sk.q.WORLD_CODE)
+            isTouchScreen: hh,
+            menuStack: bh
+          } = (0, nh.m)(["isTouchScreen", "menuStack"]);
+          return !hh && (0, oh.i)(bh) && !(0, oh.l)(bh, Vh.o.SHOP) && !(0, oh.l)(bh, Vh.o.WORLD_CODE)
         }(),
         {
-          crosshairGameView: Ck
-        } = (0, Yk.r)(["crosshairGameView"]);
-      return null === kk || !ek || Ck ? null : (0, ck.jsx)("div", {
+          crosshairGameView: Bh
+        } = (0, nh.m)(["crosshairGameView"]);
+      return null === hh || !bh || Bh ? null : (0, Kh.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, ck.jsx)(pk, {
-          offer: kk,
+        children: (0, Kh.jsx)(Yh, {
+          offer: hh,
           close: () => {
-            ! function(kk) {
-              Ak = kk;
-              for (const ek of yk) ek()
-            }(kk.key)
+            ! function(hh) {
+              mh = hh;
+              for (const bh of wh) bh()
+            }(hh.key)
           }
         })
       })
     }
 
-    function lk() {
-      const kk = (0, Tk.i)("matchReplay");
-      return null !== kk && (0, Kk.h)(kk.key) ? null : kk
+    function ih() {
+      const hh = (0, kh.h)("matchReplay");
+      return null !== hh && (0, Th.e)(hh.key) ? null : hh
     }
 
-    function pk(kk) {
+    function Yh(hh) {
       let {
-        offer: ek,
-        close: Ck
-      } = kk;
+        offer: bh,
+        close: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, Vk.D)();
-      return (0, ck.jsxs)(wk.e, {
+        t: xh
+      } = (0, Rh.D)();
+      return (0, Kh.jsxs)(Oh.c, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== ek.play && (0, ck.jsxs)("div", {
+        children: [null !== bh.play && (0, Kh.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, ck.jsx)("div", {
+          children: [(0, Kh.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: Xk("postMatch:playOfTheGame", {
-              name: ek.play.name
+            children: xh("postMatch:playOfTheGame", {
+              name: bh.play.name
             })
-          }), (0, ck.jsx)("div", {
+          }), (0, Kh.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: Pk(ek.play, Xk)
+            children: fh(bh.play, xh)
           })]
-        }), (0, ck.jsxs)(ik.g, {
+        }), (0, Kh.jsxs)(vh.f, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var kk, Ck;
-            (0, Kk.l)(ek.key, null !== (kk = null === (Ck = ek.play) || void 0 === Ck ? void 0 : Ck.playerEntityId) && void 0 !== kk ? kk : null).catch(Qk.d)
+            var hh, Bh;
+            (0, Th.j)(bh.key, null !== (hh = null === (Bh = bh.play) || void 0 === Bh ? void 0 : Bh.playerEntityId) && void 0 !== hh ? hh : null).catch(Hh.e)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, ck.jsx)(Gk.c, {
+          children: [(0, Kh.jsx)(Zh.b, {
             name: "play"
-          }), " ", null !== ek.play ? Xk("postMatch:watch") : Xk("postMatch:watchMatch")]
-        }), void 0 !== Ck && (0, ck.jsx)(ik.h, {
+          }), " ", null !== bh.play ? xh("postMatch:watch") : xh("postMatch:watchMatch")]
+        }), void 0 !== Bh && (0, Kh.jsx)(vh.j, {
           className: "MatchReplayCardClose",
-          onClick: Ck,
+          onClick: Bh,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  40356: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Pk,
-      f: () => xk,
-      j: () => Gk,
-      n: () => Yk,
-      q: () => uk,
-      s: () => Jk
+  39995: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => fh,
+      e: () => Xh,
+      h: () => Zh,
+      k: () => nh,
+      o: () => Wh,
+      p: () => th
     });
-    var Xk = Ck(62),
-      Sk = Ck(1631),
-      Tk = Ck(21);
-    let wk = !1;
-    const ik = new Sk.d;
+    var xh = Bh(52),
+      Vh = Bh(1587),
+      kh = Bh(19);
+    let Oh = !1;
+    const vh = new Vh.b;
 
-    function Gk() {
-      const [kk, ek] = (0, Xk.useState)(wk);
-      return (0, Xk.useEffect)((() => (ek(wk), ik.add(ek))), []), kk
+    function Zh() {
+      const [hh, bh] = (0, xh.useState)(Oh);
+      return (0, xh.useEffect)((() => (bh(Oh), vh.add(bh))), []), hh
     }
-    const Vk = 800;
+    const Rh = 800;
 
-    function Yk(kk) {
-      return Ak(kk + Vk)
+    function nh(hh) {
+      return mh(hh + Rh)
     }
-    const dk = 600;
+    const oh = 600;
 
-    function uk(kk) {
-      return Ak(kk + dk)
+    function Wh(hh) {
+      return mh(hh + oh)
     }
-    let Kk = 0,
-      Qk = 0;
+    let Th = 0,
+      Hh = 0;
 
-    function Jk(kk) {
-      (0, Xk.useEffect)((() => {
-        if (kk) return ck(Kk + 1, Qk), () => {
-          ck(Kk - 1, Qk)
+    function th(hh) {
+      (0, xh.useEffect)((() => {
+        if (hh) return Kh(Th + 1, Hh), () => {
+          Kh(Th - 1, Hh)
         }
-      }), [kk])
+      }), [hh])
     }
 
-    function Pk(kk) {
-      (0, Xk.useEffect)((() => {
-        if (kk) return Tk.b.set({
+    function fh(hh) {
+      (0, xh.useEffect)((() => {
+        if (hh) return kh.d.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Tk.b.set({
+          kh.d.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [kk])
+      }), [hh])
     }
 
-    function xk(kk) {
-      (0, Xk.useEffect)((() => {
-        if (kk) return ck(Kk, Qk + 1), () => {
-          ck(Kk, Qk - 1)
+    function Xh(hh) {
+      (0, xh.useEffect)((() => {
+        if (hh) return Kh(Th, Hh + 1), () => {
+          Kh(Th, Hh - 1)
         }
-      }), [kk])
+      }), [hh])
     }
 
-    function ck(kk, ek) {
-      Kk = kk, Qk = ek, Tk.b.set({
-        isUiHiddenByPostMatch: kk > 0
+    function Kh(hh, bh) {
+      Th = hh, Hh = bh, kh.d.set({
+        isUiHiddenByPostMatch: hh > 0
       });
-      const Ck = kk + ek > 0;
-      Ck !== wk && (wk = Ck, ik.forEach((kk => {
-        kk(Ck)
+      const Bh = hh + bh > 0;
+      Bh !== Oh && (Oh = Bh, vh.forEach((hh => {
+        hh(Bh)
       })))
     }
 
-    function Ak(kk) {
-      const [ek, Ck] = (0, Xk.useState)(null);
-      return (0, Xk.useEffect)((() => {
-        const ek = kk - performance.now();
-        if (ek <= 0) return void Ck(kk);
-        const Xk = window.setTimeout((() => {
-          Ck(kk)
-        }), ek);
+    function mh(hh) {
+      const [bh, Bh] = (0, xh.useState)(null);
+      return (0, xh.useEffect)((() => {
+        const bh = hh - performance.now();
+        if (bh <= 0) return void Bh(hh);
+        const xh = window.setTimeout((() => {
+          Bh(hh)
+        }), bh);
         return () => {
-          window.clearTimeout(Xk)
+          window.clearTimeout(xh)
         }
-      }), [kk]), ek === kk || performance.now() >= kk
+      }), [hh]), bh === hh || performance.now() >= hh
     }
   },
-  40350: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Tk,
-      d: () => ik,
-      f: () => wk
+  39993: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      e: () => vh,
+      f: () => Oh
     });
-    var Xk = Ck(1874),
-      Sk = Ck(10969);
-    const Tk = "Failed to load recording";
+    var xh = Bh(1804),
+      Vh = Bh(10688);
+    const kh = "Failed to load recording";
 
-    function wk(kk, ek, Ck) {
-      var Tk;
-      console.error(ek), Xk.NotificationProvider.showAlertPopup({
-        title: kk,
-        subtitle: null !== (Tk = (0, Sk.o)(ek)) && void 0 !== Tk ? Tk : Ck,
+    function Oh(hh, bh, Bh) {
+      var kh;
+      console.error(bh), xh.NotificationProvider.showAlertPopup({
+        title: hh,
+        subtitle: null !== (kh = (0, Vh.l)(bh)) && void 0 !== kh ? kh : Bh,
         confirmText: "OK"
       })
     }
 
-    function ik(kk) {
-      wk(Tk, kk, Sk.d.cantOpen.text)
+    function vh(hh) {
+      Oh(kh, hh, Vh.d.cantOpen.text)
     }
   },
-  40345: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Tk
+  39988: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh
     });
-    var Xk = Ck(2816),
-      Sk = Ck(7246);
+    var xh = Bh(2706),
+      Vh = Bh(7089);
 
-    function Tk() {
-      const kk = (0, Sk.o)(),
-        ek = (0, Xk.h)("replay", (kk => null !== kk));
-      return kk || ek
+    function kh() {
+      const hh = (0, Vh.i)(),
+        bh = (0, xh.j)("replay", (hh => null !== hh));
+      return hh || bh
     }
   },
-  43108: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => wk
+  42886: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh
     });
-    var Xk = Ck(62),
-      Sk = Ck(13626),
-      Tk = Ck(2816);
+    var xh = Bh(52),
+      Vh = Bh(13467),
+      kh = Bh(2706);
 
-    function wk(kk) {
-      (0, Tk.c)("shotDamageToShow", kk);
-      const ek = (0, Xk.useRef)(kk);
-      (0, Xk.useLayoutEffect)((() => {
-        ek.current = kk
-      })), (0, Xk.useEffect)((() => (0, Sk.o)((() => {
-        ek.current()
+    function Oh(hh) {
+      (0, kh.e)("shotDamageToShow", hh);
+      const bh = (0, xh.useRef)(hh);
+      (0, xh.useLayoutEffect)((() => {
+        bh.current = hh
+      })), (0, xh.useEffect)((() => (0, Vh.o)((() => {
+        bh.current()
       }))), [])
     }
   },
-  43068: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Gk
+  42846: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Zh
     });
-    var Xk = Ck(132),
-      Sk = Ck(21),
-      Tk = Ck(2816),
-      wk = Ck(1797),
-      ik = Ck(2079);
+    var xh = Bh(101),
+      Vh = Bh(19),
+      kh = Bh(2706),
+      Oh = Bh(1738),
+      vh = Bh(1974);
 
-    function Gk() {
-      const kk = (0, ik.useNavigatePreserveSearch)(),
+    function Zh() {
+      const hh = (0, vh.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: ek,
-          review: Ck
-        } = (0, Tk.i)("connectedGame");
+          gameNameWithVariation: bh,
+          review: Bh
+        } = (0, kh.m)("connectedGame");
       return () => {
-        Ck ? (0, ik.navigateToHomePage)() : (0, wk.ob)((() => {
-          (0, Sk.n)("inGameReplay"), kk((0, Xk.d)(ek))
+        Bh ? (0, vh.navigateToHomePage)() : (0, Oh.bb)((() => {
+          (0, Vh.l)("inGameReplay"), hh((0, xh.d)(bh))
         }), "video_start")
       }
     }
   },
-  13799: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Gk
+  13616: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Zh
     });
-    var Xk = Ck(21),
-      Sk = Ck(3187),
-      Tk = Ck(1874),
-      wk = Ck(1935),
-      ik = Ck(7372);
-    const Gk = async () => {
-      if ((0, wk.m)()) {
-        if (!0 !== await Tk.NotificationProvider.showPromptPopup({
+    var xh = Bh(19),
+      Vh = Bh(3046),
+      kh = Bh(1804),
+      Oh = Bh(1851),
+      vh = Bh(7191);
+    const Zh = async () => {
+      if ((0, Oh.i)()) {
+        if (!0 !== await kh.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== Xk.b.get("gameState")) return
+          }).getResult() || "inGame" !== xh.d.get("gameState")) return
       }
-      const kk = await (0, ik.c)();
-      "stay" !== kk && "inGame" === Xk.b.get("gameState") && ("save" === kk && (0, ik.g)(), (0, Sk.f)())
+      const hh = await (0, vh.b)();
+      "stay" !== hh && "inGame" === xh.d.get("gameState") && ("save" === hh && (0, vh.g)(), (0, Vh.f)())
     }
   },
-  66213: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => CC
+  66067: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => bB
     });
-    var Xk = Ck(62);
-    const Sk = "bedwarsLobby";
-    var Tk = Ck(4791),
-      wk = Ck(66218),
-      ik = Ck(1363),
-      Gk = Ck.n(ik),
-      Vk = Ck(447),
-      Yk = Ck(745),
-      dk = Ck(413),
-      uk = Ck(1369),
-      Kk = Ck(13799),
-      Qk = Ck(2816),
-      Jk = Ck(1917),
-      Pk = Ck(2721),
-      xk = Ck(2007),
-      ck = Ck(1510),
-      Ak = Ck(66230),
-      yk = Ck(66235),
-      Uk = Ck(2921),
-      Rk = Ck(43072),
-      lk = Ck(66239),
-      pk = Ck(40149),
-      nk = Ck(1402);
-    const fk = "bedwarsOverlays:",
-      Zk = {
-        void: `${fk}diedVoid`,
-        fall: `${fk}diedFall`,
-        mob: `${fk}diedMob`,
+    var xh = Bh(52);
+    const Vh = "bedwarsLobby";
+    var kh = Bh(4905),
+      Oh = Bh(66072),
+      vh = Bh(1326),
+      Zh = Bh.n(vh),
+      Rh = Bh(429),
+      nh = Bh(734),
+      oh = Bh(391),
+      Wh = Bh(1334),
+      Th = Bh(13616),
+      Hh = Bh(2706),
+      th = Bh(1835),
+      fh = Bh(2601),
+      Xh = Bh(1924),
+      Kh = Bh(1467),
+      mh = Bh(66078),
+      wh = Bh(66080),
+      lh = Bh(2802),
+      Ch = Bh(42848),
+      ih = Bh(66085),
+      Yh = Bh(39822),
+      Qh = Bh(1364);
+    const Lh = "bedwarsOverlays:",
+      ph = {
+        void: `${Lh}diedVoid`,
+        fall: `${Lh}diedFall`,
+        mob: `${Lh}diedMob`,
         other: "respawnPage:youDied"
       };
 
-    function ak(kk, ek) {
-      return kk(Zk["player" === ek ? "other" : ek])
+    function dh(hh, bh) {
+      return hh(ph["player" === bh ? "other" : bh])
     }
 
-    function qk(kk, ek) {
-      const [, Ck, Xk, Sk, Tk] = ek;
-      return "spectated" === Ck ? "" === Sk ? kk(`${fk}matchOver`) : kk(`${fk}teamWins`, {
-        team: (0, pk.j)(kk, Sk)
-      }) : "win" === Ck ? kk(`${fk}victory`) : 0 === Xk || Tk.length <= 2 ? kk(`${fk}defeat`) : kk(`${fk}placeTitle`, {
-        place: String(Xk)
+    function Ih(hh, bh) {
+      const [, Bh, xh, Vh, kh] = bh;
+      return "spectated" === Bh ? "" === Vh ? hh(`${Lh}matchOver`) : hh(`${Lh}teamWins`, {
+        team: (0, Yh.o)(hh, Vh)
+      }) : "win" === Bh ? hh(`${Lh}victory`) : 0 === xh || kh.length <= 2 ? hh(`${Lh}defeat`) : hh(`${Lh}placeTitle`, {
+        place: String(xh)
       })
     }
 
-    function bk(kk) {
-      var ek;
-      const Ck = null === (ek = (0, lk.e)(kk, "hud").wire) || void 0 === ek ? void 0 : ek[0],
+    function Jh(hh) {
+      var bh;
+      const Bh = null === (bh = (0, ih.e)(hh, "hud").wire) || void 0 === bh ? void 0 : bh[0],
         {
-          wire: Xk,
-          lobbyAt: Sk
-        } = (0, lk.e)(kk, "roundEnd"),
-        Tk = (0, Rk.g)(Sk) > 0;
-      return "ended" === Ck && "roundEnd" === Xk[0] && "spectated" !== Xk[1] && Tk ? Xk : null
+          wire: xh,
+          lobbyAt: Vh
+        } = (0, ih.e)(hh, "roundEnd"),
+        kh = (0, Ch.i)(Vh) > 0;
+      return "ended" === Bh && "roundEnd" === xh[0] && "spectated" !== xh[1] && kh ? xh : null
     }
 
-    function rk(kk) {
+    function Sh(hh) {
       let {
-        result: ek
-      } = kk;
+        result: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, ck.D)(), Xk = ek[3];
-      return (0, nk.jsxs)("div", {
-        className: Gk()("BedwarsResultHeading", {
-          Won: "win" === ek[1]
+        t: Bh
+      } = (0, Kh.D)(), xh = bh[3];
+      return (0, Qh.jsxs)("div", {
+        className: Zh()("BedwarsResultHeading", {
+          Won: "win" === bh[1]
         }),
-        children: [(0, nk.jsx)("div", {
+        children: [(0, Qh.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: qk(Ck, ek)
-        }), "" !== Xk && (0, nk.jsx)("div", {
+          children: Ih(Bh, bh)
+        }), "" !== xh && (0, Qh.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, pk.n)(Xk),
-          children: Ck(`${fk}teamWins`, {
-            team: (0, pk.j)(Ck, Xk)
+          style: (0, Yh.p)(xh),
+          children: Bh(`${Lh}teamWins`, {
+            team: (0, Yh.o)(Bh, xh)
           })
         })]
       })
     }
 
-    function Mk(kk) {
+    function ah(hh) {
       let {
-        team: ek,
-        gone: Ck = !1
-      } = kk;
-      return (0, nk.jsx)("span", {
-        className: Gk()("BedwarsBedIcon", {
-          Gone: Ck
+        team: bh,
+        gone: Bh = !1
+      } = hh;
+      return (0, Qh.jsx)("span", {
+        className: Zh()("BedwarsBedIcon", {
+          Gone: Bh
         }),
-        children: (0, nk.jsx)(Uk.d, {
-          itemName: (0, pk.g)(ek),
+        children: (0, Qh.jsx)(lh.e, {
+          itemName: (0, Yh.j)(bh),
           amount: 0
         })
       })
     }
 
-    function jk(kk) {
-      var ek;
+    function Nh(hh) {
+      var bh;
       let {
-        store: Ck,
-        titleKey: Xk
-      } = kk;
+        store: Bh,
+        titleKey: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, ck.D)(), wk = (0, lk.e)(Ck, "leaderboard"), ik = (0, lk.e)(Ck, "spectators"), Yk = (0, yk.q)(), [, dk = "", Qk = "", Pk = "", , Uk = []] = null !== (ek = (0, lk.e)(Ck, "hud").wire) && void 0 !== ek ? ek : [], Rk = Uk.filter((kk => kk[3] > 0)), Zk = (0, pk.G)(Rk, Pk);
-      return (0, nk.jsx)(Ak.k, {
+        t: Vh
+      } = (0, Kh.D)(), Oh = (0, ih.e)(Bh, "leaderboard"), vh = (0, ih.e)(Bh, "spectators"), nh = (0, wh.o)(), [, oh = "", Hh = "", fh = "", , lh = []] = null !== (bh = (0, ih.e)(Bh, "hud").wire) && void 0 !== bh ? bh : [], Ch = lh.filter((hh => hh[3] > 0)), ph = (0, Yh.E)(Ch, fh);
+      return (0, Qh.jsx)(mh.g, {
         titleId: "bedwarsBoardTitle",
-        title: Sk(`${fk}${Xk}`),
-        className: Gk()("BedwarsBoard", {
-          BedwarsBoardCols3: zk(Uk.length)
+        title: Vh(`${Lh}${xh}`),
+        className: Zh()("BedwarsBoard", {
+          BedwarsBoardCols3: Fh(lh.length)
         }),
-        leading: (0, nk.jsxs)(xk.S, {
+        leading: (0, Qh.jsxs)(Xh.R, {
           className: "BedwarsBoardLeave",
           onClick: () => {
-            (0, Kk.e)()
+            (0, Th.d)()
           },
-          children: [(0, nk.jsx)(Jk.c, {
+          children: [(0, Qh.jsx)(th.b, {
             name: "arrow-left"
-          }), " ", Sk(`${fk}leave`)]
+          }), " ", Vh(`${Lh}leave`)]
         }),
-        meta: (0, nk.jsxs)(nk.Fragment, {
-          children: [dk && (0, nk.jsx)("span", {
-            children: dk
-          }), Qk && (0, nk.jsx)("span", {
+        meta: (0, Qh.jsxs)(Qh.Fragment, {
+          children: [oh && (0, Qh.jsx)("span", {
+            children: oh
+          }), Hh && (0, Qh.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: Qk
+            children: Hh
           })]
         }),
-        footer: (0, nk.jsxs)(nk.Fragment, {
-          children: [(0, nk.jsx)("span", {
+        footer: (0, Qh.jsxs)(Qh.Fragment, {
+          children: [(0, Qh.jsx)("span", {
             className: "BedwarsBoardWatching",
-            children: ik.length > 0 && (0, nk.jsxs)(nk.Fragment, {
-              children: [(0, nk.jsx)(Jk.c, {
+            children: vh.length > 0 && (0, Qh.jsxs)(Qh.Fragment, {
+              children: [(0, Qh.jsx)(th.b, {
                 name: "eye"
-              }), " ", Sk(`${fk}watching`, {
-                count: ik.length
-              }), " ", (0, nk.jsx)("span", {
+              }), " ", Vh(`${Lh}watching`, {
+                count: vh.length
+              }), " ", (0, Qh.jsx)("span", {
                 className: "BedwarsBoardWatchingNames",
-                children: ik.map(Yk).join(", ")
+                children: vh.map(nh).join(", ")
               })]
             })
-          }), (0, nk.jsx)(xk.d, {
+          }), (0, Qh.jsx)(Xh.c, {
             onClick: () => {
-              (0, Tk.m)(), uk.g.openPage(Vk.q.LOBBY_LEADERBOARD)
+              (0, kh.l)(), Wh.f.openPage(Rh.o.LOBBY_LEADERBOARD)
             },
-            children: Sk(`${fk}lobbyAndPlayers`)
+            children: Vh(`${Lh}lobbyAndPlayers`)
           })]
         }),
-        children: Zk.map((kk => (0, nk.jsx)(Lk, {
-          team: kk,
-          mine: kk[0] === Pk,
-          rows: wk.filter((ek => ek[2] === kk[0]))
-        }, kk[0])))
+        children: ph.map((hh => (0, Qh.jsx)(gh, {
+          team: hh,
+          mine: hh[0] === fh,
+          rows: Oh.filter((bh => bh[2] === hh[0]))
+        }, hh[0])))
       })
     }
 
-    function Lk(kk) {
+    function gh(hh) {
       let {
-        team: [ek, Ck, Xk, , Sk],
-        mine: Tk,
-        rows: wk
-      } = kk;
+        team: [bh, Bh, xh, , Vh],
+        mine: kh,
+        rows: Oh
+      } = hh;
       const {
-        t: ik
-      } = (0, ck.D)(), Vk = (0, yk.q)(), Yk = (0, yk.j)(), dk = (0, Qk.i)("lobbyLeaderboardRows"), uk = (0, Qk.i)("players"), Kk = [{
+        t: vh
+      } = (0, Kh.D)(), Rh = (0, wh.o)(), nh = (0, wh.j)(), oh = (0, Hh.m)("lobbyLeaderboardRows"), Wh = (0, Hh.m)("players"), Th = [{
         key: "name",
-        header: (0, nk.jsxs)("span", {
+        header: (0, Qh.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, nk.jsxs)("span", {
+          children: [(0, Qh.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, nk.jsx)(Mk, {
-              team: ek,
-              gone: "gone" === Ck
-            }), (0, pk.j)(ik, ek), Tk && (0, nk.jsxs)("span", {
+            children: [(0, Qh.jsx)(ah, {
+              team: bh,
+              gone: "gone" === Bh
+            }), (0, Yh.o)(vh, bh), kh && (0, Qh.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", ik(`${fk}you`)]
+              children: [" \xb7 ", vh(`${Lh}you`)]
             })]
-          }), (0, nk.jsxs)("span", {
+          }), (0, Qh.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== Ck && (0, nk.jsxs)(nk.Fragment, {
-              children: [(0, nk.jsx)(Jk.c, {
+            children: ["gone" !== Bh && (0, Qh.jsxs)(Qh.Fragment, {
+              children: [(0, Qh.jsx)(th.b, {
                 name: "check"
-              }), " ", ik(`${fk}bed`)]
-            }), "gone" === Ck && !Sk && ik(`${fk}alive`, {
-              players: String(Xk)
-            }), "gone" === Ck && Sk && ik(`${fk}out`)]
+              }), " ", vh(`${Lh}bed`)]
+            }), "gone" === Bh && !Vh && vh(`${Lh}alive`, {
+              players: String(xh)
+            }), "gone" === Bh && Vh && vh(`${Lh}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, nk.jsx)("abbr", {
-          title: ik(`${fk}kills`),
-          children: ik(`${fk}killsShort`)
+        header: (0, Qh.jsx)("abbr", {
+          title: vh(`${Lh}kills`),
+          children: vh(`${Lh}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, nk.jsx)("abbr", {
-          title: ik(`${fk}finalKills`),
-          children: ik(`${fk}finalKillsShort`)
+        header: (0, Qh.jsx)("abbr", {
+          title: vh(`${Lh}finalKills`),
+          children: vh(`${Lh}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, nk.jsx)("abbr", {
-          title: ik(`${fk}bedsBroken`),
-          children: ik(`${fk}bedsShort`)
+        header: (0, Qh.jsx)("abbr", {
+          title: vh(`${Lh}bedsBroken`),
+          children: vh(`${Lh}bedsShort`)
         })
       }];
-      return (0, nk.jsx)(Ak.g, {
+      return (0, Qh.jsx)(mh.d, {
         card: !0,
-        className: Gk()("BedwarsBoardCard", {
-          Mine: Tk
+        className: Zh()("BedwarsBoardCard", {
+          Mine: kh
         }),
-        columns: Kk,
-        teamStyle: (0, pk.n)(ek),
-        rows: wk,
-        getRowKey: kk => kk[0],
-        renderRow: kk => {
-          let [ek, Ck, , Xk, Sk, Tk, wk] = kk;
-          return (0, nk.jsx)(Ak.c, {
-            playerId: ek,
-            name: hk(uk.byId[ek], Vk(Ck)),
-            mine: ek === Yk,
-            dead: "alive" !== wk,
-            note: Dk(dk[ek]),
-            values: [Xk, Sk, Tk]
+        columns: Th,
+        teamStyle: (0, Yh.p)(bh),
+        rows: Oh,
+        getRowKey: hh => hh[0],
+        renderRow: hh => {
+          let [bh, Bh, , xh, Vh, kh, Oh] = hh;
+          return (0, Qh.jsx)(mh.c, {
+            playerId: bh,
+            name: sh(Wh.byId[bh], Rh(Bh)),
+            mine: bh === nh,
+            dead: "alive" !== Oh,
+            note: qh(oh[bh]),
+            values: [xh, Vh, kh]
           })
         }
       })
     }
 
-    function zk(kk) {
-      return 3 === kk || 5 === kk || 6 === kk
+    function Fh(hh) {
+      return 3 === hh || 5 === hh || 6 === hh
     }
 
-    function hk(kk, ek) {
-      var Ck;
-      if ((null === kk || void 0 === kk ? void 0 : kk.name) !== ek) return ek;
-      const Xk = null === (Ck = kk.cosmetics) || void 0 === Ck ? void 0 : Ck.nameColour;
-      return (0, nk.jsx)(Pk.c, {
-        text: (0, Yk.r)(kk.ranks, ek, Xk === dk.d ? void 0 : Xk)
+    function sh(hh, bh) {
+      var Bh;
+      if ((null === hh || void 0 === hh ? void 0 : hh.name) !== bh) return bh;
+      const xh = null === (Bh = hh.cosmetics) || void 0 === Bh ? void 0 : Bh.nameColour;
+      return (0, Qh.jsx)(fh.c, {
+        text: (0, nh.m)(hh.ranks, bh, xh === oh.b ? void 0 : xh)
       })
     }
 
-    function Dk(kk) {
-      var ek, Ck;
-      const Xk = null === kk || void 0 === kk || null === (ek = kk.values) || void 0 === ek ? void 0 : ek.rank,
-        Sk = null === kk || void 0 === kk || null === (Ck = kk.values) || void 0 === Ck ? void 0 : Ck.mmrDisplay;
-      return void 0 === Xk || void 0 === Sk ? null : (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)(Pk.c, {
-          text: Xk
-        }), " \xb7 ", (0, nk.jsx)(Pk.c, {
-          text: Sk
+    function qh(hh) {
+      var bh, Bh;
+      const xh = null === hh || void 0 === hh || null === (bh = hh.values) || void 0 === bh ? void 0 : bh.rank,
+        Vh = null === hh || void 0 === hh || null === (Bh = hh.values) || void 0 === Bh ? void 0 : Bh.mmrDisplay;
+      return void 0 === xh || void 0 === Vh ? null : (0, Qh.jsxs)(Qh.Fragment, {
+        children: [(0, Qh.jsx)(fh.c, {
+          text: xh
+        }), " \xb7 ", (0, Qh.jsx)(fh.c, {
+          text: Vh
         })]
       })
     }
-    var Ek = Ck(66247);
-    const sk = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var zh = Bh(66090);
+    const ch = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function Ik(kk) {
-      return `bedwars:${kk}`
+    function Dh(hh) {
+      return `bedwars:${hh}`
     }
-    class tk extends lk.d {
+    class jh extends ih.d {
       constructor() {
-        super(Ik, {
+        super(Dh, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -611,1427 +611,1427 @@ export const modules = {
           death: null
         })
       }
-      Rd(kk, ek) {
-        switch (kk) {
+      QW(hh, bh) {
+        switch (hh) {
           case "bedwarsHud":
-            return this.receiveHud(ek), !0;
-          case Sk: {
-            const kk = ek;
+            return this.receiveHud(bh), !0;
+          case Vh: {
+            const hh = bh;
             return this.set("lobby", {
-              wire: kk,
-              startsAt: "lobby" === kk[0] ? (0, Ek.e)(kk[2], this.get("lobby").startsAt) : 0
+              wire: hh,
+              startsAt: "lobby" === hh[0] ? (0, zh.e)(hh[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const kk = ek;
+            const hh = bh;
             return this.set("roundEnd", {
-              wire: kk,
-              lobbyAt: "roundEnd" === kk[0] ? performance.now() + kk[9] : 0
+              wire: hh,
+              lobbyAt: "roundEnd" === hh[0] ? performance.now() + hh[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard": {
-            const [kk, Ck] = ek;
-            return this.set("leaderboard", kk), this.set("spectators", Ck), !0
+            const [hh, Bh] = bh;
+            return this.set("leaderboard", hh), this.set("spectators", Bh), !0
           }
           case "bedwarsEvent":
-            return this.receiveEvent(ek), !0;
+            return this.receiveEvent(bh), !0;
           default:
             return !1
         }
       }
-      receiveHud(kk) {
-        var ek, Ck;
-        const Xk = this.get("hud"),
-          Sk = (null === (ek = Xk.wire) || void 0 === ek ? void 0 : ek[0]) === kk[0];
-        if (Xk.wire && !Sk && "lobby" === kk[0]) {
-          for (const kk of sk) this.set(kk, null);
+      receiveHud(hh) {
+        var bh, Bh;
+        const xh = this.get("hud"),
+          Vh = (null === (bh = xh.wire) || void 0 === bh ? void 0 : bh[0]) === hh[0];
+        if (xh.wire && !Vh && "lobby" === hh[0]) {
+          for (const hh of ch) this.set(hh, null);
           this.set("eliminations", [])
         }
-        const Tk = new Map(Sk && Xk.wire ? Xk.wire[6].map(((kk, ek) => {
-            let [Ck] = kk;
-            return [Ck, Xk.scheduleAt[ek]]
+        const kh = new Map(Vh && xh.wire ? xh.wire[6].map(((hh, bh) => {
+            let [Bh] = hh;
+            return [Bh, xh.scheduleAt[bh]]
           })) : []),
-          [wk, ik] = kk[7],
-          Gk = kk[8],
-          Vk = Sk ? null === (Ck = Xk.wire) || void 0 === Ck ? void 0 : Ck[8] : null,
-          Yk = null !== Gk && (null === Vk || void 0 === Vk ? void 0 : Vk[0]) === Gk[0] && Vk[1] === Gk[1];
+          [Oh, vh] = hh[7],
+          Zh = hh[8],
+          Rh = Vh ? null === (Bh = xh.wire) || void 0 === Bh ? void 0 : Bh[8] : null,
+          nh = null !== Zh && (null === Rh || void 0 === Rh ? void 0 : Rh[0]) === Zh[0] && Rh[1] === Zh[1];
         this.set("hud", {
-          wire: kk,
-          scheduleAt: kk[6].map((kk => {
-            var ek;
-            let [Ck, Xk] = kk;
-            return (0, Ek.e)(Xk, null !== (ek = Tk.get(Ck)) && void 0 !== ek ? ek : 0)
+          wire: hh,
+          scheduleAt: hh[6].map((hh => {
+            var bh;
+            let [Bh, xh] = hh;
+            return (0, zh.e)(xh, null !== (bh = kh.get(Bh)) && void 0 !== bh ? bh : 0)
           })),
-          shrinkAt: "scheduled" === wk ? (0, Ek.e)(ik, Xk.shrinkAt) : 0,
-          matchEventAt: null === Gk ? 0 : (0, Ek.e)(Gk[2], Yk ? Xk.matchEventAt : 0)
+          shrinkAt: "scheduled" === Oh ? (0, zh.e)(vh, xh.shrinkAt) : 0,
+          matchEventAt: null === Zh ? 0 : (0, zh.e)(Zh[2], nh ? xh.matchEventAt : 0)
         })
       }
-      receiveEvent(kk) {
-        switch (kk[0]) {
+      receiveEvent(hh) {
+        switch (hh[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(kk)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(hh)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(kk));
+            this.set("bedDestroyed", this.entry(hh));
             break;
           case "teamEliminated": {
-            const ek = this.entry(kk);
-            this.set("teamEliminated", ek), this.set("eliminations", [...this.get("eliminations"), ek]);
+            const bh = this.entry(hh);
+            this.set("teamEliminated", bh), this.set("eliminations", [...this.get("eliminations"), bh]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(kk));
+            this.set("upgrade", this.entry(hh));
             break;
           case "alarm":
-            this.set("alarm", this.entry(kk));
+            this.set("alarm", this.entry(hh));
             break;
           case "death":
-            this.set("death", this.entry(kk))
+            this.set("death", this.entry(hh))
         }
       }
     }
-    var Wk = Ck(66256),
-      Hk = Ck(66259),
-      vk = Ck(66284);
+    var eh = Bh(66096),
+      Gh = Bh(66100),
+      yh = Bh(66119);
 
-    function mk(kk) {
+    function Ph(hh) {
       let {
-        store: ek,
-        votes: Ck,
-        mode: Xk
-      } = kk;
-      const Sk = (0, lk.e)(ek, "lobby");
-      if ("lobby" !== Sk.wire[0]) return null;
-      const Tk = Sk.wire;
-      return (0, nk.jsx)(Wk.c, {
-        status: (0, nk.jsx)(Ok, {
-          wire: Tk,
-          startsAt: Sk.startsAt
+        store: bh,
+        votes: Bh,
+        mode: xh
+      } = hh;
+      const Vh = (0, ih.e)(bh, "lobby");
+      if ("lobby" !== Vh.wire[0]) return null;
+      const kh = Vh.wire;
+      return (0, Qh.jsx)(eh.c, {
+        status: (0, Qh.jsx)(rh, {
+          wire: kh,
+          startsAt: Vh.startsAt
         }),
-        cards: Tk[7].length > 0 && (0, nk.jsx)(vk.e, {
-          maps: Tk[7],
-          myVoteWeight: Tk[8],
-          mapAdd: Tk[9],
-          votes: Ck,
-          imageDir: Xk.mapImageDir,
+        cards: kh[7].length > 0 && (0, Qh.jsx)(yh.b, {
+          maps: kh[7],
+          myVoteWeight: kh[8],
+          mapAdd: kh[9],
+          votes: Bh,
+          imageDir: xh.mapImageDir,
           className: "BedwarsVoteStrip",
-          mutationLabel: kk => "" === kk ? null : kk
+          mutationLabel: hh => "" === hh ? null : hh
         })
       })
     }
-    const Ok = (0, Xk.memo)((function(kk) {
+    const rh = (0, xh.memo)((function(hh) {
       let {
-        wire: ek,
-        startsAt: Ck
-      } = kk;
-      const [, Xk, , Sk, Tk, wk, ik] = ek, {
-        t: Gk
-      } = (0, ck.D)();
-      return (0, nk.jsxs)(Hk.g, {
-        waiting: "waiting" === Xk,
-        startsAt: Ck,
-        children: [wk.length > 0 && (0, nk.jsxs)("span", {
+        wire: bh,
+        startsAt: Bh
+      } = hh;
+      const [, xh, , Vh, kh, Oh, vh] = bh, {
+        t: Zh
+      } = (0, Kh.D)();
+      return (0, Qh.jsxs)(Gh.d, {
+        waiting: "waiting" === xh,
+        startsAt: Bh,
+        children: [Oh.length > 0 && (0, Qh.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, nk.jsx)("span", {
+          children: [(0, Qh.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: wk.map((kk => {
-              let [ek, Ck, Xk] = kk;
-              return (0, nk.jsx)(Hk.e, {
+            children: Oh.map((hh => {
+              let [bh, Bh, xh] = hh;
+              return (0, Qh.jsx)(Gh.b, {
                 className: "BedwarsLobbyPad",
-                label: ik === ek ? (0, pk.j)(Gk, ek) : void 0,
-                title: (0, pk.j)(Gk, ek),
-                count: Ck,
-                cap: Xk,
-                mine: ik === ek,
-                style: (0, pk.n)(ek)
-              }, ek)
+                label: vh === bh ? (0, Yh.o)(Zh, bh) : void 0,
+                title: (0, Yh.o)(Zh, bh),
+                count: Bh,
+                cap: xh,
+                mine: vh === bh,
+                style: (0, Yh.p)(bh)
+              }, bh)
             }))
-          }), (0, nk.jsx)(Hk.k, {
-            onPad: "" !== ik
+          }), (0, Qh.jsx)(Gh.e, {
+            onPad: "" !== vh
           })]
-        }), 0 === wk.length && (0, nk.jsx)(Hk.f, {
-          count: Sk,
-          max: Tk
+        }), 0 === Oh.length && (0, Qh.jsx)(Gh.c, {
+          count: Vh,
+          max: kh
         })]
       })
     }));
-    var gk = Ck(1994),
-      Nk = Ck(42994),
-      Bk = Ck(21),
-      Fk = Ck(2901),
-      ke = Ck(1579),
-      ee = Ck(7323),
-      Ce = Ck(1411),
-      Xe = Ck(1168),
-      Se = Ck(66293),
-      oe = Ck(66266);
-    const Te = "--bedwarsStatusEnd",
-      we = "data-bedwars-beside";
-    var ie = Ck(66301);
+    var Uh = Bh(1910),
+      Ah = Bh(42768),
+      Mh = Bh(19),
+      Eh = Bh(2791),
+      uh = Bh(1546),
+      hb = Bh(7145),
+      bb = Bh(1384),
+      Bb = Bh(1114),
+      xb = Bh(66128),
+      Vb = Bh(66103);
+    const kb = "--bedwarsStatusEnd",
+      Ob = "data-bedwars-beside";
+    var vb = Bh(66132);
 
-    function Ge(kk) {
+    function Zb(hh) {
       let {
-        moments: ek
-      } = kk;
+        moments: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, ck.D)(), {
-        isTouchScreen: Xk
-      } = (0, Bk.r)(["isTouchScreen"]), {
-        bedLost: Sk,
-        stamp: Tk
-      } = ek;
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [null !== Sk && (0, nk.jsx)("div", {
+        t: Bh
+      } = (0, Kh.D)(), {
+        isTouchScreen: xh
+      } = (0, Mh.m)(["isTouchScreen"]), {
+        bedLost: Vh,
+        stamp: kh
+      } = bh;
+      return (0, Qh.jsxs)(Qh.Fragment, {
+        children: [null !== Vh && (0, Qh.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, Sk), null !== Tk && (0, nk.jsx)(ie.d, {
-          place: Xk ? "BelowCrosshair" : "OverHotbar",
-          children: (0, nk.jsxs)("div", {
+        }, Vh), null !== kh && (0, Qh.jsx)(vb.d, {
+          place: xh ? "BelowCrosshair" : "OverHotbar",
+          children: (0, Qh.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, nk.jsxs)(ke.e, {
+            children: [(0, Qh.jsxs)(uh.c, {
               as: "b",
               level: 3,
               className: "BedwarsFinalKillLabel SmallTextBold",
-              children: [(0, nk.jsx)(Jk.c, {
+              children: [(0, Qh.jsx)(th.b, {
                 name: "skull"
-              }), Ck(`${pk.e}finalKill`)]
-            }), (0, nk.jsx)("span", {
+              }), Bh(`${Yh.h}finalKill`)]
+            }), (0, Qh.jsx)("span", {
               className: "SmallTextBold",
-              children: Tk.victimName
+              children: kh.victimName
             })]
-          }, Tk.id)
+          }, kh.id)
         })]
       })
     }
 
-    function Ve(kk) {
+    function Rb(hh) {
       let {
-        myTeam: ek
-      } = kk;
+        myTeam: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, ck.D)();
-      return (0, nk.jsxs)("div", {
+        t: Bh
+      } = (0, Kh.D)();
+      return (0, Qh.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, nk.jsxs)("div", {
+        children: [(0, Qh.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, nk.jsx)("span", {
+          children: [(0, Qh.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, nk.jsx)(Uk.d, {
-              itemName: (0, pk.g)(ek),
+            children: (0, Qh.jsx)(lh.e, {
+              itemName: (0, Yh.j)(bh),
               amount: 0
             })
-          }), Ck(`${pk.e}yourBedDestroyed`)]
-        }), (0, nk.jsx)("div", {
+          }), Bh(`${Yh.h}yourBedDestroyed`)]
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: Ck(`${pk.e}noMoreRespawns`)
+          children: Bh(`${Yh.h}noMoreRespawns`)
         })]
       })
     }
 
-    function Ye(kk) {
-      var ek;
+    function nb(hh) {
+      var bh;
       let {
-        hud: Ck,
-        wire: Sk,
-        moments: Tk,
-        matchEvents: wk,
-        onToastsUnder: ik
-      } = kk;
-      const [Vk, Yk] = (0, Xk.useState)(null), [dk, uk] = (0, Xk.useState)(null), {
-        top: Kk
-      } = (0, ee.O)(dk, Vk), {
-        isTouchScreen: Qk
-      } = (0, Bk.r)(["isTouchScreen"]), Jk = (0, Xe.m)(Ce.l) && Qk, [, , , Pk, , xk, ck, Ak, yk] = Sk, Uk = (0, Xe.m)(Ce.q) && Qk && 2 === xk.length;
-      (0, Se.b)(dk, Uk ? null : Kk),
-      function(kk, ek) {
-        const Ck = null !== kk;
-        (0, Xk.useLayoutEffect)((() => Ck ? (0, Nk.v)() : void 0), [Ck]), (0, Xk.useLayoutEffect)((() => {
-          if (!kk) return;
-          const ek = [...kk.querySelectorAll(".BedwarsTeamStrip, .BedwarsPhaseRow")];
-          let Ck = 0;
-          const Xk = () => {
-              Ck = Math.max(Ck, ...ek.map((kk => Math.ceil(kk.getBoundingClientRect().right)))), document.body.style.setProperty(Te, `${Ck}px`)
+        hud: Bh,
+        wire: Vh,
+        moments: kh,
+        matchEvents: Oh,
+        onToastsUnder: vh
+      } = hh;
+      const [Rh, nh] = (0, xh.useState)(null), [oh, Wh] = (0, xh.useState)(null), {
+        top: Th
+      } = (0, hb.Y)(oh, Rh), {
+        isTouchScreen: Hh
+      } = (0, Mh.m)(["isTouchScreen"]), th = (0, Bb.k)(bb.p) && Hh, [, , , fh, , Xh, Kh, mh, wh] = Vh, lh = (0, Bb.k)(bb.u) && Hh && 2 === Xh.length;
+      (0, xb.e)(oh, lh ? null : Th),
+      function(hh, bh) {
+        const Bh = null !== hh;
+        (0, xh.useLayoutEffect)((() => Bh ? (0, Ah.z)() : void 0), [Bh]), (0, xh.useLayoutEffect)((() => {
+          if (!hh) return;
+          const bh = [...hh.querySelectorAll(".BedwarsTeamStrip, .BedwarsPhaseRow")];
+          let Bh = 0;
+          const xh = () => {
+              Bh = Math.max(Bh, ...bh.map((hh => Math.ceil(hh.getBoundingClientRect().right)))), document.body.style.setProperty(kb, `${Bh}px`)
             },
-            Sk = () => {
-              Ck = 0, Xk()
+            Vh = () => {
+              Bh = 0, xh()
             };
-          document.body.toggleAttribute(we, !0), Xk();
-          const Tk = new ResizeObserver(Xk);
-          for (const kk of ek) Tk.observe(kk);
-          return window.addEventListener("resize", Sk), () => {
-            Tk.disconnect(), window.removeEventListener("resize", Sk), document.body.toggleAttribute(we, !1), document.body.style.removeProperty(Te)
+          document.body.toggleAttribute(Ob, !0), xh();
+          const kh = new ResizeObserver(xh);
+          for (const hh of bh) kh.observe(hh);
+          return window.addEventListener("resize", Vh), () => {
+            kh.disconnect(), window.removeEventListener("resize", Vh), document.body.toggleAttribute(Ob, !1), document.body.style.removeProperty(kb)
           }
-        }), [kk, ek])
-      }(Uk ? dk : null, null === (ek = ck[0]) || void 0 === ek ? void 0 : ek[0]), (0, oe.d)(dk, Kk, ik);
-      const Rk = null !== Tk.toast && (0, nk.jsx)(Pe, {
-          toast: Tk.toast
-        }, `toast-${Tk.toast.id}`),
-        lk = "scheduled" === Ak[0] && (0 === ck.length || Ck.shrinkAt < Ck.scheduleAt[0]);
-      return (0, nk.jsxs)("div", {
-        ref: Yk,
+        }), [hh, bh])
+      }(lh ? oh : null, null === (bh = Kh[0]) || void 0 === bh ? void 0 : bh[0]), (0, Vb.b)(oh, Th, vh);
+      const Ch = null !== kh.toast && (0, Qh.jsx)(fb, {
+          toast: kh.toast
+        }, `toast-${kh.toast.id}`),
+        ih = "scheduled" === mh[0] && (0 === Kh.length || Bh.shrinkAt < Bh.scheduleAt[0]);
+      return (0, Qh.jsxs)("div", {
+        ref: nh,
         className: "BedwarsTopHud",
-        style: null === Kk ? void 0 : {
-          top: Kk
+        style: null === Th ? void 0 : {
+          top: Th
         },
-        children: [(0, nk.jsxs)("div", {
-          ref: uk,
-          className: Gk()("BedwarsTopStatus", {
-            Beside: Uk
+        children: [(0, Qh.jsxs)("div", {
+          ref: Wh,
+          className: Zh()("BedwarsTopStatus", {
+            Beside: lh
           }),
-          children: [(0, nk.jsx)("div", {
+          children: [(0, Qh.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: (0, pk.G)(xk, Pk).map((kk => (0, nk.jsx)(de, {
-              team: kk,
-              mine: kk[0] === Pk,
-              flashing: Tk.flashes.has(kk[0])
-            }, kk[0])))
-          }), (0, nk.jsxs)("div", {
-            className: Gk()("BedwarsPhaseRow", {
-              Events: wk
+            children: (0, Yh.E)(Xh, fh).map((hh => (0, Qh.jsx)(ob, {
+              team: hh,
+              mine: hh[0] === fh,
+              flashing: kh.flashes.has(hh[0])
+            }, hh[0])))
+          }), (0, Qh.jsxs)("div", {
+            className: Zh()("BedwarsPhaseRow", {
+              Events: Oh
             }),
-            children: [ck.length > 0 && !lk && (0, nk.jsx)(ue, {
-              phase: ck[0][0],
-              endsAt: Ck.scheduleAt[0]
-            }), "collapsing" === Ak[0] && (0, nk.jsx)(Qe, {
+            children: [Kh.length > 0 && !ih && (0, Qh.jsx)(Wb, {
+              phase: Kh[0][0],
+              endsAt: Bh.scheduleAt[0]
+            }), "collapsing" === mh[0] && (0, Qh.jsx)(Hb, {
               endsAt: 0
-            }), lk && (0, nk.jsx)(Qe, {
-              endsAt: Ck.shrinkAt
-            }), null !== yk && (0, nk.jsx)(Ke, {
-              matchEvent: yk,
-              endsAt: Ck.matchEventAt
+            }), ih && (0, Qh.jsx)(Hb, {
+              endsAt: Bh.shrinkAt
+            }), null !== wh && (0, Qh.jsx)(Tb, {
+              matchEvent: wh,
+              endsAt: Bh.matchEventAt
             })]
-          }), Jk && (0, nk.jsxs)("div", {
+          }), th && (0, Qh.jsxs)("div", {
             className: "BedwarsToastSlot",
-            children: [(0, nk.jsx)(Pe, {
-              toast: Je,
+            children: [(0, Qh.jsx)(fb, {
+              toast: tb,
               sizer: !0
-            }), Rk]
+            }), Ch]
           })]
-        }), null !== Tk.bedLost && (0, nk.jsx)(Ve, {
-          myTeam: Pk
-        }, `bed-${Tk.bedLost}`), !Jk && Rk]
+        }), null !== kh.bedLost && (0, Qh.jsx)(Rb, {
+          myTeam: fh
+        }, `bed-${kh.bedLost}`), !th && Ch]
       })
     }
 
-    function de(kk) {
+    function ob(hh) {
       let {
-        team: ek,
-        mine: Ck,
-        flashing: Xk
-      } = kk;
+        team: bh,
+        mine: Bh,
+        flashing: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, ck.D)(), {
-        isTouchScreen: Tk
-      } = (0, Bk.r)(["isTouchScreen"]), [wk, ik, Vk, Yk, dk] = ek, uk = "gone" !== ik;
-      return (0, nk.jsxs)(ke.e, {
+        t: Vh
+      } = (0, Kh.D)(), {
+        isTouchScreen: kh
+      } = (0, Mh.m)(["isTouchScreen"]), [Oh, vh, Rh, nh, oh] = bh, Wh = "gone" !== vh;
+      return (0, Qh.jsxs)(uh.c, {
         level: 3,
-        className: Gk()("BedwarsTeamChip", {
-          Mine: Ck,
-          Out: dk,
-          NoBed: !uk && !dk,
-          Flash: Xk
+        className: Zh()("BedwarsTeamChip", {
+          Mine: Bh,
+          Out: oh,
+          NoBed: !Wh && !oh,
+          Flash: xh
         }),
-        style: (0, pk.n)(wk),
-        children: [dk && (0, nk.jsx)(Jk.c, {
+        style: (0, Yh.p)(Oh),
+        children: [oh && (0, Qh.jsx)(th.b, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !dk && uk && (0, nk.jsx)("span", {
+        }), !oh && Wh && (0, Qh.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, nk.jsx)(Uk.d, {
-            itemName: (0, pk.g)(wk),
+          children: (0, Qh.jsx)(lh.e, {
+            itemName: (0, Yh.j)(Oh),
             amount: 0
           })
-        }), !dk && !uk && (0, nk.jsx)("span", {
+        }), !oh && !Wh && (0, Qh.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: Vk
-        }), !dk && Yk > 1 && (0, nk.jsx)("span", {
+          children: Rh
+        }), !oh && nh > 1 && (0, Qh.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: Yk
-          }, ((kk, ek) => (0, nk.jsx)("i", {
-            className: Gk()({
-              On: ek < Vk
+            length: nh
+          }, ((hh, bh) => (0, Qh.jsx)("i", {
+            className: Zh()({
+              On: bh < Rh
             })
-          }, ek)))
-        }), Ck && !Tk && (0, nk.jsx)("span", {
+          }, bh)))
+        }), Bh && !kh && (0, Qh.jsx)("span", {
           className: "BedwarsYouTag",
-          children: Sk(`${pk.e}you`)
+          children: Vh(`${Yh.h}you`)
         })]
       })
     }
 
-    function ue(kk) {
+    function Wb(hh) {
       let {
-        phase: ek,
-        endsAt: Ck
-      } = kk;
+        phase: bh,
+        endsAt: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, ck.D)(), Sk = (0, Rk.g)(Ck), Tk = (0, pk.A)(ek);
-      return (0, nk.jsxs)(ke.e, {
+        t: xh
+      } = (0, Kh.D)(), Vh = (0, Ch.i)(Bh), kh = (0, Yh.A)(bh);
+      return (0, Qh.jsxs)(uh.c, {
         level: 3,
         surface: "hud",
-        className: Gk()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === ek,
-          Pulse: Sk <= 10
+        className: Zh()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === bh,
+          Pulse: Vh <= 10
         }),
-        children: [null !== Tk && (0, nk.jsx)("span", {
+        children: [null !== kh && (0, Qh.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, nk.jsx)(Uk.d, {
-            itemName: Tk,
+          children: (0, Qh.jsx)(lh.e, {
+            itemName: kh,
             amount: 0
           })
-        }), null === Tk && (0, nk.jsx)(Jk.c, {
-          name: (0, pk.w)(ek),
+        }), null === kh && (0, Qh.jsx)(th.b, {
+          name: (0, Yh.x)(bh),
           className: "BedwarsPhaseIcon"
-        }), (0, nk.jsx)("span", {
-          children: (0, pk.i)(Xk, ek)
-        }), (0, nk.jsx)("b", {
-          children: (0, Rk.c)(Sk)
+        }), (0, Qh.jsx)("span", {
+          children: (0, Yh.l)(xh, bh)
+        }), (0, Qh.jsx)("b", {
+          children: (0, Ch.d)(Vh)
         })]
       })
     }
 
-    function Ke(kk) {
+    function Tb(hh) {
       let {
-        matchEvent: ek,
-        endsAt: Ck
-      } = kk;
+        matchEvent: bh,
+        endsAt: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, ck.D)(), Sk = (0, Rk.g)(Ck), [Tk, wk, , ik, Vk] = ek, Yk = Xk(`${pk.e}matchEvent_${Tk}`), dk = "running" === wk;
-      return (0, nk.jsxs)(ke.e, {
+        t: xh
+      } = (0, Kh.D)(), Vh = (0, Ch.i)(Bh), [kh, Oh, , vh, Rh] = bh, nh = xh(`${Yh.h}matchEvent_${kh}`), oh = "running" === Oh;
+      return (0, Qh.jsxs)(uh.c, {
         level: 3,
         surface: "hud",
-        className: Gk()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
-          Pulse: !dk && Sk <= 10
+        className: Zh()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
+          Pulse: !oh && Vh <= 10
         }),
         style: {
-          "--event": Vk
+          "--event": Rh
         },
-        children: [(0, nk.jsx)("span", {
+        children: [(0, Qh.jsx)("span", {
           className: "BedwarsEventIcon",
-          children: (0, nk.jsx)(Fk.e, {
-            icon: ik,
+          children: (0, Qh.jsx)(Eh.c, {
+            icon: vh,
             style: {
-              color: Vk,
+              color: Rh,
               fontSize: "1em"
             }
           })
-        }), !dk && (0, nk.jsx)("span", {
-          children: Xk(`${pk.e}matchEventIn`, {
-            name: Yk
+        }), !oh && (0, Qh.jsx)("span", {
+          children: xh(`${Yh.h}matchEventIn`, {
+            name: nh
           })
-        }), dk && (0, nk.jsxs)(nk.Fragment, {
-          children: [(0, nk.jsx)("span", {
+        }), oh && (0, Qh.jsxs)(Qh.Fragment, {
+          children: [(0, Qh.jsx)("span", {
             className: "BedwarsEventName",
-            children: Yk
-          }), (0, nk.jsx)(Jk.c, {
+            children: nh
+          }), (0, Qh.jsx)(th.b, {
             name: "shield-halved",
             className: "BedwarsEventSafeIcon"
-          }), (0, nk.jsx)("span", {
+          }), (0, Qh.jsx)("span", {
             className: "BedwarsEventSafe",
-            children: Xk(`${pk.e}bedsSafe`)
+            children: xh(`${Yh.h}bedsSafe`)
           })]
-        }), (0, nk.jsx)("b", {
-          children: (0, Rk.c)(Sk)
+        }), (0, Qh.jsx)("b", {
+          children: (0, Ch.d)(Vh)
         })]
       })
     }
 
-    function Qe(kk) {
+    function Hb(hh) {
       let {
-        endsAt: ek
-      } = kk;
+        endsAt: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, ck.D)(), Xk = (0, Rk.g)(ek);
-      return (0, nk.jsxs)(ke.e, {
+        t: Bh
+      } = (0, Kh.D)(), xh = (0, Ch.i)(bh);
+      return (0, Qh.jsxs)(uh.c, {
         level: 3,
         surface: "hud",
-        className: Gk()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== ek && Xk <= 10
+        className: Zh()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== bh && xh <= 10
         }),
-        children: [(0, nk.jsx)(Jk.c, {
+        children: [(0, Qh.jsx)(th.b, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, nk.jsx)("span", {
-          children: Ck(0 === ek ? `${pk.e}arenaCollapsing` : `${pk.e}arenaCollapse`)
-        }), 0 !== ek && (0, nk.jsx)("b", {
-          children: (0, Rk.c)(Xk)
+        }), (0, Qh.jsx)("span", {
+          children: Bh(0 === bh ? `${Yh.h}arenaCollapsing` : `${Yh.h}arenaCollapse`)
+        }), 0 !== bh && (0, Qh.jsx)("b", {
+          children: (0, Ch.d)(xh)
         })]
       })
     }
-    const Je = {
+    const tb = {
       id: 0,
       at: 0,
       accent: {
         tone: "Red"
       },
-      iconItem: (0, pk.g)("Red"),
+      iconItem: (0, Yh.j)("Red"),
       title: "\xa0",
       sub: ""
     };
 
-    function Pe(kk) {
+    function fb(hh) {
       let {
-        toast: ek,
-        sizer: Ck = !1
-      } = kk;
+        toast: bh,
+        sizer: Bh = !1
+      } = hh;
       const {
-        accent: Xk,
-        iconItem: Sk,
-        icon: Tk = "arrow-up",
-        title: wk,
-        sub: ik
-      } = ek, Vk = "team" in Xk ? Xk.team : null;
-      return (0, nk.jsxs)(ke.e, {
+        accent: xh,
+        iconItem: Vh,
+        icon: kh = "arrow-up",
+        title: Oh,
+        sub: vh
+      } = bh, Rh = "team" in xh ? xh.team : null;
+      return (0, Qh.jsxs)(uh.c, {
         level: 3,
         surface: "hud",
-        className: Gk()("BedwarsToast SmallTextBold", "tone" in Xk ? Xk.tone : "Team", {
-          BedwarsToastSizer: Ck
+        className: Zh()("BedwarsToast SmallTextBold", "tone" in xh ? xh.tone : "Team", {
+          BedwarsToastSizer: Bh
         }),
-        style: null === Vk ? void 0 : (0, pk.n)(Vk),
-        "aria-hidden": Ck || void 0,
-        children: [null !== Sk && (0, nk.jsx)("span", {
+        style: null === Rh ? void 0 : (0, Yh.p)(Rh),
+        "aria-hidden": Bh || void 0,
+        children: [null !== Vh && (0, Qh.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, nk.jsx)(Uk.d, {
-            itemName: Sk,
+          children: (0, Qh.jsx)(lh.e, {
+            itemName: Vh,
             amount: 0
           })
-        }), null === Sk && (0, nk.jsx)(Jk.c, {
-          name: Tk,
+        }), null === Vh && (0, Qh.jsx)(th.b, {
+          name: kh,
           className: "BedwarsToastIcon"
-        }), (0, nk.jsx)("span", {
+        }), (0, Qh.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: wk
-        }), "" !== ik && (0, nk.jsx)("span", {
+          children: Oh
+        }), "" !== vh && (0, Qh.jsx)("span", {
           className: "BedwarsToastSub",
-          children: ik
+          children: vh
         })]
       })
     }
-    var xe = Ck(1386),
-      ce = Ck(4762),
-      Ae = Ck(43062),
-      ye = Ck(66306);
-    const Ue = "BedwarsWalletAboveBars";
-    let Re = 1;
+    var Xb = Bh(1342),
+      Kb = Bh(4869),
+      mb = Bh(42840),
+      wb = Bh(66137);
+    const lb = "BedwarsWalletAboveBars";
+    let Cb = 1;
 
-    function le() {
-      const kk = (0, ce.i)("currencyAmounts");
-      return kk ? (0, nk.jsx)(Ae.f, {
+    function ib() {
+      const hh = (0, Kb.h)("currencyAmounts");
+      return hh ? (0, Qh.jsx)(mb.g, {
         placement: "statBars",
-        children: (0, nk.jsx)(pe, {
-          currencies: kk
+        children: (0, Qh.jsx)(Yb, {
+          currencies: hh
         })
       }) : null
     }
 
-    function pe(kk) {
+    function Yb(hh) {
       let {
-        currencies: ek
-      } = kk;
-      const [Ck, Sk] = (0, Xk.useState)(null), [Tk, wk] = (0, Xk.useState)(null), ik = function(kk, ek) {
-        const [Ck, Sk] = (0, Xk.useState)(!1);
-        return (0, Xk.useLayoutEffect)((() => {
-          const Ck = null === kk || void 0 === kk ? void 0 : kk.closest(".BottomScreenStatBarList");
-          if (!kk || !ek || !Ck) return;
-          const Xk = () => {
-            const Xk = Ck.getBoundingClientRect(),
-              Tk = Ck.querySelector(".BottomScreenStatBarWrapper"),
-              wk = Xk.left + ek.getBoundingClientRect().width,
-              ik = Tk ? Tk.getBoundingClientRect().left - 8 : Xk.right;
-            Sk(ik - wk < kk.scrollWidth)
+        currencies: bh
+      } = hh;
+      const [Bh, Vh] = (0, xh.useState)(null), [kh, Oh] = (0, xh.useState)(null), vh = function(hh, bh) {
+        const [Bh, Vh] = (0, xh.useState)(!1);
+        return (0, xh.useLayoutEffect)((() => {
+          const Bh = null === hh || void 0 === hh ? void 0 : hh.closest(".BottomScreenStatBarList");
+          if (!hh || !bh || !Bh) return;
+          const xh = () => {
+            const xh = Bh.getBoundingClientRect(),
+              kh = Bh.querySelector(".BottomScreenStatBarWrapper"),
+              Oh = xh.left + bh.getBoundingClientRect().width,
+              vh = kh ? kh.getBoundingClientRect().left - 8 : xh.right;
+            Vh(vh - Oh < hh.scrollWidth)
           };
-          Xk();
-          const Tk = new ResizeObserver(Xk);
-          Tk.observe(Ck), Tk.observe(kk), Tk.observe(ek);
-          const wk = new MutationObserver(Xk);
-          return wk.observe(Ck, {
+          xh();
+          const kh = new ResizeObserver(xh);
+          kh.observe(Bh), kh.observe(hh), kh.observe(bh);
+          const Oh = new MutationObserver(xh);
+          return Oh.observe(Bh, {
             childList: !0
           }), () => {
-            Tk.disconnect(), wk.disconnect()
+            kh.disconnect(), Oh.disconnect()
           }
-        }), [kk, ek]), (0, Xk.useEffect)((() => (document.body.classList.toggle(Ue, Ck), () => {
-          document.body.classList.remove(Ue)
-        })), [Ck]), Ck
-      }(Ck, Tk), Yk = function(kk) {
-        const ek = (0, Qk.h)("inventory", pk.r),
-          Ck = (0, Xk.useRef)(!1);
-        null === ek ? Ck.current = !1 : !Ck.current && (0, pk.t)(kk, ek) && (Ck.current = !0);
-        const Sk = Ck.current ? ek : null;
-        return (0, Xk.useMemo)((() => (0, pk.J)(kk, Sk)), [kk, Sk])
-      }(ek), dk = function(kk) {
-        var ek, Ck;
-        const Sk = (0, xe.k)((0, uk.m)(), Vk.q.SHOP),
-          [Tk, wk] = (0, Xk.useState)([]),
-          ik = (0, Xk.useRef)({}),
-          Gk = (0, Xk.useRef)({}),
-          Yk = (0, Xk.useRef)(0);
-        (0, Xk.useEffect)((() => {
-          let ek = !1;
-          for (const Xk of pk.b) {
-            const Tk = kk[Xk],
-              wk = ik.current[Xk];
-            var Ck;
-            if (ik.current[Xk] = Tk, void 0 !== wk && Tk > wk && !Sk) Gk.current[Xk] = (null !== (Ck = Gk.current[Xk]) && void 0 !== Ck ? Ck : 0) + Tk - wk, ek = !0
+        }), [hh, bh]), (0, xh.useEffect)((() => (document.body.classList.toggle(lb, Bh), () => {
+          document.body.classList.remove(lb)
+        })), [Bh]), Bh
+      }(Bh, kh), nh = function(hh) {
+        const bh = (0, Hh.j)("inventory", Yh.v),
+          Bh = (0, xh.useRef)(!1);
+        null === bh ? Bh.current = !1 : !Bh.current && (0, Yh.w)(hh, bh) && (Bh.current = !0);
+        const Vh = Bh.current ? bh : null;
+        return (0, xh.useMemo)((() => (0, Yh.H)(hh, Vh)), [hh, Vh])
+      }(bh), oh = function(hh) {
+        var bh, Bh;
+        const Vh = (0, Xb.l)((0, Wh.n)(), Rh.o.SHOP),
+          [kh, Oh] = (0, xh.useState)([]),
+          vh = (0, xh.useRef)({}),
+          Zh = (0, xh.useRef)({}),
+          nh = (0, xh.useRef)(0);
+        (0, xh.useEffect)((() => {
+          let bh = !1;
+          for (const xh of Yh.e) {
+            const kh = hh[xh],
+              Oh = vh.current[xh];
+            var Bh;
+            if (vh.current[xh] = kh, void 0 !== Oh && kh > Oh && !Vh) Zh.current[xh] = (null !== (Bh = Zh.current[xh]) && void 0 !== Bh ? Bh : 0) + kh - Oh, bh = !0
           }
-          ek && (window.clearTimeout(Yk.current), Yk.current = window.setTimeout((() => {
-            const kk = performance.now(),
-              ek = pk.b.flatMap((ek => {
-                var Ck;
-                const Xk = null !== (Ck = Gk.current[ek]) && void 0 !== Ck ? Ck : 0;
-                return Xk > 0 ? [{
-                  id: Re++,
-                  currency: ek,
-                  amount: Xk,
-                  until: kk + 1200
+          bh && (window.clearTimeout(nh.current), nh.current = window.setTimeout((() => {
+            const hh = performance.now(),
+              bh = Yh.e.flatMap((bh => {
+                var Bh;
+                const xh = null !== (Bh = Zh.current[bh]) && void 0 !== Bh ? Bh : 0;
+                return xh > 0 ? [{
+                  id: Cb++,
+                  currency: bh,
+                  amount: xh,
+                  until: hh + 1200
                 }] : []
               }));
-            Gk.current = {}, wk((Ck => [...Ck.filter((ek => {
+            Zh.current = {}, Oh((Bh => [...Bh.filter((bh => {
               let {
-                until: Ck
-              } = ek;
-              return Ck > kk
-            })), ...ek]))
+                until: Bh
+              } = bh;
+              return Bh > hh
+            })), ...bh]))
           }), 600))
-        }), [kk, Sk]), (0, Xk.useEffect)((() => () => {
-          window.clearTimeout(Yk.current)
+        }), [hh, Vh]), (0, xh.useEffect)((() => () => {
+          window.clearTimeout(nh.current)
         }), []);
-        const dk = performance.now(),
-          Kk = Tk.filter((kk => {
+        const oh = performance.now(),
+          Th = kh.filter((hh => {
             let {
-              until: ek
-            } = kk;
-            return ek > dk
+              until: bh
+            } = hh;
+            return bh > oh
           }));
-        return (0, ye.e)(null !== (ek = null === (Ck = Kk[0]) || void 0 === Ck ? void 0 : Ck.until) && void 0 !== ek ? ek : 0), Kk
-      }((0, Xk.useMemo)((() => (0, pk.J)(ek, null)), [ek]));
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)("span", {
-          ref: wk,
+        return (0, wb.e)(null !== (bh = null === (Bh = Th[0]) || void 0 === Bh ? void 0 : Bh.until) && void 0 !== bh ? bh : 0), Th
+      }((0, xh.useMemo)((() => (0, Yh.H)(bh, null)), [bh]));
+      return (0, Qh.jsxs)(Qh.Fragment, {
+        children: [(0, Qh.jsx)("span", {
+          ref: Oh,
           className: "BedwarsWalletReach"
-        }), (0, nk.jsx)("div", {
-          ref: Sk,
-          className: Gk()("BedwarsWallet", {
-            AboveBars: ik
+        }), (0, Qh.jsx)("div", {
+          ref: Vh,
+          className: Zh()("BedwarsWallet", {
+            AboveBars: vh
           }),
-          children: pk.b.map((kk => {
-            const ek = Yk[kk];
-            return (0, nk.jsxs)(ke.e, {
+          children: Yh.e.map((hh => {
+            const bh = nh[hh];
+            return (0, Qh.jsxs)(uh.c, {
               level: 3,
               surface: "hud",
-              className: Gk()("BedwarsWalletChip", {
-                Zero: 0 === ek
+              className: Zh()("BedwarsWalletChip", {
+                Zero: 0 === bh
               }),
-              children: [(0, nk.jsx)("span", {
+              children: [(0, Qh.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, nk.jsx)(Uk.d, {
-                  itemName: kk,
+                children: (0, Qh.jsx)(lh.e, {
+                  itemName: hh,
                   amount: 0
                 })
-              }), (0, nk.jsx)("span", {
+              }), (0, Qh.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: ek
-              }), dk.filter((ek => ek.currency === kk)).map((kk => (0, nk.jsx)("span", {
+                children: bh
+              }), oh.filter((bh => bh.currency === hh)).map((hh => (0, Qh.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${kk.amount}`
-              }, kk.id)))]
-            }, kk)
+                children: `+${hh.amount}`
+              }, hh.id)))]
+            }, hh)
           }))
         })]
       })
     }
-    var ne = Ck(43108),
-      fe = Ck(66314);
-    const Ze = {
+    var Qb = Bh(42886),
+      Lb = Bh(66141);
+    const pb = {
       shown: null,
       waiting: []
     };
 
-    function ae(kk) {
-      if (kk.length <= 4) return kk;
-      const ek = kk.reduce(((kk, ek) => ek.at < kk.at ? ek : kk));
-      return kk.filter((kk => kk !== ek))
+    function db(hh) {
+      if (hh.length <= 4) return hh;
+      const bh = hh.reduce(((hh, bh) => bh.at < hh.at ? bh : hh));
+      return hh.filter((hh => hh !== bh))
     }
-    let qe = 1;
+    let Ib = 1;
 
-    function be(kk, ek) {
-      var Ck, Sk;
+    function Jb(hh, bh) {
+      var Bh, Vh;
       const {
-        t: Tk
-      } = (0, ck.D)(), wk = (0, yk.q)(), ik = (0, yk.j)(), [Gk, Vk] = (0, Xk.useState)(Ze), Yk = (0, Xk.useRef)(0), dk = (0, Xk.useRef)(0);
-      (0, Xk.useEffect)((() => {
-        if (ek) return () => {
-          dk.current = performance.now()
+        t: kh
+      } = (0, Kh.D)(), Oh = (0, wh.o)(), vh = (0, wh.j)(), [Zh, Rh] = (0, xh.useState)(pb), nh = (0, xh.useRef)(0), oh = (0, xh.useRef)(0);
+      (0, xh.useEffect)((() => {
+        if (bh) return () => {
+          oh.current = performance.now()
         }
-      }), [ek]);
-      const [, uk] = (0, Xk.useReducer)((kk => kk + 1), 0), [Kk, Jk] = (0, Xk.useState)(new Map), [Pk, xk] = (0, Xk.useState)(null), [Ak, Uk] = (0, Xk.useState)(null), Rk = (0, Xk.useRef)(null);
-      Rk.current ??= re(kk.get("hud"));
-      const lk = kk => {
-        const ek = performance.now();
-        Vk((Ck => function(kk, ek) {
+      }), [bh]);
+      const [, Wh] = (0, xh.useReducer)((hh => hh + 1), 0), [Th, th] = (0, xh.useState)(new Map), [fh, Xh] = (0, xh.useState)(null), [mh, lh] = (0, xh.useState)(null), Ch = (0, xh.useRef)(null);
+      Ch.current ??= Sb(hh.get("hud"));
+      const ih = hh => {
+        const bh = performance.now();
+        Rh((Bh => function(hh, bh) {
           return {
-            ...kk,
-            waiting: ae([...kk.waiting, ek])
+            ...hh,
+            waiting: db([...hh.waiting, bh])
           }
-        }(Ck, {
-          ...kk,
-          id: qe++,
-          at: ek
+        }(Bh, {
+          ...hh,
+          id: Ib++,
+          at: bh
         })))
       };
-      (0, ne.b)((() => {
-        const kk = performance.now(),
-          ek = Yk.current <= kk;
-        Yk.current = kk + 4e3, ek && uk()
+      (0, Qb.c)((() => {
+        const hh = performance.now(),
+          bh = nh.current <= hh;
+        nh.current = hh + 4e3, bh && Wh()
       }));
-      const nk = kk => {
-          Jk((ek => new Map(ek).set(kk, performance.now() + 1600)))
+      const Qh = hh => {
+          th((bh => new Map(bh).set(hh, performance.now() + 1600)))
         },
-        Zk = (0, Xk.useRef)(null);
-      (0, Qk.c)("localPlayerAliveSet", (ek => {
-        var Ck;
-        if (!ek) return void(Zk.current ??= performance.now());
-        const Xk = kk.get("death"),
-          Sk = Zk.current;
-        if (Zk.current = null, null === Sk || !Xk || !(0, fe.d)(Xk.at, Sk)) return;
-        const [, ik, Gk, dk, uk, Kk, , , Qk] = Xk.wire;
-        if (Qk || "match" !== (null === (Ck = kk.get("hud").wire) || void 0 === Ck ? void 0 : Ck[0])) return;
-        const Jk = "player" === ik && "" !== Gk,
-          Pk = {
-            id: qe++,
+        ph = (0, xh.useRef)(null);
+      (0, Hh.e)("localPlayerAliveSet", (bh => {
+        var Bh;
+        if (!bh) return void(ph.current ??= performance.now());
+        const xh = hh.get("death"),
+          Vh = ph.current;
+        if (ph.current = null, null === Vh || !xh || !(0, Lb.b)(xh.at, Vh)) return;
+        const [, vh, Zh, oh, Wh, Th, , , Hh] = xh.wire;
+        if (Hh || "match" !== (null === (Bh = hh.get("hud").wire) || void 0 === Bh ? void 0 : Bh[0])) return;
+        const th = "player" === vh && "" !== Zh,
+          fh = {
+            id: Ib++,
             at: performance.now(),
-            accent: Jk ? {
-              team: uk
+            accent: th ? {
+              team: Wh
             } : {
               tone: "Red"
             },
-            iconItem: Jk && "" !== Kk ? Kk : null,
+            iconItem: th && "" !== Th ? Th : null,
             icon: "skull",
-            title: Jk ? Tk("respawnPage:killedBy", {
-              name: wk(dk)
-            }) : ak(Tk, ik),
-            sub: Jk ? Kk : "" === dk ? "" : Tk(`${fk}lastHitBy`, {
-              name: wk(dk)
+            title: th ? kh("respawnPage:killedBy", {
+              name: Oh(oh)
+            }) : dh(kh, vh),
+            sub: th ? Th : "" === oh ? "" : kh(`${Lh}lastHitBy`, {
+              name: Oh(oh)
             })
           };
-        Yk.current = 0, Vk((kk => function(kk, ek) {
+        nh.current = 0, Rh((hh => function(hh, bh) {
           return {
             shown: {
-              toast: ek,
-              until: ek.at + 3e3
+              toast: bh,
+              until: bh.at + 3e3
             },
-            waiting: kk.waiting
+            waiting: hh.waiting
           }
-        }(kk, Pk)))
-      })), (0, gk.h)(Ik("bedDestroyed"), (kk => {
-        if (!kk) return;
-        const [, ek, Ck, , Xk, , Sk] = kk.wire;
-        Sk ? xk({
+        }(hh, fh)))
+      })), (0, Uh.h)(Dh("bedDestroyed"), (hh => {
+        if (!hh) return;
+        const [, bh, Bh, , xh, , Vh] = hh.wire;
+        Vh ? Xh({
           until: performance.now() + 2500,
-          value: kk.seq
-        }) : (nk(ek), "phase" !== Ck && lk({
+          value: hh.seq
+        }) : (Qh(bh), "phase" !== Bh && ih({
           accent: {
-            team: ek
+            team: bh
           },
-          iconItem: (0, pk.g)(ek),
-          title: Tk(`${pk.e}bedDestroyed`, {
-            team: (0, pk.j)(Tk, ek)
+          iconItem: (0, Yh.j)(bh),
+          title: kh(`${Yh.h}bedDestroyed`, {
+            team: (0, Yh.o)(kh, bh)
           }),
-          sub: "" === Xk ? "" : Tk(`${pk.e}byPlayer`, {
-            name: wk(Xk)
+          sub: "" === xh ? "" : kh(`${Yh.h}byPlayer`, {
+            name: Oh(xh)
           })
         }))
-      })), (0, gk.h)(Ik("teamEliminated"), (ek => {
-        var Ck;
-        const Xk = null === (Ck = kk.get("hud").wire) || void 0 === Ck ? void 0 : Ck[3];
-        if (!ek || ek.wire[1] === Xk) return;
-        const Sk = ek.wire[1];
-        nk(Sk), lk({
+      })), (0, Uh.h)(Dh("teamEliminated"), (bh => {
+        var Bh;
+        const xh = null === (Bh = hh.get("hud").wire) || void 0 === Bh ? void 0 : Bh[3];
+        if (!bh || bh.wire[1] === xh) return;
+        const Vh = bh.wire[1];
+        Qh(Vh), ih({
           accent: {
-            team: Sk
+            team: Vh
           },
-          iconItem: (0, pk.g)(Sk),
-          title: Tk(`${pk.e}teamEliminated`, {
-            team: (0, pk.j)(Tk, Sk)
+          iconItem: (0, Yh.j)(Vh),
+          title: kh(`${Yh.h}teamEliminated`, {
+            team: (0, Yh.o)(kh, Vh)
           }),
           sub: ""
         })
-      })), (0, gk.h)(Ik("finalKills"), (kk => {
-        const ek = kk.at(-1);
-        ek && ek.wire[1] === ik && Uk({
+      })), (0, Uh.h)(Dh("finalKills"), (hh => {
+        const bh = hh.at(-1);
+        bh && bh.wire[1] === vh && lh({
           until: performance.now() + 1800,
           value: {
-            id: ek.seq,
-            victimName: wk(ek.wire[5])
+            id: bh.seq,
+            victimName: Oh(bh.wire[5])
           }
         })
-      })), (0, gk.h)(Ik("upgrade"), (kk => {
-        if (!kk) return;
-        const [, ek, Ck, Xk, Sk] = kk.wire;
-        if (ek === ik) return;
-        const Gk = (0, pk.p)(Tk, Xk, Sk);
-        lk({
+      })), (0, Uh.h)(Dh("upgrade"), (hh => {
+        if (!hh) return;
+        const [, bh, Bh, xh, Vh] = hh.wire;
+        if (bh === vh) return;
+        const Zh = (0, Yh.r)(kh, xh, Vh);
+        ih({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === ek ? Tk(`${pk.e}upgradeFree`, {
-            upgrade: Gk
-          }) : Tk(`${pk.e}upgradeBought`, {
-            name: wk(Ck),
-            upgrade: Gk
+          title: "" === bh ? kh(`${Yh.h}upgradeFree`, {
+            upgrade: Zh
+          }) : kh(`${Yh.h}upgradeBought`, {
+            name: Oh(Bh),
+            upgrade: Zh
           }),
           sub: ""
         })
-      })), (0, gk.h)(Ik("hud"), (kk => {
-        var ek;
-        const Ck = re(kk),
-          Xk = performance.now();
-        if ("match" === (null === (ek = kk.wire) || void 0 === ek ? void 0 : ek[0]))
-          for (const [wk, ik] of null !== (Sk = Rk.current) && void 0 !== Sk ? Sk : []) {
-            var Sk;
-            !Ck.has(wk) && ik <= Xk + 2e3 && lk({
+      })), (0, Uh.h)(Dh("hud"), (hh => {
+        var bh;
+        const Bh = Sb(hh),
+          xh = performance.now();
+        if ("match" === (null === (bh = hh.wire) || void 0 === bh ? void 0 : bh[0]))
+          for (const [Oh, vh] of null !== (Vh = Ch.current) && void 0 !== Vh ? Vh : []) {
+            var Vh;
+            !Bh.has(Oh) && vh <= xh + 2e3 && ih({
               accent: {
-                tone: "bedsGone" === wk ? "Red" : "Cyan"
+                tone: "bedsGone" === Oh ? "Red" : "Cyan"
               },
-              iconItem: (0, pk.A)(wk),
-              title: (0, pk.i)(Tk, wk),
-              sub: Tk(`${pk.e}phaseReached_${wk}`)
+              iconItem: (0, Yh.A)(Oh),
+              title: (0, Yh.l)(kh, Oh),
+              sub: kh(`${Yh.h}phaseReached_${Oh}`)
             })
           }
-        Rk.current = Ck
+        Ch.current = Bh
       }));
-      const qk = performance.now(),
-        bk = Yk.current > qk,
-        rk = bk || ek,
+      const Ih = performance.now(),
+        Jh = nh.current > Ih,
+        Sh = Jh || bh,
         {
-          shown: Mk
-        } = Gk,
-        jk = null !== Mk && Mk.until > qk;
-      (0, Xk.useEffect)((() => {
-        const kk = performance.now();
-        Vk((Ck => function(kk, ek, Ck) {
+          shown: ah
+        } = Zh,
+        Nh = null !== ah && ah.until > Ih;
+      (0, xh.useEffect)((() => {
+        const hh = performance.now();
+        Rh((Bh => function(hh, bh, Bh) {
           const {
-            shown: Xk,
-            waiting: Sk
-          } = kk, Tk = null !== Xk && Xk.until > ek;
-          if (Ck > ek) return Tk ? {
+            shown: xh,
+            waiting: Vh
+          } = hh, kh = null !== xh && xh.until > bh;
+          if (Bh > bh) return kh ? {
             shown: null,
-            waiting: ae([Xk.toast, ...Sk])
-          } : kk;
-          if (Tk) return kk;
-          const wk = Sk.filter((kk => {
+            waiting: db([xh.toast, ...Vh])
+          } : hh;
+          if (kh) return hh;
+          const Oh = Vh.filter((hh => {
             let {
-              at: Xk
-            } = kk;
-            return ek - Math.max(Xk, Ck) < 15e3
+              at: xh
+            } = hh;
+            return bh - Math.max(xh, Bh) < 15e3
           }));
-          if (0 === wk.length) return null === Xk && 0 === Sk.length ? kk : Ze;
-          const [ik, ...Gk] = wk;
+          if (0 === Oh.length) return null === xh && 0 === Vh.length ? hh : pb;
+          const [vh, ...Zh] = Oh;
           return {
             shown: {
-              toast: ik,
-              until: ek + (Gk.length > 0 ? 2e3 : 3e3)
+              toast: vh,
+              until: bh + (Zh.length > 0 ? 2e3 : 3e3)
             },
-            waiting: Gk
+            waiting: Zh
           }
-        }(Ck, kk, ek ? 1 / 0 : Math.max(Yk.current, dk.current))))
-      }), [Gk, jk, bk, ek]);
-      const Lk = new Map([...Kk].filter((kk => {
-          let [, ek] = kk;
-          return ek > qk
+        }(Bh, hh, bh ? 1 / 0 : Math.max(nh.current, oh.current))))
+      }), [Zh, Nh, Jh, bh]);
+      const gh = new Map([...Th].filter((hh => {
+          let [, bh] = hh;
+          return bh > Ih
         }))),
-        zk = [jk ? Mk.until : 0, ...Lk.values(), null !== (Ck = null === Pk || void 0 === Pk ? void 0 : Pk.until) && void 0 !== Ck ? Ck : 0, null !== (Sk = null === Ak || void 0 === Ak ? void 0 : Ak.until) && void 0 !== Sk ? Sk : 0, bk && Gk.waiting.length > 0 ? Yk.current : 0].filter((kk => kk > qk));
-      return (0, ye.e)(zk.length > 0 ? Math.min(...zk) : 0), {
-        toast: jk && !rk ? Mk.toast : null,
-        flashes: Lk,
-        bedLost: Pk && Pk.until > qk ? Pk.value : null,
-        stamp: Ak && Ak.until > qk ? Ak.value : null
+        Fh = [Nh ? ah.until : 0, ...gh.values(), null !== (Bh = null === fh || void 0 === fh ? void 0 : fh.until) && void 0 !== Bh ? Bh : 0, null !== (Vh = null === mh || void 0 === mh ? void 0 : mh.until) && void 0 !== Vh ? Vh : 0, Jh && Zh.waiting.length > 0 ? nh.current : 0].filter((hh => hh > Ih));
+      return (0, wb.e)(Fh.length > 0 ? Math.min(...Fh) : 0), {
+        toast: Nh && !Sh ? ah.toast : null,
+        flashes: gh,
+        bedLost: fh && fh.until > Ih ? fh.value : null,
+        stamp: mh && mh.until > Ih ? mh.value : null
       }
     }
 
-    function re(kk) {
-      var ek, Ck;
-      return new Map((null !== (ek = null === (Ck = kk.wire) || void 0 === Ck ? void 0 : Ck[6]) && void 0 !== ek ? ek : []).map(((ek, Ck) => {
-        let [Xk] = ek;
-        return [Xk, kk.scheduleAt[Ck]]
+    function Sb(hh) {
+      var bh, Bh;
+      return new Map((null !== (bh = null === (Bh = hh.wire) || void 0 === Bh ? void 0 : Bh[6]) && void 0 !== bh ? bh : []).map(((bh, Bh) => {
+        let [xh] = bh;
+        return [xh, hh.scheduleAt[Bh]]
       })))
     }
 
-    function Me(kk) {
+    function ab(hh) {
       let {
-        store: ek,
-        mode: Ck
-      } = kk;
-      const Sk = (0, lk.e)(ek, "hud"),
-        Tk = (0, yk.m)(),
-        [wk, ik] = (0, Xk.useState)(!1),
-        Gk = be(ek, wk),
+        store: bh,
+        mode: Bh
+      } = hh;
+      const Vh = (0, ih.e)(bh, "hud"),
+        kh = (0, wh.k)(),
+        [Oh, vh] = (0, xh.useState)(!1),
+        Zh = Jb(bh, Oh),
         {
-          t: Vk
-        } = (0, ck.D)();
-      ! function(kk, ek) {
-        (0, Xk.useEffect)((() => (0, Nk.u)({
-          mark: (Ck, Xk) => function(kk, ek, Ck, Xk) {
-            const Sk = null === ek.victim.id ? (0, pk.C)(ek.withItem) : null;
-            if (null !== Sk) return {
+          t: Rh
+        } = (0, Kh.D)();
+      ! function(hh, bh) {
+        (0, xh.useEffect)((() => (0, Ah.v)({
+          mark: (Bh, xh) => function(hh, bh, Bh, xh) {
+            const Vh = null === bh.victim.id ? (0, Yh.B)(bh.withItem) : null;
+            if (null !== Vh) return {
               tag: null,
               className: "BedwarsBedRow",
-              victimName: Xk(`${pk.e}bedRow`, {
-                team: (0, pk.j)(Xk, Sk)
+              victimName: xh(`${Yh.h}bedRow`, {
+                team: (0, Yh.o)(xh, Vh)
               })
             };
-            const Tk = ek.killer.id !== ek.victim.id && kk.get("leaderboard").some((kk => {
-              let [Ck] = kk;
-              return Ck === ek.killer.id
+            const kh = bh.killer.id !== bh.victim.id && hh.get("leaderboard").some((hh => {
+              let [Bh] = hh;
+              return Bh === bh.killer.id
             }));
-            return kk.get("finalKills").some((kk => {
+            return hh.get("finalKills").some((hh => {
               let {
-                at: Xk,
-                wire: Sk
-              } = kk;
-              return Sk[4] === ek.victim.id && (!Tk || Sk[1] === ek.killer.id) && Math.abs(Xk - Ck) < 1e3
+                at: xh,
+                wire: Vh
+              } = hh;
+              return Vh[4] === bh.victim.id && (!kh || Vh[1] === bh.killer.id) && Math.abs(xh - Bh) < 1e3
             })) ? {
-              tag: Xk(`${pk.e}finalTag`),
+              tag: xh(`${Yh.h}finalTag`),
               className: null,
               victimName: null
             } : null
-          }(kk, Ck, Xk, ek)
-        })), [kk, ek]), (0, gk.h)(Ik("finalKills"), Nk.p)
-      }(ek, Vk);
-      const Yk = Sk.wire;
-      if (!Yk || "match" !== Yk[0] || Tk) return null;
-      const dk = Yk[4];
-      return (0, nk.jsxs)("div", {
+          }(hh, Bh, xh, bh)
+        })), [hh, bh]), (0, Uh.h)(Dh("finalKills"), Ah.s)
+      }(bh, Rh);
+      const nh = Vh.wire;
+      if (!nh || "match" !== nh[0] || kh) return null;
+      const oh = nh[4];
+      return (0, Qh.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, nk.jsx)(Ye, {
-          hud: Sk,
-          wire: Yk,
-          moments: Gk,
-          matchEvents: Ck.matchEvents,
-          onToastsUnder: ik
-        }), !dk && (0, nk.jsxs)(nk.Fragment, {
-          children: [Ck.wallet && (0, nk.jsx)(le, {}), (0, nk.jsx)(Ge, {
-            moments: Gk
+        children: [(0, Qh.jsx)(nb, {
+          hud: Vh,
+          wire: nh,
+          moments: Zh,
+          matchEvents: Bh.matchEvents,
+          onToastsUnder: vh
+        }), !oh && (0, Qh.jsxs)(Qh.Fragment, {
+          children: [Bh.wallet && (0, Qh.jsx)(ib, {}), (0, Qh.jsx)(Zb, {
+            moments: Zh
           })]
         })]
       })
     }
-    var je = Ck(66319),
-      Le = Ck(40356),
-      ze = Ck(66322);
+    var Nb = Bh(66147),
+      gb = Bh(39995),
+      Fb = Bh(66150);
 
-    function he(kk) {
-      var ek;
+    function sb(hh) {
+      var bh;
       let {
-        store: Ck,
-        state: Xk,
-        noTierLossKey: Sk
-      } = kk;
+        store: Bh,
+        state: xh,
+        noTierLossKey: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, ck.D)(), wk = (0, yk.q)(), ik = (0, fe.f)((0, lk.e)(Ck, "death"), Xk.alive), Vk = (0, lk.e)(Ck, "hud").wire, Yk = bk(Ck);
-      (0, Le.f)(Xk.showing);
-      const [, dk = "other", uk = "", Kk = "", Qk = "", Jk = "", Pk = []] = null !== ik && void 0 !== ik ? ik : [], xk = "player" === dk && "" !== uk, Ak = null === Vk || void 0 === Vk || null === (ek = Vk[5].find((kk => {
-        let [ek] = kk;
-        return ek === Vk[3]
-      }))) || void 0 === ek ? void 0 : ek[1], Rk = xk && (0, nk.jsxs)(nk.Fragment, {
-        children: [Jk && (0, nk.jsxs)(nk.Fragment, {
-          children: [(0, nk.jsx)("span", {
+        t: kh
+      } = (0, Kh.D)(), Oh = (0, wh.o)(), vh = (0, Lb.e)((0, ih.e)(Bh, "death"), xh.alive), Rh = (0, ih.e)(Bh, "hud").wire, nh = Jh(Bh);
+      (0, gb.e)(xh.showing);
+      const [, oh = "other", Wh = "", Th = "", Hh = "", th = "", fh = []] = null !== vh && void 0 !== vh ? vh : [], Xh = "player" === oh && "" !== Wh, mh = null === Rh || void 0 === Rh || null === (bh = Rh[5].find((hh => {
+        let [bh] = hh;
+        return bh === Rh[3]
+      }))) || void 0 === bh ? void 0 : bh[1], Ch = Xh && (0, Qh.jsxs)(Qh.Fragment, {
+        children: [th && (0, Qh.jsxs)(Qh.Fragment, {
+          children: [(0, Qh.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, nk.jsx)(Uk.d, {
-              itemName: Jk,
+            children: (0, Qh.jsx)(lh.e, {
+              itemName: th,
               amount: 0
             })
-          }), (0, nk.jsx)("span", {
+          }), (0, Qh.jsx)("span", {
             className: "BedwarsDeathWeapon",
-            children: Jk
-          }), (0, nk.jsx)("span", {
+            children: th
+          }), (0, Qh.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, nk.jsx)(Mk, {
-          team: Qk
-        }), (0, nk.jsx)("span", {
-          children: (0, pk.j)(Tk, Qk)
+        }), (0, Qh.jsx)(ah, {
+          team: Hh
+        }), (0, Qh.jsx)("span", {
+          children: (0, Yh.o)(kh, Hh)
         })]
-      }), Zk = !xk && "" !== Kk && Tk(`${fk}lastHitBy`, {
-        name: wk(Kk)
+      }), ph = !Xh && "" !== Th && kh(`${Lh}lastHitBy`, {
+        name: Oh(Th)
       });
-      return (0, nk.jsxs)("div", {
+      return (0, Qh.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: xk ? (0, pk.n)(Qk) : void 0,
-        children: [Yk && (0, nk.jsx)(ke.e, {
+        style: Xh ? (0, Yh.p)(Hh) : void 0,
+        children: [nh && (0, Qh.jsx)(uh.c, {
           level: 3,
           surface: "panel",
           className: "BedwarsDeathResult",
-          children: (0, nk.jsx)(rk, {
-            result: Yk
+          children: (0, Qh.jsx)(Sh, {
+            result: nh
           })
-        }), (0, nk.jsx)(ze.b, {
-          killerId: xk ? uk : null,
-          eyebrow: xk && Tk(`${fk}killedBy`),
-          title: xk ? wk(Kk) : ak(Tk, dk),
-          detail: Rk || Zk,
-          state: Xk
-        }), (0, nk.jsxs)("div", {
+        }), (0, Qh.jsx)(Fb.b, {
+          killerId: Xh ? Wh : null,
+          eyebrow: Xh && kh(`${Lh}killedBy`),
+          title: Xh ? Oh(Th) : dh(kh, oh),
+          detail: Ch || ph,
+          state: xh
+        }), (0, Qh.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [Vk && Ak && (0, nk.jsxs)(ke.e, {
+          children: [Rh && mh && (0, Qh.jsxs)(uh.c, {
             as: "span",
             level: 3,
             surface: "card",
-            className: Gk()("BedwarsDeathChip SmallTextBold", "gone" === Ak ? "Bad" : "Good"),
-            children: [(0, nk.jsx)(Mk, {
-              team: Vk[3],
-              gone: "gone" === Ak
-            }), Tk("gone" === Ak ? `${fk}bedGoneLastLife` : `${fk}bedSafe`)]
-          }), ik && Pk.map((kk => (0, nk.jsx)(De, {
-            loss: kk
-          }, kk[0]))), ik && 0 === Pk.length && (0, nk.jsx)(ke.e, {
+            className: Zh()("BedwarsDeathChip SmallTextBold", "gone" === mh ? "Bad" : "Good"),
+            children: [(0, Qh.jsx)(ah, {
+              team: Rh[3],
+              gone: "gone" === mh
+            }), kh("gone" === mh ? `${Lh}bedGoneLastLife` : `${Lh}bedSafe`)]
+          }), vh && fh.map((hh => (0, Qh.jsx)(qb, {
+            loss: hh
+          }, hh[0]))), vh && 0 === fh.length && (0, Qh.jsx)(uh.c, {
             as: "span",
             level: 3,
             surface: "card",
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: Tk(`${fk}${Sk}`)
+            children: kh(`${Lh}${Vh}`)
           })]
-        }), (0, nk.jsx)("div", {
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: Xk.status
+          children: xh.status
         })]
       })
     }
 
-    function De(kk) {
+    function qb(hh) {
       let {
-        loss: [ek, Ck, Xk]
-      } = kk;
+        loss: [bh, Bh, xh]
+      } = hh;
       const {
-        t: Sk
-      } = (0, ck.D)();
-      return (0, nk.jsxs)(ke.e, {
+        t: Vh
+      } = (0, Kh.D)();
+      return (0, Qh.jsxs)(uh.c, {
         as: "span",
         level: 3,
         surface: "card",
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== Xk && (0, nk.jsx)("span", {
+        children: ["" !== xh && (0, Qh.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, nk.jsx)(Uk.d, {
-            itemName: `${Xk} ${ek}`,
+          children: (0, Qh.jsx)(lh.e, {
+            itemName: `${xh} ${bh}`,
             amount: 0
           })
-        }), Sk(`${fk}tool_${ek}`), ": ", (0, nk.jsx)("s", {
-          children: Ck
-        }), "" !== Xk && ` \u2192 ${Xk}`]
+        }), Vh(`${Lh}tool_${bh}`), ": ", (0, Qh.jsx)("s", {
+          children: Bh
+        }), "" !== xh && ` \u2192 ${xh}`]
       })
     }
 
-    function Ee(kk) {
-      var ek;
+    function zb(hh) {
+      var bh;
       let {
-        store: Ck,
-        actions: Sk,
-        showing: Tk
-      } = kk;
+        store: Bh,
+        actions: Vh,
+        showing: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, ck.D)(), ik = (0, lk.e)(Ck, "hud").wire, Gk = (0, lk.e)(Ck, "eliminations"), Vk = (0, lk.e)(Ck, "leaderboard"), Yk = bk(Ck), dk = (0, yk.j)(), [uk, Kk] = (0, Xk.useState)(null);
-      (0, Xk.useLayoutEffect)((() => {
-        const kk = null === uk || void 0 === uk ? void 0 : uk.parentElement;
-        if (!uk || !kk) return;
-        const ek = () => {
-          kk.style.setProperty("--bwCardWidth", `${uk.offsetWidth+1}px`);
-          const ek = [...kk.querySelectorAll(".RespawnActionLabel")].some((kk => kk.offsetHeight > 1.6 * parseFloat(getComputedStyle(kk).fontSize)));
-          kk.classList.toggle("BedwarsEliminatedWrapped", ek)
+        t: Oh
+      } = (0, Kh.D)(), vh = (0, ih.e)(Bh, "hud").wire, Zh = (0, ih.e)(Bh, "eliminations"), Rh = (0, ih.e)(Bh, "leaderboard"), nh = Jh(Bh), oh = (0, wh.j)(), [Wh, Th] = (0, xh.useState)(null);
+      (0, xh.useLayoutEffect)((() => {
+        const hh = null === Wh || void 0 === Wh ? void 0 : Wh.parentElement;
+        if (!Wh || !hh) return;
+        const bh = () => {
+          hh.style.setProperty("--bwCardWidth", `${Wh.offsetWidth+1}px`);
+          const bh = [...hh.querySelectorAll(".RespawnActionLabel")].some((hh => hh.offsetHeight > 1.6 * parseFloat(getComputedStyle(hh).fontSize)));
+          hh.classList.toggle("BedwarsEliminatedWrapped", bh)
         };
-        ek();
-        const Ck = new ResizeObserver(ek);
-        Ck.observe(uk), Ck.observe(kk);
-        const Xk = kk.querySelector(".BedwarsEliminatedActions");
-        return Xk && Ck.observe(Xk), () => {
-          Ck.disconnect()
+        bh();
+        const Bh = new ResizeObserver(bh);
+        Bh.observe(Wh), Bh.observe(hh);
+        const xh = hh.querySelector(".BedwarsEliminatedActions");
+        return xh && Bh.observe(xh), () => {
+          Bh.disconnect()
         }
-      }), [uk]);
-      const Qk = null !== ik && (null !== Yk || "match" === ik[0] && ik[4]) && "" !== ik[3];
-      if ((0, Le.f)(Tk && Qk), !ik || !Qk) return (0, nk.jsx)(nk.Fragment, {
-        children: Sk
+      }), [Wh]);
+      const Hh = null !== vh && (null !== nh || "match" === vh[0] && vh[4]) && "" !== vh[3];
+      if ((0, gb.e)(kh && Hh), !vh || !Hh) return (0, Qh.jsx)(Qh.Fragment, {
+        children: Vh
       });
-      const Pk = ik[3],
-        xk = null === (ek = Gk.find((kk => kk.wire[1] === Pk))) || void 0 === ek ? void 0 : ek.wire,
-        Ak = Vk.find((kk => kk[0] === dk));
-      return (0, nk.jsxs)("div", {
+      const fh = vh[3],
+        Xh = null === (bh = Zh.find((hh => hh.wire[1] === fh))) || void 0 === bh ? void 0 : bh.wire,
+        mh = Rh.find((hh => hh[0] === oh));
+      return (0, Qh.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, nk.jsxs)(ke.e, {
+        children: [(0, Qh.jsxs)(uh.c, {
           level: 3,
           surface: "panel",
-          ref: Kk,
+          ref: Th,
           className: "BedwarsEliminatedCard",
-          children: [Yk && (0, nk.jsx)(rk, {
-            result: Yk
-          }), !Yk && (0, nk.jsxs)(nk.Fragment, {
-            children: [(0, nk.jsxs)("div", {
+          children: [nh && (0, Qh.jsx)(Sh, {
+            result: nh
+          }), !nh && (0, Qh.jsxs)(Qh.Fragment, {
+            children: [(0, Qh.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, nk.jsx)(Jk.c, {
+              children: [(0, Qh.jsx)(th.b, {
                 name: "skull"
-              }), wk(`${fk}eliminated`)]
-            }), (0, nk.jsxs)("div", {
+              }), Oh(`${Lh}eliminated`)]
+            }), (0, Qh.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [xk && (0, nk.jsxs)(nk.Fragment, {
-                children: ["#", xk[2], " ", (0, nk.jsx)("span", {
-                  children: wk(`${fk}ofTeams`, {
-                    teams: String(xk[3])
+              children: [Xh && (0, Qh.jsxs)(Qh.Fragment, {
+                children: ["#", Xh[2], " ", (0, Qh.jsx)("span", {
+                  children: Oh(`${Lh}ofTeams`, {
+                    teams: String(Xh[3])
                   })
                 })]
-              }), !xk && (0, nk.jsx)("span", {
-                children: wk(`${fk}teamPlaysOn`)
+              }), !Xh && (0, Qh.jsx)("span", {
+                children: Oh(`${Lh}teamPlaysOn`)
               })]
             })]
-          }), Ak && (0, nk.jsxs)("div", {
+          }), mh && (0, Qh.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, nk.jsx)(yk.f, {
+            children: [(0, Qh.jsx)(wh.i, {
               surface: "card",
-              value: String(Ak[4]),
-              label: wk(`${fk}finalKills`)
-            }), (0, nk.jsx)(yk.f, {
+              value: String(mh[4]),
+              label: Oh(`${Lh}finalKills`)
+            }), (0, Qh.jsx)(wh.i, {
               surface: "card",
-              value: String(Ak[5]),
-              label: wk(`${fk}bedsBroken`)
-            }), (0, nk.jsx)(yk.f, {
+              value: String(mh[5]),
+              label: Oh(`${Lh}bedsBroken`)
+            }), (0, Qh.jsx)(wh.i, {
               surface: "card",
-              value: String(Ak[3]),
-              label: wk(`${fk}kills`)
+              value: String(mh[3]),
+              label: Oh(`${Lh}kills`)
             })]
           })]
-        }), (0, nk.jsx)("div", {
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: Sk
+          children: Vh
         })]
       })
     }
-    var se = Ck(3187),
-      Ie = Ck(40339),
-      te = Ck(7332),
-      We = Ck(43068),
-      He = Ck(40088),
-      ve = Ck(7714),
-      me = Ck(66324);
+    var cb = Bh(3046),
+      Db = Bh(39982),
+      jb = Bh(7153),
+      eb = Bh(42846),
+      Gb = Bh(39752),
+      yb = Bh(7498),
+      Pb = Bh(66153);
 
-    function Oe(kk) {
-      var ek;
+    function rb(hh) {
+      var bh;
       let {
-        store: Ck
-      } = kk;
-      const Sk = (0, lk.e)(Ck, "roundEnd"),
-        [Tk, , , wk = ""] = null !== (ek = (0, lk.e)(Ck, "hud").wire) && void 0 !== ek ? ek : [],
-        ik = (0, Qk.i)("localPlayerAlive"),
-        Gk = (0, Rk.g)(Sk.lobbyAt),
-        Vk = (0, yk.m)(),
-        [Yk, dk] = (0, Xk.useState)(0),
+        store: Bh
+      } = hh;
+      const Vh = (0, ih.e)(Bh, "roundEnd"),
+        [kh, , , Oh = ""] = null !== (bh = (0, ih.e)(Bh, "hud").wire) && void 0 !== bh ? bh : [],
+        vh = (0, Hh.m)("localPlayerAlive"),
+        Zh = (0, Ch.i)(Vh.lobbyAt),
+        Rh = (0, wh.k)(),
+        [nh, oh] = (0, xh.useState)(0),
         {
-          isUiHidden: uk
-        } = (0, Bk.r)(["isUiHidden"]),
-        Kk = !1 === (0, te.l)(),
-        Jk = "roundEnd" === Sk.wire[0] && "ended" === Tk && ik && Gk > 0 && !Vk && Yk !== Sk.lobbyAt && !uk && Kk;
-      return (0, Le.s)(Jk), (0, nk.jsx)(He.d, {
-        showing: Jk,
+          isUiHidden: Wh
+        } = (0, Mh.m)(["isUiHidden"]),
+        Th = !1 === (0, jb.k)(),
+        th = "roundEnd" === Vh.wire[0] && "ended" === kh && vh && Zh > 0 && !Rh && nh !== Vh.lobbyAt && !Wh && Th;
+      return (0, gb.p)(th), (0, Qh.jsx)(Gb.b, {
+        showing: th,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === Sk.wire[0] && (0, nk.jsx)(ge, {
-          wire: Sk.wire,
-          myTeam: wk,
-          secondsLeft: Gk,
+        children: "roundEnd" === Vh.wire[0] && (0, Qh.jsx)(Ub, {
+          wire: Vh.wire,
+          myTeam: Oh,
+          secondsLeft: Zh,
           close: () => {
-            dk(Sk.lobbyAt)
+            oh(Vh.lobbyAt)
           }
         })
       })
     }
 
-    function ge(kk) {
+    function Ub(hh) {
       let {
-        wire: ek,
-        myTeam: Ck,
-        secondsLeft: Sk,
-        close: Tk
-      } = kk;
+        wire: bh,
+        myTeam: Bh,
+        secondsLeft: Vh,
+        close: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, ck.D)(), ik = (0, We.d)(), Vk = (0, Ie.j)(), [Yk] = (0, Xk.useState)((() => performance.now())), dk = (0, Le.n)(Yk), [, uk, , Kk, Qk, Pk, Ak, Uk, Rk, lk] = ek;
-      return (0, nk.jsx)(ve.e, {
-        close: Tk,
+        t: Oh
+      } = (0, Kh.D)(), vh = (0, eb.d)(), Rh = (0, Db.m)(), [nh] = (0, xh.useState)((() => performance.now())), oh = (0, gb.k)(nh), [, Wh, , Th, Hh, fh, mh, lh, Ch, ih] = bh;
+      return (0, Qh.jsx)(yb.c, {
+        close: kh,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, nk.jsxs)("section", {
-          className: Gk()("BedwarsResults", "win" === uk ? "Won" : "Lost"),
+        children: (0, Qh.jsxs)("section", {
+          className: Zh()("BedwarsResults", "win" === Wh ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, nk.jsxs)("header", {
+          children: [(0, Qh.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, nk.jsx)(yk.e, {
-              children: qk(wk, ek)
-            }), "spectated" !== uk && "" !== Kk && (0, nk.jsx)("div", {
+            children: [(0, Qh.jsx)(wh.h, {
+              children: Ih(Oh, bh)
+            }), "spectated" !== Wh && "" !== Th && (0, Qh.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, pk.n)(Kk),
-              children: wk(`${fk}teamWins`, {
-                team: (0, pk.j)(wk, Kk)
+              style: (0, Yh.p)(Th),
+              children: Oh(`${Lh}teamWins`, {
+                team: (0, Yh.o)(Oh, Th)
               })
             })]
-          }), (0, nk.jsxs)("div", {
+          }), (0, Qh.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [Pk && (0, nk.jsx)(Ne, {
-              mvp: Pk
-            }), "spectated" !== uk && (0, nk.jsxs)("div", {
+            children: [fh && (0, Qh.jsx)(Ab, {
+              mvp: fh
+            }), "spectated" !== Wh && (0, Qh.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, nk.jsx)(yk.f, {
+              children: [(0, Qh.jsx)(wh.i, {
                 surface: "hud",
-                value: String(Uk),
-                label: wk(`${fk}finalKills`)
-              }), (0, nk.jsx)(yk.f, {
+                value: String(lh),
+                label: Oh(`${Lh}finalKills`)
+              }), (0, Qh.jsx)(wh.i, {
                 surface: "hud",
-                value: String(Rk),
-                label: wk(`${fk}bedsBroken`)
-              }), (0, nk.jsx)(yk.f, {
+                value: String(Ch),
+                label: Oh(`${Lh}bedsBroken`)
+              }), (0, Qh.jsx)(wh.i, {
                 surface: "hud",
-                value: String(Ak),
-                label: wk(`${fk}kills`)
+                value: String(mh),
+                label: Oh(`${Lh}kills`)
               })]
-            }), Qk.length > 0 && (0, nk.jsx)("ol", {
+            }), Hh.length > 0 && (0, Qh.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: Qk.map((kk => (0, nk.jsx)(Be, {
-                entry: kk,
-                mine: kk[0] === Ck && "spectated" !== uk
-              }, kk[0])))
+              children: Hh.map((hh => (0, Qh.jsx)(Mb, {
+                entry: hh,
+                mine: hh[0] === Bh && "spectated" !== Wh
+              }, hh[0])))
             })]
-          }), (0, nk.jsxs)("div", {
+          }), (0, Qh.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, nk.jsxs)(xk.S, {
-              onClick: se.f,
-              disabled: !dk,
+            children: [(0, Qh.jsxs)(Xh.R, {
+              onClick: cb.f,
+              disabled: !oh,
               touchPressOn: "pointerup",
-              children: [(0, nk.jsx)(Jk.c, {
+              children: [(0, Qh.jsx)(th.b, {
                 name: "door-open"
-              }), " ", wk(`${fk}leave`)]
-            }), (0, nk.jsx)(xk.d, {
-              onClick: Tk,
-              disabled: !dk,
+              }), " ", Oh(`${Lh}leave`)]
+            }), (0, Qh.jsx)(Xh.c, {
+              onClick: kh,
+              disabled: !oh,
               touchPressOn: "pointerup",
-              children: wk("sessionBasedGame:stayInLobby")
-            }), (0, nk.jsxs)(xk.i, {
+              children: Oh("sessionBasedGame:stayInLobby")
+            }), (0, Qh.jsxs)(Xh.l, {
               className: "BedwarsResultsPlayAgain",
-              onClick: ik,
-              disabled: !dk,
+              onClick: vh,
+              disabled: !oh,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, nk.jsx)(me.b, {
-                secondsLeft: Sk,
-                totalSeconds: Math.round(lk / 1e3),
+              children: [(0, Qh.jsx)(Pb.b, {
+                secondsLeft: Vh,
+                totalSeconds: Math.round(ih / 1e3),
                 done: !1
-              }), wk("respawnPage:playAgain")]
+              }), Oh("respawnPage:playAgain")]
             })]
-          }), null !== Vk && (0, nk.jsx)(Ie.g, {
-            offer: Vk
+          }), null !== Rh && (0, Qh.jsx)(Db.i, {
+            offer: Rh
           })]
         })
       })
     }
 
-    function Ne(kk) {
+    function Ab(hh) {
       let {
-        mvp: [ek, Ck, Xk, , , Sk, Tk]
-      } = kk;
+        mvp: [bh, Bh, xh, , , Vh, kh]
+      } = hh;
       const {
-        t: wk
-      } = (0, ck.D)(), ik = (0, yk.q)();
-      return (0, nk.jsxs)(ke.e, {
+        t: Oh
+      } = (0, Kh.D)(), vh = (0, wh.o)();
+      return (0, Qh.jsxs)(uh.c, {
         level: 3,
         surface: "panel",
         className: "BedwarsResultsMvp",
-        style: (0, pk.n)(Xk),
-        children: [(0, nk.jsx)("span", {
+        style: (0, Yh.p)(xh),
+        children: [(0, Qh.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, nk.jsx)(Jk.c, {
+          children: (0, Qh.jsx)(th.b, {
             name: "crown"
           })
-        }), (0, nk.jsx)("div", {
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, nk.jsx)(yk.b, {
-            playerId: ek
+          children: (0, Qh.jsx)(wh.e, {
+            playerId: bh
           })
-        }), (0, nk.jsx)("div", {
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: wk(`${fk}mvp`)
-        }), (0, nk.jsx)("div", {
+          children: Oh(`${Lh}mvp`)
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: ik(Ck)
-        }), (0, nk.jsx)("div", {
+          children: vh(Bh)
+        }), (0, Qh.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: wk(`${fk}mvpStats`, {
-            finalKills: String(Sk),
-            beds: String(Tk)
+          children: Oh(`${Lh}mvpStats`, {
+            finalKills: String(Vh),
+            beds: String(kh)
           })
         })]
       })
     }
 
-    function Be(kk) {
+    function Mb(hh) {
       let {
-        entry: [ek, Ck],
-        mine: Xk
-      } = kk;
+        entry: [bh, Bh],
+        mine: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, ck.D)();
-      return (0, nk.jsxs)("li", {
-        className: Gk()("BedwarsResultsPlace SmallTextBold", {
-          Mine: Xk
+        t: Vh
+      } = (0, Kh.D)();
+      return (0, Qh.jsxs)("li", {
+        className: Zh()("BedwarsResultsPlace SmallTextBold", {
+          Mine: xh
         }),
-        style: (0, pk.n)(ek),
-        children: [(0, nk.jsxs)("span", {
+        style: (0, Yh.p)(bh),
+        children: [(0, Qh.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", Ck]
-        }), (0, nk.jsx)(Mk, {
-          team: ek
-        }), (0, nk.jsx)("span", {
+          children: ["#", Bh]
+        }), (0, Qh.jsx)(ah, {
+          team: bh
+        }), (0, Qh.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: (0, pk.j)(Sk, ek)
+          children: (0, Yh.o)(Vh, bh)
         })]
       })
     }
 
-    function Fe(kk) {
-      var ek, Ck;
+    function Eb(hh) {
+      var bh, Bh;
       let {
-        store: Sk,
-        mode: wk
-      } = kk;
-      const ik = "lobby" !== (null !== (ek = null === (Ck = (0, lk.e)(Sk, "hud").wire) || void 0 === Ck ? void 0 : Ck[0]) && void 0 !== ek ? ek : "lobby");
-      return (0, je.b)(ik), (0, Xk.useEffect)((() => {
-        const kk = (0, Tk.L)((kk => (0, nk.jsx)(he, {
-            store: Sk,
-            state: kk,
-            noTierLossKey: wk.noTierLossKey
+        store: Vh,
+        mode: Oh
+      } = hh;
+      const vh = "lobby" !== (null !== (bh = null === (Bh = (0, ih.e)(Vh, "hud").wire) || void 0 === Bh ? void 0 : Bh[0]) && void 0 !== bh ? bh : "lobby");
+      return (0, Nb.b)(vh), (0, xh.useEffect)((() => {
+        const hh = (0, kh.R)((hh => (0, Qh.jsx)(sb, {
+            store: Vh,
+            state: hh,
+            noTierLossKey: Oh.noTierLossKey
           })), {
             closesOnRespawn: !0
           }),
-          ek = (0, Tk.C)(((kk, ek) => (0, nk.jsx)(Ee, {
-            store: Sk,
-            actions: kk,
-            showing: ek
+          bh = (0, kh.K)(((hh, bh) => (0, Qh.jsx)(zb, {
+            store: Vh,
+            actions: hh,
+            showing: bh
           })));
         return () => {
-          kk(), ek()
+          hh(), bh()
         }
-      }), [Sk, wk.noTierLossKey]), (0, nk.jsx)(Oe, {
-        store: Sk
+      }), [Vh, Oh.noTierLossKey]), (0, Qh.jsx)(rb, {
+        store: Vh
       })
     }
 
-    function kC(kk) {
-      return (0, nk.jsxs)(nk.Fragment, {
-        children: [(0, nk.jsx)(Me, {
-          ...kk
-        }), (0, nk.jsx)(Fe, {
-          ...kk
-        }), (0, nk.jsx)(mk, {
-          ...kk
+    function ub(hh) {
+      return (0, Qh.jsxs)(Qh.Fragment, {
+        children: [(0, Qh.jsx)(ab, {
+          ...hh
+        }), (0, Qh.jsx)(Eb, {
+          ...hh
+        }), (0, Qh.jsx)(Ph, {
+          ...hh
         })]
       })
     }
-    const eC = "BedwarsUi";
-    class CC {
-      constructor(kk) {
-        this.mode = kk, this.store = new tk, this.votes = null, this.unregisterUi = null
+    const hB = "BedwarsUi";
+    class bB {
+      constructor(hh) {
+        this.mode = hh, this.store = new jh, this.votes = null, this.unregisterUi = null
       }
-      open(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        document.body.classList.add(eC);
-        const Ck = (0, wk.i)(kk);
-        this.votes = Ck, this.unregisterUi = (0, Tk.P)((0, Xk.createElement)(Xk.Fragment, null, (0, Xk.createElement)(kC, {
+      open(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        document.body.classList.add(hB);
+        const Bh = (0, Oh.f)(hh);
+        this.votes = Bh, this.unregisterUi = (0, kh.U)((0, xh.createElement)(xh.Fragment, null, (0, xh.createElement)(ub, {
           store: this.store,
-          votes: Ck,
+          votes: Bh,
           mode: this.mode
-        }), ek), {
-          content: (0, Xk.createElement)(jk, {
+        }), bh), {
+          content: (0, xh.createElement)(Nh, {
             store: this.store,
             titleKey: this.mode.boardTitleKey
           })
         })
       }
       close() {
-        var kk, ek;
-        document.body.classList.remove(eC), null === (kk = this.unregisterUi) || void 0 === kk || kk.call(this), this.unregisterUi = null, null === (ek = this.votes) || void 0 === ek || ek.dispose(), this.votes = null
+        var hh, bh;
+        document.body.classList.remove(hB), null === (hh = this.unregisterUi) || void 0 === hh || hh.call(this), this.unregisterUi = null, null === (bh = this.votes) || void 0 === bh || bh.dispose(), this.votes = null
       }
-      Rd(kk, ek) {
-        if (this.store.Rd(kk, ek) && kk === Sk) {
-          var Ck;
-          const kk = this.store.get("lobby").wire;
-          null === (Ck = this.votes) || void 0 === Ck || Ck.onCards("lobby" === kk[0] ? kk[7] : [])
+      QW(hh, bh) {
+        if (this.store.QW(hh, bh) && hh === Vh) {
+          var Bh;
+          const hh = this.store.get("lobby").wire;
+          null === (Bh = this.votes) || void 0 === Bh || Bh.onCards("lobby" === hh[0] ? hh[7] : [])
         }
       }
     }
   },
-  40149: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      A: () => uk,
-      C: () => Gk,
-      G: () => Yk,
-      J: () => ck,
-      b: () => Tk,
-      e: () => Sk,
-      g: () => ik,
-      i: () => dk,
-      j: () => Vk,
-      n: () => wk,
-      p: () => Jk,
-      r: () => Pk,
-      t: () => Ak,
-      w: () => Kk
+  39822: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => Wh,
+      B: () => Zh,
+      E: () => nh,
+      H: () => Kh,
+      e: () => kh,
+      h: () => Vh,
+      j: () => vh,
+      l: () => oh,
+      o: () => Rh,
+      p: () => Oh,
+      r: () => th,
+      v: () => fh,
+      w: () => mh,
+      x: () => Th
     });
-    var Xk = Ck(156);
-    const Sk = "bedwarsHud:",
-      Tk = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var xh = Bh(133);
+    const Vh = "bedwarsHud:",
+      kh = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function wk(kk) {
-      if ("" !== kk) return {
-        "--team": (0, Xk.L)(kk),
-        "--teamText": (0, Xk.P)(kk)
+    function Oh(hh) {
+      if ("" !== hh) return {
+        "--team": (0, xh.F)(hh),
+        "--teamText": (0, xh.J)(hh)
       }
     }
 
-    function ik(kk) {
-      return `${(0,Xk.I)(kk)} Bed`
+    function vh(hh) {
+      return `${(0,xh.E)(hh)} Bed`
     }
 
-    function Gk(kk) {
-      const ek = /^_?(\w+) Bed$/.exec(kk);
-      return ek ? (0, Xk.B)(ek[1]) : null
+    function Zh(hh) {
+      const bh = /^_?(\w+) Bed$/.exec(hh);
+      return bh ? (0, xh.w)(bh[1]) : null
     }
 
-    function Vk(kk, ek) {
-      return kk(`${Sk}team_${ek}`)
+    function Rh(hh, bh) {
+      return hh(`${Vh}team_${bh}`)
     }
 
-    function Yk(kk, ek) {
-      return [...kk.filter((kk => {
-        let [Ck] = kk;
-        return Ck === ek
-      })), ...kk.filter((kk => {
-        let [Ck] = kk;
-        return Ck !== ek
+    function nh(hh, bh) {
+      return [...hh.filter((hh => {
+        let [Bh] = hh;
+        return Bh === bh
+      })), ...hh.filter((hh => {
+        let [Bh] = hh;
+        return Bh !== bh
       }))]
     }
 
-    function dk(kk, ek) {
-      return kk(`${Sk}phase_${ek}`)
+    function oh(hh, bh) {
+      return hh(`${Vh}phase_${bh}`)
     }
 
-    function uk(kk) {
-      switch (kk) {
+    function Wh(hh) {
+      switch (hh) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -2050,98 +2050,98 @@ export const modules = {
       }
     }
 
-    function Kk(kk) {
-      return "slowerRespawns" === kk ? "hourglass" : "shield-halved"
+    function Th(hh) {
+      return "slowerRespawns" === hh ? "hourglass" : "shield-halved"
     }
-    const Qk = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const Hh = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function Jk(kk, ek, Ck) {
-      return Qk.has(ek) ? kk(`${Sk}upgrade_${ek}`, {
-        level: (0, Xk.C)(Ck)
-      }) : kk("alarm" === ek && Ck >= 2 ? `${Sk}upgrade_recallAlarm` : `${Sk}upgrade_${ek}`)
+    function th(hh, bh, Bh) {
+      return Hh.has(bh) ? hh(`${Vh}upgrade_${bh}`, {
+        level: (0, xh.A)(Bh)
+      }) : hh("alarm" === bh && Bh >= 2 ? `${Vh}upgrade_recallAlarm` : `${Vh}upgrade_${bh}`)
     }
 
-    function Pk(kk) {
-      return kk.chest ? null : Tk.map((ek => {
-        let Ck = 0;
-        for (const Sk of kk.player) {
-          var Xk;
-          if ((null === Sk || void 0 === Sk ? void 0 : Sk.name) === ek) Ck += null !== (Xk = Sk.amount) && void 0 !== Xk ? Xk : 1
+    function fh(hh) {
+      return hh.chest ? null : kh.map((bh => {
+        let Bh = 0;
+        for (const Vh of hh.player) {
+          var xh;
+          if ((null === Vh || void 0 === Vh ? void 0 : Vh.name) === bh) Bh += null !== (xh = Vh.amount) && void 0 !== xh ? xh : 1
         }
-        return Ck
+        return Bh
       })).join(",")
     }
 
-    function xk(kk) {
-      return kk.split(",").map(Number)
+    function Xh(hh) {
+      return hh.split(",").map(Number)
     }
 
-    function ck(kk, ek) {
-      const Ck = null === ek ? void 0 : xk(ek);
-      return Object.fromEntries(Tk.map(((ek, Xk) => {
-        var Sk;
-        const Tk = kk[ek],
-          wk = null !== (Sk = null === Tk || void 0 === Tk ? void 0 : Tk.amount) && void 0 !== Sk ? Sk : 0,
-          ik = null === Tk || void 0 === Tk ? void 0 : Tk.inventoryAmount;
-        return [ek, Ck && void 0 !== ik ? Math.max(0, wk + Ck[Xk] - ik) : wk]
+    function Kh(hh, bh) {
+      const Bh = null === bh ? void 0 : Xh(bh);
+      return Object.fromEntries(kh.map(((bh, xh) => {
+        var Vh;
+        const kh = hh[bh],
+          Oh = null !== (Vh = null === kh || void 0 === kh ? void 0 : kh.amount) && void 0 !== Vh ? Vh : 0,
+          vh = null === kh || void 0 === kh ? void 0 : kh.inventoryAmount;
+        return [bh, Bh && void 0 !== vh ? Math.max(0, Oh + Bh[xh] - vh) : Oh]
       })))
     }
 
-    function Ak(kk, ek) {
-      const Ck = xk(ek);
-      return Tk.every(((ek, Xk) => {
-        var Sk;
-        return (null === (Sk = kk[ek]) || void 0 === Sk ? void 0 : Sk.inventoryAmount) === Ck[Xk]
+    function mh(hh, bh) {
+      const Bh = Xh(bh);
+      return kh.every(((bh, xh) => {
+        var Vh;
+        return (null === (Vh = hh[bh]) || void 0 === Vh ? void 0 : Vh.inventoryAmount) === Bh[xh]
       }))
     }
   },
-  66209: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => wk
+  66061: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Oh
     });
-    var Xk = Ck(156),
-      Sk = Ck(43355);
-    const Tk = ["Leaf Bed", "_Leaf Bed Head", ...Xk.tc.flatMap((kk => [`${kk} Bed`, `_${kk} Bed Head`, `${kk} Strongbed`, `_${kk} Strongbed Head`]))];
+    var xh = Bh(133),
+      Vh = Bh(43093);
+    const kh = ["Leaf Bed", "_Leaf Bed Head", ...xh.gc.flatMap((hh => [`${hh} Bed`, `_${hh} Bed Head`, `${hh} Strongbed`, `_${hh} Strongbed Head`]))];
 
-    function wk() {
-      let kk;
+    function Oh() {
+      let hh;
       return {
-        onCreate(ek) {
-          kk = ek
+        onCreate(bh) {
+          hh = bh
         },
-        altVetoBlocks: Tk,
-        onPlayerAttemptAltAction(ek, Ck, Xk, Tk, wk, ik) {
-          var Gk, Vk;
-          if ((0, Sk.e)(kk.getMetaInfo(wk).rootName) && (!kk.isEntityInteractable(ik) && (function(kk) {
-              return "CubeBlock" === kk || "SlabBlock" === kk || "StairsBlock" === kk
-            }(Vk = null === (Gk = kk.zW(ek)) || void 0 === Gk ? void 0 : Gk.typeObj.type) || "TwoDBlock" === Vk))) return "preventAction"
+        altVetoBlocks: kh,
+        onPlayerAttemptAltAction(bh, Bh, xh, kh, Oh, vh) {
+          var Zh, Rh;
+          if ((0, Vh.c)(hh.getMetaInfo(Oh).rootName) && (!hh.isEntityInteractable(vh) && (function(hh) {
+              return "CubeBlock" === hh || "SlabBlock" === hh || "StairsBlock" === hh
+            }(Rh = null === (Zh = hh.eD(bh)) || void 0 === Zh ? void 0 : Zh.typeObj.type) || "TwoDBlock" === Rh))) return "preventAction"
         }
       }
     }
   },
-  43355: (kk, ek, Ck) => {
-    function Xk(kk) {
-      return kk.includes("Leaf Bed")
+  43093: (hh, bh, Bh) => {
+    function xh(hh) {
+      return hh.includes("Leaf Bed")
     }
 
-    function Sk(kk) {
-      return / Bed(?: Head)?(?:\||$)/.test(kk) && !Xk(kk)
+    function Vh(hh) {
+      return / Bed(?: Head)?(?:\||$)/.test(hh) && !xh(hh)
     }
 
-    function Tk(kk) {
-      return kk.includes(" Strongbed")
+    function kh(hh) {
+      return hh.includes(" Strongbed")
     }
 
-    function wk(kk) {
-      return Xk(kk) || Sk(kk) || Tk(kk)
+    function Oh(hh) {
+      return xh(hh) || Vh(hh) || kh(hh)
     }
-    Ck.d(ek, {
-      e: () => wk,
-      g: () => Xk,
-      i: () => Tk,
-      j: () => Sk
+    Bh.d(bh, {
+      c: () => Oh,
+      g: () => xh,
+      k: () => kh,
+      n: () => Vh
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

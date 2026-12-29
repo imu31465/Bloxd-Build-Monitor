@@ -1,94 +1,94 @@
 export const id = 83;
 export const ids = [83];
 export const modules = {
-  10377: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Qk,
-      h: () => yk,
-      j: () => xk,
-      l: () => ck,
-      n: () => Pk
+  10143: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Hh,
+      h: () => wh,
+      l: () => Xh,
+      m: () => Kh,
+      n: () => fh
     });
-    var Xk = Ck(10393),
-      Sk = Ck(1788),
-      Tk = Ck(34),
-      wk = Ck(814),
-      ik = Ck(1541),
-      Gk = Ck(2453),
-      Vk = Ck(10385),
-      Yk = Ck(2560),
-      dk = Ck(1777),
-      uk = Ck(1753);
-    const Kk = 216e5,
-      Qk = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      Jk = "gameServerRoute";
+    var xh = Bh(10152),
+      Vh = Bh(1736),
+      kh = Bh(34),
+      Oh = Bh(810),
+      vh = Bh(1493),
+      Zh = Bh(2329),
+      Rh = Bh(10149),
+      nh = Bh(2458),
+      oh = Bh(1729),
+      Wh = Bh(1710);
+    const Th = 216e5,
+      Hh = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
+      th = "gameServerRoute";
 
-    function Pk(kk, ek) {
-      return kk.replace(/\/\/[^/:?]+/, `//${ek}`)
+    function fh(hh, bh) {
+      return hh.replace(/\/\/[^/:?]+/, `//${bh}`)
     }
 
-    function xk(kk) {
-      return new URL(kk).hostname
+    function Xh(hh) {
+      return new URL(hh).hostname
     }
-    async function ck(kk, ek) {
-      const Ck = performance.now(),
-        Xk = await (0, ik.u)(kk, {
+    async function Kh(hh, bh) {
+      const Bh = performance.now(),
+        xh = await (0, vh.q)(hh, {
           cache: "no-store"
-        }, ek, (async kk => {
-          const ek = Math.round(performance.now() - Ck);
+        }, bh, (async hh => {
+          const bh = Math.round(performance.now() - Bh);
           return {
-            answer: await Ak(kk),
-            ms: ek
+            answer: await mh(hh),
+            ms: bh
           }
         }));
-      return null !== Xk && void 0 !== Xk ? Xk : {
+      return null !== xh && void 0 !== xh ? xh : {
         answer: "none",
         ms: 0
       }
     }
-    async function Ak(kk) {
-      if (!kk.ok) {
-        const ek = await kk.text().catch((() => ""));
-        return 403 === kk.status && ek === Xk.e ? "ipv6Refused" : "other"
+    async function mh(hh) {
+      if (!hh.ok) {
+        const bh = await hh.text().catch((() => ""));
+        return 403 === hh.status && bh === xh.e ? "ipv6Refused" : "other"
       }
-      const ek = await kk.json().catch((() => null));
-      return "object" === typeof ek && null !== ek && Number.isFinite(ek.version) ? "ours" : "other"
+      const bh = await hh.json().catch((() => null));
+      return "object" === typeof bh && null !== bh && Number.isFinite(bh.version) ? "ours" : "other"
     }
-    const yk = new class {
-      constructor(kk) {
-        this.deps = kk, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
+    const wh = new class {
+      constructor(hh) {
+        this.deps = hh, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
       }
-      hostFor(kk) {
-        return (0, Xk.q)(kk) && this.holdsAlias() ? (0, Xk.i)(kk) : kk
+      hostFor(hh) {
+        return (0, xh.o)(hh) && this.holdsAlias() ? (0, xh.f)(hh) : hh
       }
-      async afterJoinFailed(kk, ek) {
-        let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async afterJoinFailed(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         if (!this.deps.enabled) return null;
-        const Sk = xk(kk);
-        return (0, Xk.m)(Sk) ? await this.afterAliasJoinFailed(Sk, ek, Ck) : void 0 !== ek.gameServerUnreachable && this.checksJoinsTo(Sk) && this.settle(await this.check(Sk)) ? "reroute" : null
+        const Vh = Xh(hh);
+        return (0, xh.k)(Vh) ? await this.afterAliasJoinFailed(Vh, bh, Bh) : void 0 !== bh.gameServerUnreachable && this.checksJoinsTo(Vh) && this.settle(await this.check(Vh)) ? "reroute" : null
       }
-      afterAttemptFailed(kk, ek) {
+      afterAttemptFailed(hh, bh) {
         let {
-          joinFailure: Ck
-        } = ek;
-        this.deps.enabled && void 0 !== Ck && "refused" !== Ck.at && (0, Xk.q)(xk(kk)) && this.deps.report("game_server_route", `direct_join_failed:${Ck.at}`, Ck.code)
+          joinFailure: Bh
+        } = bh;
+        this.deps.enabled && void 0 !== Bh && "refused" !== Bh.at && (0, xh.o)(Xh(hh)) && this.deps.report("game_server_route", `direct_join_failed:${Bh.at}`, Bh.code)
       }
-      async afterEarlySilence(kk, ek) {
-        const Ck = xk(kk),
-          Sk = this.stored();
-        if ((0, Xk.m)(Ck) && "cloudflare" === (null === Sk || void 0 === Sk ? void 0 : Sk.route) && Sk.until - this.deps.now() <= Kk && this.deps.storage.removeItem(Jk), !this.deps.enabled || !(0, Xk.q)(Ck)) return null;
-        const Tk = (0, Xk.i)(Ck),
-          wk = this.probeHost(Tk, 4e3);
+      async afterEarlySilence(hh, bh) {
+        const Bh = Xh(hh),
+          Vh = this.stored();
+        if ((0, xh.k)(Bh) && "cloudflare" === (null === Vh || void 0 === Vh ? void 0 : Vh.route) && Vh.until - this.deps.now() <= Th && this.deps.storage.removeItem(th), !this.deps.enabled || !(0, xh.o)(Bh)) return null;
+        const kh = (0, xh.f)(Bh),
+          Oh = this.probeHost(kh, 4e3);
         if (await this.deps.silenceSwitchOff()) return null;
         const {
-          answer: ik
-        } = await wk;
-        return "ours" !== ik ? "none" === ik ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", ek), Pk(kk, Tk))
+          answer: vh
+        } = await Oh;
+        return "ours" !== vh ? "none" === vh ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", bh), fh(hh, kh))
       }
-      afterCarried(kk) {
-        this.deps.report("game_server_route", "early_silence_carried", kk), "cloudflare" !== this.heldRoute() && this.store({
+      afterCarried(hh) {
+        this.deps.report("game_server_route", "early_silence_carried", hh), "cloudflare" !== this.heldRoute() && this.store({
           route: "cloudflare",
-          until: this.deps.now() + Kk
+          until: this.deps.now() + Th
         })
       }
       holdsAlias() {
@@ -103,169 +103,169 @@ export const modules = {
       takeAutoRetry() {
         return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
       }
-      async waitToRetry(kk) {
-        const ek = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(ek, kk).then((() => !0), (() => !1))
+      async waitToRetry(hh) {
+        const bh = 1e3 + 2e3 * this.deps.random();
+        return await this.deps.sleep(bh, hh).then((() => !0), (() => !1))
       }
-      afterAutoRetryJoined(kk) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", kk)
+      afterAutoRetryJoined(hh) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", hh)
       }
-      afterAutoRetryFailed(kk) {
+      afterAutoRetryFailed(hh) {
         if (!this.deps.enabled) return;
-        if (null === kk) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
+        if (null === hh) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
         const {
-          joinFailure: ek
-        } = kk;
-        void 0 === ek ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === ek.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", ek.code) : this.deps.report("game_server_route", `cf_retry_failed:${ek.at}`, ek.code)
+          joinFailure: bh
+        } = hh;
+        void 0 === bh ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === bh.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", bh.code) : this.deps.report("game_server_route", `cf_retry_failed:${bh.at}`, bh.code)
       }
-      afterMatchmade(kk) {
+      afterMatchmade(hh) {
         if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const ek = (0, Xk.m)(xk(kk));
-        this.deps.report("game_server_route", ek ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
+        const bh = (0, xh.k)(Xh(hh));
+        this.deps.report("game_server_route", bh ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
       }
-      async checkStalledJoin(kk, ek, Ck) {
-        const Xk = xk(kk);
-        if (!this.deps.enabled || !this.checksJoinsTo(Xk) || !await this.deps.seatLegs.whenSlow(ek)) return null;
-        const Sk = this.deps.seatLegs.answered,
-          Tk = await this.check(Xk);
-        return Ck() ? this.settle(Tk) ? "blocked" : "reported" : "blocked" !== Tk.outcome || ek.aborted || this.deps.seatLegs.answered !== Sk ? null : (this.settle(Tk), "blocked")
+      async checkStalledJoin(hh, bh, Bh) {
+        const xh = Xh(hh);
+        if (!this.deps.enabled || !this.checksJoinsTo(xh) || !await this.deps.seatLegs.whenSlow(bh)) return null;
+        const Vh = this.deps.seatLegs.answered,
+          kh = await this.check(xh);
+        return Bh() ? this.settle(kh) ? "blocked" : "reported" : "blocked" !== kh.outcome || bh.aborted || this.deps.seatLegs.answered !== Vh ? null : (this.settle(kh), "blocked")
       }
-      afterAliasJoinLeft(kk) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", kk)
+      afterAliasJoinLeft(hh) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", hh)
       }
-      afterJoined(kk) {
+      afterJoined(hh) {
         if (!this.deps.enabled) return;
         this.aliasFailedAt = null;
-        const ek = xk(kk),
-          Ck = (0, Xk.m)(ek);
-        if (!Ck && !(0, Xk.q)(ek)) return;
-        Ck && this.deps.report("game_server_route", "cf_join", 0);
-        const Sk = Ck || this.deps.random() < .01,
-          Tk = this.deps.sampledPage && !this.directRttTimed;
-        if (!Sk && !Tk) return;
+        const bh = Xh(hh),
+          Bh = (0, xh.k)(bh);
+        if (!Bh && !(0, xh.o)(bh)) return;
+        Bh && this.deps.report("game_server_route", "cf_join", 0);
+        const Vh = Bh || this.deps.random() < .01,
+          kh = this.deps.sampledPage && !this.directRttTimed;
+        if (!Vh && !kh) return;
         this.directRttTimed = !0;
-        const wk = Ck ? (0, Xk.j)(ek) : ek;
+        const Oh = Bh ? (0, xh.i)(bh) : bh;
         this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(wk, "direct", "direct_failed"), Sk && await this.reportRtt((0, Xk.i)(wk), "cf", "cf_failed")
+          await this.reportRtt(Oh, "direct", "direct_failed"), Vh && await this.reportRtt((0, xh.f)(Oh), "cf", "cf_failed")
         }))
       }
-      async afterAliasJoinFailed(kk, ek, Ck) {
-        var Xk;
+      async afterAliasJoinFailed(hh, bh, Bh) {
+        var xh;
         let {
-          gameServerUnreachable: Sk,
-          joinFailure: Tk
-        } = ek;
-        return void 0 === Tk ? null : "refused" === Tk.at ? (this.deps.report("game_server_route", "cf_join_refused", Tk.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${Tk.at}`, Tk.code), null !== Ck && this.deps.report("game_server_route", "cf_failed_since_route", Ck), this.aliasFailedAt = this.deps.now(), void 0 === Sk ? null : "cloudflare" === (null === (Xk = this.stored()) || void 0 === Xk ? void 0 : Xk.route) && "ours" === (await this.probeHost(kk)).answer ? "cloudflare" === this.heldRoute() && Qk.has(Tk.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
+          gameServerUnreachable: Vh,
+          joinFailure: kh
+        } = bh;
+        return void 0 === kh ? null : "refused" === kh.at ? (this.deps.report("game_server_route", "cf_join_refused", kh.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${kh.at}`, kh.code), null !== Bh && this.deps.report("game_server_route", "cf_failed_since_route", Bh), this.aliasFailedAt = this.deps.now(), void 0 === Vh ? null : "cloudflare" === (null === (xh = this.stored()) || void 0 === xh ? void 0 : xh.route) && "ours" === (await this.probeHost(hh)).answer ? "cloudflare" === this.heldRoute() && Hh.has(kh.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
           route: "direct",
           until: this.deps.now() + 36e5
         }), null))
       }
-      checksJoinsTo(kk) {
-        return (0, Xk.q)(kk) && "direct" !== this.heldRoute()
+      checksJoinsTo(hh) {
+        return (0, xh.o)(hh) && "direct" !== this.heldRoute()
       }
-      settle(kk) {
+      settle(hh) {
         let {
-          outcome: ek,
-          cfMs: Ck
-        } = kk;
-        return this.deps.report("game_server_route", ek, Ck), "blocked" === ek && (this.store({
+          outcome: bh,
+          cfMs: Bh
+        } = hh;
+        return this.deps.report("game_server_route", bh, Bh), "blocked" === bh && (this.store({
           route: "cloudflare",
           until: this.deps.now() + 1728e5
         }), !0)
       }
-      async check(kk) {
-        const ek = this.probeHost((0, Xk.i)(kk));
-        if ("none" !== (await this.probeHost(kk)).answer) return {
+      async check(hh) {
+        const bh = this.probeHost((0, xh.f)(hh));
+        if ("none" !== (await this.probeHost(hh)).answer) return {
           outcome: "direct_reachable",
           cfMs: 0
         };
         const {
-          answer: Ck,
-          ms: Sk
-        } = await ek;
-        return "ours" !== Ck && "ipv6Refused" !== Ck ? {
+          answer: Bh,
+          ms: Vh
+        } = await bh;
+        return "ours" !== Bh && "ipv6Refused" !== Bh ? {
           outcome: "cf_unreachable",
           cfMs: 0
-        } : "none" !== (await this.probeHost(kk)).answer ? {
+        } : "none" !== (await this.probeHost(hh)).answer ? {
           outcome: "direct_reachable",
-          cfMs: Sk
+          cfMs: Vh
         } : {
-          outcome: "ipv6Refused" === Ck ? "blocked_ipv6" : "blocked",
-          cfMs: Sk
+          outcome: "ipv6Refused" === Bh ? "blocked_ipv6" : "blocked",
+          cfMs: Vh
         }
       }
-      async reportRtt(kk, ek, Ck) {
-        const Xk = "ours" === (await this.probeHost(kk)).answer ? await this.probeHost(kk) : null;
-        "ours" === (null === Xk || void 0 === Xk ? void 0 : Xk.answer) ? this.deps.report("game_server_rtt", ek, Xk.ms): this.deps.report("game_server_rtt", Ck, 0)
+      async reportRtt(hh, bh, Bh) {
+        const xh = "ours" === (await this.probeHost(hh)).answer ? await this.probeHost(hh) : null;
+        "ours" === (null === xh || void 0 === xh ? void 0 : xh.answer) ? this.deps.report("game_server_rtt", bh, xh.ms): this.deps.report("game_server_rtt", Bh, 0)
       }
-      probeHost(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
-        return this.deps.probe(`https://${kk}/version`, ek)
+      probeHost(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
+        return this.deps.probe(`https://${hh}/version`, bh)
       }
       stored() {
-        return function(kk) {
-          if ("object" !== typeof kk || null === kk) return null;
+        return function(hh) {
+          if ("object" !== typeof hh || null === hh) return null;
           const {
-            route: ek,
-            until: Ck
-          } = kk;
-          return "cloudflare" !== ek && "direct" !== ek || "number" !== typeof Ck ? null : {
-            route: ek,
-            until: Ck
+            route: bh,
+            until: Bh
+          } = hh;
+          return "cloudflare" !== bh && "direct" !== bh || "number" !== typeof Bh ? null : {
+            route: bh,
+            until: Bh
           }
-        }(this.deps.storage.getItem(Jk))
+        }(this.deps.storage.getItem(th))
       }
       heldRoute() {
-        const kk = this.stored();
-        return null !== kk && kk.until > this.deps.now() ? kk.route : null
+        const hh = this.stored();
+        return null !== hh && hh.until > this.deps.now() ? hh.route : null
       }
-      store(kk) {
-        this.deps.storage.setItem(Jk, kk)
+      store(hh) {
+        this.deps.storage.setItem(th, hh)
       }
     }({
-      storage: Tk.f,
-      silenceSwitchOff: () => (0, uk.e)(Sk.o, {
+      storage: kh.e,
+      silenceSwitchOff: () => (0, Wh.c)(Vh.k, {
         maxAgeMs: 0,
         timeoutMs: 4e3
       }),
-      probe: ck,
-      report: Yk.M,
-      sampledPage: dk.b,
-      enabled: !(0, wk.isDiscordClient)(),
+      probe: Kh,
+      report: nh.U,
+      sampledPage: oh.d,
+      enabled: !(0, Oh.isDiscordClient)(),
       now: Date.now,
       random: Math.random,
-      delay: kk => new Promise((ek => {
-        setTimeout(ek, kk)
+      delay: hh => new Promise((bh => {
+        setTimeout(bh, hh)
       })),
-      sleep: Gk.c,
-      seatLegs: Vk.h
+      sleep: Zh.e,
+      seatLegs: Rh.g
     })
   },
-  44672: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Sk,
-      f: () => Yk
+  44417: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Vh,
+      i: () => nh
     });
-    const Xk = new TextDecoder;
+    const xh = new TextDecoder;
 
-    function Sk(kk) {
-      const ek = new Tk(kk),
-        Ck = ek.value();
-      if (ek.at !== kk.length) throw new Error(`msgpack: ${kk.length-ek.at} bytes after the value`);
-      return Ck
+    function Vh(hh) {
+      const bh = new kh(hh),
+        Bh = bh.value();
+      if (bh.at !== hh.length) throw new Error(`msgpack: ${hh.length-bh.at} bytes after the value`);
+      return Bh
     }
-    class Tk {
-      constructor(kk) {
-        this.bytes = kk, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(kk.buffer, kk.byteOffset, kk.byteLength)
+    class kh {
+      constructor(hh) {
+        this.bytes = hh, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(hh.buffer, hh.byteOffset, hh.byteLength)
       }
       value() {
-        const kk = this.u8();
-        if (kk <= 127) return kk;
-        if (kk >= 224) return kk - 256;
-        if (kk >= 128 && kk <= 143) return this.map(15 & kk);
-        if (kk >= 144 && kk <= 159) return this.array(15 & kk);
-        if (kk >= 160 && kk <= 191) return this.str(31 & kk);
-        switch (kk) {
+        const hh = this.u8();
+        if (hh <= 127) return hh;
+        if (hh >= 224) return hh - 256;
+        if (hh >= 128 && hh <= 143) return this.map(15 & hh);
+        if (hh >= 144 && hh <= 159) return this.array(15 & hh);
+        if (hh >= 160 && hh <= 191) return this.str(31 & hh);
+        switch (hh) {
           case 192:
             return null;
           case 194:
@@ -329,13 +329,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${kk.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${hh.toString(16)} at ${this.at-1}`)
         }
       }
-      take(kk) {
-        const ek = this.at;
-        if (ek + kk > this.bytes.length) throw new Error(`msgpack: ${kk} bytes past the end at ${ek}`);
-        return this.at = ek + kk, ek
+      take(hh) {
+        const bh = this.at;
+        if (bh + hh > this.bytes.length) throw new Error(`msgpack: ${hh} bytes past the end at ${bh}`);
+        return this.at = bh + hh, bh
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -346,401 +346,401 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(kk) {
-        const ek = this.take(8);
-        return kk ? this.view.getBigInt64(ek, !1) : this.view.getBigUint64(ek, !1)
+      int64(hh) {
+        const bh = this.take(8);
+        return hh ? this.view.getBigInt64(bh, !1) : this.view.getBigUint64(bh, !1)
       }
-      str(kk) {
-        const ek = this.take(kk),
-          Ck = this.bytes;
-        if (kk < 16) {
-          let Sk = "";
-          for (let Tk = ek; Tk < ek + kk; Tk++) {
-            const wk = Ck[Tk];
-            if (wk >= 128) return Xk.decode(Ck.subarray(ek, ek + kk));
-            Sk += String.fromCharCode(wk)
+      str(hh) {
+        const bh = this.take(hh),
+          Bh = this.bytes;
+        if (hh < 16) {
+          let Vh = "";
+          for (let kh = bh; kh < bh + hh; kh++) {
+            const Oh = Bh[kh];
+            if (Oh >= 128) return xh.decode(Bh.subarray(bh, bh + hh));
+            Vh += String.fromCharCode(Oh)
           }
-          return Sk
+          return Vh
         }
-        return Xk.decode(Ck.subarray(ek, ek + kk))
+        return xh.decode(Bh.subarray(bh, bh + hh))
       }
-      bin(kk) {
-        const ek = this.take(kk);
-        return this.bytes.subarray(ek, ek + kk)
+      bin(hh) {
+        const bh = this.take(hh);
+        return this.bytes.subarray(bh, bh + hh)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(kk) {
+      array(hh) {
         this.enter();
-        const ek = [];
-        for (let Ck = 0; Ck < kk; Ck++) ek.push(this.value());
-        return this.depth--, ek
+        const bh = [];
+        for (let Bh = 0; Bh < hh; Bh++) bh.push(this.value());
+        return this.depth--, bh
       }
-      map(kk) {
+      map(hh) {
         this.enter();
-        const ek = {};
-        for (let Ck = 0; Ck < kk; Ck++) {
-          const kk = this.value(),
-            Ck = this.value();
-          ek["__proto__" === kk ? "__proto_" : String(kk)] = Ck
+        const bh = {};
+        for (let Bh = 0; Bh < hh; Bh++) {
+          const hh = this.value(),
+            Bh = this.value();
+          bh["__proto__" === hh ? "__proto_" : String(hh)] = Bh
         }
-        return this.depth--, ek
+        return this.depth--, bh
       }
-      ext(kk) {
-        const ek = this.view.getInt8(this.take(1)),
-          Ck = this.take(kk);
-        if (0 !== ek) {
-          if (-1 === ek) {
-            if (1 === kk) return new Date(NaN);
-            if (4 === kk) return new Date(1e3 * this.view.getUint32(Ck, !1));
-            if (8 === kk) {
-              const kk = this.view.getUint32(Ck, !1),
-                ek = kk >>> 2,
-                Xk = 4294967296 * (3 & kk) + this.view.getUint32(Ck + 4, !1);
-              return new Date(1e3 * Xk + ek / 1e6)
+      ext(hh) {
+        const bh = this.view.getInt8(this.take(1)),
+          Bh = this.take(hh);
+        if (0 !== bh) {
+          if (-1 === bh) {
+            if (1 === hh) return new Date(NaN);
+            if (4 === hh) return new Date(1e3 * this.view.getUint32(Bh, !1));
+            if (8 === hh) {
+              const hh = this.view.getUint32(Bh, !1),
+                bh = hh >>> 2,
+                xh = 4294967296 * (3 & hh) + this.view.getUint32(Bh + 4, !1);
+              return new Date(1e3 * xh + bh / 1e6)
             }
-            if (12 === kk) {
-              const kk = this.view.getUint32(Ck, !1),
-                ek = 4294967296 * this.view.getInt32(Ck + 4, !1) + this.view.getUint32(Ck + 8, !1);
-              return new Date(1e3 * ek + kk / 1e6)
+            if (12 === hh) {
+              const hh = this.view.getUint32(Bh, !1),
+                bh = 4294967296 * this.view.getInt32(Bh + 4, !1) + this.view.getUint32(Bh + 8, !1);
+              return new Date(1e3 * bh + hh / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${ek} of ${kk} bytes`)
+          throw new Error(`msgpack: ext type ${bh} of ${hh} bytes`)
         }
       }
     }
-    const wk = new TextEncoder,
-      ik = -(2n ** 63n),
-      Gk = 2n ** 63n - 1n,
-      Vk = 2n ** 64n - 1n;
+    const Oh = new TextEncoder,
+      vh = -(2n ** 63n),
+      Zh = 2n ** 63n - 1n,
+      Rh = 2n ** 64n - 1n;
 
-    function Yk(kk) {
-      const ek = new dk;
-      return ek.value(kk, 0), ek.bytes()
+    function nh(hh) {
+      const bh = new oh;
+      return bh.value(hh, 0), bh.bytes()
     }
-    class dk {
+    class oh {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(kk, ek) {
-        if (ek > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof kk) {
+      value(hh, bh) {
+        if (bh > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof hh) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(kk ? 195 : 194);
+            return void this.u8(hh ? 195 : 194);
           case "number":
-            return void this.number(kk);
+            return void this.number(hh);
           case "bigint":
-            return void this.bigint(kk);
+            return void this.bigint(hh);
           case "string":
-            return void this.string(kk);
+            return void this.string(hh);
           case "object":
-            if (null === kk) this.u8(192);
-            else if (kk instanceof Uint8Array) this.head(kk.length, 196, -1, 197, 198), this.room(kk.length), this.buf.set(kk, this.at), this.at += kk.length;
-            else if (Array.isArray(kk)) {
-              this.head(kk.length, 220, 144, 220, 221);
-              for (const Ck of kk) this.value(Ck, ek + 1)
+            if (null === hh) this.u8(192);
+            else if (hh instanceof Uint8Array) this.head(hh.length, 196, -1, 197, 198), this.room(hh.length), this.buf.set(hh, this.at), this.at += hh.length;
+            else if (Array.isArray(hh)) {
+              this.head(hh.length, 220, 144, 220, 221);
+              for (const Bh of hh) this.value(Bh, bh + 1)
             } else {
-              var Ck, Xk;
-              if (Object.getPrototypeOf(kk) !== Object.prototype && null !== Object.getPrototypeOf(kk)) throw new Error(`msgpack: can't encode a ${null!==(Ck=null===(Xk=kk.constructor)||void 0===Xk?void 0:Xk.name)&&void 0!==Ck?Ck:"object"}`);
+              var Bh, xh;
+              if (Object.getPrototypeOf(hh) !== Object.prototype && null !== Object.getPrototypeOf(hh)) throw new Error(`msgpack: can't encode a ${null!==(Bh=null===(xh=hh.constructor)||void 0===xh?void 0:xh.name)&&void 0!==Bh?Bh:"object"}`);
               {
-                const Ck = Object.keys(kk);
-                this.head(Ck.length, 222, 128, 222, 223);
-                for (const Xk of Ck) this.string(Xk), this.value(kk[Xk], ek + 1)
+                const Bh = Object.keys(hh);
+                this.head(Bh.length, 222, 128, 222, 223);
+                for (const xh of Bh) this.string(xh), this.value(hh[xh], bh + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof kk)
+            throw new Error("msgpack: can't encode a " + typeof hh)
         }
       }
-      number(kk) {
-        Number.isInteger(kk) && kk >= -2147483648 && kk <= 4294967295 ? kk >= 0 ? kk < 128 ? this.u8(kk) : kk < 256 ? (this.u8(204), this.u8(kk)) : kk < 65536 ? (this.u8(205), this.u16(kk)) : (this.u8(206), this.u32(kk)) : kk >= -32 ? this.u8(kk + 256) : kk >= -128 ? (this.u8(208), this.u8(kk + 256)) : kk >= -32768 ? (this.u8(209), this.u16(kk + 65536)) : (this.u8(210), this.u32(kk >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, kk, !1), this.at += 8)
+      number(hh) {
+        Number.isInteger(hh) && hh >= -2147483648 && hh <= 4294967295 ? hh >= 0 ? hh < 128 ? this.u8(hh) : hh < 256 ? (this.u8(204), this.u8(hh)) : hh < 65536 ? (this.u8(205), this.u16(hh)) : (this.u8(206), this.u32(hh)) : hh >= -32 ? this.u8(hh + 256) : hh >= -128 ? (this.u8(208), this.u8(hh + 256)) : hh >= -32768 ? (this.u8(209), this.u16(hh + 65536)) : (this.u8(210), this.u32(hh >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, hh, !1), this.at += 8)
       }
-      bigint(kk) {
-        const ek = kk >= ik && kk <= Gk;
-        if (!ek && (kk < 0n || kk > Vk)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(ek ? 211 : 207), this.room(8), ek ? this.view.setBigInt64(this.at, kk, !1) : this.view.setBigUint64(this.at, kk, !1), this.at += 8
+      bigint(hh) {
+        const bh = hh >= vh && hh <= Zh;
+        if (!bh && (hh < 0n || hh > Rh)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(bh ? 211 : 207), this.room(8), bh ? this.view.setBigInt64(this.at, hh, !1) : this.view.setBigUint64(this.at, hh, !1), this.at += 8
       }
-      string(kk) {
-        const ek = wk.encode(kk);
-        this.head(ek.length, 217, 160, 218, 219), this.room(ek.length), this.buf.set(ek, this.at), this.at += ek.length
+      string(hh) {
+        const bh = Oh.encode(hh);
+        this.head(bh.length, 217, 160, 218, 219), this.room(bh.length), this.buf.set(bh, this.at), this.at += bh.length
       }
-      head(kk, ek, Ck, Xk, Sk) {
-        Ck >= 0 && kk < (160 === Ck ? 32 : 16) ? this.u8(Ck | kk) : ek !== Xk && kk < 256 ? (this.u8(ek), this.u8(kk)) : kk < 65536 ? (this.u8(Xk), this.u16(kk)) : (this.u8(Sk), this.u32(kk))
+      head(hh, bh, Bh, xh, Vh) {
+        Bh >= 0 && hh < (160 === Bh ? 32 : 16) ? this.u8(Bh | hh) : bh !== xh && hh < 256 ? (this.u8(bh), this.u8(hh)) : hh < 65536 ? (this.u8(xh), this.u16(hh)) : (this.u8(Vh), this.u32(hh))
       }
-      room(kk) {
-        if (this.at + kk <= this.buf.length) return;
-        let ek = 2 * this.buf.length;
-        for (; ek < this.at + kk;) ek *= 2;
-        const Ck = new Uint8Array(ek);
-        Ck.set(this.buf.subarray(0, this.at)), this.buf = Ck, this.view = new DataView(Ck.buffer)
+      room(hh) {
+        if (this.at + hh <= this.buf.length) return;
+        let bh = 2 * this.buf.length;
+        for (; bh < this.at + hh;) bh *= 2;
+        const Bh = new Uint8Array(bh);
+        Bh.set(this.buf.subarray(0, this.at)), this.buf = Bh, this.view = new DataView(Bh.buffer)
       }
-      u8(kk) {
-        this.room(1), this.buf[this.at++] = kk
+      u8(hh) {
+        this.room(1), this.buf[this.at++] = hh
       }
-      u16(kk) {
-        this.room(2), this.view.setUint16(this.at, kk, !1), this.at += 2
+      u16(hh) {
+        this.room(2), this.view.setUint16(this.at, hh, !1), this.at += 2
       }
-      u32(kk) {
-        this.room(4), this.view.setUint32(this.at, kk, !1), this.at += 4
+      u32(hh) {
+        this.room(4), this.view.setUint32(this.at, hh, !1), this.at += 4
       }
     }
   },
-  56159: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      gameServerRoute: () => Ak.h,
-      joinRoom: () => uk,
-      leaveHeldSeat: () => ck,
-      reconnectBothWays: () => Zk,
-      resumeRoom: () => Qk
+  56023: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      gameServerRoute: () => mh.h,
+      joinRoom: () => Wh,
+      leaveHeldSeat: () => Kh,
+      reconnectBothWays: () => ph,
+      resumeRoom: () => Hh
     });
-    var Xk = Ck(417),
-      Sk = Ck(1635),
-      Tk = Ck(1541),
-      wk = Ck(10385),
-      ik = Ck(44672),
-      Gk = Ck(8610),
-      Vk = Ck(42615),
-      Yk = Ck(44892);
-    const dk = Uint8Array.of(13, ...(0, ik.f)(Xk.d));
-    async function uk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var xh = Bh(395),
+      Vh = Bh(1594),
+      kh = Bh(1493),
+      Oh = Bh(10149),
+      vh = Bh(44417),
+      Zh = Bh(8389),
+      Rh = Bh(42398),
+      nh = Bh(44633);
+    const oh = Uint8Array.of(13, ...(0, vh.i)(xh.f));
+    async function Wh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await Kk(kk, ek, Ck)
-      } catch (Sk) {
-        var Xk;
-        const Tk = await (null === (Xk = ek.optionsAfterRefusal) || void 0 === Xk ? void 0 : Xk.call(ek, Sk));
-        if (!Tk) throw Sk;
-        return Kk(kk, {
-          ...ek,
-          joinOptions: Tk
+        return await Th(hh, bh, Bh)
+      } catch (Vh) {
+        var xh;
+        const kh = await (null === (xh = bh.optionsAfterRefusal) || void 0 === xh ? void 0 : xh.call(bh, Vh));
+        if (!kh) throw Vh;
+        return Th(hh, {
+          ...bh,
+          joinOptions: kh
         }, {
-          ...Ck,
+          ...Bh,
           early: void 0
         })
       }
     }
-    async function Kk(kk, ek, Ck) {
-      var Xk, Sk;
+    async function Th(hh, bh, Bh) {
+      var xh, Vh;
       const {
-        signal: wk
-      } = Ck, ik = () => (0, Yk.l)(ek.endpoint, ek.roomName, ek.joinOptions, Ck), {
-        early: Gk
-      } = Ck, Vk = Gk ? null !== (Xk = await Gk.take(wk)) && void 0 !== Xk ? Xk : await Gk.reserveInstead(ik, wk) : await ik();
-      return (0, Tk.x)(wk), null === (Sk = kk.seatTaken) || void 0 === Sk || Sk.call(kk, Vk), xk(kk, ek.endpoint, Vk, Ck, !1)
+        signal: Oh
+      } = Bh, vh = () => (0, nh.k)(bh.endpoint, bh.roomName, bh.joinOptions, Bh), {
+        early: Zh
+      } = Bh, Rh = Zh ? null !== (xh = await Zh.take(Oh)) && void 0 !== xh ? xh : await Zh.reserveInstead(vh, Oh) : await vh();
+      return (0, kh.w)(Oh), null === (Vh = hh.seatTaken) || void 0 === Vh || Vh.call(hh, Rh), Xh(hh, bh.endpoint, Rh, Bh, !1)
     }
-    async function Qk(kk, ek, Ck, Xk) {
-      let Sk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const wk = await (0, Yk.h)(ek, Ck, Xk, Sk);
-      return (0, Tk.x)(Sk.signal), xk(kk, ek, wk, Sk, !0)
-    }
-
-    function Jk(kk, ek, Ck) {
-      const Xk = (0, Yk.p)(kk, ek);
-      return Ck.createSocket ? Ck.createSocket(Xk) : new WebSocket(Xk)
+    async function Hh(hh, bh, Bh, xh) {
+      let Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const Oh = await (0, nh.j)(bh, Bh, xh, Vh);
+      return (0, kh.w)(Vh.signal), Xh(hh, bh, Oh, Vh, !0)
     }
 
-    function Pk(kk, ek, Ck) {
-      var Xk;
-      let Sk = !1;
-      return (null !== (Xk = kk.setTimer) && void 0 !== Xk ? Xk : (kk, ek) => {
-        setTimeout(kk, ek)
+    function th(hh, bh, Bh) {
+      const xh = (0, nh.n)(hh, bh);
+      return Bh.createSocket ? Bh.createSocket(xh) : new WebSocket(xh)
+    }
+
+    function fh(hh, bh, Bh) {
+      var xh;
+      let Vh = !1;
+      return (null !== (xh = hh.setTimer) && void 0 !== xh ? xh : (hh, bh) => {
+        setTimeout(hh, bh)
       })((() => {
-        Sk || ek()
-      }), Ck), () => {
-        Sk = !0
+        Vh || bh()
+      }), Bh), () => {
+        Vh = !0
       }
     }
-    async function xk(kk, ek, Ck, Xk, ik) {
+    async function Xh(hh, bh, Bh, xh, vh) {
       const {
-        signal: Yk
-      } = Xk;
-      ik || (0, Sk.cb)("wasm_socket_asked", performance.now());
-      const uk = Jk(ek, Ck, Xk);
-      let Kk = !1,
-        Qk = null,
-        xk = null;
-      const ck = [];
-      let Ak = !1,
-        yk = !1;
-      const Uk = kk => {
-        var ek;
-        yk = !0, null === (ek = xk) || void 0 === ek || ek.reject(new Vk.d("the room socket closed before the resume", "closed", kk.code))
+        signal: nh
+      } = xh;
+      vh || (0, Vh.rb)("wasm_socket_asked", performance.now());
+      const Wh = th(bh, Bh, xh);
+      let Th = !1,
+        Hh = null,
+        Xh = null;
+      const Kh = [];
+      let mh = !1,
+        wh = !1;
+      const lh = hh => {
+        var bh;
+        wh = !0, null === (bh = Xh) || void 0 === bh || bh.reject(new Rh.d("the room socket closed before the resume", "closed", hh.code))
       };
-      ik && uk.addEventListener("close", Uk);
-      const Rk = (kk, ek) => {
-          var Ck;
-          if (kk === (ik ? Gk._.Resumed : Gk._.Activated)) Ak = !0, null === (Ck = xk) || void 0 === Ck || Ck.resolve();
-          else if (!ik || kk !== Gk._.ResumeRefused && kk !== Gk._.Activated)
-            if (kk === Gk._.Error) {
-              var Xk;
-              null === (Xk = xk) || void 0 === Xk || Xk.reject(new Vk.d(`the room refused the join (code ${ek})`, "roomError", ek))
+      vh && Wh.addEventListener("close", lh);
+      const Ch = (hh, bh) => {
+          var Bh;
+          if (hh === (vh ? Zh.T.Resumed : Zh.T.Activated)) mh = !0, null === (Bh = Xh) || void 0 === Bh || Bh.resolve();
+          else if (!vh || hh !== Zh.T.ResumeRefused && hh !== Zh.T.Activated)
+            if (hh === Zh.T.Error) {
+              var xh;
+              null === (xh = Xh) || void 0 === xh || xh.reject(new Rh.d(`the room refused the join (code ${bh})`, "roomError", bh))
             } else {
-              var Sk;
-              null === (Sk = xk) || void 0 === Sk || Sk.reject(new Vk.d("the room socket closed before the join", "closed", ek, null, Kk))
+              var Vh;
+              null === (Vh = Xh) || void 0 === Vh || Vh.reject(new Rh.d("the room socket closed before the join", "closed", bh, null, Th))
             }
           else {
-            var Tk;
-            null === (Tk = xk) || void 0 === Tk || Tk.reject(new Vk.l("the core refused the resume: it held no game"))
+            var kh;
+            null === (kh = Xh) || void 0 === kh || kh.reject(new Rh.t("the core refused the resume: it held no game"))
           }
         },
-        lk = kk.onConnection(((kk, ek, Ck) => {
-          null === Qk ? ck.push([kk, ek, Ck]) : kk === Qk && Rk(ek, Ck)
+        ih = hh.onConnection(((hh, bh, Bh) => {
+          null === Hh ? Kh.push([hh, bh, Bh]) : hh === Hh && Ch(bh, Bh)
         })),
-        pk = kk.attachSocket(uk);
-      if (null === pk) throw lk(), new Vk.d("the core could not take the room socket", "attach");
-      var nk;
-      (Qk = pk, ik) && (null === (nk = Xk.onAttached) || void 0 === nk || nk.call(Xk));
-      const fk = ik ? null : new wk.b((() => {
-        var ek, Ck;
-        null === (ek = kk.flushNet) || void 0 === ek || ek.call(kk), null === (Ck = xk) || void 0 === Ck || Ck.reject(new wk.e(Kk ? "socket" : "socket_unopened"))
+        Yh = hh.attachSocket(Wh);
+      if (null === Yh) throw ih(), new Rh.d("the core could not take the room socket", "attach");
+      var Qh;
+      (Hh = Yh, vh) && (null === (Qh = xh.onAttached) || void 0 === Qh || Qh.call(xh));
+      const Lh = vh ? null : new Oh.c((() => {
+        var bh, Bh;
+        null === (bh = hh.flushNet) || void 0 === bh || bh.call(hh), null === (Bh = Xh) || void 0 === Bh || Bh.reject(new Oh.d(Th ? "socket" : "socket_unopened"))
       }));
-      uk.addEventListener("open", (() => {
-        Kk = !0, null === fk || void 0 === fk || fk.socketOpened()
+      Wh.addEventListener("open", (() => {
+        Th = !0, null === Lh || void 0 === Lh || Lh.socketOpened()
       }), {
         once: !0
       });
-      let Zk = !1;
-      const ak = () => {
-        if (Zk) return;
-        if (Zk = !0, lk(), ik && (uk.removeEventListener("close", Uk), !Ak && !(null !== Yk && void 0 !== Yk && Yk.aborted && (0, Tk.h)(Yk) instanceof Vk.p))) return void(yk || kk.closeSocket(pk));
-        Ak && kk.leaveRoom(pk) || kk.sendRaw(pk, Vk.i) ? Pk(Xk, (() => {
-          kk.closeSocket(pk)
-        }), Vk.e) : kk.closeSocket(pk)
+      let ph = !1;
+      const dh = () => {
+        if (ph) return;
+        if (ph = !0, ih(), vh && (Wh.removeEventListener("close", lh), !mh && !(null !== nh && void 0 !== nh && nh.aborted && (0, kh.i)(nh) instanceof Rh.u))) return void(wh || hh.closeSocket(Yh));
+        mh && hh.leaveRoom(Yh) || hh.sendRaw(Yh, Rh.n) ? fh(xh, (() => {
+          hh.closeSocket(Yh)
+        }), Rh.h) : hh.closeSocket(Yh)
       };
       try {
-        await new Promise(((ek, Ck) => {
-          const Xk = () => {
-            var ek;
-            ik && (null === (ek = kk.flushNet) || void 0 === ek || ek.call(kk));
-            Ck((0, Tk.h)(Yk))
+        await new Promise(((bh, Bh) => {
+          const xh = () => {
+            var bh;
+            vh && (null === (bh = hh.flushNet) || void 0 === bh || bh.call(hh));
+            Bh((0, kh.i)(nh))
           };
-          null === Yk || void 0 === Yk || Yk.addEventListener("abort", Xk, {
+          null === nh || void 0 === nh || nh.addEventListener("abort", xh, {
             once: !0
-          }), xk = {
+          }), Xh = {
             resolve: () => {
-              null === Yk || void 0 === Yk || Yk.removeEventListener("abort", Xk), ek()
+              null === nh || void 0 === nh || nh.removeEventListener("abort", xh), bh()
             },
-            reject: kk => {
-              null === Yk || void 0 === Yk || Yk.removeEventListener("abort", Xk), Ck(kk)
+            reject: hh => {
+              null === nh || void 0 === nh || nh.removeEventListener("abort", xh), Bh(hh)
             }
           };
-          for (const [kk, Sk, Tk] of ck.splice(0)) kk === Qk && Rk(Sk, Tk)
-        })), null === fk || void 0 === fk || fk.answered()
-      } catch (qk) {
-        throw ak(), qk
+          for (const [hh, Vh, kh] of Kh.splice(0)) hh === Hh && Ch(Vh, kh)
+        })), null === Lh || void 0 === Lh || Lh.answered()
+      } catch (Ih) {
+        throw dh(), Ih
       } finally {
-        null === fk || void 0 === fk || fk.stop()
+        null === Lh || void 0 === Lh || Lh.stop()
       }
-      ik && uk.removeEventListener("close", Uk);
+      vh && Wh.removeEventListener("close", lh);
       return {
-        conn: pk,
-        seat: Ck,
-        leave: ak,
+        conn: Yh,
+        seat: Bh,
+        leave: dh,
         detach: () => {
-          Zk = !0, lk()
+          ph = !0, ih()
         },
-        endJoinAd: () => !Zk && kk.sendRaw(pk, dk)
+        endJoinAd: () => !ph && hh.sendRaw(Yh, oh)
       }
     }
-    async function ck(kk, ek, Ck) {
-      let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function Kh(hh, bh, Bh) {
+      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const Sk = Jk(kk, await (0, Yk.h)(kk, ek, Ck, Xk), Xk);
-        Sk.binaryType = "arraybuffer", await new Promise((kk => {
-          const ek = Pk(Xk, (() => {
-            Sk.close(), kk()
-          }), Vk.e);
-          Sk.addEventListener("open", (() => {
-            Sk.send(Vk.i)
-          })), Sk.addEventListener("close", (() => {
-            ek(), kk()
+        const Vh = th(hh, await (0, nh.j)(hh, bh, Bh, xh), xh);
+        Vh.binaryType = "arraybuffer", await new Promise((hh => {
+          const bh = fh(xh, (() => {
+            Vh.close(), hh()
+          }), Rh.h);
+          Vh.addEventListener("open", (() => {
+            Vh.send(Rh.n)
+          })), Vh.addEventListener("close", (() => {
+            bh(), hh()
           }))
         }))
-      } catch (Sk) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Sk)
+      } catch (Vh) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Vh)
       }
     }
-    var Ak = Ck(10377),
-      yk = Ck(10393),
-      Uk = Ck(1788),
-      Rk = Ck(2560),
-      lk = Ck(2453),
-      pk = Ck(814),
-      nk = Ck(795),
-      fk = Ck(1753);
-    const Zk = new class {
-      constructor(kk) {
-        this.deps = kk
+    var mh = Bh(10143),
+      wh = Bh(10152),
+      lh = Bh(1736),
+      Ch = Bh(2458),
+      ih = Bh(2329),
+      Yh = Bh(810),
+      Qh = Bh(790),
+      Lh = Bh(1710);
+    const ph = new class {
+      constructor(hh) {
+        this.deps = hh
       }
-      onDropped(kk) {
-        null !== this.bucketFor(kk) && this.deps.markExposed()
+      onDropped(hh) {
+        null !== this.bucketFor(hh) && this.deps.markExposed()
       }
-      report(kk, ek, Ck) {
-        null !== this.bucketFor(kk) && this.deps.report("game_server_route", ek, Ck)
+      report(hh, bh, Bh) {
+        null !== this.bucketFor(hh) && this.deps.report("game_server_route", bh, Bh)
       }
-      async firstToAnswer(kk, ek, Ck) {
-        var Xk, Sk;
-        if ("both" !== this.bucketFor(kk)) return "off";
-        const wk = {
-            own: kk,
-            cf: (0, Ak.n)(kk, (0, yk.i)((0, Ak.j)(kk)))
+      async firstToAnswer(hh, bh, Bh) {
+        var xh, Vh;
+        if ("both" !== this.bucketFor(hh)) return "off";
+        const Oh = {
+            own: hh,
+            cf: (0, mh.n)(hh, (0, wh.f)((0, mh.l)(hh)))
           },
-          ik = new Tk.d(Ck),
-          Gk = new Set,
-          Vk = async kk => {
-            Gk.add(kk);
-            const ek = `https://${(0,Ak.j)(wk[kk])}/version`;
-            if ("own" === kk) {
-              const Ck = this.deps.sleep(4e3).then((() => null)),
-                Xk = await Promise.race([this.deps.probe(ek, 2e4), Ck]);
-              return "ours" === (null === Xk || void 0 === Xk ? void 0 : Xk.answer) ? kk : null
+          vh = new kh.e(Bh),
+          Zh = new Set,
+          Rh = async hh => {
+            Zh.add(hh);
+            const bh = `https://${(0,mh.l)(Oh[hh])}/version`;
+            if ("own" === hh) {
+              const Bh = this.deps.sleep(4e3).then((() => null)),
+                xh = await Promise.race([this.deps.probe(bh, 2e4), Bh]);
+              return "ours" === (null === xh || void 0 === xh ? void 0 : xh.answer) ? hh : null
             }
-            const Ck = this.deps.probe(ek, 4e3);
-            return await this.deps.isOnNow() ? "ours" === (await Ck).answer ? kk : null : "off"
-          }, Yk = null !== (Xk = null === ek || void 0 === ek ? void 0 : ek.way) && void 0 !== Xk ? Xk : "own", dk = "headStart" === (null === ek || void 0 === ek ? void 0 : ek.by), uk = Vk(Yk), Kk = (async () => {
-            const kk = this.deps.sleep((dk ? 2e3 : 0) + 1e3 * this.deps.random(), ik.signal).then((() => !0));
-            return await Promise.race(dk ? [kk, uk.then((() => !1))] : [kk]) ? await Vk("own" === Yk ? "cf" : "own") : null
-          })().catch((() => null)), Qk = "preference" === (null === ek || void 0 === ek ? void 0 : ek.by) ? null !== (Sk = await uk) && void 0 !== Sk ? Sk : await Kk : await (Jk = [uk, Kk], new Promise((kk => {
-            let ek = Jk.length;
-            for (const Ck of Jk) Ck.then((Ck => {
-              ek--, null === Ck && 0 !== ek || kk(Ck)
+            const Bh = this.deps.probe(bh, 4e3);
+            return await this.deps.isOnNow() ? "ours" === (await Bh).answer ? hh : null : "off"
+          }, nh = null !== (xh = null === bh || void 0 === bh ? void 0 : bh.way) && void 0 !== xh ? xh : "own", oh = "headStart" === (null === bh || void 0 === bh ? void 0 : bh.by), Wh = Rh(nh), Th = (async () => {
+            const hh = this.deps.sleep((oh ? 2e3 : 0) + 1e3 * this.deps.random(), vh.signal).then((() => !0));
+            return await Promise.race(oh ? [hh, Wh.then((() => !1))] : [hh]) ? await Rh("own" === nh ? "cf" : "own") : null
+          })().catch((() => null)), Hh = "preference" === (null === bh || void 0 === bh ? void 0 : bh.by) ? null !== (Vh = await Wh) && void 0 !== Vh ? Vh : await Th : await (th = [Wh, Th], new Promise((hh => {
+            let bh = th.length;
+            for (const Bh of th) Bh.then((Bh => {
+              bh--, null === Bh && 0 !== bh || hh(Bh)
             }))
           })));
-        var Jk;
-        if (ik.unfollow(), ik.controller.abort(), null === Qk || "off" === Qk) return "unanswered";
-        const Pk = ("own" === Yk ? uk : Kk).then((kk => Gk.has("own") && null === kk));
+        var th;
+        if (vh.unfollow(), vh.controller.abort(), null === Hh || "off" === Hh) return "unanswered";
+        const fh = ("own" === nh ? Wh : Th).then((hh => Zh.has("own") && null === hh));
         return {
-          way: Qk,
-          endpoint: wk[Qk],
-          ownFailed: Pk
+          way: Hh,
+          endpoint: Oh[Hh],
+          ownFailed: fh
         }
       }
-      bucketFor(kk) {
-        return this.deps.enabled && (0, yk.q)((0, Ak.j)(kk)) ? this.deps.bucket() : null
+      bucketFor(hh) {
+        return this.deps.enabled && (0, wh.o)((0, mh.l)(hh)) ? this.deps.bucket() : null
       }
     }({
-      enabled: !(0, pk.isDiscordClient)(),
-      bucket: () => !0 === (0, fk.h)(Uk.pb) ? nk.c.reconnect_both_ways_v1 : null,
-      isOnNow: async () => !0 === await (0, fk.r)(Uk.pb, {
+      enabled: !(0, Yh.isDiscordClient)(),
+      bucket: () => !0 === (0, Lh.d)(lh.eb) ? Qh.d.reconnect_both_ways_v1 : null,
+      isOnNow: async () => !0 === await (0, Lh.p)(lh.eb, {
         maxAgeMs: 3e4,
         timeoutMs: 1e3
       }),
       markExposed: () => {
-        (0, nk.m)("reconnect_both_ways_v1")
+        (0, Qh.h)("reconnect_both_ways_v1")
       },
-      probe: Ak.l,
-      report: Rk.M,
-      sleep: lk.c,
+      probe: mh.m,
+      report: Ch.U,
+      sleep: ih.e,
       random: Math.random
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

@@ -1,54 +1,54 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42306: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      rasterNametag: () => wk
+  42061: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      rasterNametag: () => Oh
     });
-    var Xk = Ck(42309),
-      Sk = Ck(42312),
-      Tk = Ck(42399);
-    async function wk(kk) {
-      var ek;
-      await Tk.j.load();
-      const Ck = {
-          name: kk.name,
+    var xh = Bh(42065),
+      Vh = Bh(42067),
+      kh = Bh(42162);
+    async function Oh(hh) {
+      var bh;
+      await kh.k.load();
+      const Bh = {
+          name: hh.name,
           info: null,
-          colour: null !== (ek = kk.nameColour) && void 0 !== ek ? ek : "default",
-          ranks: kk.ranks,
+          colour: null !== (bh = hh.nameColour) && void 0 !== bh ? bh : "default",
+          ranks: hh.ranks,
           effects: [],
           health: null,
-          ki: null,
+          cv: null,
           hideNameSeed: null,
-          player: !kk.isYou && void 0 === kk.relation
+          player: !hh.isYou && void 0 === hh.relation
         },
-        wk = document.createElement("canvas");
-      wk.getContext("2d", {
+        Oh = document.createElement("canvas");
+      Oh.getContext("2d", {
         willReadFrequently: !0
       });
-      const [ik, Gk] = (0, Sk.e)((0, Sk.i)(Xk.c.Nametag, Ck), wk, !0);
-      return 0 === ik || 0 === Gk ? null : {
-        src: wk.toDataURL("image/png"),
-        width: ik,
-        height: Gk
+      const [vh, Zh] = (0, Vh.c)((0, Vh.f)(xh.c.Nametag, Bh), Oh, !0);
+      return 0 === vh || 0 === Zh ? null : {
+        src: Oh.toDataURL("image/png"),
+        width: vh,
+        height: Zh
       }
     }
   },
-  42319: (kk, ek, Ck) => {
-    function Xk(kk, ek, Ck) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(kk, ek).getContext("2d", Ck);
-      const Xk = document.createElement("canvas");
-      return Xk.width = kk, Xk.height = ek, Xk.getContext("2d", Ck)
+  42076: (hh, bh, Bh) => {
+    function xh(hh, bh, Bh) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(hh, bh).getContext("2d", Bh);
+      const xh = document.createElement("canvas");
+      return xh.width = hh, xh.height = bh, xh.getContext("2d", Bh)
     }
 
-    function Sk(kk, ek) {
-      return kk.getContext("2d", ek)
+    function Vh(hh, bh) {
+      return hh.getContext("2d", bh)
     }
-    Ck.d(ek, {
-      c: () => Sk,
-      e: () => Xk
+    Bh.d(bh, {
+      e: () => Vh,
+      f: () => xh
     })
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

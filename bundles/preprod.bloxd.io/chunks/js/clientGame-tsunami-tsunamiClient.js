@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  66965: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => ik
+  66769: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => vh
     });
-    var Xk = Ck(10777);
-    const Sk = 1e3 / 3;
+    var xh = Bh(10503);
+    const Vh = 1e3 / 3;
 
-    function Tk(kk, ek, Ck) {
-      if ("parenthetical-seconds" === ek) return ` (${kk}s)`;
-      const Xk = `${Math.floor(kk/60)}:${(kk%60).toString().padStart(2,"0")}`;
-      return Ck ? `${Ck}${Xk}` : Xk
+    function kh(hh, bh, Bh) {
+      if ("parenthetical-seconds" === bh) return ` (${hh}s)`;
+      const xh = `${Math.floor(hh/60)}:${(hh%60).toString().padStart(2,"0")}`;
+      return Bh ? `${Bh}${xh}` : xh
     }
 
-    function wk(kk, ek, Ck, Sk, Tk) {
-      var wk;
-      const ik = {
-        ...Sk.baseNametag
+    function Oh(hh, bh, Bh, Vh, kh) {
+      var Oh;
+      const vh = {
+        ...Vh.baseNametag
       };
-      ik.content = [...null !== (wk = Sk.baseNametag.content) && void 0 !== wk ? wk : [], {
+      vh.content = [...null !== (Oh = Vh.baseNametag.content) && void 0 !== Oh ? Oh : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,Xk.e)(Tk)}`
-      }], kk.setOtherEntitySetting(ek, Ck, "nameTagInfo", ik)
+        str: `: ${(0,xh.d)(kh)}`
+      }], hh.setOtherEntitySetting(bh, Bh, "nameTagInfo", vh)
     }
-    const ik = function(kk, ek, Ck, Xk) {
-      let ik, {
-        localPlayerId: Gk
-      } = Xk;
-      const Vk = new Map,
-        Yk = new Map;
-      let dk = 0,
-        uk = 0;
+    const vh = function(hh, bh, Bh, xh) {
+      let vh, {
+        localPlayerId: Zh
+      } = xh;
+      const Rh = new Map,
+        nh = new Map;
+      let oh = 0,
+        Wh = 0;
       return {
-        onCreate: kk => {
-          ik = kk
+        onCreate: hh => {
+          vh = hh
         },
-        pd: kk => {
-          const ek = Date.now();
-          for (const [Xk, Sk] of Vk) {
-            const kk = Math.floor((ek - Sk.startTime) / 1e3),
-              wk = Math.max(0, Sk.remainingSeconds - kk);
-            if (wk === Sk.lastRenderedSecond) continue;
-            Sk.lastRenderedSecond = wk;
-            const Yk = {
-                str: Tk(wk, Sk.format, Sk.prefix),
-                style: Sk.style
+        pW: hh => {
+          const bh = Date.now();
+          for (const [xh, Vh] of Rh) {
+            const hh = Math.floor((bh - Vh.startTime) / 1e3),
+              Oh = Math.max(0, Vh.remainingSeconds - hh);
+            if (Oh === Vh.lastRenderedSecond) continue;
+            Vh.lastRenderedSecond = Oh;
+            const nh = {
+                str: kh(Oh, Vh.format, Vh.prefix),
+                style: Vh.style
               },
-              dk = {
-                ...Sk.baseNametag
+              oh = {
+                ...Vh.baseNametag
               };
-            var Ck;
-            if ("content" === Sk.location) dk.content = [...null !== (Ck = Sk.baseNametag.content) && void 0 !== Ck ? Ck : [], Yk];
-            else dk.subtitle = [Yk];
-            ik.setOtherEntitySetting(Gk, Xk, "nameTagInfo", dk), wk <= 0 && Vk.delete(Xk)
+            var Bh;
+            if ("content" === Vh.location) oh.content = [...null !== (Bh = Vh.baseNametag.content) && void 0 !== Bh ? Bh : [], nh];
+            else oh.subtitle = [nh];
+            vh.setOtherEntitySetting(Zh, xh, "nameTagInfo", oh), Oh <= 0 && Rh.delete(xh)
           }
-          if (Yk.size > 0 && ek - dk >= Sk) {
-            dk = ek, uk = (uk + 1) % 3;
-            let kk = 0;
-            for (const [Ck, Xk] of Yk) {
-              if (kk++ % 3 !== uk) continue;
-              const Sk = Math.floor((ek - Xk.startTime) / 1e3);
-              if (Sk === Xk.lastRenderedSecond) continue;
-              Xk.lastRenderedSecond = Sk;
-              const Tk = Xk.accumulatedIncome + Xk.incomePerSecond * BigInt(Sk);
-              wk(ik, Gk, Ck, Xk, Tk)
+          if (nh.size > 0 && bh - oh >= Vh) {
+            oh = bh, Wh = (Wh + 1) % 3;
+            let hh = 0;
+            for (const [Bh, xh] of nh) {
+              if (hh++ % 3 !== Wh) continue;
+              const Vh = Math.floor((bh - xh.startTime) / 1e3);
+              if (Vh === xh.lastRenderedSecond) continue;
+              xh.lastRenderedSecond = Vh;
+              const kh = xh.accumulatedIncome + xh.incomePerSecond * BigInt(Vh);
+              Oh(vh, Zh, Bh, xh, kh)
             }
           }
         },
-        onReceivedMessageFromServer: (kk, ek) => {
-          if ("startCountdown" === kk) Vk.set(ek.eId, {
-            baseNametag: ek.baseNametag,
-            remainingSeconds: ek.remainingSeconds,
+        onReceivedMessageFromServer: (hh, bh) => {
+          if ("startCountdown" === hh) Rh.set(bh.eId, {
+            baseNametag: bh.baseNametag,
+            remainingSeconds: bh.remainingSeconds,
             startTime: Date.now(),
-            format: ek.format,
-            location: ek.location,
-            prefix: ek.prefix,
-            style: ek.style,
+            format: bh.format,
+            location: bh.location,
+            prefix: bh.prefix,
+            style: bh.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === kk) Vk.delete(ek.eId);
-          else if ("startIncomeTicking" === kk) {
-            const kk = {
-              baseNametag: ek.baseNametag,
-              accumulatedIncome: BigInt(ek.accumulatedIncome),
-              incomePerSecond: BigInt(ek.incomePerSecond),
+          else if ("stopCountdown" === hh) Rh.delete(bh.eId);
+          else if ("startIncomeTicking" === hh) {
+            const hh = {
+              baseNametag: bh.baseNametag,
+              accumulatedIncome: BigInt(bh.accumulatedIncome),
+              incomePerSecond: BigInt(bh.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            Yk.set(ek.eId, kk), wk(ik, Gk, ek.eId, kk, kk.accumulatedIncome)
-          } else "stopIncomeTicking" === kk && Yk.delete(ek.eId) && ik.setOtherEntitySetting(Gk, ek.eId, "nameTagInfo", {
+            nh.set(bh.eId, hh), Oh(vh, Zh, bh.eId, hh, hh.accumulatedIncome)
+          } else "stopIncomeTicking" === hh && nh.delete(bh.eId) && vh.setOtherEntitySetting(Zh, bh.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (kk, ek, Ck, Xk, Sk, Tk) => {
-          if (Tk && "Mesh" === ik.getEntityType(Tk)) {
-            const ek = ik.getEntityName(Tk);
-            "Upgrades" === ek ? ik.openShop(kk, !1, "Upgrades") : "Items" === ek ? ik.openShop(kk, !1, "Items") : "Prestige" === ek ? ik.openShop(kk, !1, "Prestige") : "Collections" === ek ? ik.openShop(kk, !1, "Collections") : "Base Skins" === ek ? ik.openShop(kk, !1, "Base Skins") : "Gauntlet" === ek ? ik.openShop(kk, !1, "Gauntlet") : "Diamond Shop" === ek && ik.openShop(kk, !1, "Diamond Shop")
+        onPlayerAltAction: (hh, bh, Bh, xh, Vh, kh) => {
+          if (kh && "Mesh" === vh.getEntityType(kh)) {
+            const bh = vh.getEntityName(kh);
+            "Upgrades" === bh ? vh.openShop(hh, !1, "Upgrades") : "Items" === bh ? vh.openShop(hh, !1, "Items") : "Prestige" === bh ? vh.openShop(hh, !1, "Prestige") : "Collections" === bh ? vh.openShop(hh, !1, "Collections") : "Base Skins" === bh ? vh.openShop(hh, !1, "Base Skins") : "Gauntlet" === bh ? vh.openShop(hh, !1, "Gauntlet") : "Diamond Shop" === bh && vh.openShop(hh, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  10777: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Sk,
-      h: () => wk
+  10503: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Vh,
+      h: () => Oh
     });
-    const Xk = [{
+    const xh = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Sk(kk) {
-      let ek, Ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof kk) {
-        if (!Number.isFinite(kk)) return "0";
-        if (Math.abs(kk) < 100) {
-          const ek = kk < 0 ? "-" : "",
-            Ck = Math.abs(kk);
-          return Ck >= 10 ? `${ek}${Ck.toFixed(1).replace(/\.0$/,"")}` : `${ek}${Ck.toFixed(2).replace(/\.?0+$/,"")}`
+    function Vh(hh) {
+      let bh, Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof hh) {
+        if (!Number.isFinite(hh)) return "0";
+        if (Math.abs(hh) < 100) {
+          const bh = hh < 0 ? "-" : "",
+            Bh = Math.abs(hh);
+          return Bh >= 10 ? `${bh}${Bh.toFixed(1).replace(/\.0$/,"")}` : `${bh}${Bh.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        ek = BigInt(Math.floor(kk))
-      } else ek = kk;
-      const Sk = ek < 0n ? -ek : ek,
-        Tk = ek < 0n ? "-" : "",
-        wk = Sk.toString();
-      if (wk.length <= Ck) return `${Tk}${wk}`;
-      const ik = 3 * Math.floor((wk.length - 1) / 3);
-      if (ik < 3) return `${Tk}${wk}`;
-      if (ik > 3 * Xk.length) {
-        const kk = wk[0],
-          ek = wk.slice(1, 3).replace(/0+$/, "");
-        return `${Tk}${ek?`${kk}.${ek}`:kk}e${wk.length-1}`
+        bh = BigInt(Math.floor(hh))
+      } else bh = hh;
+      const Vh = bh < 0n ? -bh : bh,
+        kh = bh < 0n ? "-" : "",
+        Oh = Vh.toString();
+      if (Oh.length <= Bh) return `${kh}${Oh}`;
+      const vh = 3 * Math.floor((Oh.length - 1) / 3);
+      if (vh < 3) return `${kh}${Oh}`;
+      if (vh > 3 * xh.length) {
+        const hh = Oh[0],
+          bh = Oh.slice(1, 3).replace(/0+$/, "");
+        return `${kh}${bh?`${hh}.${bh}`:hh}e${Oh.length-1}`
       }
       const {
-        threshold: Gk,
-        suffix: Vk
-      } = Xk[Xk.length - ik / 3], Yk = Sk / Gk, dk = Number(1000n * (Sk % Gk) / Gk), uk = Number(Yk) + dk / 1e3;
-      let Kk;
-      return Kk = uk >= 100 ? Math.floor(uk).toString() : uk >= 10 ? uk.toFixed(1).replace(/\.0$/, "") : uk.toFixed(2).replace(/\.?0+$/, ""), `${Tk}${Kk}${Vk}`
+        threshold: Zh,
+        suffix: Rh
+      } = xh[xh.length - vh / 3], nh = Vh / Zh, oh = Number(1000n * (Vh % Zh) / Zh), Wh = Number(nh) + oh / 1e3;
+      let Th;
+      return Th = Wh >= 100 ? Math.floor(Wh).toString() : Wh >= 10 ? Wh.toFixed(1).replace(/\.0$/, "") : Wh.toFixed(2).replace(/\.?0+$/, ""), `${kh}${Th}${Rh}`
     }
-    const Tk = Xk.map((kk => {
+    const kh = xh.map((hh => {
       let {
-        threshold: ek,
-        suffix: Ck
-      } = kk;
+        threshold: bh,
+        suffix: Bh
+      } = hh;
       return {
-        threshold: Number(ek),
-        suffix: Ck
+        threshold: Number(bh),
+        suffix: Bh
       }
-    })).filter((kk => {
+    })).filter((hh => {
       let {
-        threshold: ek
-      } = kk;
-      return Number.isFinite(ek)
+        threshold: bh
+      } = hh;
+      return Number.isFinite(bh)
     }));
 
-    function wk(kk) {
-      const ek = Math.abs(kk),
-        Ck = kk < 0 ? "-" : "";
+    function Oh(hh) {
+      const bh = Math.abs(hh),
+        Bh = hh < 0 ? "-" : "";
       for (const {
-          threshold: Xk,
-          suffix: Sk
+          threshold: xh,
+          suffix: Vh
         }
-        of Tk)
-        if (ek >= Xk) {
-          const kk = ek / Xk;
-          if (kk >= 1e3) return `${Ck}${ek.toExponential(2).replace("e+","e")}`;
-          let Tk;
-          return Tk = kk >= 100 ? Math.floor(kk).toString() : kk >= 10 ? kk.toFixed(1).replace(/\.0$/, "") : kk.toFixed(2).replace(/\.?0+$/, ""), `${Ck}${Tk}${Sk}`
-        } return `${Ck}${ek}`
+        of kh)
+        if (bh >= xh) {
+          const hh = bh / xh;
+          if (hh >= 1e3) return `${Bh}${bh.toExponential(2).replace("e+","e")}`;
+          let kh;
+          return kh = hh >= 100 ? Math.floor(hh).toString() : hh >= 10 ? hh.toFixed(1).replace(/\.0$/, "") : hh.toFixed(2).replace(/\.?0+$/, ""), `${Bh}${kh}${Vh}`
+        } return `${Bh}${bh}`
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

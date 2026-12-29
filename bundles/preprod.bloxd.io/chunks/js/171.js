@@ -1,148 +1,148 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  11306: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ik,
-      f: () => Gk
+  11026: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh,
+      i: () => Zh
     });
-    var Xk = Ck(1825),
-      Sk = Ck(116);
-    const Tk = "AW-16469618203",
-      wk = !(0, Sk.isMobileApp)() && !Xk.b;
+    var xh = Bh(1772),
+      Vh = Bh(87);
+    const kh = "AW-16469618203",
+      Oh = !(0, Vh.isMobileApp)() && !xh.c;
 
-    function ik() {
-      wk && window.gtag("config", Tk)
+    function vh() {
+      Oh && window.gtag("config", kh)
     }
 
-    function Gk() {
-      wk && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Tk}/ipUBCJKWoJUZEJvcqa09`
+    function Zh() {
+      Oh && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${kh}/ipUBCJKWoJUZEJvcqa09`
       }) : console.error("window.gtag not defined"))
     }
   },
-  42937: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Tk,
-      d: () => wk,
-      g: () => ik
+  42727: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      e: () => Oh,
+      g: () => vh
     });
-    let Xk = !1;
-    const Sk = [];
+    let xh = !1;
+    const Vh = [];
 
-    function Tk() {
-      return Xk
+    function kh() {
+      return xh
     }
 
-    function wk(kk) {
-      if (Xk === kk) return !1;
-      Xk = kk;
-      for (const ek of Sk) ek();
+    function Oh(hh) {
+      if (xh === hh) return !1;
+      xh = hh;
+      for (const bh of Vh) bh();
       return !0
     }
 
-    function ik(kk) {
-      Sk.push(kk)
+    function vh(hh) {
+      Vh.push(hh)
     }
   },
-  42919: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => wk,
-      f: () => Tk
+  42707: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh,
+      e: () => kh
     });
-    var Xk = Ck(42922);
-    let Sk = 0;
+    var xh = Bh(42716);
+    let Vh = 0;
 
-    function Tk(kk) {
-      Sk++;
-      const ek = (0, Xk.h)(),
-        Ck = () => {
-          ek(), Sk--
+    function kh(hh) {
+      Vh++;
+      const bh = (0, xh.d)(),
+        Bh = () => {
+          bh(), Vh--
         };
-      return kk.then(Ck, Ck), kk
+      return hh.then(Bh, Bh), hh
     }
 
-    function wk() {
-      return Sk > 0
+    function Oh() {
+      return Vh > 0
     }
   },
-  42892: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => wk,
-      e: () => Tk
+  42691: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh,
+      d: () => kh
     });
-    const Xk = 2;
+    const xh = 2;
 
-    function Sk(kk) {
-      var ek;
-      return !0 !== (null === kk || void 0 === kk ? void 0 : kk.saveData) && !/2g$/.test(null !== (ek = null === kk || void 0 === kk ? void 0 : kk.effectiveType) && void 0 !== ek ? ek : "")
+    function Vh(hh) {
+      var bh;
+      return !0 !== (null === hh || void 0 === hh ? void 0 : hh.saveData) && !/2g$/.test(null !== (bh = null === hh || void 0 === hh ? void 0 : hh.effectiveType) && void 0 !== bh ? bh : "")
     }
 
-    function Tk() {
-      return Sk(navigator.connection)
+    function kh() {
+      return Vh(navigator.connection)
     }
 
-    function wk(kk) {
-      return function(kk, ek, Ck) {
-        return void 0 !== kk && Sk(kk) && "cellular" !== kk.type && (Ck || void 0 !== ek && ek > 0 && ek <= Xk)
-      }(navigator.connection, navigator.hardwareConcurrency, kk)
+    function Oh(hh) {
+      return function(hh, bh, Bh) {
+        return void 0 !== hh && Vh(hh) && "cellular" !== hh.type && (Bh || void 0 !== bh && bh > 0 && bh <= xh)
+      }(navigator.connection, navigator.hardwareConcurrency, hh)
     }
   },
-  42888: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      loadCharacterCustomisationUI: () => Ee,
-      loadCharacterPreview: () => se,
-      loadGameAheadOfCode: () => De,
-      matchmakeAndPlay: () => He,
-      matchmakeForAhead: () => we,
-      setUpGame: () => Ie
+  42689: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      loadCharacterCustomisationUI: () => zb,
+      loadCharacterPreview: () => cb,
+      loadGameAheadOfCode: () => qb,
+      matchmakeAndPlay: () => Gb,
+      matchmakeForAhead: () => Ob,
+      setUpGame: () => Db
     });
-    var Xk = Ck(1552),
-      Sk = Ck(417),
-      Tk = Ck(21),
-      wk = Ck(7929),
-      ik = Ck(42892),
-      Gk = Ck(990),
-      Vk = Ck(2237),
-      Yk = Ck(6455),
-      dk = Ck(6450),
-      uk = Ck(42894),
-      Kk = Ck(6439),
-      Qk = Ck(6468);
-    var Jk = Ck(116),
-      Pk = Ck(34),
-      xk = Ck(11207);
-    const ck = "shaderPackListingCheckedAt",
-      Ak = 36e5;
-    var yk = Ck(435),
-      Uk = Ck(747),
-      Rk = Ck(10393),
-      lk = Ck(745),
-      pk = Ck(42930),
-      nk = Ck(26),
-      fk = Ck(1541),
-      Zk = Ck(2560),
-      ak = Ck(2349),
-      qk = Ck(2632),
-      bk = Ck(6653),
-      rk = Ck(1797),
-      Mk = Ck(1808),
-      jk = Ck(2058),
-      Lk = Ck(1522),
-      zk = Ck(42903),
-      hk = Ck(10377),
-      Dk = Ck(2458),
-      Ek = Ck(11306),
-      sk = Ck(7133),
-      Ik = Ck(13914),
-      tk = Ck(42919),
-      Wk = Ck(13922),
-      Hk = Ck(900),
-      vk = Ck(1788),
-      mk = Ck(13911),
-      Ok = Ck(1753),
-      gk = Ck(2529);
-    const Nk = {
+    var xh = Bh(1508),
+      Vh = Bh(395),
+      kh = Bh(19),
+      Oh = Bh(7696),
+      vh = Bh(42691),
+      Zh = Bh(974),
+      Rh = Bh(2111),
+      nh = Bh(6292),
+      oh = Bh(6288),
+      Wh = Bh(42699),
+      Th = Bh(6275),
+      Hh = Bh(6304);
+    var th = Bh(87),
+      fh = Bh(34),
+      Xh = Bh(10922);
+    const Kh = "shaderPackListingCheckedAt",
+      mh = 36e5;
+    var wh = Bh(419),
+      lh = Bh(741),
+      Ch = Bh(10152),
+      ih = Bh(734),
+      Yh = Bh(42718),
+      Qh = Bh(23),
+      Lh = Bh(1493),
+      ph = Bh(2458),
+      dh = Bh(2208),
+      Ih = Bh(2533),
+      Jh = Bh(6537),
+      Sh = Bh(1738),
+      ah = Bh(1748),
+      Nh = Bh(1965),
+      gh = Bh(1473),
+      Fh = Bh(42701),
+      sh = Bh(10143),
+      qh = Bh(2333),
+      zh = Bh(11026),
+      ch = Bh(6961),
+      Dh = Bh(13734),
+      jh = Bh(42707),
+      eh = Bh(13743),
+      Gh = Bh(889),
+      yh = Bh(1736),
+      Ph = Bh(13725),
+      rh = Bh(1710),
+      Uh = Bh(2410);
+    const Ah = {
         timeout: {
           ok: "retry_ok:timeout",
           failed: "retry_failed:timeout",
@@ -164,610 +164,610 @@ export const modules = {
           unreadable: "retry_skipped_flag_unreadable:place_gone"
         }
       },
-      Bk = new Set([...hk.d, "seat_timeout"]);
+      Mh = new Set([...sh.e, "seat_timeout"]);
 
-    function Fk(kk, ek) {
-      if (!kk.isError() || ek.direct || ek.review) return null;
+    function Eh(hh, bh) {
+      if (!hh.isError() || bh.direct || bh.review) return null;
       const {
-        code: Ck,
-        debugResult: Xk
-      } = kk.asError(), {
-        ik: Tk,
-        gameRefused: wk,
-        rematch: ik,
-        gameServerUnreachable: Gk,
-        joinFailure: Vk,
-        error: Yk
-      } = Xk;
-      return !0 === Tk || !0 === wk || !0 === ik ? null : Ck === Sk.k.REQUEST_TO_MATCHMAKING ? (0, gk.e)(Yk) && !ek.updateRejoin && !0 !== Xk.serverWaitEnded ? "matchmake" : null : Ck !== Sk.k.CONNECT_TO_GAME_SERVER || void 0 === Vk ? null : "refused" === Vk.at ? Vk.code === Hk.e.lobbyIsFull.code && ek.quickPlay ? "place_gone" : null : void 0 !== Gk && Bk.has(Vk.at) ? "timedOut" === Gk ? "timeout" : "network" : null
+        code: Bh,
+        debugResult: xh
+      } = hh.asError(), {
+        Zh: kh,
+        gameRefused: Oh,
+        rematch: vh,
+        gameServerUnreachable: Zh,
+        joinFailure: Rh,
+        error: nh
+      } = xh;
+      return !0 === kh || !0 === Oh || !0 === vh ? null : Bh === Vh.j.REQUEST_TO_MATCHMAKING ? (0, Uh.e)(nh) && !bh.updateRejoin && !0 !== xh.serverWaitEnded ? "matchmake" : null : Bh !== Vh.j.CONNECT_TO_GAME_SERVER || void 0 === Rh ? null : "refused" === Rh.at ? Rh.code === Gh.e.lobbyIsFull.code && bh.quickPlay ? "place_gone" : null : void 0 !== Zh && Mh.has(Rh.at) ? "timedOut" === Zh ? "timeout" : "network" : null
     }
-    const ke = {
-      readFlag: () => (0, Ok.r)(vk.k, {
+    const uh = {
+      readFlag: () => (0, rh.p)(yh.j, {
         timeoutMs: 2e3,
         maxAgeMs: 3e4
       }),
       pageHidden: () => "hidden" === document.visibilityState,
-      route: hk.h,
-      reportFailure: mk.d,
-      reportOutcome: Zk.s,
+      route: sh.h,
+      reportFailure: Ph.c,
+      reportOutcome: ph.u,
       now: () => performance.now()
     };
-    async function ee(kk, ek, Ck) {
-      var Xk;
-      let Sk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ke;
-      const Tk = await kk(!1),
-        wk = Fk(Tk, ek);
-      if (null === wk || !0 === (null === (Xk = ek.matchmadeAgain) || void 0 === Xk ? void 0 : Xk.call(ek))) return Tk;
-      Sk.reportFailure(Tk);
-      const ik = Sk.now();
-      if (!await async function(kk, ek, Ck, Xk) {
+    async function hb(hh, bh, Bh) {
+      var xh;
+      let Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : uh;
+      const kh = await hh(!1),
+        Oh = Eh(kh, bh);
+      if (null === Oh || !0 === (null === (xh = bh.matchmadeAgain) || void 0 === xh ? void 0 : xh.call(bh))) return kh;
+      Vh.reportFailure(kh);
+      const vh = Vh.now();
+      if (!await async function(hh, bh, Bh, xh) {
           const {
-            route: Sk
-          } = Ck;
-          if (ek.aborted || Ck.pageHidden() || Sk.holdsAlias() || Sk.aliasFailurePending() || !Sk.hasAutoRetry()) return !1;
-          let Tk = await Ck.readFlag();
-          if (!1 === Tk || ek.aborted) return !1;
-          if (!await Sk.waitToRetry(ek) || Ck.pageHidden()) return !1;
-          if (null === Tk) {
-            if (Tk = await Ck.readFlag(), ek.aborted) return !1;
-            null === Tk && Ck.reportOutcome(Nk[kk].unreadable, Ck.now() - Xk)
+            route: Vh
+          } = Bh;
+          if (bh.aborted || Bh.pageHidden() || Vh.holdsAlias() || Vh.aliasFailurePending() || !Vh.hasAutoRetry()) return !1;
+          let kh = await Bh.readFlag();
+          if (!1 === kh || bh.aborted) return !1;
+          if (!await Vh.waitToRetry(bh) || Bh.pageHidden()) return !1;
+          if (null === kh) {
+            if (kh = await Bh.readFlag(), bh.aborted) return !1;
+            null === kh && Bh.reportOutcome(Ah[hh].unreadable, Bh.now() - xh)
           }
-          return !0 === Tk && !Ck.pageHidden() && Sk.takeAutoRetry()
-        }(wk, Ck, Sk, ik)) return Tk;
-      console.log(`Joining again after a ${wk} failure`);
-      const Gk = await kk(!0);
-      return Ck.aborted ? Gk.isError() ? Tk : Gk : Gk.isError() && !(0, mk.b)(Gk.asError().debugResult) ? Gk : (Sk.reportOutcome(Gk.isError() ? Nk[wk].failed : Nk[wk].ok, Sk.now() - ik), Gk.isError() && function(kk, ek) {
-        return null !== Fk(kk, {
-          ...ek,
+          return !0 === kh && !Bh.pageHidden() && Vh.takeAutoRetry()
+        }(Oh, Bh, Vh, vh)) return kh;
+      console.log(`Joining again after a ${Oh} failure`);
+      const Zh = await hh(!0);
+      return Bh.aborted ? Zh.isError() ? kh : Zh : Zh.isError() && !(0, Ph.b)(Zh.asError().debugResult) ? Zh : (Vh.reportOutcome(Zh.isError() ? Ah[Oh].failed : Ah[Oh].ok, Vh.now() - vh), Zh.isError() && function(hh, bh) {
+        return null !== Eh(hh, {
+          ...bh,
           updateRejoin: !1
-        }) || !0 === kk.asError().debugResult.rematch
-      }(Gk, ek) ? Tk : Gk)
+        }) || !0 === hh.asError().debugResult.rematch
+      }(Zh, bh) ? kh : Zh)
     }
 
-    function Ce(kk) {
-      null !== kk && hk.h.afterAliasJoinLeft(performance.now() - kk)
+    function bb(hh) {
+      null !== hh && sh.h.afterAliasJoinLeft(performance.now() - hh)
     }
 
-    function Xe() {
-      return Xk.d.errorWithCode("Left the game while it loaded", Sk.k.REQUEST_TO_MATCHMAKING, {
+    function Bb() {
+      return xh.c.errorWithCode("Left the game while it loaded", Vh.j.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ik: !0
+        Zh: !0
       })
     }
 
-    function Se(kk, ek, Ck, Xk, Sk) {
-      const Tk = oe(kk);
-      !(0, yk.L)(Tk) && (0, sk.j)() && jk.c.getLobbyKnownPlayers(Ck, ek, Tk).then((kk => {
-        !0 !== (null === Xk || void 0 === Xk ? void 0 : Xk.aborted) && (0, sk.n)(kk.knownPlayers, Sk)
-      })).catch((kk => {
-        console.warn("Couldn't read the lobby's friends and network players", kk), !0 !== (null === Xk || void 0 === Xk ? void 0 : Xk.aborted) && (0, sk.n)([], Sk)
+    function xb(hh, bh, Bh, xh, Vh) {
+      const kh = Vb(hh);
+      !(0, wh.K)(kh) && (0, ch.g)() && Nh.c.getLobbyKnownPlayers(Bh, bh, kh).then((hh => {
+        !0 !== (null === xh || void 0 === xh ? void 0 : xh.aborted) && (0, ch.h)(hh.knownPlayers, Vh)
+      })).catch((hh => {
+        console.warn("Couldn't read the lobby's friends and network players", hh), !0 !== (null === xh || void 0 === xh ? void 0 : xh.aborted) && (0, ch.h)([], Vh)
       }))
     }
 
-    function oe(kk) {
-      return kk instanceof Uk.f ? kk.getLobbyName() : kk
+    function Vb(hh) {
+      return hh instanceof lh.i ? hh.getLobbyName() : hh
     }
     setTimeout((() => {
       window.initialD ? Date.now = window.initialD : console.error("window.initialD not defined")
     }), 3e3);
-    const Te = 1e4;
+    const kb = 1e4;
 
-    function we(kk, ek, Ck, Tk) {
-      let wk = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        ik = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : wk,
-        Gk = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-        Vk = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      (0, ak.n)();
-      const Yk = performance.now();
-      return (0, tk.f)(async function(kk, ek, Ck, Tk) {
-        let wk = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          ik = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          Gk = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          Vk = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-        if (!(0, yk.L)(kk) && !(kk instanceof Uk.f) && kk.length > lk.G) return console.error("Invalid lobby ID:", kk), Xk.d.errorWithCode("This lobby link's name is too long. Ask for a new link.", Sk.k.REQUEST_TO_MATCHMAKING, {
+    function Ob(hh, bh, Bh, kh) {
+      let Oh = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        vh = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Oh,
+        Zh = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+        Rh = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      (0, dh.i)();
+      const nh = performance.now();
+      return (0, jh.e)(async function(hh, bh, Bh, kh) {
+        let Oh = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          vh = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          Zh = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          Rh = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+        if (!(0, wh.K)(hh) && !(hh instanceof lh.i) && hh.length > ih.z) return console.error("Invalid lobby ID:", hh), xh.c.errorWithCode("This lobby link's name is too long. Ask for a new link.", Vh.j.REQUEST_TO_MATCHMAKING, {
           severity: "low"
         });
-        let Yk = (0, sk.c)(wk);
-        const dk = () => {
-          (0, sk.f)(Yk) && (0, sk.c)(ik)
+        let nh = (0, ch.b)(Oh);
+        const oh = () => {
+          (0, ch.f)(nh) && (0, ch.b)(vh)
         };
-        Gk && Se(kk, ek, Ck, Tk, Yk);
-        return await jk.c.matchmakePlayer(Ck, kk, ek, (0, zk.b)(), Vk, (0, Mk.i)()).then((Sk => {
-          if (!1 === Sk.succeeded) return dk(), (0, Wk.e)(Sk.failReason, Sk.retryAfterMs);
+        Zh && xb(hh, bh, Bh, kh, nh);
+        return await Nh.c.matchmakePlayer(Bh, hh, bh, (0, Fh.e)(), Rh, (0, ah.i)()).then((Vh => {
+          if (!1 === Vh.succeeded) return oh(), (0, eh.g)(Vh.failReason, Vh.retryAfterMs);
           const {
-            gameServerHost: wk,
-            lobbyName: ik,
-            gameNameWithVariation: Vk
-          } = Sk, uk = oe(kk);
-          if (void 0 !== Sk.knownPlayers || (0, yk.L)(uk)) {
-            var Kk;
-            (0, sk.n)(null !== (Kk = Sk.knownPlayers) && void 0 !== Kk ? Kk : [], Yk)
+            gameServerHost: Oh,
+            lobbyName: vh,
+            gameNameWithVariation: Rh
+          } = Vh, Wh = Vb(hh);
+          if (void 0 !== Vh.knownPlayers || (0, wh.K)(Wh)) {
+            var Th;
+            (0, ch.h)(null !== (Th = Vh.knownPlayers) && void 0 !== Th ? Th : [], nh)
           } else {
-            ((0, lk.db)(uk) !== (0, lk.db)(ik) || !(0, lk.w)(ik) && (0, pk.d)(Vk) !== (0, pk.d)(ek)) && !0 !== (null === Tk || void 0 === Tk ? void 0 : Tk.aborted) && (0, sk.f)(Yk) ? (Yk = (0, sk.c)(), Se(ik, Vk, Ck, Tk, Yk)) : !Gk && !0 !== (null === Tk || void 0 === Tk ? void 0 : Tk.aborted) && (0, sk.f)(Yk) && Se(kk, ek, Ck, Tk, Yk)
+            ((0, ih._)(Wh) !== (0, ih._)(vh) || !(0, ih.o)(vh) && (0, Yh.d)(Rh) !== (0, Yh.d)(bh)) && !0 !== (null === kh || void 0 === kh ? void 0 : kh.aborted) && (0, ch.f)(nh) ? (nh = (0, ch.b)(), xb(vh, Rh, Bh, kh, nh)) : !Zh && !0 !== (null === kh || void 0 === kh ? void 0 : kh.aborted) && (0, ch.f)(nh) && xb(hh, bh, Bh, kh, nh)
           }
-          const Qk = ie(hk.h.hostFor(wk));
-          return Qk.isError() ? (dk(), Qk.asError().forward()) : Xk.d.value({
-            endpoint: Qk.getValue(),
-            gameNameWithVariation: Vk,
-            lobbyName: ik
+          const Hh = vb(sh.h.hostFor(Oh));
+          return Hh.isError() ? (oh(), Hh.asError().forward()) : xh.c.value({
+            endpoint: Hh.getValue(),
+            gameNameWithVariation: Rh,
+            lobbyName: vh
           })
-        })).catch((kk => (console.error("Bad response from the matchmaking server:", kk), dk(), (0, Wk.f)(kk))))
-      }(kk, ek, Ck, Tk, ik, wk, Gk, Vk).then((kk => ({
-        result: kk,
+        })).catch((hh => (console.error("Bad response from the matchmaking server:", hh), oh(), (0, eh.j)(hh))))
+      }(hh, bh, Bh, kh, vh, Oh, Zh, Rh).then((hh => ({
+        result: hh,
         at: performance.now(),
-        askedAt: Yk
+        askedAt: nh
       }))))
     }
 
-    function ie(kk) {
-      const ek = Lk.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(kk);
-      return ek.isError() ? Xk.d.errorWithCode(ek.asError().message, Sk.k.CONNECT_TO_GAME_SERVER, {
+    function vb(hh) {
+      const bh = gh.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(hh);
+      return bh.isError() ? xh.c.errorWithCode(bh.asError().message, Vh.j.CONNECT_TO_GAME_SERVER, {
         severity: "medium"
-      }) : Xk.d.value(ek.getValue())
+      }) : xh.c.value(bh.getValue())
     }
     window.leaveGame = () => {
-      (0, Mk.j)("/")
+      (0, ah.k)("/")
     };
-    var Ge = Ck(2792),
-      Ve = Ck(2372),
-      Ye = Ck(5868);
+    var Zb = Bh(2678),
+      Rb = Bh(2226),
+      nb = Bh(5840);
 
-    function de(kk) {
-      const ek = document.activeElement;
-      "click" === kk.type && 0 === kk.detail || (0, Ve.s)(kk) || "inGame" !== Tk.b.get("gameState") || ek instanceof HTMLElement && ek.matches("button, [role=button], [role=switch], [role=checkbox]") && !ek.matches("[aria-haspopup], [role=dialog] *, .GenericPopup *, .CodeEditorBg *") && setTimeout((() => {
-        var kk;
-        if (document.activeElement !== ek) return;
-        const Ck = ek.closest(".GameBackgroundScreen");
-        if (null === Ck) return void ek.blur();
-        const Xk = null !== (kk = (0, Ye.i)(ek, "y", Ck)) && void 0 !== kk ? kk : Ck,
-          Sk = Xk.hasAttribute("tabindex");
-        Sk || (Xk.tabIndex = -1), Xk.style.outline = "none";
-        const Tk = kk => {
-          " " === kk.key && kk.target === Xk && kk.preventDefault()
+    function ob(hh) {
+      const bh = document.activeElement;
+      "click" === hh.type && 0 === hh.detail || (0, Rb.o)(hh) || "inGame" !== kh.d.get("gameState") || bh instanceof HTMLElement && bh.matches("button, [role=button], [role=switch], [role=checkbox]") && !bh.matches("[aria-haspopup], [role=dialog] *, .GenericPopup *, .CodeEditorBg *") && setTimeout((() => {
+        var hh;
+        if (document.activeElement !== bh) return;
+        const Bh = bh.closest(".GameBackgroundScreen");
+        if (null === Bh) return void bh.blur();
+        const xh = null !== (hh = (0, nb.i)(bh, "y", Bh)) && void 0 !== hh ? hh : Bh,
+          Vh = xh.hasAttribute("tabindex");
+        Vh || (xh.tabIndex = -1), xh.style.outline = "none";
+        const kh = hh => {
+          " " === hh.key && hh.target === xh && hh.preventDefault()
         };
-        Xk.addEventListener("keydown", Tk), Xk.focus({
+        xh.addEventListener("keydown", kh), xh.focus({
           preventScroll: !0
         });
         document.addEventListener("mousedown", (() => {
-          Sk || Xk.removeAttribute("tabindex"), Xk.style.outline = "", Xk.removeEventListener("keydown", Tk)
+          Vh || xh.removeAttribute("tabindex"), xh.style.outline = "", xh.removeEventListener("keydown", kh)
         }), {
           capture: !0,
           once: !0
         })
       }), 0)
     }
-    var ue = Ck(447),
-      Ke = Ck(42937),
-      Qe = Ck(7623),
-      Je = Ck(2251),
-      Pe = Ck(2728);
+    var Wb = Bh(429),
+      Tb = Bh(42727),
+      Hb = Bh(7411),
+      tb = Bh(2129),
+      fb = Bh(2610);
 
-    function xe() {
-      return !1 !== Ge.c.get("canCustomiseChar")
+    function Xb() {
+      return !1 !== Zb.c.get("canCustomiseChar")
     }
-    let ce = !1;
-    var Ae = Ck(7937),
-      ye = Ck(1554),
-      Ue = Ck(931),
-      Re = Ck(42943),
-      le = Ck(1703),
-      pe = Ck(7182),
-      ne = Ck(13898);
-    let fe = !1;
+    let Kb = !1;
+    var mb = Bh(7701),
+      wb = Bh(1514),
+      lb = Bh(913),
+      Cb = Bh(42730),
+      ib = Bh(1645),
+      Yb = Bh(7018),
+      Qb = Bh(13710);
+    let Lb = !1;
 
-    function Ze() {
+    function pb() {
       return {
-        joinStarted: wk.b,
-        language: ye.e.get().getCurrentLanguageCode()
+        joinStarted: Oh.e,
+        language: wb.f.get().getCurrentLanguageCode()
       }
     }
 
-    function ae() {
-      return new Promise((kk => {
-        (0, Ae.r)(kk)
+    function db() {
+      return new Promise((hh => {
+        (0, mb.o)(hh)
       }))
     }
 
-    function qe() {
-      (0, wk.b)() || (0, ne.loadWasmPlayAhead)().catch((kk => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", kk)
+    function Ib() {
+      (0, Oh.e)() || (0, Qb.loadWasmPlayAhead)().catch((hh => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", hh)
       }))
     }
 
-    function be(kk) {
-      (0, pe.b)(), fe || (0, Re.c)({
+    function Jb(hh) {
+      (0, Yb.e)(), Lb || (0, Cb.d)({
         step: "skip",
-        reason: kk
+        reason: hh
       })
     }
 
-    function re() {
-      (0, wk.b)() ? be("join_first"): (0, ne.importClientLoad)().then((async kk => {
-        if ((0, wk.b)()) return void be("join_first");
-        fe = !0, (0, le.h)("prefetch");
-        const ek = kk.startLoadAheadOfJoin(Ze());
-        (0, Ue.h)((() => {
-          (0, wk.b)() || kk.probeWebgl2AheadOfJoin()
-        })), await ek, (0, pe.b)(), (0, Ue.h)(qe)
-      }), (kk => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", kk), be("chunk_failed")
+    function Sb() {
+      (0, Oh.e)() ? Jb("join_first"): (0, Qb.importClientLoad)().then((async hh => {
+        if ((0, Oh.e)()) return void Jb("join_first");
+        Lb = !0, (0, ib.g)("prefetch");
+        const bh = hh.startLoadAheadOfJoin(pb());
+        (0, lb.h)((() => {
+          (0, Oh.e)() || hh.probeWebgl2AheadOfJoin()
+        })), await bh, (0, Yb.e)(), (0, lb.h)(Ib)
+      }), (hh => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", hh), Jb("chunk_failed")
       }))
     }
-    var Me = Ck(1175),
-      je = Ck(1279),
-      Le = Ck(1420);
+    var ab = Bh(1123),
+      Nb = Bh(1238),
+      gb = Bh(1391);
 
-    function ze() {
-      Le.userContextManager.getCurrentUserContext().then((kk => {
-        kk.markTrafficCodeWanted()
+    function Fb() {
+      gb.userContextManager.getCurrentUserContext().then((hh => {
+        hh.markTrafficCodeWanted()
       }), (() => {}))
     }
-    let he = null;
+    let sb = null;
 
-    function De(kk, ek) {
-      (he ??= (0, Ok.r)(vk.W).then((kk => !0 === kk), (() => !1)), he).then((async Ck => {
-        if (!Ck || !ek()) return;
-        const Xk = await (0, ne.loadWasmPlay)();
-        ek() && Xk.loadGameAheadOfCode(kk, ek)
+    function qb(hh, bh) {
+      (sb ??= (0, rh.p)(yh.L).then((hh => !0 === hh), (() => !1)), sb).then((async Bh => {
+        if (!Bh || !bh()) return;
+        const xh = await (0, Qb.loadWasmPlay)();
+        bh() && xh.loadGameAheadOfCode(hh, bh)
       })).catch((() => {}))
     }
 
-    function Ee() {
-      return Promise.all([Ck.e(274), Ck.e(279)]).then((() => Ck(55270)))
+    function zb() {
+      return Promise.all([Bh.e(273), Bh.e(279)]).then((() => Bh(55151)))
     }
 
-    function se() {
-      return Ck.e(274).then((() => Ck(55272)))
+    function cb() {
+      return Bh.e(273).then((() => Bh(55154)))
     }
-    async function Ie() {
+    async function Db() {
       return await async function() {
-        if ((0, Ae.c)()) {
-          if ((0, ik.e)()) try {
-            await (0, Ae.o)("wasm loads ahead");
-            const kk = await (0, ne.importClientLoad)();
-            fe = !0, (0, le.h)("prefetch"), await Promise.race([kk.startLoadAheadOfJoin(Ze()), ae()]), await (0, Ae.o)("wasm previews");
+        if ((0, mb.g)()) {
+          if ((0, vh.d)()) try {
+            await (0, mb.n)("wasm loads ahead");
+            const hh = await (0, Qb.importClientLoad)();
+            Lb = !0, (0, ib.g)("prefetch"), await Promise.race([hh.startLoadAheadOfJoin(pb()), db()]), await (0, mb.n)("wasm previews");
             const {
-              pagePreviews: ek
-            } = await Promise.all([Ck.e(227), Ck.e(106), Ck.e(122), Ck.e(308), Ck.e(152), Ck.e(291), Ck.e(123), Ck.e(316), Ck.e(312), Ck.e(113), Ck.e(290), Ck.e(60), Ck.e(205), Ck.e(349), Ck.e(311), Ck.e(85)]).then((() => Ck(55315)));
-            ek().prefetch((0, Ae.c)() ? Ae.o : void 0)
-          } catch (kk) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", kk)
+              pagePreviews: bh
+            } = await Promise.all([Bh.e(227), Bh.e(106), Bh.e(122), Bh.e(308), Bh.e(152), Bh.e(291), Bh.e(123), Bh.e(316), Bh.e(312), Bh.e(113), Bh.e(290), Bh.e(60), Bh.e(205), Bh.e(349), Bh.e(311), Bh.e(85)]).then((() => Bh(55200)));
+            bh().prefetch((0, mb.g)() ? mb.n : void 0)
+          } catch (hh) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", hh)
           }
-          await ae()
+          await db()
         }
-      }(), (0, ne.loadWasmPreviews)()
+      }(), (0, Qb.loadWasmPreviews)()
     }
-    ce || (ce = !0, document.addEventListener("keydown", (kk => {
-      ! function(kk, ek) {
-        if (!Tk.b.get("isKeydownEnabled") || kk.repeat || (0, Qe.c)(kk)) return;
-        if ("Escape" !== kk.key && (0, Qe.f)(kk.target)) return;
-        const Ck = kk.code;
-        "Escape" === kk.key ? (0, Je.k)(kk) : Pe.t.OpenSettingsPage.includes(Ck) ? (0, Je.P)(kk, ue.q.SETTINGS) : Pe.t.OpenSettings.includes(Ck) ? (0, Je.N)(kk) : Pe.t.OpenCharacterCustomization.includes(Ck) ? (0, Ke.b)() || (0, Je.P)(kk, ue.q.CUSTOMISATION, ek()) : Pe.t.ShowDebugOverlay.includes(Ck) && Tk.b.set({
-          showDebugOverlay: !Tk.b.get("showDebugOverlay")
+    Kb || (Kb = !0, document.addEventListener("keydown", (hh => {
+      ! function(hh, bh) {
+        if (!kh.d.get("isKeydownEnabled") || hh.repeat || (0, Hb.e)(hh)) return;
+        if ("Escape" !== hh.key && (0, Hb.i)(hh.target)) return;
+        const Bh = hh.code;
+        "Escape" === hh.key ? (0, tb.o)(hh) : fb.A.OpenSettingsPage.includes(Bh) ? (0, tb.R)(hh, Wb.o.SETTINGS) : fb.A.OpenSettings.includes(Bh) ? (0, tb.N)(hh) : fb.A.OpenCharacterCustomization.includes(Bh) ? (0, Tb.c)() || (0, tb.R)(hh, Wb.o.CUSTOMISATION, bh()) : fb.A.ShowDebugOverlay.includes(Bh) && kh.d.set({
+          showDebugOverlay: !kh.d.get("showDebugOverlay")
         })
-      }(kk, xe)
-    })), document.addEventListener("pointerup", de, !0), document.addEventListener("click", de, !0)), (0, ik.e)() ? (0, Vk.e)(re) : be("save_data");
-    const te = Tk.b.get("router");
-    null === te ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function kk(ek) {
-        if ((0, je.h)(ek.state.location.pathname)) return ze(), void(0, ne.loadWasmPlay)().catch((() => {}));
-        const Ck = ek.subscribe((Xk => {
-          (0, je.h)(Xk.location.pathname) && (Ck(), ze(), (0, Me.g)().then((() => {
-            kk(ek)
+      }(hh, Xb)
+    })), document.addEventListener("pointerup", ob, !0), document.addEventListener("click", ob, !0)), (0, vh.d)() ? (0, Rh.d)(Sb) : Jb("save_data");
+    const jb = kh.d.get("router");
+    null === jb ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function hh(bh) {
+        if ((0, Nb.d)(bh.state.location.pathname)) return Fb(), void(0, Qb.loadWasmPlay)().catch((() => {}));
+        const Bh = bh.subscribe((xh => {
+          (0, Nb.d)(xh.location.pathname) && (Bh(), Fb(), (0, ab.g)().then((() => {
+            hh(bh)
           })))
         }))
-      }(te),
+      }(jb),
       function() {
         const {
-          canUseShaderPacks: kk
-        } = Jk.featureFlags.settings;
-        var ek, Xk;
-        (0, dk.l)(kk) && !(0, dk.i)(kk) && (ek = Pk.f.getItem(ck), Xk = Date.now(), "number" !== typeof ek || Xk < ek || Xk - ek >= Ak) && (0, Vk.e)((() => {
+          canUseShaderPacks: hh
+        } = th.featureFlags.settings;
+        var bh, xh;
+        (0, oh.n)(hh) && !(0, oh.k)(hh) && (bh = fh.e.getItem(Kh), xh = Date.now(), "number" !== typeof bh || xh < bh || xh - bh >= mh) && (0, Rh.d)((() => {
           (async function() {
-            if ("landingPage" !== Tk.b.get("gameState")) return;
-            const kk = await (0, xk.e)();
-            if (void 0 === (null === kk || void 0 === kk ? void 0 : kk.listing)) return;
-            Pk.f.setItem(ck, Date.now());
+            if ("landingPage" !== kh.d.get("gameState")) return;
+            const hh = await (0, Xh.e)();
+            if (void 0 === (null === hh || void 0 === hh ? void 0 : hh.listing)) return;
+            fh.e.setItem(Kh, Date.now());
             const {
-              followListingUpdates: ek
-            } = await Promise.all([Ck.e(106), Ck.e(202), Ck.e(203), Ck.e(200)]).then((() => Ck(55311)));
-            await ek(kk, kk.listing) || Pk.f.removeItem(ck)
-          })().catch((kk => {
-            console.error("Failed to check the shader pack listing for an update", kk)
+              followListingUpdates: bh
+            } = await Promise.all([Bh.e(106), Bh.e(202), Bh.e(203), Bh.e(200)]).then((() => Bh(55191)));
+            await bh(hh, hh.listing) || fh.e.removeItem(Kh)
+          })().catch((hh => {
+            console.error("Failed to check the shader pack listing for an update", hh)
           }))
         }))
-      }(), uk.shaderPackPage.prefetchHint() && (0, ik.e)() && (0, Vk.e)((() => {
-        (0, wk.b)() || (0, Yk.d)() || (0, Kk.shaderPackPresetTestUndecided)() || (0, Qk.shaderPackPresetV2Undecided)() || (0, Kk.shaderPackPresetTestLeftHere)() || (0, Gk.c)() || ((0, dk.d)(!0), uk.shaderPackPage.loadAhead().finally((() => {
-          (0, dk.d)(!1)
+      }(), Wh.shaderPackPage.prefetchHint() && (0, vh.d)() && (0, Rh.d)((() => {
+        (0, Oh.e)() || (0, nh.c)() || (0, Th.shaderPackPresetTestUndecided)() || (0, Hh.shaderPackPresetV2Undecided)() || (0, Th.shaderPackPresetTestLeftHere)() || (0, Zh.c)() || ((0, oh.e)(!0), Wh.shaderPackPage.loadAhead().finally((() => {
+          (0, oh.e)(!1)
         })))
       }));
-    const We = function(kk) {
-      const ek = function(kk) {
-        return async function(ek, Ck, Tk, wk, ik, Gk, Vk) {
+    const eb = function(hh) {
+      const bh = function(hh) {
+        return async function(bh, Bh, kh, Oh, vh, Zh, Rh) {
           let {
-            retrying: Yk,
-            state: dk
-          } = ek;
-          const uk = Yk ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
-          let Kk, Qk = performance.now();
-          Gk.addEventListener("abort", (() => {
-            (0, sk.c)()
+            retrying: nh,
+            state: oh
+          } = bh;
+          const Wh = nh ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
+          let Th, Hh = performance.now();
+          Zh.addEventListener("abort", (() => {
+            (0, ch.b)()
           }), {
             once: !0
           });
           const {
-            serverWait: Jk
-          } = dk, Pk = function() {
-            let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            return we(Ck, Tk, ik, Gk, kk, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
+            serverWait: th
+          } = oh, fh = function() {
+            let hh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            return Ob(Bh, kh, vh, Zh, hh, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hh, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
           };
-          if ((0, yk.L)(wk)) {
-            if (Gk.aborted) return Xe();
-            const kk = Ck instanceof Uk.f || Yk ? null : (0, Ik.o)((0, Ik.i)(Ck, Tk));
-            let ek = await (null !== kk && void 0 !== kk ? kk : Pk(!1, Yk)),
-              Xk = null === kk ? ek : null;
-            if (null !== kk && performance.now() - ek.at > Te && !Gk.aborted) {
-              const kk = await Pk(!0);
-              Xk = kk, kk.result.isError() && !ek.result.isError() || (ek = kk)
+          if ((0, wh.K)(Oh)) {
+            if (Zh.aborted) return Bb();
+            const hh = Bh instanceof lh.i || nh ? null : (0, Dh.k)((0, Dh.c)(Bh, kh));
+            let bh = await (null !== hh && void 0 !== hh ? hh : fh(!1, nh)),
+              xh = null === hh ? bh : null;
+            if (null !== hh && performance.now() - bh.at > kb && !Zh.aborted) {
+              const hh = await fh(!0);
+              xh = hh, hh.result.isError() && !bh.result.isError() || (bh = hh)
             }
-            const Sk = await (0, Wk.m)(ek, (kk => Pk(!1, !1, !0, kk)), Jk);
-            if (null === Sk) return Xe();
-            Sk !== ek && (Xk = Sk), null !== Xk && (null === uk || void 0 === uk || uk.markAnswer("own", Xk)), ek = Sk;
-            const wk = ek.result;
-            if (Qk = ek.at, Gk.aborted || bk.g.matchmakingEnded(wk.isError() ? null : ek.at), wk.isError()) {
-              const kk = wk.asError();
-              return console.log("Join room did not succeed, reason:", kk.message), kk.forward()
+            const Vh = await (0, eh.l)(bh, (hh => fh(!1, !1, !0, hh)), th);
+            if (null === Vh) return Bb();
+            Vh !== bh && (xh = Vh), null !== xh && (null === Wh || void 0 === Wh || Wh.markAnswer("own", xh)), bh = Vh;
+            const Oh = bh.result;
+            if (Hh = bh.at, Zh.aborted || Jh.f.matchmakingEnded(Oh.isError() ? null : bh.at), Oh.isError()) {
+              const hh = Oh.asError();
+              return console.log("Join room did not succeed, reason:", hh.message), hh.forward()
             }
-            Kk = wk.getValue(), hk.h.afterMatchmade(Kk.endpoint)
+            Th = Oh.getValue(), sh.h.afterMatchmade(Th.endpoint)
           } else {
-            bk.g.skipPlayWait(), Se(Ck, Tk, ik, Gk, (0, sk.c)());
-            const kk = ie(wk.replace("https://", "").replace("http://", ""));
-            if (kk.isError()) return kk.asError().forward();
-            Kk = {
-              endpoint: kk.getValue(),
-              gameNameWithVariation: Tk,
-              lobbyName: Ck instanceof Uk.f ? Ck.getLobbyName() : Ck
+            Jh.f.skipPlayWait(), xb(Bh, kh, vh, Zh, (0, ch.b)());
+            const hh = vb(Oh.replace("https://", "").replace("http://", ""));
+            if (hh.isError()) return hh.asError().forward();
+            Th = {
+              endpoint: hh.getValue(),
+              gameNameWithVariation: kh,
+              lobbyName: Bh instanceof lh.i ? Bh.getLobbyName() : Bh
             }
           }
-          if (Gk.aborted) return Xe();
-          console.log(`Connecting to ${Kk.gameNameWithVariation} in lobby ${Kk.lobbyName} on game server ${Kk.endpoint}`), nk.k.Xd("matchmakeAndPlayStepCompleted", {
-            step: Sk.k.REQUEST_TO_MATCHMAKING,
+          if (Zh.aborted) return Bb();
+          console.log(`Connecting to ${Th.gameNameWithVariation} in lobby ${Th.lobbyName} on game server ${Th.endpoint}`), Qh.i.OW("matchmakeAndPlayStepCompleted", {
+            step: Vh.j.REQUEST_TO_MATCHMAKING,
             totalSubSteps: 1
-          }), (0, Zk.j)((0, yk.L)(wk) ? uk : null), dk.loadStartMarked || (qk.d.markGameLoadStart((0, Dk.g)()), dk.loadStartMarked = !0), (0, Mk.p)({
-            websocketUrl: Kk.endpoint,
-            gameNameWithVariation: Kk.gameNameWithVariation,
-            lobbyName: Kk.lobbyName
-          }), nk.k.Xd("loadingScreenState", "loadingPage:loadingGame");
-          const xk = async () => {
-            const kk = await async function(kk, ek, Ck) {
-              const Xk = await (0, Wk.m)(await kk(!1, !1), (ek => kk(!0, ek)), Ck);
-              if (null === Xk) return Xe();
-              const Sk = Xk.result;
-              if (!Sk.isError() && !ek.aborted) {
+          }), (0, ph.k)((0, wh.K)(Oh) ? Wh : null), oh.loadStartMarked || (Ih.c.markGameLoadStart((0, qh.f)()), oh.loadStartMarked = !0), (0, ah.p)({
+            websocketUrl: Th.endpoint,
+            gameNameWithVariation: Th.gameNameWithVariation,
+            lobbyName: Th.lobbyName
+          }), Qh.i.OW("loadingScreenState", "loadingPage:loadingGame");
+          const Xh = async () => {
+            const hh = await async function(hh, bh, Bh) {
+              const xh = await (0, eh.l)(await hh(!1, !1), (bh => hh(!0, bh)), Bh);
+              if (null === xh) return Bb();
+              const Vh = xh.result;
+              if (!Vh.isError() && !bh.aborted) {
                 const {
-                  endpoint: kk,
-                  gameNameWithVariation: ek,
-                  lobbyName: Ck
-                } = Sk.getValue();
-                (0, Mk.p)({
-                  websocketUrl: kk,
-                  gameNameWithVariation: ek,
-                  lobbyName: Ck
+                  endpoint: hh,
+                  gameNameWithVariation: bh,
+                  lobbyName: Bh
+                } = Vh.getValue();
+                (0, ah.p)({
+                  websocketUrl: hh,
+                  gameNameWithVariation: bh,
+                  lobbyName: Bh
                 })
               }
-              return Sk
-            }(((kk, ek) => Pk(!1, !0, kk, ek)), Gk, Jk);
-            return kk.isError() || (Kk = kk.getValue(), Qk = performance.now()), kk
-          }, ck = !(0, yk.L)(wk), Ak = async ek => {
-            const Ck = await kk({
-              place: Kk,
-              userContext: ik,
-              direct: ck,
-              matchedAt: Qk,
-              rematch: xk
-            }, ek);
-            return Ck.isError() && !ek.aborted && hk.h.afterAttemptFailed(Kk.endpoint, Ck.asError().debugResult), Ck
-          }, lk = () => (0, Rk.m)(new URL(Kk.endpoint).hostname), pk = lk() ? performance.now() : null, ak = ck ? {
-            result: await Ak(Gk),
+              return Vh
+            }(((hh, bh) => fh(!1, !0, hh, bh)), Zh, th);
+            return hh.isError() || (Th = hh.getValue(), Hh = performance.now()), hh
+          }, Kh = !(0, wh.K)(Oh), mh = async bh => {
+            const Bh = await hh({
+              place: Th,
+              userContext: vh,
+              direct: Kh,
+              matchedAt: Hh,
+              rematch: Xh
+            }, bh);
+            return Bh.isError() && !bh.aborted && sh.h.afterAttemptFailed(Th.endpoint, Bh.asError().debugResult), Bh
+          }, ih = () => (0, Ch.k)(new URL(Th.endpoint).hostname), Yh = ih() ? performance.now() : null, dh = Kh ? {
+            result: await mh(Zh),
             blockedAt: null,
             failureChecked: !1
-          } : await async function(kk, ek, Ck) {
-            const Xk = new fk.d(Ck),
-              Sk = new AbortController;
-            let Tk = null,
-              wk = !1,
-              ik = null;
-            const Gk = hk.h.checkStalledJoin(kk, Sk.signal, (() => wk)).then((kk => {
-              ik = kk, "blocked" === kk && (Tk = performance.now(), Xk.controller.abort())
+          } : await async function(hh, bh, Bh) {
+            const xh = new Lh.e(Bh),
+              Vh = new AbortController;
+            let kh = null,
+              Oh = !1,
+              vh = null;
+            const Zh = sh.h.checkStalledJoin(hh, Vh.signal, (() => Oh)).then((hh => {
+              vh = hh, "blocked" === hh && (kh = performance.now(), xh.controller.abort())
             }));
             try {
-              const kk = await ek(Xk.signal);
-              return wk = kk.isError() && void 0 !== kk.asError().debugResult.gameServerUnreachable, Sk.abort(), wk && await Gk, {
-                result: kk,
-                blockedAt: Tk,
-                failureChecked: "reported" === ik
+              const hh = await bh(xh.signal);
+              return Oh = hh.isError() && void 0 !== hh.asError().debugResult.gameServerUnreachable, Vh.abort(), Oh && await Zh, {
+                result: hh,
+                blockedAt: kh,
+                failureChecked: "reported" === vh
               }
             } finally {
-              Sk.abort(), Xk.unfollow()
+              Vh.abort(), xh.unfollow()
             }
-          }(Kk.endpoint, Ak, Gk);
-          let jk = null !== pk && void 0 !== pk ? pk : ak.blockedAt,
-            Lk = ak.result;
-          const zk = () => null === jk ? null : performance.now() - jk,
-            tk = Lk.isError() && !0 === Lk.asError().debugResult.rematch,
-            Hk = tk && !Yk;
-          let vk = null;
-          if (!Lk.isError() || ck || Gk.aborted || tk || null !== ak.blockedAt || ak.failureChecked || (vk = await hk.h.afterJoinFailed(Kk.endpoint, Lk.asError().debugResult, zk())), Lk.isError() && !ck && ("reroute" === vk || !Gk.aborted && (Hk || null !== ak.blockedAt))) {
-            if (tk || (jk ??= performance.now(), nk.k.Xd("gameServerRouteSwitched")), Gk.aborted) return Ce(jk), Xe();
-            console.log("Matchmaking again"), dk.matchmadeAgain = !0;
-            const kk = await xk();
-            if (kk.isError()) return kk.asError().forward();
-            if (Gk.aborted) return Ce(jk), Xe();
-            Lk = await Ak(Gk), vk = null, !Lk.isError() || Gk.aborted || tk && !lk() || (vk = await hk.h.afterJoinFailed(Kk.endpoint, Lk.asError().debugResult, zk()))
+          }(Th.endpoint, mh, Zh);
+          let Nh = null !== Yh && void 0 !== Yh ? Yh : dh.blockedAt,
+            gh = dh.result;
+          const Fh = () => null === Nh ? null : performance.now() - Nh,
+            jh = gh.isError() && !0 === gh.asError().debugResult.rematch,
+            Gh = jh && !nh;
+          let yh = null;
+          if (!gh.isError() || Kh || Zh.aborted || jh || null !== dh.blockedAt || dh.failureChecked || (yh = await sh.h.afterJoinFailed(Th.endpoint, gh.asError().debugResult, Fh())), gh.isError() && !Kh && ("reroute" === yh || !Zh.aborted && (Gh || null !== dh.blockedAt))) {
+            if (jh || (Nh ??= performance.now(), Qh.i.OW("gameServerRouteSwitched")), Zh.aborted) return bb(Nh), Bb();
+            console.log("Matchmaking again"), oh.matchmadeAgain = !0;
+            const hh = await Xh();
+            if (hh.isError()) return hh.asError().forward();
+            if (Zh.aborted) return bb(Nh), Bb();
+            gh = await mh(Zh), yh = null, !gh.isError() || Zh.aborted || jh && !ih() || (yh = await sh.h.afterJoinFailed(Th.endpoint, gh.asError().debugResult, Fh()))
           }
-          if (Lk.isError() && "retry" === vk && !Gk.aborted && hk.h.takeAutoRetry()) {
-            if (!await hk.h.waitToRetry(Gk)) return Xe();
-            console.log("Joining through Cloudflare again"), dk.matchmadeAgain = !0;
-            const kk = await xk();
-            if (Gk.aborted) return Xe();
-            if (kk.isError()) return hk.h.afterAutoRetryFailed(null), Lk.asError().forward();
-            if (Lk = await Ak(Gk), Lk.isError() && !Gk.aborted) {
-              const kk = Lk.asError().debugResult;
-              await hk.h.afterJoinFailed(Kk.endpoint, kk, null), hk.h.afterAutoRetryFailed(kk)
-            } else if (!Lk.isError()) {
-              var mk;
-              hk.h.afterAutoRetryJoined(null !== (mk = zk()) && void 0 !== mk ? mk : 0)
+          if (gh.isError() && "retry" === yh && !Zh.aborted && sh.h.takeAutoRetry()) {
+            if (!await sh.h.waitToRetry(Zh)) return Bb();
+            console.log("Joining through Cloudflare again"), oh.matchmadeAgain = !0;
+            const hh = await Xh();
+            if (Zh.aborted) return Bb();
+            if (hh.isError()) return sh.h.afterAutoRetryFailed(null), gh.asError().forward();
+            if (gh = await mh(Zh), gh.isError() && !Zh.aborted) {
+              const hh = gh.asError().debugResult;
+              await sh.h.afterJoinFailed(Th.endpoint, hh, null), sh.h.afterAutoRetryFailed(hh)
+            } else if (!gh.isError()) {
+              var Ph;
+              sh.h.afterAutoRetryJoined(null !== (Ph = Fh()) && void 0 !== Ph ? Ph : 0)
             }
           }
-          return Lk.isError() ? (!0 === Lk.asError().debugResult.ik && Gk.aborted && Ce(jk), Lk.asError().forward()) : (hk.h.afterJoined(Kk.endpoint), nk.k.Xd("joinedGame", {
-            gameNameWithVariation: Kk.gameNameWithVariation,
-            lobbyName: Kk.lobbyName
-          }), (0, rk.bb)(), (0, Ek.f)(), Xk.d.value({
-            gameNameWithVariation: Kk.gameNameWithVariation,
-            lobbyName: Kk.lobbyName
+          return gh.isError() ? (!0 === gh.asError().debugResult.Zh && Zh.aborted && bb(Nh), gh.asError().forward()) : (sh.h.afterJoined(Th.endpoint), Qh.i.OW("joinedGame", {
+            gameNameWithVariation: Th.gameNameWithVariation,
+            lobbyName: Th.lobbyName
+          }), (0, Sh.Q)(), (0, zh.i)(), xh.c.value({
+            gameNameWithVariation: Th.gameNameWithVariation,
+            lobbyName: Th.lobbyName
           }))
         }
-      }(kk);
+      }(hh);
       return function() {
-        for (var kk = arguments.length, Ck = new Array(kk), Xk = 0; Xk < kk; Xk++) Ck[Xk] = arguments[Xk];
-        const [Sk, , Tk, , wk, ik] = Ck, Gk = {
+        for (var hh = arguments.length, Bh = new Array(hh), xh = 0; xh < hh; xh++) Bh[xh] = arguments[xh];
+        const [Vh, , kh, , Oh, vh] = Bh, Zh = {
           loadStartMarked: !1,
           matchmadeAgain: !1,
-          serverWait: new Wk.d(wk, (kk => {
-            nk.k.Xd("waitingForServer", kk)
+          serverWait: new eh.c(Oh, (hh => {
+            Qh.i.OW("waitingForServer", hh)
           }))
         };
-        return ee((kk => ek({
-          retrying: kk,
-          state: Gk
-        }, ...Ck)), {
-          direct: !(0, yk.L)(Tk),
-          quickPlay: (0, yk.L)(Sk),
-          updateRejoin: ik,
-          review: (0, Mk.i)(),
-          matchmadeAgain: () => Gk.matchmadeAgain
-        }, wk)
+        return hb((hh => bh({
+          retrying: hh,
+          state: Zh
+        }, ...Bh)), {
+          direct: !(0, wh.K)(kh),
+          quickPlay: (0, wh.K)(Vh),
+          updateRejoin: vh,
+          review: (0, ah.i)(),
+          matchmadeAgain: () => Zh.matchmadeAgain
+        }, Oh)
       }
-    }((async function(kk, ek) {
+    }((async function(hh, bh) {
       let {
-        place: Ck,
-        userContext: Tk,
-        direct: wk,
-        matchedAt: ik,
-        rematch: Gk
-      } = kk;
-      const Vk = wk ? 1 / 0 : ik;
-      let Yk;
+        place: Bh,
+        userContext: kh,
+        direct: Oh,
+        matchedAt: vh,
+        rematch: Zh
+      } = hh;
+      const Rh = Oh ? 1 / 0 : vh;
+      let nh;
       try {
-        Yk = await (0, ne.loadWasmPlay)()
-      } catch (dk) {
-        return console.error("The wasm client did not load:", dk), (0, Mk.p)({
+        nh = await (0, Qb.loadWasmPlay)()
+      } catch (oh) {
+        return console.error("The wasm client did not load:", oh), (0, ah.p)({
           websocketUrl: null
-        }), Xk.d.errorWithCode(String(dk), Sk.k.CONNECT_TO_GAME_SERVER, {
-          error: dk,
-          severity: ek.aborted ? "low" : "medium",
-          ik: ek.aborted
+        }), xh.c.errorWithCode(String(oh), Vh.j.CONNECT_TO_GAME_SERVER, {
+          error: oh,
+          severity: bh.aborted ? "low" : "medium",
+          Zh: bh.aborted
         })
       }
-      return Yk.playWasmGame({
-        userContext: Tk,
-        place: Ck,
-        matchedAt: Vk,
-        rematch: Gk
-      }, ek)
+      return nh.playWasmGame({
+        userContext: kh,
+        place: Bh,
+        matchedAt: Rh,
+        rematch: Zh
+      }, bh)
     }));
 
-    function He() {
-      return (0, ne.loadWasmPlay)().catch((() => {})), We(...arguments)
+    function Gb() {
+      return (0, Qb.loadWasmPlay)().catch((() => {})), eb(...arguments)
     }
   },
-  10377: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Qk,
-      h: () => yk,
-      j: () => xk,
-      l: () => ck,
-      n: () => Pk
+  10143: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Hh,
+      h: () => wh,
+      l: () => Xh,
+      m: () => Kh,
+      n: () => fh
     });
-    var Xk = Ck(10393),
-      Sk = Ck(1788),
-      Tk = Ck(34),
-      wk = Ck(814),
-      ik = Ck(1541),
-      Gk = Ck(2453),
-      Vk = Ck(10385),
-      Yk = Ck(2560),
-      dk = Ck(1777),
-      uk = Ck(1753);
-    const Kk = 216e5,
-      Qk = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      Jk = "gameServerRoute";
+    var xh = Bh(10152),
+      Vh = Bh(1736),
+      kh = Bh(34),
+      Oh = Bh(810),
+      vh = Bh(1493),
+      Zh = Bh(2329),
+      Rh = Bh(10149),
+      nh = Bh(2458),
+      oh = Bh(1729),
+      Wh = Bh(1710);
+    const Th = 216e5,
+      Hh = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
+      th = "gameServerRoute";
 
-    function Pk(kk, ek) {
-      return kk.replace(/\/\/[^/:?]+/, `//${ek}`)
+    function fh(hh, bh) {
+      return hh.replace(/\/\/[^/:?]+/, `//${bh}`)
     }
 
-    function xk(kk) {
-      return new URL(kk).hostname
+    function Xh(hh) {
+      return new URL(hh).hostname
     }
-    async function ck(kk, ek) {
-      const Ck = performance.now(),
-        Xk = await (0, ik.u)(kk, {
+    async function Kh(hh, bh) {
+      const Bh = performance.now(),
+        xh = await (0, vh.q)(hh, {
           cache: "no-store"
-        }, ek, (async kk => {
-          const ek = Math.round(performance.now() - Ck);
+        }, bh, (async hh => {
+          const bh = Math.round(performance.now() - Bh);
           return {
-            answer: await Ak(kk),
-            ms: ek
+            answer: await mh(hh),
+            ms: bh
           }
         }));
-      return null !== Xk && void 0 !== Xk ? Xk : {
+      return null !== xh && void 0 !== xh ? xh : {
         answer: "none",
         ms: 0
       }
     }
-    async function Ak(kk) {
-      if (!kk.ok) {
-        const ek = await kk.text().catch((() => ""));
-        return 403 === kk.status && ek === Xk.e ? "ipv6Refused" : "other"
+    async function mh(hh) {
+      if (!hh.ok) {
+        const bh = await hh.text().catch((() => ""));
+        return 403 === hh.status && bh === xh.e ? "ipv6Refused" : "other"
       }
-      const ek = await kk.json().catch((() => null));
-      return "object" === typeof ek && null !== ek && Number.isFinite(ek.version) ? "ours" : "other"
+      const bh = await hh.json().catch((() => null));
+      return "object" === typeof bh && null !== bh && Number.isFinite(bh.version) ? "ours" : "other"
     }
-    const yk = new class {
-      constructor(kk) {
-        this.deps = kk, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
+    const wh = new class {
+      constructor(hh) {
+        this.deps = hh, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
       }
-      hostFor(kk) {
-        return (0, Xk.q)(kk) && this.holdsAlias() ? (0, Xk.i)(kk) : kk
+      hostFor(hh) {
+        return (0, xh.o)(hh) && this.holdsAlias() ? (0, xh.f)(hh) : hh
       }
-      async afterJoinFailed(kk, ek) {
-        let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async afterJoinFailed(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         if (!this.deps.enabled) return null;
-        const Sk = xk(kk);
-        return (0, Xk.m)(Sk) ? await this.afterAliasJoinFailed(Sk, ek, Ck) : void 0 !== ek.gameServerUnreachable && this.checksJoinsTo(Sk) && this.settle(await this.check(Sk)) ? "reroute" : null
+        const Vh = Xh(hh);
+        return (0, xh.k)(Vh) ? await this.afterAliasJoinFailed(Vh, bh, Bh) : void 0 !== bh.gameServerUnreachable && this.checksJoinsTo(Vh) && this.settle(await this.check(Vh)) ? "reroute" : null
       }
-      afterAttemptFailed(kk, ek) {
+      afterAttemptFailed(hh, bh) {
         let {
-          joinFailure: Ck
-        } = ek;
-        this.deps.enabled && void 0 !== Ck && "refused" !== Ck.at && (0, Xk.q)(xk(kk)) && this.deps.report("game_server_route", `direct_join_failed:${Ck.at}`, Ck.code)
+          joinFailure: Bh
+        } = bh;
+        this.deps.enabled && void 0 !== Bh && "refused" !== Bh.at && (0, xh.o)(Xh(hh)) && this.deps.report("game_server_route", `direct_join_failed:${Bh.at}`, Bh.code)
       }
-      async afterEarlySilence(kk, ek) {
-        const Ck = xk(kk),
-          Sk = this.stored();
-        if ((0, Xk.m)(Ck) && "cloudflare" === (null === Sk || void 0 === Sk ? void 0 : Sk.route) && Sk.until - this.deps.now() <= Kk && this.deps.storage.removeItem(Jk), !this.deps.enabled || !(0, Xk.q)(Ck)) return null;
-        const Tk = (0, Xk.i)(Ck),
-          wk = this.probeHost(Tk, 4e3);
+      async afterEarlySilence(hh, bh) {
+        const Bh = Xh(hh),
+          Vh = this.stored();
+        if ((0, xh.k)(Bh) && "cloudflare" === (null === Vh || void 0 === Vh ? void 0 : Vh.route) && Vh.until - this.deps.now() <= Th && this.deps.storage.removeItem(th), !this.deps.enabled || !(0, xh.o)(Bh)) return null;
+        const kh = (0, xh.f)(Bh),
+          Oh = this.probeHost(kh, 4e3);
         if (await this.deps.silenceSwitchOff()) return null;
         const {
-          answer: ik
-        } = await wk;
-        return "ours" !== ik ? "none" === ik ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", ek), Pk(kk, Tk))
+          answer: vh
+        } = await Oh;
+        return "ours" !== vh ? "none" === vh ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", bh), fh(hh, kh))
       }
-      afterCarried(kk) {
-        this.deps.report("game_server_route", "early_silence_carried", kk), "cloudflare" !== this.heldRoute() && this.store({
+      afterCarried(hh) {
+        this.deps.report("game_server_route", "early_silence_carried", hh), "cloudflare" !== this.heldRoute() && this.store({
           route: "cloudflare",
-          until: this.deps.now() + Kk
+          until: this.deps.now() + Th
         })
       }
       holdsAlias() {
@@ -782,352 +782,352 @@ export const modules = {
       takeAutoRetry() {
         return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
       }
-      async waitToRetry(kk) {
-        const ek = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(ek, kk).then((() => !0), (() => !1))
+      async waitToRetry(hh) {
+        const bh = 1e3 + 2e3 * this.deps.random();
+        return await this.deps.sleep(bh, hh).then((() => !0), (() => !1))
       }
-      afterAutoRetryJoined(kk) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", kk)
+      afterAutoRetryJoined(hh) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", hh)
       }
-      afterAutoRetryFailed(kk) {
+      afterAutoRetryFailed(hh) {
         if (!this.deps.enabled) return;
-        if (null === kk) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
+        if (null === hh) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
         const {
-          joinFailure: ek
-        } = kk;
-        void 0 === ek ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === ek.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", ek.code) : this.deps.report("game_server_route", `cf_retry_failed:${ek.at}`, ek.code)
+          joinFailure: bh
+        } = hh;
+        void 0 === bh ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === bh.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", bh.code) : this.deps.report("game_server_route", `cf_retry_failed:${bh.at}`, bh.code)
       }
-      afterMatchmade(kk) {
+      afterMatchmade(hh) {
         if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const ek = (0, Xk.m)(xk(kk));
-        this.deps.report("game_server_route", ek ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
+        const bh = (0, xh.k)(Xh(hh));
+        this.deps.report("game_server_route", bh ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
       }
-      async checkStalledJoin(kk, ek, Ck) {
-        const Xk = xk(kk);
-        if (!this.deps.enabled || !this.checksJoinsTo(Xk) || !await this.deps.seatLegs.whenSlow(ek)) return null;
-        const Sk = this.deps.seatLegs.answered,
-          Tk = await this.check(Xk);
-        return Ck() ? this.settle(Tk) ? "blocked" : "reported" : "blocked" !== Tk.outcome || ek.aborted || this.deps.seatLegs.answered !== Sk ? null : (this.settle(Tk), "blocked")
+      async checkStalledJoin(hh, bh, Bh) {
+        const xh = Xh(hh);
+        if (!this.deps.enabled || !this.checksJoinsTo(xh) || !await this.deps.seatLegs.whenSlow(bh)) return null;
+        const Vh = this.deps.seatLegs.answered,
+          kh = await this.check(xh);
+        return Bh() ? this.settle(kh) ? "blocked" : "reported" : "blocked" !== kh.outcome || bh.aborted || this.deps.seatLegs.answered !== Vh ? null : (this.settle(kh), "blocked")
       }
-      afterAliasJoinLeft(kk) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", kk)
+      afterAliasJoinLeft(hh) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", hh)
       }
-      afterJoined(kk) {
+      afterJoined(hh) {
         if (!this.deps.enabled) return;
         this.aliasFailedAt = null;
-        const ek = xk(kk),
-          Ck = (0, Xk.m)(ek);
-        if (!Ck && !(0, Xk.q)(ek)) return;
-        Ck && this.deps.report("game_server_route", "cf_join", 0);
-        const Sk = Ck || this.deps.random() < .01,
-          Tk = this.deps.sampledPage && !this.directRttTimed;
-        if (!Sk && !Tk) return;
+        const bh = Xh(hh),
+          Bh = (0, xh.k)(bh);
+        if (!Bh && !(0, xh.o)(bh)) return;
+        Bh && this.deps.report("game_server_route", "cf_join", 0);
+        const Vh = Bh || this.deps.random() < .01,
+          kh = this.deps.sampledPage && !this.directRttTimed;
+        if (!Vh && !kh) return;
         this.directRttTimed = !0;
-        const wk = Ck ? (0, Xk.j)(ek) : ek;
+        const Oh = Bh ? (0, xh.i)(bh) : bh;
         this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(wk, "direct", "direct_failed"), Sk && await this.reportRtt((0, Xk.i)(wk), "cf", "cf_failed")
+          await this.reportRtt(Oh, "direct", "direct_failed"), Vh && await this.reportRtt((0, xh.f)(Oh), "cf", "cf_failed")
         }))
       }
-      async afterAliasJoinFailed(kk, ek, Ck) {
-        var Xk;
+      async afterAliasJoinFailed(hh, bh, Bh) {
+        var xh;
         let {
-          gameServerUnreachable: Sk,
-          joinFailure: Tk
-        } = ek;
-        return void 0 === Tk ? null : "refused" === Tk.at ? (this.deps.report("game_server_route", "cf_join_refused", Tk.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${Tk.at}`, Tk.code), null !== Ck && this.deps.report("game_server_route", "cf_failed_since_route", Ck), this.aliasFailedAt = this.deps.now(), void 0 === Sk ? null : "cloudflare" === (null === (Xk = this.stored()) || void 0 === Xk ? void 0 : Xk.route) && "ours" === (await this.probeHost(kk)).answer ? "cloudflare" === this.heldRoute() && Qk.has(Tk.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
+          gameServerUnreachable: Vh,
+          joinFailure: kh
+        } = bh;
+        return void 0 === kh ? null : "refused" === kh.at ? (this.deps.report("game_server_route", "cf_join_refused", kh.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${kh.at}`, kh.code), null !== Bh && this.deps.report("game_server_route", "cf_failed_since_route", Bh), this.aliasFailedAt = this.deps.now(), void 0 === Vh ? null : "cloudflare" === (null === (xh = this.stored()) || void 0 === xh ? void 0 : xh.route) && "ours" === (await this.probeHost(hh)).answer ? "cloudflare" === this.heldRoute() && Hh.has(kh.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
           route: "direct",
           until: this.deps.now() + 36e5
         }), null))
       }
-      checksJoinsTo(kk) {
-        return (0, Xk.q)(kk) && "direct" !== this.heldRoute()
+      checksJoinsTo(hh) {
+        return (0, xh.o)(hh) && "direct" !== this.heldRoute()
       }
-      settle(kk) {
+      settle(hh) {
         let {
-          outcome: ek,
-          cfMs: Ck
-        } = kk;
-        return this.deps.report("game_server_route", ek, Ck), "blocked" === ek && (this.store({
+          outcome: bh,
+          cfMs: Bh
+        } = hh;
+        return this.deps.report("game_server_route", bh, Bh), "blocked" === bh && (this.store({
           route: "cloudflare",
           until: this.deps.now() + 1728e5
         }), !0)
       }
-      async check(kk) {
-        const ek = this.probeHost((0, Xk.i)(kk));
-        if ("none" !== (await this.probeHost(kk)).answer) return {
+      async check(hh) {
+        const bh = this.probeHost((0, xh.f)(hh));
+        if ("none" !== (await this.probeHost(hh)).answer) return {
           outcome: "direct_reachable",
           cfMs: 0
         };
         const {
-          answer: Ck,
-          ms: Sk
-        } = await ek;
-        return "ours" !== Ck && "ipv6Refused" !== Ck ? {
+          answer: Bh,
+          ms: Vh
+        } = await bh;
+        return "ours" !== Bh && "ipv6Refused" !== Bh ? {
           outcome: "cf_unreachable",
           cfMs: 0
-        } : "none" !== (await this.probeHost(kk)).answer ? {
+        } : "none" !== (await this.probeHost(hh)).answer ? {
           outcome: "direct_reachable",
-          cfMs: Sk
+          cfMs: Vh
         } : {
-          outcome: "ipv6Refused" === Ck ? "blocked_ipv6" : "blocked",
-          cfMs: Sk
+          outcome: "ipv6Refused" === Bh ? "blocked_ipv6" : "blocked",
+          cfMs: Vh
         }
       }
-      async reportRtt(kk, ek, Ck) {
-        const Xk = "ours" === (await this.probeHost(kk)).answer ? await this.probeHost(kk) : null;
-        "ours" === (null === Xk || void 0 === Xk ? void 0 : Xk.answer) ? this.deps.report("game_server_rtt", ek, Xk.ms): this.deps.report("game_server_rtt", Ck, 0)
+      async reportRtt(hh, bh, Bh) {
+        const xh = "ours" === (await this.probeHost(hh)).answer ? await this.probeHost(hh) : null;
+        "ours" === (null === xh || void 0 === xh ? void 0 : xh.answer) ? this.deps.report("game_server_rtt", bh, xh.ms): this.deps.report("game_server_rtt", Bh, 0)
       }
-      probeHost(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
-        return this.deps.probe(`https://${kk}/version`, ek)
+      probeHost(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
+        return this.deps.probe(`https://${hh}/version`, bh)
       }
       stored() {
-        return function(kk) {
-          if ("object" !== typeof kk || null === kk) return null;
+        return function(hh) {
+          if ("object" !== typeof hh || null === hh) return null;
           const {
-            route: ek,
-            until: Ck
-          } = kk;
-          return "cloudflare" !== ek && "direct" !== ek || "number" !== typeof Ck ? null : {
-            route: ek,
-            until: Ck
+            route: bh,
+            until: Bh
+          } = hh;
+          return "cloudflare" !== bh && "direct" !== bh || "number" !== typeof Bh ? null : {
+            route: bh,
+            until: Bh
           }
-        }(this.deps.storage.getItem(Jk))
+        }(this.deps.storage.getItem(th))
       }
       heldRoute() {
-        const kk = this.stored();
-        return null !== kk && kk.until > this.deps.now() ? kk.route : null
+        const hh = this.stored();
+        return null !== hh && hh.until > this.deps.now() ? hh.route : null
       }
-      store(kk) {
-        this.deps.storage.setItem(Jk, kk)
+      store(hh) {
+        this.deps.storage.setItem(th, hh)
       }
     }({
-      storage: Tk.f,
-      silenceSwitchOff: () => (0, uk.e)(Sk.o, {
+      storage: kh.e,
+      silenceSwitchOff: () => (0, Wh.c)(Vh.k, {
         maxAgeMs: 0,
         timeoutMs: 4e3
       }),
-      probe: ck,
-      report: Yk.M,
-      sampledPage: dk.b,
-      enabled: !(0, wk.isDiscordClient)(),
+      probe: Kh,
+      report: nh.U,
+      sampledPage: oh.d,
+      enabled: !(0, Oh.isDiscordClient)(),
       now: Date.now,
       random: Math.random,
-      delay: kk => new Promise((ek => {
-        setTimeout(ek, kk)
+      delay: hh => new Promise((bh => {
+        setTimeout(bh, hh)
       })),
-      sleep: Gk.c,
-      seatLegs: Vk.h
+      sleep: Zh.e,
+      seatLegs: Rh.g
     })
   },
-  42911: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => uk,
-      f: () => Yk,
-      h: () => Kk,
-      k: () => dk
+  42704: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Wh,
+      d: () => nh,
+      f: () => Th,
+      i: () => oh
     });
-    var Xk = Ck(156),
-      Sk = Ck(1148),
-      Tk = Ck(1236),
-      wk = Ck(34);
-    const ik = {
+    var xh = Bh(133),
+      Vh = Bh(1088),
+      kh = Bh(1194),
+      Oh = Bh(34);
+    const vh = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Gk = "playSessionGameNameWithVariation",
-      Vk = "wasMatchmakePlayer";
+      Zh = "playSessionGameNameWithVariation",
+      Rh = "wasMatchmakePlayer";
 
-    function Yk() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wk.g;
-      (0, Tk.f)(kk, ik)
+    function nh() {
+      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g;
+      (0, kh.i)(hh, vh)
     }
 
-    function dk() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wk.g).setItem(Vk, !0)
+    function oh() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g).setItem(Rh, !0)
     }
 
-    function uk() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wk.g;
-      return (0, Tk.c)(kk, ik)
+    function Wh() {
+      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g;
+      return (0, kh.d)(hh, vh)
     }
 
-    function Kk(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wk.g;
-      const Ck = (0, Tk.c)(ek, ik),
-        Yk = function(kk) {
-          const ek = kk.getItem(Gk);
-          return "string" !== typeof ek ? null : ek
-        }(ek),
-        dk = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wk.g).getItem(Vk)
-        }(ek);
-      let uk;
-      return uk = null !== Ck && null !== Yk && (0, Tk.e)(ek, ik) && function(kk, ek, Ck) {
-          const Sk = (0, Xk.Kb)(kk),
-            Tk = (0, Xk.Kb)(ek),
-            wk = (0, Xk.Db)(kk),
-            ik = (0, Xk.Db)(ek);
-          return !(Sk !== Tk || !Ck) || Sk === Tk && wk === ik
-        }(Yk, kk, dk) ? Ck : (0, Sk.c)(), (0, Tk.i)(ek, ik, uk), ek.setItem(Gk, kk),
+    function Th(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Oh.g;
+      const Bh = (0, kh.d)(bh, vh),
+        nh = function(hh) {
+          const bh = hh.getItem(Zh);
+          return "string" !== typeof bh ? null : bh
+        }(bh),
+        oh = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g).getItem(Rh)
+        }(bh);
+      let Wh;
+      return Wh = null !== Bh && null !== nh && (0, kh.e)(bh, vh) && function(hh, bh, Bh) {
+          const Vh = (0, xh.wb)(hh),
+            kh = (0, xh.wb)(bh),
+            Oh = (0, xh.ob)(hh),
+            vh = (0, xh.ob)(bh);
+          return !(Vh !== kh || !Bh) || Vh === kh && Oh === vh
+        }(nh, hh, oh) ? Bh : (0, Vh.g)(), (0, kh.k)(bh, vh, Wh), bh.setItem(Zh, hh),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wk.g).removeItem(Vk)
-        }(ek), uk
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Oh.g).removeItem(Rh)
+        }(bh), Wh
     }
   },
-  42903: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Zk,
-      f: () => ak
+  42701: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => ph,
+      i: () => dh
     });
-    var Xk = Ck(149),
-      Sk = Ck(145),
-      Tk = Ck(1029),
-      wk = Ck(6262),
-      ik = Ck(438),
-      Gk = Ck(4141),
-      Vk = Ck(156),
-      Yk = Ck(460),
-      dk = Ck(2607),
-      uk = Ck(1649),
-      Kk = Ck(7693),
-      Qk = Ck(116),
-      Jk = Ck(814),
-      Pk = Ck(2501),
-      xk = Ck(769),
-      ck = Ck(42911),
-      Ak = Ck(34),
-      yk = Ck(1227),
-      Uk = Ck(2265),
-      Rk = Ck(1037),
-      lk = Ck(42488),
-      pk = Ck(1808),
-      nk = Ck(39980),
-      fk = Ck(2356);
+    var xh = Bh(128),
+      Vh = Bh(119),
+      kh = Bh(995),
+      Oh = Bh(3808),
+      vh = Bh(423),
+      Zh = Bh(4593),
+      Rh = Bh(133),
+      nh = Bh(437),
+      oh = Bh(2510),
+      Wh = Bh(1604),
+      Th = Bh(7480),
+      Hh = Bh(87),
+      th = Bh(810),
+      fh = Bh(2374),
+      Xh = Bh(757),
+      Kh = Bh(42704),
+      mh = Bh(34),
+      wh = Bh(1189),
+      lh = Bh(2141),
+      Ch = Bh(1001),
+      ih = Bh(42262),
+      Yh = Bh(1748),
+      Qh = Bh(7055),
+      Lh = Bh(2211);
 
-    function Zk() {
-      var kk, ek;
-      return [...null !== (kk = navigator.languages) && void 0 !== kk ? kk : [null !== (ek = navigator.language) && void 0 !== ek ? ek : "none"], "En-Gb"]
+    function ph() {
+      var hh, bh;
+      return [...null !== (hh = navigator.languages) && void 0 !== hh ? hh : [null !== (bh = navigator.language) && void 0 !== bh ? bh : "none"], "En-Gb"]
     }
 
-    function ak(kk, ek, Ck, ak, qk) {
-      const bk = (0, Xk.k)(ek) ? (0, Xk.u)(ek) : null,
-        rk = kk.isLoggedIn() && void 0 !== (0, Sk.e)(Tk.l, Jk.siteUsed) ? (0, Rk.i)() : null,
+    function dh(hh, bh, Bh, dh, Ih) {
+      const Jh = (0, xh.i)(bh) ? (0, xh.s)(bh) : null,
+        Sh = hh.isLoggedIn() && void 0 !== (0, Vh.c)(kh.s, th.siteUsed) ? (0, Ch.g)() : null,
         {
-          review: Mk
-        } = (0, pk.c)(),
-        jk = {
-          cookies: (0, Pk.getAllCookiesForGameNameWithVariation)(ek),
-          isMobile: (0, Qk.isMobile)(),
-          isUsingCustomGameTexturePack: null !== bk && qk(bk),
+          review: ah
+        } = (0, Yh.c)(),
+        Nh = {
+          cookies: (0, fh.getAllCookiesForGameNameWithVariation)(bh),
+          isMobile: (0, Hh.isMobile)(),
+          isUsingCustomGameTexturePack: null !== Jh && Ih(Jh),
           generalCookies: {
-            joinDiscord: !!Ak.f.getItem("DiscordPressed"),
-            newGo: Kk.e,
-            ...(0, Uk.e)(kk.getMetricsCookies()),
-            trafficCode: ak,
-            compliance: Qk.compliance,
-            [wk.c]: String(!(0, nk.e)())
+            joinDiscord: !!mh.e.getItem("DiscordPressed"),
+            newGo: Th.c,
+            ...(0, lh.f)(hh.getMetricsCookies()),
+            trafficCode: dh,
+            compliance: Hh.compliance,
+            [Oh.c]: String(!(0, Qh.d)())
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, Qk.getBrowserName)(),
-            version: (0, Qk.getBrowserVersion)(),
+            name: (0, Hh.getBrowserName)(),
+            version: (0, Hh.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, Qk.getPlatformType)(),
-            deviceType: (0, xk.c)()
+            platformType: (0, Hh.getPlatformType)(),
+            deviceType: (0, Xh.b)()
           },
-          isLoggedIn: kk.isLoggedIn(),
-          lobbyName: Ck,
-          languages: Zk(),
-          version: ik.b,
-          siteUsed: Jk.siteUsed,
-          subsiteUsed: Jk.subsiteUsed,
-          playSessionId: (0, ck.h)(ek),
-          visitSessionId: (0, yk.g)(),
-          clientReason: dk.l.reason,
-          budgetBasis: (0, lk.f)(),
-          utcOffsetMinutes: (0, Gk.e)(),
-          inputClass: (0, fk.d)(),
-          ...null !== uk.n && {
-            diagClaim: uk.n.claimId
+          isLoggedIn: hh.isLoggedIn(),
+          lobbyName: Bh,
+          languages: ph(),
+          version: vh.c,
+          siteUsed: th.siteUsed,
+          subsiteUsed: th.subsiteUsed,
+          playSessionId: (0, Kh.f)(bh),
+          visitSessionId: (0, wh.m)(),
+          clientReason: oh.m.reason,
+          budgetBasis: (0, ih.h)(),
+          utcOffsetMinutes: (0, Zh.j)(),
+          inputClass: (0, Lh.b)(),
+          ...null !== Wh.n && {
+            diagClaim: Wh.n.claimId
           },
-          ...null !== rk && {
-            webGpuLoss: rk
+          ...null !== Sh && {
+            webGpuLoss: Sh
           },
-          ...null !== Mk && {
-            review: Mk
+          ...null !== ah && {
+            review: ah
           }
         };
-      return null !== bk && (0, Vk.sc)(bk) ? (jk.lobbyName = (0, Xk.j)(bk, (0, Xk.r)(ek), Ck), {
-        roomName: `classic_${Yk.f}`,
-        joinOptions: jk
+      return null !== Jh && (0, Rh.ec)(Jh) ? (Nh.lobbyName = (0, xh.h)(Jh, (0, xh.r)(bh), Bh), {
+        roomName: `classic_${nh.e}`,
+        joinOptions: Nh
       }) : {
-        roomName: ek,
-        joinOptions: jk
+        roomName: bh,
+        joinOptions: Nh
       }
     }
   },
-  42943: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Sk
+  42730: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Vh
     });
-    var Xk = Ck(1644);
+    var xh = Bh(1600);
 
-    function Sk(kk) {
-      const ek = Math.round(performance.now());
-      if ("finish" === kk.step) {
+    function Vh(hh) {
+      const bh = Math.round(performance.now());
+      if ("finish" === hh.step) {
         const {
-          tookMs: Ck,
-          ...Sk
-        } = kk;
-        (0, Xk.logClientMeasurement)("wasm_load_ahead", {
-          ms: ek,
-          took: Math.round(Ck)
-        }, Sk)
-      } else(0, Xk.logClientMeasurement)("wasm_load_ahead", {
-        ms: ek
-      }, kk)
+          tookMs: Bh,
+          ...Vh
+        } = hh;
+        (0, xh.logClientMeasurement)("wasm_load_ahead", {
+          ms: bh,
+          took: Math.round(Bh)
+        }, Vh)
+      } else(0, xh.logClientMeasurement)("wasm_load_ahead", {
+        ms: bh
+      }, hh)
     }
   },
-  10393: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Gk,
-      i: () => Sk,
-      j: () => Tk,
-      m: () => wk,
-      q: () => ik
+  10152: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh,
+      f: () => Vh,
+      i: () => kh,
+      k: () => Oh,
+      o: () => vh
     });
-    const Xk = "cf-";
+    const xh = "cf-";
 
-    function Sk(kk) {
-      return `${Xk}${kk}`
+    function Vh(hh) {
+      return `${xh}${hh}`
     }
 
-    function Tk(kk) {
-      return kk.slice(Xk.length)
+    function kh(hh) {
+      return hh.slice(xh.length)
     }
 
-    function wk(kk) {
-      return kk.startsWith(Sk("game-server-"))
+    function Oh(hh) {
+      return hh.startsWith(Vh("game-server-"))
     }
 
-    function ik(kk) {
-      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(kk)
+    function vh(hh) {
+      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(hh)
     }
-    const Gk = "ipv6_unsupported"
+    const Zh = "ipv6_unsupported"
   },
-  42930: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Sk
+  42718: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Vh
     });
-    var Xk = Ck(135);
+    var xh = Bh(104);
 
-    function Sk(kk) {
-      var ek, Ck;
-      return null !== (ek = null === (Ck = (0, Xk.q)(kk)) || void 0 === Ck ? void 0 : Ck.defaultListedVariation) && void 0 !== ek ? ek : kk
+    function Vh(hh) {
+      var bh, Bh;
+      return null !== (bh = null === (Bh = (0, xh.q)(hh)) || void 0 === Bh ? void 0 : Bh.defaultListedVariation) && void 0 !== bh ? bh : hh
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

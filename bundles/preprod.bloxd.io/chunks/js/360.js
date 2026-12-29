@@ -1,40 +1,40 @@
 export const id = 360;
 export const ids = [360];
 export const modules = {
-  55295: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      checkShaderPackPreset: () => Sk,
-      parseShaderPack: () => Tk
+  55173: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      checkShaderPackPreset: () => Vh,
+      parseShaderPack: () => kh
     });
-    var Xk = Ck(6452);
+    var xh = Bh(6290);
 
-    function Sk(kk) {
-      if (!kk.has("shaderPackPreset")) return;
-      if (null === (0, Xk.u)(kk)) throw new Error(`Unknown shaderPackPreset "${kk.get("shaderPackPreset")}" - use ${Xk.e.join(", ")}`);
-      const ek = (0, Xk.n)(kk);
-      if (void 0 !== ek) throw new Error(`shaderPackPreset= runs its own pack: drop ${ek}`)
+    function Vh(hh) {
+      if (!hh.has("shaderPackPreset")) return;
+      if (null === (0, xh.p)(hh)) throw new Error(`Unknown shaderPackPreset "${hh.get("shaderPackPreset")}" - use ${xh.c.join(", ")}`);
+      const bh = (0, xh.i)(hh);
+      if (void 0 !== bh) throw new Error(`shaderPackPreset= runs its own pack: drop ${bh}`)
     }
 
-    function Tk(kk) {
-      var ek;
-      const Ck = kk.get("shaderPackUrl"),
-        Sk = null !== (ek = kk.get("shaderPackMode")) && void 0 !== ek ? ek : "strict";
-      if (null === Ck) {
-        if (kk.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function kh(hh) {
+      var bh;
+      const Bh = hh.get("shaderPackUrl"),
+        Vh = null !== (bh = hh.get("shaderPackMode")) && void 0 !== bh ? bh : "strict";
+      if (null === Bh) {
+        if (hh.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== kk.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
-      if (! function(kk) {
-          return "strict" === kk || "allow" === kk
-        }(Sk)) throw new Error(`Unknown shaderPackMode "${Sk}" - use strict or allow`);
-      const Tk = (0, Xk.o)(kk);
-      if (void 0 !== Tk) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Tk.trim()}`);
+      if ("lite" !== hh.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on WebGPU only");
+      if (! function(hh) {
+          return "strict" === hh || "allow" === hh
+        }(Vh)) throw new Error(`Unknown shaderPackMode "${Vh}" - use strict or allow`);
+      const kh = (0, xh.k)(hh);
+      if (void 0 !== kh) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${kh.trim()}`);
       return {
-        url: Ck,
-        mode: Sk
+        url: Bh,
+        mode: Vh
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

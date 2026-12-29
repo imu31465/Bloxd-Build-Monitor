@@ -1,189 +1,189 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  66863: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => Ne
+  66655: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => Ab
     });
-    var Xk = Ck(62);
-    const Sk = "shootingLobby",
-      Tk = {
+    var xh = Bh(52);
+    const Vh = "shootingLobby",
+      kh = {
         Red: "#ee6f6f",
         Blue: "#5899f1"
       };
-    var wk = Ck(4791),
-      ik = Ck(66610),
-      Gk = Ck(66602),
-      Vk = Ck(66218),
-      Yk = Ck(1363),
-      dk = Ck.n(Yk),
-      uk = Ck(1917),
-      Kk = Ck(43072),
-      Qk = Ck(1510),
-      Jk = Ck(66230),
-      Pk = Ck(66235),
-      xk = Ck(156);
-    const ck = "shootingOverlays:";
+    var Oh = Bh(4905),
+      vh = Bh(66407),
+      Zh = Bh(66405),
+      Rh = Bh(66072),
+      nh = Bh(1326),
+      oh = Bh.n(nh),
+      Wh = Bh(1835),
+      Th = Bh(42848),
+      Hh = Bh(1467),
+      th = Bh(66078),
+      fh = Bh(66080),
+      Xh = Bh(133);
+    const Kh = "shootingOverlays:";
 
-    function Ak(kk, ek) {
-      var Ck;
-      return "tdm" === ek && lk(kk) ? Tk[kk] : null !== (Ck = (0, xk.kb)(kk)) && void 0 !== Ck ? Ck : "#ffffff"
+    function mh(hh, bh) {
+      var Bh;
+      return "tdm" === bh && ih(hh) ? kh[hh] : null !== (Bh = (0, Xh.db)(hh)) && void 0 !== Bh ? Bh : "#ffffff"
     }
 
-    function yk(kk, ek) {
+    function wh(hh, bh) {
       return {
-        "--team": Ak(kk, ek)
+        "--team": mh(hh, bh)
       }
     }
-    const Uk = {
-        Red: `${ck}teamRed`,
-        Blue: `${ck}teamBlue`
+    const lh = {
+        Red: `${Kh}teamRed`,
+        Blue: `${Kh}teamBlue`
       },
-      Rk = {
-        diamonds: `${ck}mutation_diamonds`,
-        explosives: `${ck}mutation_explosives`,
-        gungame: `${ck}mutation_gungame`
+      Ch = {
+        diamonds: `${Kh}mutation_diamonds`,
+        explosives: `${Kh}mutation_explosives`,
+        gungame: `${Kh}mutation_gungame`
       };
 
-    function lk(kk) {
-      return Object.hasOwn(Tk, kk)
+    function ih(hh) {
+      return Object.hasOwn(kh, hh)
     }
-    const pk = {
+    const Yh = {
       normal: "streak",
       explosives: "streak",
       diamonds: "diamonds",
       gungame: "kills"
     };
 
-    function nk(kk) {
-      return pk[kk]
+    function Qh(hh) {
+      return Yh[hh]
     }
-    var fk = Ck(66239),
-      Zk = Ck(1402);
-    const ak = ["Red", "Blue"],
-      qk = {
-        streak: `${ck}scoreIs_streak`,
-        diamonds: `${ck}scoreIs_diamonds`,
-        kills: `${ck}scoreIs_kills`
+    var Lh = Bh(66085),
+      ph = Bh(1364);
+    const dh = ["Red", "Blue"],
+      Ih = {
+        streak: `${Kh}scoreIs_streak`,
+        diamonds: `${Kh}scoreIs_diamonds`,
+        kills: `${Kh}scoreIs_kills`
       };
 
-    function bk(kk) {
-      var ek;
+    function Jh(hh) {
+      var bh;
       let {
-        store: Ck,
-        variation: Xk
-      } = kk;
+        store: Bh,
+        variation: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Qk.D)(), Tk = (0, fk.e)(Ck, "leaderboard"), wk = (0, fk.e)(Ck, "hud"), [, ik = "lobby", , Gk = "normal", , , Vk = "", , , Yk = null] = null !== (ek = wk.wire) && void 0 !== ek ? ek : [], xk = (0, Kk.g)("match" === ik ? wk.endsAt : 0), Ak = (0, Pk.j)(), yk = "tdm" === Xk, lk = "normal" === Gk ? null : Rk[Gk], pk = "Blue" === Vk ? [...ak].reverse() : ak, bk = kk => "tdm" !== (null === Yk || void 0 === Yk ? void 0 : Yk[0]) ? 0 : "Red" === kk ? Yk[1] : Yk[2];
-      return (0, Zk.jsxs)(Jk.k, {
+        t: Vh
+      } = (0, Hh.D)(), kh = (0, Lh.e)(Bh, "leaderboard"), Oh = (0, Lh.e)(Bh, "hud"), [, vh = "lobby", , Zh = "normal", , , Rh = "", , , nh = null] = null !== (bh = Oh.wire) && void 0 !== bh ? bh : [], Xh = (0, Th.i)("match" === vh ? Oh.endsAt : 0), mh = (0, fh.j)(), wh = "tdm" === xh, ih = "normal" === Zh ? null : Ch[Zh], Yh = "Blue" === Rh ? [...dh].reverse() : dh, Jh = hh => "tdm" !== (null === nh || void 0 === nh ? void 0 : nh[0]) ? 0 : "Red" === hh ? nh[1] : nh[2];
+      return (0, ph.jsxs)(th.g, {
         titleId: "shootingBoardTitle",
-        title: Sk(yk ? `${ck}teamDeathmatch` : `${ck}freeForAll`),
-        className: dk()({
-          ShootingBoardFfa: !yk
+        title: Vh(wh ? `${Kh}teamDeathmatch` : `${Kh}freeForAll`),
+        className: oh()({
+          ShootingBoardFfa: !wh
         }),
-        meta: (0, Zk.jsxs)(Zk.Fragment, {
-          children: [lk && (0, Zk.jsx)("span", {
-            children: Sk(lk)
-          }), "match" === ik && (0, Zk.jsxs)("span", {
-            children: [(0, Zk.jsx)(uk.c, {
+        meta: (0, ph.jsxs)(ph.Fragment, {
+          children: [ih && (0, ph.jsx)("span", {
+            children: Vh(ih)
+          }), "match" === vh && (0, ph.jsxs)("span", {
+            children: [(0, ph.jsx)(Wh.b, {
               name: "stopwatch"
-            }), " ", (0, Kk.c)(xk)]
+            }), " ", (0, Th.d)(Xh)]
           })]
         }),
-        footer: (0, Zk.jsxs)(Zk.Fragment, {
-          children: [(0, Zk.jsx)("span", {
-            children: Sk(qk[nk(Gk)])
-          }), (0, Zk.jsx)("span", {
-            children: Sk(`${ck}kdLegend`)
+        footer: (0, ph.jsxs)(ph.Fragment, {
+          children: [(0, ph.jsx)("span", {
+            children: Vh(Ih[Qh(Zh)])
+          }), (0, ph.jsx)("span", {
+            children: Vh(`${Kh}kdLegend`)
           })]
         }),
-        children: [yk && pk.map((kk => (0, Zk.jsx)(rk, {
-          title: Sk(Uk[kk]),
+        children: [wh && Yh.map((hh => (0, ph.jsx)(Sh, {
+          title: Vh(lh[hh]),
           team: {
-            id: kk,
-            score: bk(kk),
-            mine: kk === Vk
+            id: hh,
+            score: Jh(hh),
+            mine: hh === Rh
           },
-          rows: Tk.filter((ek => ek[2] === kk)),
-          localId: Ak
-        }, kk))), !yk && (0, Zk.jsx)(rk, {
-          title: Sk(`${ck}players`),
+          rows: kh.filter((bh => bh[2] === hh)),
+          localId: mh
+        }, hh))), !wh && (0, ph.jsx)(Sh, {
+          title: Vh(`${Kh}players`),
           team: null,
-          rows: Tk,
-          localId: Ak
+          rows: kh,
+          localId: mh
         })]
       })
     }
 
-    function rk(kk) {
+    function Sh(hh) {
       let {
-        title: ek,
-        team: Ck,
-        rows: Xk,
-        localId: Sk
-      } = kk;
+        title: bh,
+        team: Bh,
+        rows: xh,
+        localId: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), wk = (0, Pk.q)(), ik = [{
+        t: kh
+      } = (0, Hh.D)(), Oh = (0, fh.o)(), vh = [{
         key: "name",
-        header: (0, Zk.jsxs)("span", {
+        header: (0, ph.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, Zk.jsxs)("span", {
-            children: [ek, (null === Ck || void 0 === Ck ? void 0 : Ck.mine) && (0, Zk.jsxs)("span", {
+          children: [(0, ph.jsxs)("span", {
+            children: [bh, (null === Bh || void 0 === Bh ? void 0 : Bh.mine) && (0, ph.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", Tk(`${ck}you`)]
+              children: [" \xb7 ", kh(`${Kh}you`)]
             })]
-          }), Ck && (0, Zk.jsx)("b", {
-            children: Ck.score
+          }), Bh && (0, ph.jsx)("b", {
+            children: Bh.score
           })]
         })
       }, {
         key: "kills",
-        header: (0, Zk.jsx)("abbr", {
-          title: Tk(`${ck}kills`),
-          children: Tk(`${ck}killsShort`)
+        header: (0, ph.jsx)("abbr", {
+          title: kh(`${Kh}kills`),
+          children: kh(`${Kh}killsShort`)
         })
       }, {
         key: "deaths",
-        header: (0, Zk.jsx)("abbr", {
-          title: Tk(`${ck}deaths`),
-          children: Tk(`${ck}deathsShort`)
+        header: (0, ph.jsx)("abbr", {
+          title: kh(`${Kh}deaths`),
+          children: kh(`${Kh}deathsShort`)
         })
       }, {
         key: "score",
-        header: Tk(`${ck}score`)
+        header: kh(`${Kh}score`)
       }];
-      return (0, Zk.jsx)(Jk.g, {
-        columns: ik,
-        teamStyle: Ck ? yk(Ck.id, "tdm") : void 0,
-        rows: Xk,
-        getRowKey: kk => kk[0],
-        renderRow: (kk, ek) => {
-          const [Xk, Tk, ik, Gk, Vk, Yk, uk] = kk, Kk = ek + 1;
-          return (0, Zk.jsx)(Jk.c, {
-            playerId: Xk,
-            name: wk(Tk),
-            mine: Xk === Sk,
-            dead: !uk,
-            style: Ck ? void 0 : yk(ik, "ffa"),
-            lead: !Ck && (0, Zk.jsx)("span", {
-              className: dk()("ShootingBoardPlace", `Place${Kk}`),
-              children: Kk
+      return (0, ph.jsx)(th.d, {
+        columns: vh,
+        teamStyle: Bh ? wh(Bh.id, "tdm") : void 0,
+        rows: xh,
+        getRowKey: hh => hh[0],
+        renderRow: (hh, bh) => {
+          const [xh, kh, vh, Zh, Rh, nh, Wh] = hh, Th = bh + 1;
+          return (0, ph.jsx)(th.c, {
+            playerId: xh,
+            name: Oh(kh),
+            mine: xh === Vh,
+            dead: !Wh,
+            style: Bh ? void 0 : wh(vh, "ffa"),
+            lead: !Bh && (0, ph.jsx)("span", {
+              className: oh()("ShootingBoardPlace", `Place${Th}`),
+              children: Th
             }),
-            values: [Gk, Vk, Yk]
+            values: [Zh, Rh, nh]
           })
         }
       })
     }
-    var Mk = Ck(66247);
+    var ah = Bh(66090);
 
-    function jk(kk) {
-      return `shooting:${kk}`
+    function Nh(hh) {
+      return `shooting:${hh}`
     }
-    class Lk extends fk.d {
+    class gh extends Lh.d {
       constructor() {
-        super(jk, {
+        super(Nh, {
           hud: {
             wire: null,
             endsAt: 0,
@@ -204,831 +204,831 @@ export const modules = {
           death: null
         })
       }
-      Rd(kk, ek) {
-        switch (kk) {
+      QW(hh, bh) {
+        switch (hh) {
           case "shootingHud":
-            return this.receiveHud(ek), !0;
-          case Sk: {
-            const kk = ek;
+            return this.receiveHud(bh), !0;
+          case Vh: {
+            const hh = bh;
             return this.set("lobby", {
-              wire: kk,
-              startsAt: "lobby" === kk[0] ? (0, Mk.e)(kk[2], this.get("lobby").startsAt) : 0
+              wire: hh,
+              startsAt: "lobby" === hh[0] ? (0, ah.e)(hh[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "shootingRoundEnd": {
-            const kk = ek;
+            const hh = bh;
             return this.set("roundEnd", {
-              wire: kk,
-              lobbyAt: "roundEnd" === kk[0] ? performance.now() + kk[17] : 0
+              wire: hh,
+              lobbyAt: "roundEnd" === hh[0] ? performance.now() + hh[17] : 0
             }), !0
           }
           case "shootingLeaderboard":
-            return this.set("leaderboard", ek), !0;
+            return this.set("leaderboard", bh), !0;
           case "shootingKillfeed":
-            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(ek)]), !0;
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(bh)]), !0;
           case "shootingEvent":
-            return this.receiveEvent(ek), !0;
+            return this.receiveEvent(bh), !0;
           default:
             return !1
         }
       }
-      receiveHud(kk) {
-        var ek;
-        const Ck = this.get("hud"),
-          Xk = (null === (ek = Ck.wire) || void 0 === ek ? void 0 : ek[1]) === kk[1];
-        Ck.wire && !Xk && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
-          wire: kk,
-          endsAt: (0, Mk.e)(kk[4], Xk ? Ck.endsAt : 0),
-          spawnProtectionEndsAt: 0 === kk[13] ? 0 : (0, Mk.e)(kk[13], Ck.spawnProtectionEndsAt)
+      receiveHud(hh) {
+        var bh;
+        const Bh = this.get("hud"),
+          xh = (null === (bh = Bh.wire) || void 0 === bh ? void 0 : bh[1]) === hh[1];
+        Bh.wire && !xh && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: hh,
+          endsAt: (0, ah.e)(hh[4], xh ? Bh.endsAt : 0),
+          spawnProtectionEndsAt: 0 === hh[13] ? 0 : (0, ah.e)(hh[13], Bh.spawnProtectionEndsAt)
         })
       }
-      receiveEvent(kk) {
-        switch (kk[0]) {
+      receiveEvent(hh) {
+        switch (hh[0]) {
           case "kill":
-            this.set("kill", this.entry(kk));
+            this.set("kill", this.entry(hh));
             break;
           case "tier":
-            this.set("tier", this.entry(kk));
+            this.set("tier", this.entry(hh));
             break;
           case "death":
-            this.set("death", this.entry(kk))
+            this.set("death", this.entry(hh))
         }
       }
     }
-    var zk = Ck(66256),
-      hk = Ck(66259),
-      Dk = Ck(66284);
+    var Fh = Bh(66096),
+      sh = Bh(66100),
+      qh = Bh(66119);
 
-    function Ek(kk) {
-      var ek;
+    function zh(hh) {
+      var bh;
       let {
-        store: Ck,
-        votes: Xk,
-        variation: Sk
-      } = kk;
+        store: Bh,
+        votes: xh,
+        variation: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), wk = (0, fk.e)(Ck, "lobby");
-      if ("lobby" !== wk.wire[0]) return null;
-      const ik = wk.wire;
-      return (0, Zk.jsx)(zk.c, {
-        status: (0, Zk.jsx)(sk, {
-          wire: ik,
-          startsAt: wk.startsAt,
-          variation: Sk
+        t: kh
+      } = (0, Hh.D)(), Oh = (0, Lh.e)(Bh, "lobby");
+      if ("lobby" !== Oh.wire[0]) return null;
+      const vh = Oh.wire;
+      return (0, ph.jsx)(Fh.c, {
+        status: (0, ph.jsx)(ch, {
+          wire: vh,
+          startsAt: Oh.startsAt,
+          variation: Vh
         }),
-        cards: ik[9].length > 0 && (0, Zk.jsx)(Dk.e, {
-          maps: ik[9],
-          myVoteWeight: null !== (ek = ik[10]) && void 0 !== ek ? ek : 1,
-          mapAdd: ik[11],
-          votes: Xk,
+        cards: vh[9].length > 0 && (0, ph.jsx)(qh.b, {
+          maps: vh[9],
+          myVoteWeight: null !== (bh = vh[10]) && void 0 !== bh ? bh : 1,
+          mapAdd: vh[11],
+          votes: xh,
           imageDir: "shooting",
-          mutationLabel: kk => "normal" === kk ? null : Tk(Rk[kk])
+          mutationLabel: hh => "normal" === hh ? null : kh(Ch[hh])
         })
       })
     }
-    const sk = (0, Xk.memo)((function(kk) {
+    const ch = (0, xh.memo)((function(hh) {
       let {
-        wire: ek,
-        startsAt: Ck,
-        variation: Xk
-      } = kk;
+        wire: bh,
+        startsAt: Bh,
+        variation: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Qk.D)(), [, Tk, , wk, ik, Gk, Vk, Yk, dk] = ek;
-      return (0, Zk.jsxs)(hk.g, {
-        waiting: "waiting" === Tk,
-        startsAt: Ck,
-        children: ["tdm" === Xk && (0, Zk.jsxs)(Zk.Fragment, {
-          children: [(0, Zk.jsx)(hk.e, {
-            label: Sk(Uk.Blue),
-            count: Vk,
-            cap: Yk,
-            mine: "Blue" === dk,
-            style: yk("Blue", "tdm")
-          }), (0, Zk.jsx)(hk.k, {
-            onPad: "" !== dk
-          }), (0, Zk.jsx)(hk.e, {
-            label: Sk(Uk.Red),
-            count: Gk,
-            cap: Yk,
-            mine: "Red" === dk,
-            style: yk("Red", "tdm")
+        t: Vh
+      } = (0, Hh.D)(), [, kh, , Oh, vh, Zh, Rh, nh, oh] = bh;
+      return (0, ph.jsxs)(sh.d, {
+        waiting: "waiting" === kh,
+        startsAt: Bh,
+        children: ["tdm" === xh && (0, ph.jsxs)(ph.Fragment, {
+          children: [(0, ph.jsx)(sh.b, {
+            label: Vh(lh.Blue),
+            count: Rh,
+            cap: nh,
+            mine: "Blue" === oh,
+            style: wh("Blue", "tdm")
+          }), (0, ph.jsx)(sh.e, {
+            onPad: "" !== oh
+          }), (0, ph.jsx)(sh.b, {
+            label: Vh(lh.Red),
+            count: Zh,
+            cap: nh,
+            mine: "Red" === oh,
+            style: wh("Red", "tdm")
           })]
-        }), "ffa" === Xk && (0, Zk.jsx)(hk.f, {
-          count: wk,
-          max: ik
+        }), "ffa" === xh && (0, ph.jsx)(sh.c, {
+          count: Oh,
+          max: vh
         })]
       })
     }));
-    var Ik = Ck(21),
-      tk = Ck(1994),
-      Wk = Ck(4762);
-    const Hk = "CubeWarfareLoneOfferCovered";
+    var Dh = Bh(19),
+      jh = Bh(1910),
+      eh = Bh(4869);
+    const Gh = "CubeWarfareLoneOfferCovered";
 
-    function vk(kk) {
-      var ek, Ck;
+    function yh(hh) {
+      var bh, Bh;
       let {
-        store: Sk,
-        votes: Tk
-      } = kk;
-      const wk = null !== (ek = null === (Ck = (0, Wk.i)("customButtons")) || void 0 === Ck ? void 0 : Ck.some((kk => "findFullerMatch" === kk.id))) && void 0 !== ek && ek,
-        ik = (0, tk.i)(Vk.e, Tk.getView()),
+        store: Vh,
+        votes: kh
+      } = hh;
+      const Oh = null !== (bh = null === (Bh = (0, eh.h)("customButtons")) || void 0 === Bh ? void 0 : Bh.some((hh => "findFullerMatch" === hh.id))) && void 0 !== bh && bh,
+        vh = (0, jh.i)(Rh.e, kh.getView()),
         {
-          isTouchScreen: Gk,
-          loadingOverlayVisible: Yk
-        } = (0, Ik.r)(["isTouchScreen", "loadingOverlayVisible"]),
-        dk = (0, Xk.useRef)(!1),
-        uk = function() {
-          const kk = (0, Xk.useRef)(-1 / 0),
-            ek = (0, Xk.useRef)(-1 / 0);
-          return (0, Xk.useEffect)((() => {
-            const Ck = ek => {
-                ek.target instanceof Element && ek.target.closest(".MapVoteOverlay") && (kk.current = performance.now())
+          isTouchScreen: Zh,
+          loadingOverlayVisible: nh
+        } = (0, Dh.m)(["isTouchScreen", "loadingOverlayVisible"]),
+        oh = (0, xh.useRef)(!1),
+        Wh = function() {
+          const hh = (0, xh.useRef)(-1 / 0),
+            bh = (0, xh.useRef)(-1 / 0);
+          return (0, xh.useEffect)((() => {
+            const Bh = bh => {
+                bh.target instanceof Element && bh.target.closest(".MapVoteOverlay") && (hh.current = performance.now())
               },
-              Xk = () => {
-                ek.current = performance.now()
+              xh = () => {
+                bh.current = performance.now()
               };
-            return window.addEventListener("pointerdown", Ck, {
+            return window.addEventListener("pointerdown", Bh, {
               capture: !0
-            }), window.addEventListener("pointerup", Xk, {
+            }), window.addEventListener("pointerup", xh, {
               capture: !0
-            }), window.addEventListener("pointercancel", Xk, {
+            }), window.addEventListener("pointercancel", xh, {
               capture: !0
             }), () => {
-              window.removeEventListener("pointerdown", Ck, {
+              window.removeEventListener("pointerdown", Bh, {
                 capture: !0
-              }), window.removeEventListener("pointerup", Xk, {
+              }), window.removeEventListener("pointerup", xh, {
                 capture: !0
-              }), window.removeEventListener("pointercancel", Xk, {
+              }), window.removeEventListener("pointercancel", xh, {
                 capture: !0
               })
             }
-          }), []), (0, Xk.useCallback)((() => {
-            const Ck = performance.now() - kk.current;
-            return Ck < 1500 || ek.current < kk.current && Ck < 1e4
+          }), []), (0, xh.useCallback)((() => {
+            const Bh = performance.now() - hh.current;
+            return Bh < 1500 || bh.current < hh.current && Bh < 1e4
           }), [])
         }(),
-        Kk = wk && !ik.hidden,
-        Qk = (0, fk.e)(Sk, "lobby").wire;
-      return mk("CubeWarfareLoneOfferPlace", "lobby" === Qk[0] && !0 === Qk[12]), mk("CubeWarfareLoneOffer", wk), (0, Xk.useEffect)((() => {
-        dk.current = wk && Tk.getView().hidden
-      }), [wk, Tk]), (0, Xk.useEffect)((() => {
-        if (!Kk) return;
-        const kk = document.body.classList;
-        kk.add(Hk);
-        const ek = () => {
-          const ek = function() {
-            var kk;
-            const ek = null === (kk = document.querySelector(".MapVoteStrip")) || void 0 === kk ? void 0 : kk.getBoundingClientRect();
-            if (!ek) return !1;
-            const Ck = [...document.querySelectorAll(".CustomIcon, .CustomIconDescription")].map((kk => kk.getBoundingClientRect())).filter((kk => kk.height > 0));
-            if (0 === Ck.length) return null;
-            return Ck.some((kk => ek.left - 4 < kk.right && kk.left < ek.right + 4 && ek.top - 4 < kk.bottom && kk.top < ek.bottom + 4))
+        Th = Oh && !vh.hidden,
+        Hh = (0, Lh.e)(Vh, "lobby").wire;
+      return Ph("CubeWarfareLoneOfferPlace", "lobby" === Hh[0] && !0 === Hh[12]), Ph("CubeWarfareLoneOffer", Oh), (0, xh.useEffect)((() => {
+        oh.current = Oh && kh.getView().hidden
+      }), [Oh, kh]), (0, xh.useEffect)((() => {
+        if (!Th) return;
+        const hh = document.body.classList;
+        hh.add(Gh);
+        const bh = () => {
+          const bh = function() {
+            var hh;
+            const bh = null === (hh = document.querySelector(".MapVoteStrip")) || void 0 === hh ? void 0 : hh.getBoundingClientRect();
+            if (!bh) return !1;
+            const Bh = [...document.querySelectorAll(".CustomIcon, .CustomIconDescription")].map((hh => hh.getBoundingClientRect())).filter((hh => hh.height > 0));
+            if (0 === Bh.length) return null;
+            return Bh.some((hh => bh.left - 4 < hh.right && hh.left < bh.right + 4 && bh.top - 4 < hh.bottom && hh.top < bh.bottom + 4))
           }();
-          if (!0 === ek && Gk && !dk.current && !uk() && null === document.querySelector(".MapVoteStrip .MapVoteCards[hidden]")) return dk.current = !0, void Tk.setHidden(!0);
-          kk.toggle(Hk, !1 !== ek)
+          if (!0 === bh && Zh && !oh.current && !Wh() && null === document.querySelector(".MapVoteStrip .MapVoteCards[hidden]")) return oh.current = !0, void kh.setHidden(!0);
+          hh.toggle(Gh, !1 !== bh)
         };
-        let Ck = 0,
-          Xk = 0;
-        const Sk = () => {
-            ek(), Ck = performance.now() < Xk ? requestAnimationFrame(Sk) : 0
+        let Bh = 0,
+          xh = 0;
+        const Vh = () => {
+            bh(), Bh = performance.now() < xh ? requestAnimationFrame(Vh) : 0
           },
-          wk = () => {
-            Xk = performance.now() + 600, 0 === Ck && (Ck = requestAnimationFrame(Sk))
+          Oh = () => {
+            xh = performance.now() + 600, 0 === Bh && (Bh = requestAnimationFrame(Vh))
           },
-          ik = () => {
-            kk.add(Hk), wk()
+          vh = () => {
+            hh.add(Gh), Oh()
           };
-        wk();
-        const Vk = setInterval(ek, 250);
-        return window.addEventListener("resize", ik), () => {
-          clearInterval(Vk), cancelAnimationFrame(Ck), window.removeEventListener("resize", ik), kk.remove(Hk)
+        Oh();
+        const Rh = setInterval(bh, 250);
+        return window.addEventListener("resize", vh), () => {
+          clearInterval(Rh), cancelAnimationFrame(Bh), window.removeEventListener("resize", vh), hh.remove(Gh)
         }
-      }), [Kk, Yk, Gk, Tk, uk]), null
+      }), [Th, nh, Zh, kh, Wh]), null
     }
 
-    function mk(kk, ek) {
-      (0, Xk.useLayoutEffect)((() => {
-        if (ek) return document.body.classList.add(kk), () => {
-          document.body.classList.remove(kk)
+    function Ph(hh, bh) {
+      (0, xh.useLayoutEffect)((() => {
+        if (bh) return document.body.classList.add(hh), () => {
+          document.body.classList.remove(hh)
         }
-      }), [kk, ek])
+      }), [hh, bh])
     }
-    var Ok = Ck(42994),
-      gk = Ck(7323),
-      Nk = Ck(2921),
-      Bk = Ck(1579),
-      Fk = Ck(66293);
-    const ke = (0, Xk.memo)((function(kk) {
+    var rh = Bh(42768),
+      Uh = Bh(7145),
+      Ah = Bh(2802),
+      Mh = Bh(1546),
+      Eh = Bh(66128);
+    const uh = (0, xh.memo)((function(hh) {
       let {
-        wire: ek,
-        endsAt: Ck,
-        leaderboard: Sk
-      } = kk;
+        wire: bh,
+        endsAt: Bh,
+        leaderboard: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), {
-        isTouchScreen: wk
-      } = (0, Ik.r)(["isTouchScreen"]), [ik, Gk] = (0, Xk.useState)(null), [Vk, Yk] = (0, Xk.useState)(null), {
-        top: dk
-      } = (0, gk.O)(Vk, ik, wk);
-      (0, Fk.b)(ik, dk);
-      const [, , uk, Kk, , Jk, Pk, xk, ck, Ak, yk] = ek, Uk = Jk > 0 ? Tk("cubeWarfareHud:firstTo", {
-        target: Jk
-      }) : Tk("cubeWarfareHud:timeLeft");
-      return (0, Zk.jsxs)("div", {
-        ref: Gk,
+        t: kh
+      } = (0, Hh.D)(), {
+        isTouchScreen: Oh
+      } = (0, Dh.m)(["isTouchScreen"]), [vh, Zh] = (0, xh.useState)(null), [Rh, nh] = (0, xh.useState)(null), {
+        top: oh
+      } = (0, Uh.Y)(Rh, vh, Oh);
+      (0, Eh.e)(vh, oh);
+      const [, , Wh, Th, , th, fh, Xh, Kh, mh, wh] = bh, lh = th > 0 ? kh("cubeWarfareHud:firstTo", {
+        target: th
+      }) : kh("cubeWarfareHud:timeLeft");
+      return (0, ph.jsxs)("div", {
+        ref: Zh,
         className: "CubeWarfareScoreBarContainer",
-        style: null === dk ? void 0 : {
-          top: dk
+        style: null === oh ? void 0 : {
+          top: oh
         },
-        children: [(0, Zk.jsxs)("div", {
-          ref: Yk,
+        children: [(0, ph.jsxs)("div", {
+          ref: nh,
           className: "CubeWarfareScoreBar",
-          children: ["tdm" === Ak[0] && (0, Zk.jsx)(Xe, {
-            myTeam: Pk,
-            redScore: Ak[1],
-            blueScore: Ak[2],
-            leaderboard: Sk,
-            target: "diamonds" === Kk ? Jk : 0,
-            clock: (0, Zk.jsx)(Ce, {
-              endsAt: Ck,
-              label: Uk
+          children: ["tdm" === mh[0] && (0, ph.jsx)(Bb, {
+            myTeam: fh,
+            redScore: mh[1],
+            blueScore: mh[2],
+            leaderboard: Vh,
+            target: "diamonds" === Th ? th : 0,
+            clock: (0, ph.jsx)(bb, {
+              endsAt: Bh,
+              label: lh
             })
-          }), "ffa" === Ak[0] && (0, Zk.jsx)(Se, {
-            myTeam: Pk,
-            myScore: ck,
-            myRank: Ak[1],
-            playerCount: Ak[2],
-            leader: Ak[3],
-            second: Ak[4],
-            spectating: xk,
-            target: Jk,
-            clock: (0, Zk.jsx)(Ce, {
-              endsAt: Ck,
-              label: Uk
+          }), "ffa" === mh[0] && (0, ph.jsx)(xb, {
+            myTeam: fh,
+            myScore: Kh,
+            myRank: mh[1],
+            playerCount: mh[2],
+            leader: mh[3],
+            second: mh[4],
+            spectating: Xh,
+            target: th,
+            clock: (0, ph.jsx)(bb, {
+              endsAt: Bh,
+              label: lh
             })
           })]
-        }), null !== yk && (0, Zk.jsxs)(ee, {
-          children: [(0, Zk.jsx)("span", {
-            children: Tk("cubeWarfareHud:gungameKills", {
-              kills: yk[0],
-              target: Jk
+        }), null !== wh && (0, ph.jsxs)(hb, {
+          children: [(0, ph.jsx)("span", {
+            children: kh("cubeWarfareHud:gungameKills", {
+              kills: wh[0],
+              target: th
             })
-          }), "" !== yk[2] && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsx)("span", {
+          }), "" !== wh[2] && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsx)("span", {
               "aria-hidden": !0,
               children: "\xb7"
-            }), (0, Zk.jsx)("span", {
-              children: Tk("cubeWarfareHud:nextWeapon")
-            }), (0, Zk.jsx)("span", {
+            }), (0, ph.jsx)("span", {
+              children: kh("cubeWarfareHud:nextWeapon")
+            }), (0, ph.jsx)("span", {
               className: "CubeWarfareScoreLineItem",
-              children: (0, Zk.jsx)(Nk.d, {
-                itemName: yk[2],
+              children: (0, ph.jsx)(Ah.e, {
+                itemName: wh[2],
                 amount: 0,
                 gunTransform: "none"
               })
             })]
           })]
-        }), null === yk && "diamonds" === Kk && (0, Zk.jsxs)(ee, {
-          children: [(0, Zk.jsx)("span", {
+        }), null === wh && "diamonds" === Th && (0, ph.jsxs)(hb, {
+          children: [(0, ph.jsx)("span", {
             className: "CubeWarfareScoreLineItem",
-            children: (0, Zk.jsx)(Nk.d, {
+            children: (0, ph.jsx)(Ah.e, {
               itemName: "Diamond",
               amount: 0
             })
-          }), (0, Zk.jsx)("span", {
-            children: Tk("cubeWarfareHud:collectDiamonds")
+          }), (0, ph.jsx)("span", {
+            children: kh("cubeWarfareHud:collectDiamonds")
           })]
-        }), null === yk && "diamonds" !== Kk && "tdm" === uk && !xk && (0, Zk.jsxs)(ee, {
-          children: [(0, Zk.jsx)("span", {
-            children: Tk("cubeWarfareHud:yourScore")
-          }), (0, Zk.jsx)("b", {
-            children: ck
+        }), null === wh && "diamonds" !== Th && "tdm" === Wh && !Xh && (0, ph.jsxs)(hb, {
+          children: [(0, ph.jsx)("span", {
+            children: kh("cubeWarfareHud:yourScore")
+          }), (0, ph.jsx)("b", {
+            children: Kh
           })]
         })]
       })
     }));
 
-    function ee(kk) {
+    function hb(hh) {
       let {
-        children: ek
-      } = kk;
-      return (0, Zk.jsx)(Bk.e, {
+        children: bh
+      } = hh;
+      return (0, ph.jsx)(Mh.c, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareScoreLine SmallTextBold",
-        children: ek
+        children: bh
       })
     }
 
-    function Ce(kk) {
+    function bb(hh) {
       let {
-        endsAt: ek,
-        label: Ck
-      } = kk;
-      const Xk = (0, Kk.g)(ek);
-      return (0, Zk.jsxs)(Bk.e, {
+        endsAt: bh,
+        label: Bh
+      } = hh;
+      const xh = (0, Th.i)(bh);
+      return (0, ph.jsxs)(Mh.c, {
         level: 3,
         className: "CubeWarfareClock",
-        children: [(0, Zk.jsx)("div", {
-          className: dk()("CubeWarfareClockTime", {
-            Urgent: Xk < 60
+        children: [(0, ph.jsx)("div", {
+          className: oh()("CubeWarfareClockTime", {
+            Urgent: xh < 60
           }),
-          children: (0, Kk.c)(Xk)
-        }), (0, Zk.jsx)("div", {
+          children: (0, Th.d)(xh)
+        }), (0, ph.jsx)("div", {
           className: "CubeWarfareClockLabel",
-          children: Ck
+          children: Bh
         })]
       })
     }
 
-    function Xe(kk) {
+    function Bb(hh) {
       const {
-        t: ek
-      } = (0, Qk.D)(), Ck = ek => kk.leaderboard.filter((kk => kk[2] === ek)), Xk = {
+        t: bh
+      } = (0, Hh.D)(), Bh = bh => hh.leaderboard.filter((hh => hh[2] === bh)), xh = {
         team: "Red",
-        name: ek(Uk.Red),
-        score: kk.redScore,
-        members: Ck("Red")
-      }, Sk = {
+        name: bh(lh.Red),
+        score: hh.redScore,
+        members: Bh("Red")
+      }, Vh = {
         team: "Blue",
-        name: ek(Uk.Blue),
-        score: kk.blueScore,
-        members: Ck("Blue")
-      }, [Tk, wk] = "Blue" === kk.myTeam ? [Sk, Xk] : [Xk, Sk], ik = (Ck, Xk) => (0, Zk.jsxs)(Bk.e, {
+        name: bh(lh.Blue),
+        score: hh.blueScore,
+        members: Bh("Blue")
+      }, [kh, Oh] = "Blue" === hh.myTeam ? [Vh, xh] : [xh, Vh], vh = (Bh, xh) => (0, ph.jsxs)(Mh.c, {
         level: 3,
         surface: "hud",
-        className: dk()("CubeWarfareSide", Xk, `Team-${Ck.team}`, {
-          Mine: Ck.team === kk.myTeam
+        className: oh()("CubeWarfareSide", xh, `Team-${Bh.team}`, {
+          Mine: Bh.team === hh.myTeam
         }),
-        style: yk(Ck.team, "tdm"),
-        children: [Ck.team === kk.myTeam && (0, Zk.jsx)("span", {
+        style: wh(Bh.team, "tdm"),
+        children: [Bh.team === hh.myTeam && (0, ph.jsx)("span", {
           className: "CubeWarfareYouTag",
-          children: ek("shootingOverlays:you")
-        }), (0, Zk.jsx)("div", {
+          children: bh("shootingOverlays:you")
+        }), (0, ph.jsx)("div", {
           className: "CubeWarfareHeads",
-          children: Ck.members.map((kk => {
-            let [ek, , , , , , Ck] = kk;
-            return (0, Zk.jsx)("span", {
-              className: dk()("CubeWarfareHead", {
-                Dead: !Ck
+          children: Bh.members.map((hh => {
+            let [bh, , , , , , Bh] = hh;
+            return (0, ph.jsx)("span", {
+              className: oh()("CubeWarfareHead", {
+                Dead: !Bh
               }),
-              children: (0, Zk.jsx)(Pk.b, {
-                playerId: ek
+              children: (0, ph.jsx)(fh.e, {
+                playerId: bh
               })
-            }, ek)
+            }, bh)
           }))
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "CubeWarfareSideText",
-          children: [(0, Zk.jsx)("div", {
+          children: [(0, ph.jsx)("div", {
             className: "CubeWarfareSideName",
-            children: (0, Zk.jsx)("span", {
+            children: (0, ph.jsx)("span", {
               className: "CubeWarfareSideLabel",
-              children: Ck.name
+              children: Bh.name
             })
-          }), (0, Zk.jsx)("div", {
+          }), (0, ph.jsx)("div", {
             className: "CubeWarfareSideScore SmallTextBold",
-            children: Ck.score
+            children: Bh.score
           })]
-        }), (0, Zk.jsx)(oe, {
-          score: Ck.score,
-          target: kk.target
+        }), (0, ph.jsx)(Vb, {
+          score: Bh.score,
+          target: hh.target
         })]
       });
-      return (0, Zk.jsxs)(Zk.Fragment, {
-        children: [ik(Tk, "Left"), kk.clock, ik(wk, "Right")]
+      return (0, ph.jsxs)(ph.Fragment, {
+        children: [vh(kh, "Left"), hh.clock, vh(Oh, "Right")]
       })
     }
 
-    function Se(kk) {
-      var ek;
+    function xb(hh) {
+      var bh;
       const {
-        t: Ck
-      } = (0, Qk.D)(), Xk = (0, Pk.q)(), Sk = null !== (ek = kk.second) && void 0 !== ek ? ek : kk.spectating || kk.playerCount > 1 ? kk.leader : null;
-      return (0, Zk.jsxs)(Zk.Fragment, {
-        children: [!kk.spectating && (0, Zk.jsxs)(Bk.e, {
+        t: Bh
+      } = (0, Hh.D)(), xh = (0, fh.o)(), Vh = null !== (bh = hh.second) && void 0 !== bh ? bh : hh.spectating || hh.playerCount > 1 ? hh.leader : null;
+      return (0, ph.jsxs)(ph.Fragment, {
+        children: [!hh.spectating && (0, ph.jsxs)(Mh.c, {
           level: 3,
           surface: "hud",
-          className: dk()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+          className: oh()("CubeWarfareSide", "Left", "Mine", "Ffa"),
           style: {
-            "--team": (0, xk.kb)(kk.myTeam)
+            "--team": (0, Xh.db)(hh.myTeam)
           },
-          children: [(0, Zk.jsx)("span", {
+          children: [(0, ph.jsx)("span", {
             className: "CubeWarfareYouTag",
-            children: Ck("shootingOverlays:you")
-          }), (0, Zk.jsxs)("div", {
+            children: Bh("shootingOverlays:you")
+          }), (0, ph.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, Zk.jsx)("div", {
+            children: [(0, ph.jsx)("div", {
               className: "CubeWarfareSideName",
-              children: (0, Zk.jsx)("span", {
+              children: (0, ph.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: Ck("cubeWarfareHud:rank", {
-                  rank: kk.myRank
+                children: Bh("cubeWarfareHud:rank", {
+                  rank: hh.myRank
                 })
               })
-            }), (0, Zk.jsx)("div", {
+            }), (0, ph.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: kk.myScore
+              children: hh.myScore
             })]
-          }), (0, Zk.jsx)(oe, {
-            score: kk.myScore,
-            target: kk.target
+          }), (0, ph.jsx)(Vb, {
+            score: hh.myScore,
+            target: hh.target
           })]
-        }), kk.clock, null !== Sk && (0, Zk.jsxs)(Bk.e, {
+        }), hh.clock, null !== Vh && (0, ph.jsxs)(Mh.c, {
           level: 3,
           surface: "hud",
-          className: dk()("CubeWarfareSide", "Right", "Ffa"),
-          children: [(0, Zk.jsxs)("div", {
+          className: oh()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, ph.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, Zk.jsxs)("div", {
+            children: [(0, ph.jsxs)("div", {
               className: "CubeWarfareSideName",
-              children: [(0, Zk.jsx)("span", {
+              children: [(0, ph.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: null !== kk.second ? Ck("cubeWarfareHud:second") : Ck("cubeWarfareHud:leader")
-              }), (0, Zk.jsx)("span", {
+                children: null !== hh.second ? Bh("cubeWarfareHud:second") : Bh("cubeWarfareHud:leader")
+              }), (0, ph.jsx)("span", {
                 className: "CubeWarfareSideWho",
-                children: Xk(Sk[1])
+                children: xh(Vh[1])
               })]
-            }), (0, Zk.jsx)("div", {
+            }), (0, ph.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: Sk[2]
+              children: Vh[2]
             })]
-          }), (0, Zk.jsx)(oe, {
-            score: Sk[2],
-            target: kk.target
+          }), (0, ph.jsx)(Vb, {
+            score: Vh[2],
+            target: hh.target
           })]
         })]
       })
     }
 
-    function oe(kk) {
+    function Vb(hh) {
       let {
-        score: ek,
-        target: Ck
-      } = kk;
-      return (0, Zk.jsx)("div", {
-        className: dk()("CubeWarfareStrip", {
-          Progress: Ck > 0
+        score: bh,
+        target: Bh
+      } = hh;
+      return (0, ph.jsx)("div", {
+        className: oh()("CubeWarfareStrip", {
+          Progress: Bh > 0
         }),
-        children: Ck > 0 && (0, Zk.jsx)("i", {
+        children: Bh > 0 && (0, ph.jsx)("i", {
           style: {
-            transform: `scaleX(${Math.min(1,ek/Ck)})`
+            transform: `scaleX(${Math.min(1,bh/Bh)})`
           }
         })
       })
     }
-    var Te = Ck(43062);
-    const we = (0, Xk.memo)((function(kk) {
+    var kb = Bh(42840);
+    const Ob = (0, xh.memo)((function(hh) {
       let {
-        wire: ek
-      } = kk;
+        wire: bh
+      } = hh;
       const {
-        isTouchScreen: Ck
-      } = (0, Ik.r)(["isTouchScreen"]);
-      return Ck ? (0, Zk.jsx)("div", {
+        isTouchScreen: Bh
+      } = (0, Dh.m)(["isTouchScreen"]);
+      return Bh ? (0, ph.jsx)("div", {
         className: "CubeWarfarePerkColumnTouch",
-        children: (0, Zk.jsx)(ie, {
-          wire: ek,
+        children: (0, ph.jsx)(vb, {
+          wire: bh,
           touch: !0
         })
-      }) : (0, Zk.jsx)(Te.f, {
+      }) : (0, ph.jsx)(kb.g, {
         placement: "bottomLeft",
-        children: (0, Zk.jsx)(ie, {
-          wire: ek
+        children: (0, ph.jsx)(vb, {
+          wire: bh
         })
       })
     }));
 
-    function ie(kk) {
+    function vb(hh) {
       let {
-        wire: ek,
-        touch: Ck = !1
-      } = kk;
+        wire: bh,
+        touch: Bh = !1
+      } = hh;
       const {
-        t: Xk
-      } = (0, Qk.D)(), Sk = ek[11], Tk = ek[12], wk = Tk.findIndex((kk => {
-        let [, ek] = kk;
-        return Sk < ek
+        t: xh
+      } = (0, Hh.D)(), Vh = bh[11], kh = bh[12], Oh = kh.findIndex((hh => {
+        let [, bh] = hh;
+        return Vh < bh
       }));
-      return (0, Zk.jsxs)("div", {
+      return (0, ph.jsxs)("div", {
         className: "CubeWarfarePerkColumn",
-        children: [(0, Zk.jsxs)("div", {
+        children: [(0, ph.jsxs)("div", {
           className: "CubeWarfarePerkPoints SmallTextBold",
-          children: [(0, Zk.jsx)(uk.c, {
+          children: [(0, ph.jsx)(Wh.b, {
             name: "crosshairs"
-          }), Sk]
-        }), Tk.map(((kk, ek) => {
-          let [ik, Gk, Vk, Yk, Kk] = kk;
-          const Qk = Sk >= Gk,
-            Jk = 0 === ek ? 0 : Tk[ek - 1][1],
-            Pk = Qk ? 1 : ek === wk ? Math.max(0, (Sk - Jk) / (Gk - Jk)) : 0;
-          return (0, Zk.jsxs)("div", {
-            className: dk()("CubeWarfarePerk", {
-              Active: Kk,
-              Reached: Qk,
-              Next: ek === wk
+          }), Vh]
+        }), kh.map(((hh, bh) => {
+          let [vh, Zh, Rh, nh, Th] = hh;
+          const Hh = Vh >= Zh,
+            th = 0 === bh ? 0 : kh[bh - 1][1],
+            fh = Hh ? 1 : bh === Oh ? Math.max(0, (Vh - th) / (Zh - th)) : 0;
+          return (0, ph.jsxs)("div", {
+            className: oh()("CubeWarfarePerk", {
+              Active: Th,
+              Reached: Hh,
+              Next: bh === Oh
             }),
-            children: [(0, Zk.jsxs)(Bk.e, {
+            children: [(0, ph.jsxs)(Mh.c, {
               level: 3,
               surface: "hud",
               className: "CubeWarfarePerkTile",
-              children: [!Qk && (0, Zk.jsx)("div", {
+              children: [!Hh && (0, ph.jsx)("div", {
                 className: "CubeWarfarePerkFill",
                 style: {
-                  transform: `scaleY(${Pk})`
+                  transform: `scaleY(${fh})`
                 }
-              }), (0, Zk.jsx)(uk.c, {
-                name: Yk || "lock"
+              }), (0, ph.jsx)(Wh.b, {
+                name: nh || "lock"
               })]
-            }), (0, Zk.jsxs)("div", {
+            }), (0, ph.jsxs)("div", {
               className: "CubeWarfarePerkText SmallTextBold",
-              children: [(0, Zk.jsx)("span", {
+              children: [(0, ph.jsx)("span", {
                 className: "CubeWarfarePerkName",
-                children: Vk || Xk("cubeWarfareHud:tier", {
-                  tier: ik
+                children: Rh || xh("cubeWarfareHud:tier", {
+                  tier: vh
                 })
-              }), (0, Zk.jsxs)("small", {
-                children: [Qk && Xk(Kk ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !Qk && !Ck && Xk("cubeWarfareHud:toGo", {
-                  count: Gk - Sk
-                }), !Qk && Ck && (0, Zk.jsxs)(Zk.Fragment, {
-                  children: [(0, Zk.jsx)(uk.c, {
+              }), (0, ph.jsxs)("small", {
+                children: [Hh && xh(Th ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !Hh && !Bh && xh("cubeWarfareHud:toGo", {
+                  count: Zh - Vh
+                }), !Hh && Bh && (0, ph.jsxs)(ph.Fragment, {
+                  children: [(0, ph.jsx)(Wh.b, {
                     name: "crosshairs"
-                  }), " ", Gk]
+                  }), " ", Zh]
                 })]
               })]
             })]
-          }, ik)
+          }, vh)
         }))]
       })
     }
-    var Ge = Ck(66306);
-    const Ve = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+    var Zb = Bh(66137);
+    const Rb = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
 
-    function Ye(kk) {
+    function nb(hh) {
       let {
-        store: ek
-      } = kk;
-      const Ck = Qe((0, fk.e)(ek, "kill"), 2500),
-        Xk = (0, Pk.q)();
-      return Ck ? (0, Zk.jsx)(ue, {
-        victimName: Xk(Ck.wire[2]),
-        headshot: Ck.wire[4],
-        killsThisLife: Ck.wire[5],
-        gold: Ck.wire[6]
-      }, Ck.seq) : null
+        store: bh
+      } = hh;
+      const Bh = Hb((0, Lh.e)(bh, "kill"), 2500),
+        xh = (0, fh.o)();
+      return Bh ? (0, ph.jsx)(Wb, {
+        victimName: xh(Bh.wire[2]),
+        headshot: Bh.wire[4],
+        killsThisLife: Bh.wire[5],
+        gold: Bh.wire[6]
+      }, Bh.seq) : null
     }
 
-    function de(kk) {
+    function ob(hh) {
       let {
-        store: ek
-      } = kk;
-      const Ck = Qe((0, fk.e)(ek, "tier"), 3500);
-      return Ck ? (0, Zk.jsx)(Ke, {
-        tier: Ck.wire[1],
-        perk: Ck.wire[2],
-        icon: Ck.wire[3]
-      }, Ck.seq) : null
+        store: bh
+      } = hh;
+      const Bh = Hb((0, Lh.e)(bh, "tier"), 3500);
+      return Bh ? (0, ph.jsx)(Tb, {
+        tier: Bh.wire[1],
+        perk: Bh.wire[2],
+        icon: Bh.wire[3]
+      }, Bh.seq) : null
     }
 
-    function ue(kk) {
+    function Wb(hh) {
       let {
-        victimName: ek,
-        headshot: Ck,
-        killsThisLife: Xk,
-        gold: Sk
-      } = kk;
+        victimName: bh,
+        headshot: Bh,
+        killsThisLife: xh,
+        gold: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), wk = Ve[Math.min(Xk, Ve.length - 1)];
-      return (0, Zk.jsxs)("div", {
+        t: kh
+      } = (0, Hh.D)(), Oh = Rb[Math.min(xh, Rb.length - 1)];
+      return (0, ph.jsxs)("div", {
         className: "CubeWarfareKillPop",
-        children: [wk && (0, Zk.jsx)("div", {
+        children: [Oh && (0, ph.jsx)("div", {
           className: "CubeWarfareMultiKill SmallTextBold",
-          children: Tk(wk)
-        }), (0, Zk.jsxs)(Bk.e, {
+          children: kh(Oh)
+        }), (0, ph.jsxs)(Mh.c, {
           level: 3,
           surface: "hud",
           className: "CubeWarfareKillLine SmallTextBold",
-          children: [(0, Zk.jsx)("span", {
+          children: [(0, ph.jsx)("span", {
             className: "CubeWarfareKillTag",
-            children: Tk("cubeWarfareHud:eliminated")
-          }), (0, Zk.jsx)("span", {
+            children: kh("cubeWarfareHud:eliminated")
+          }), (0, ph.jsx)("span", {
             className: "CubeWarfareKillName",
-            children: ek
+            children: bh
           })]
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "CubeWarfareKillRewards",
-          children: [Sk > 0 && (0, Zk.jsxs)(Bk.e, {
+          children: [Vh > 0 && (0, ph.jsxs)(Mh.c, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Gold SmallTextBold",
-            children: [`+${Sk}`, (0, Zk.jsx)(uk.c, {
+            children: [`+${Vh}`, (0, ph.jsx)(Wh.b, {
               name: "coins",
               className: "CubeWarfareCoin"
             })]
-          }), Ck && (0, Zk.jsxs)(Bk.e, {
+          }), Bh && (0, ph.jsxs)(Mh.c, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Headshot SmallTextBold",
-            children: [(0, Zk.jsx)(uk.c, {
+            children: [(0, ph.jsx)(Wh.b, {
               name: "crosshairs"
-            }), Tk("shootingOverlays:headshot")]
+            }), kh("shootingOverlays:headshot")]
           })]
         })]
       })
     }
 
-    function Ke(kk) {
+    function Tb(hh) {
       let {
-        tier: ek,
-        perk: Ck,
-        icon: Xk
-      } = kk;
+        tier: bh,
+        perk: Bh,
+        icon: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Qk.D)();
-      return (0, Zk.jsxs)(Bk.e, {
+        t: Vh
+      } = (0, Hh.D)();
+      return (0, ph.jsxs)(Mh.c, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareTierBanner",
-        children: [(0, Zk.jsx)(Bk.e, {
+        children: [(0, ph.jsx)(Mh.c, {
           level: 3,
           className: "CubeWarfareTierIcon",
-          children: (0, Zk.jsx)(uk.c, {
-            name: Xk || "crosshairs"
+          children: (0, ph.jsx)(Wh.b, {
+            name: xh || "crosshairs"
           })
-        }), (0, Zk.jsxs)("div", {
-          children: [(0, Zk.jsx)("div", {
+        }), (0, ph.jsxs)("div", {
+          children: [(0, ph.jsx)("div", {
             className: "CubeWarfareTierTitle",
-            children: Sk("cubeWarfareHud:tierReached", {
-              tier: ek
+            children: Vh("cubeWarfareHud:tierReached", {
+              tier: bh
             })
-          }), (0, Zk.jsx)("div", {
+          }), (0, ph.jsx)("div", {
             className: "CubeWarfareTierPerk SmallTextBold",
-            children: Ck ? Sk("cubeWarfareHud:perkActive", {
-              perk: Ck
-            }) : Sk("cubeWarfareHud:noPerk")
+            children: Bh ? Vh("cubeWarfareHud:perkActive", {
+              perk: Bh
+            }) : Vh("cubeWarfareHud:noPerk")
           })]
         })]
       })
     }
 
-    function Qe(kk, ek) {
-      return (0, Ge.e)(kk ? kk.at + ek : 0), kk && performance.now() - kk.at < ek ? kk : null
+    function Hb(hh, bh) {
+      return (0, Zb.e)(hh ? hh.at + bh : 0), hh && performance.now() - hh.at < bh ? hh : null
     }
 
-    function Je() {
-      var kk, ek;
-      const Ck = null === (kk = (0, Wk.i)("currencyAmounts")) || void 0 === kk || null === (ek = kk.gold) || void 0 === ek ? void 0 : ek.amount,
-        [Sk, Tk] = (0, Xk.useState)(0),
-        wk = (0, Xk.useRef)(Ck);
-      return (0, Xk.useEffect)((() => {
-        void 0 !== Ck && void 0 !== wk.current && Ck > wk.current && Tk((kk => kk + 1)), wk.current = Ck
-      }), [Ck]), void 0 === Ck ? null : (0, Zk.jsx)(Te.f, {
+    function tb() {
+      var hh, bh;
+      const Bh = null === (hh = (0, eh.h)("currencyAmounts")) || void 0 === hh || null === (bh = hh.gold) || void 0 === bh ? void 0 : bh.amount,
+        [Vh, kh] = (0, xh.useState)(0),
+        Oh = (0, xh.useRef)(Bh);
+      return (0, xh.useEffect)((() => {
+        void 0 !== Bh && void 0 !== Oh.current && Bh > Oh.current && kh((hh => hh + 1)), Oh.current = Bh
+      }), [Bh]), void 0 === Bh ? null : (0, ph.jsx)(kb.g, {
         placement: "statBars",
-        children: (0, Zk.jsxs)(Bk.e, {
+        children: (0, ph.jsxs)(Mh.c, {
           level: 3,
           surface: "hud",
-          className: dk()("CubeWarfareWallet SmallTextBold", {
-            Bump: Sk > 0
+          className: oh()("CubeWarfareWallet SmallTextBold", {
+            Bump: Vh > 0
           }),
-          children: [(0, Zk.jsx)(uk.c, {
+          children: [(0, ph.jsx)(Wh.b, {
             name: "coins",
             className: "CubeWarfareCoin"
-          }), Ck]
-        }, Sk)
+          }), Bh]
+        }, Vh)
       })
     }
 
-    function Pe(kk) {
+    function fb(hh) {
       let {
-        endsAt: ek
-      } = kk;
-      return 0 === ek ? null : (0, Zk.jsx)(ce, {
-        endsAt: ek
-      }, ek)
+        endsAt: bh
+      } = hh;
+      return 0 === bh ? null : (0, ph.jsx)(Kb, {
+        endsAt: bh
+      }, bh)
     }
 
-    function xe(kk) {
+    function Xb(hh) {
       let {
-        endsAt: ek
-      } = kk;
-      return (0, Ge.e)(ek), ek <= performance.now() ? null : (0, Zk.jsx)("div", {
+        endsAt: bh
+      } = hh;
+      return (0, Zb.e)(bh), bh <= performance.now() ? null : (0, ph.jsx)("div", {
         className: "CubeWarfareProtectionEdge"
       })
     }
 
-    function ce(kk) {
+    function Kb(hh) {
       let {
-        endsAt: ek
-      } = kk;
+        endsAt: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Qk.D)(), [Sk] = (0, Xk.useState)((() => Math.max(0, ek - performance.now())));
-      return (0, Ge.e)(ek), ek <= performance.now() ? null : (0, Zk.jsxs)(Bk.e, {
+        t: Bh
+      } = (0, Hh.D)(), [Vh] = (0, xh.useState)((() => Math.max(0, bh - performance.now())));
+      return (0, Zb.e)(bh), bh <= performance.now() ? null : (0, ph.jsxs)(Mh.c, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareProtection",
-        children: [(0, Zk.jsx)(uk.c, {
+        children: [(0, ph.jsx)(Wh.b, {
           name: "shield-halved",
           className: "CubeWarfareProtectionIcon"
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "CubeWarfareProtectionText SmallTextBold",
-          children: [Ck("cubeWarfareHud:spawnProtected"), (0, Zk.jsx)("small", {
-            children: Ck("cubeWarfareHud:spawnProtectedHint")
+          children: [Bh("cubeWarfareHud:spawnProtected"), (0, ph.jsx)("small", {
+            children: Bh("cubeWarfareHud:spawnProtectedHint")
           })]
-        }), (0, Zk.jsx)("div", {
+        }), (0, ph.jsx)("div", {
           className: "CubeWarfareProtectionDrain",
           style: {
-            "--cubeWarfareDrainMs": `${Sk}ms`
+            "--cubeWarfareDrainMs": `${Vh}ms`
           }
         })]
       })
     }
-    var Ae = Ck(66301),
-      ye = Ck(2725);
-    const Ue = kk => {
-      var ek;
-      const Ck = null === (ek = kk.attributes.customAttributes) || void 0 === ek ? void 0 : ek.shotsLeft;
-      return "number" === typeof Ck && kk.clipSize ? (0, Zk.jsx)(Re, {
-        item: kk,
-        shotsLeft: Ck,
-        clipSize: kk.clipSize
+    var mb = Bh(66132),
+      wb = Bh(2607);
+    const lb = hh => {
+      var bh;
+      const Bh = null === (bh = hh.attributes.customAttributes) || void 0 === bh ? void 0 : bh.shotsLeft;
+      return "number" === typeof Bh && hh.clipSize ? (0, ph.jsx)(Cb, {
+        item: hh,
+        shotsLeft: Bh,
+        clipSize: hh.clipSize
       }) : null
     };
 
-    function Re(kk) {
+    function Cb(hh) {
       let {
-        item: ek,
-        shotsLeft: Ck,
-        clipSize: Sk
-      } = kk;
+        item: bh,
+        shotsLeft: Bh,
+        clipSize: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), wk = function(kk, ek, Ck) {
-        const [Sk, Tk] = (0, Xk.useState)(null), wk = (0, Xk.useRef)(kk), ik = (0, Xk.useRef)(0);
-        return (0, tk.h)("middleScreenBarInitiate", (kk => {
+        t: kh
+      } = (0, Hh.D)(), Oh = function(hh, bh, Bh) {
+        const [Vh, kh] = (0, xh.useState)(null), Oh = (0, xh.useRef)(hh), vh = (0, xh.useRef)(0);
+        return (0, jh.h)("middleScreenBarInitiate", (hh => {
           let {
-            duration: Ck
-          } = kk;
-          Ck >= 400 && wk.current < ek && Tk({
-            key: ++ik.current,
-            ms: Ck
+            duration: Bh
+          } = hh;
+          Bh >= 400 && Oh.current < bh && kh({
+            key: ++vh.current,
+            ms: Bh
           })
-        })), (0, tk.h)("middleScreenBarRemove", (() => {
-          Tk(null)
-        })), (0, Xk.useEffect)((() => {
-          const ek = kk > wk.current;
-          wk.current = kk, ek && Tk(null)
-        }), [kk]), (0, Xk.useEffect)((() => {
-          Tk(null)
-        }), [Ck]), (0, Xk.useEffect)((() => {
-          if (!Sk) return;
-          const kk = window.setTimeout((() => {
-            Tk(null)
-          }), Sk.ms);
+        })), (0, jh.h)("middleScreenBarRemove", (() => {
+          kh(null)
+        })), (0, xh.useEffect)((() => {
+          const bh = hh > Oh.current;
+          Oh.current = hh, bh && kh(null)
+        }), [hh]), (0, xh.useEffect)((() => {
+          kh(null)
+        }), [Bh]), (0, xh.useEffect)((() => {
+          if (!Vh) return;
+          const hh = window.setTimeout((() => {
+            kh(null)
+          }), Vh.ms);
           return () => {
-            window.clearTimeout(kk)
+            window.clearTimeout(hh)
           }
-        }), [Sk]), Sk
-      }(Ck, Sk, ek.instance), ik = Ck <= Math.ceil(.25 * Sk);
-      return (0, Zk.jsx)(Te.f, {
+        }), [Vh]), Vh
+      }(Bh, Vh, bh.instance), vh = Bh <= Math.ceil(.25 * Vh);
+      return (0, ph.jsx)(kb.g, {
         placement: "statBars",
-        children: (0, Zk.jsxs)(Bk.e, {
+        children: (0, ph.jsxs)(Mh.c, {
           level: 3,
           surface: "hud",
-          className: dk()("CubeWarfareAmmo", {
-            Low: ik,
-            Reloading: null !== wk
+          className: oh()("CubeWarfareAmmo", {
+            Low: vh,
+            Reloading: null !== Oh
           }),
-          children: [null === wk && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsx)("span", {
+          children: [null === Oh && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsx)("span", {
               className: "CubeWarfareAmmoMag SmallTextBold",
-              children: Ck
-            }), (0, Zk.jsx)("span", {
+              children: Bh
+            }), (0, ph.jsx)("span", {
               className: "CubeWarfareAmmoClip SmallTextBold",
-              children: `/ ${Sk}`
+              children: `/ ${Vh}`
             })]
-          }), null !== wk && (0, Zk.jsxs)("span", {
+          }), null !== Oh && (0, ph.jsxs)("span", {
             className: "CubeWarfareAmmoReloading SmallTextBold",
-            children: [Tk("cubeWarfareHud:reloading"), (0, Zk.jsx)("i", {
+            children: [kh("cubeWarfareHud:reloading"), (0, ph.jsx)("i", {
               className: "CubeWarfareAmmoReloadBar",
               style: {
-                "--cubeWarfareReloadMs": `${wk.ms}ms`
+                "--cubeWarfareReloadMs": `${Oh.ms}ms`
               }
-            }, wk.key)]
-          }), (0, Zk.jsx)("span", {
+            }, Oh.key)]
+          }), (0, ph.jsx)("span", {
             className: "CubeWarfareAmmoGun",
-            children: (0, Zk.jsx)(Nk.d, {
-              itemName: ek.name,
+            children: (0, ph.jsx)(Ah.e, {
+              itemName: bh.name,
               amount: 0,
               gunTransform: "none"
             })
-          }), ik && null === wk && (0, Zk.jsx)(ye.c, {
+          }), vh && null === Oh && (0, ph.jsx)(wb.e, {
             noaAction: "ReloadGun",
             className: "CubeWarfareAmmoKey",
             padHidesKey: !0
@@ -1037,624 +1037,624 @@ export const modules = {
       })
     }
 
-    function le(kk) {
+    function ib(hh) {
       let {
-        store: ek
-      } = kk;
-      const Ck = (0, fk.e)(ek, "hud"),
-        Sk = (0, fk.e)(ek, "leaderboard"),
-        Tk = (0, Pk.m)();
-      ! function(kk) {
-        (0, Xk.useEffect)((() => {
-          const ek = (0, Ok.u)({
-              headshot: (ek, Ck) => {
-                var Xk;
-                const Sk = performance.now(),
-                  Tk = kk.get("killfeed").findLast((kk => {
+        store: bh
+      } = hh;
+      const Bh = (0, Lh.e)(bh, "hud"),
+        Vh = (0, Lh.e)(bh, "leaderboard"),
+        kh = (0, fh.k)();
+      ! function(hh) {
+        (0, xh.useEffect)((() => {
+          const bh = (0, rh.v)({
+              headshot: (bh, Bh) => {
+                var xh;
+                const Vh = performance.now(),
+                  kh = hh.get("killfeed").findLast((hh => {
                     let {
-                      at: Xk,
-                      wire: Tk
-                    } = kk;
-                    return Tk[0] === ek && Tk[1] === Ck && Sk - Xk < 3e3
+                      at: xh,
+                      wire: kh
+                    } = hh;
+                    return kh[0] === bh && kh[1] === Bh && Vh - xh < 3e3
                   }));
-                return null !== (Xk = null === Tk || void 0 === Tk ? void 0 : Tk.wire[3]) && void 0 !== Xk && Xk
+                return null !== (xh = null === kh || void 0 === kh ? void 0 : kh.wire[3]) && void 0 !== xh && xh
               },
-              streakLabel: kk => `\xd7${kk}`
+              streakLabel: hh => `\xd7${hh}`
             }),
-            Ck = (0, Ok.s)(Ue);
+            Bh = (0, rh.u)(lb);
           return () => {
-            ek(), Ck()
+            bh(), Bh()
           }
-        }), [kk])
-      }(ek);
-      const wk = Ck.wire;
-      if (!wk || "match" !== wk[1] || Tk) return null;
-      const ik = !wk[7];
-      return (0, Zk.jsxs)("div", {
+        }), [hh])
+      }(bh);
+      const Oh = Bh.wire;
+      if (!Oh || "match" !== Oh[1] || kh) return null;
+      const vh = !Oh[7];
+      return (0, ph.jsxs)("div", {
         className: "CubeWarfareHud",
-        children: [(0, Zk.jsx)(ke, {
-          wire: wk,
-          endsAt: Ck.endsAt,
-          leaderboard: Sk
-        }), ik && (0, Zk.jsxs)(Zk.Fragment, {
-          children: [(0, Zk.jsx)(we, {
-            wire: wk
-          }), (0, Zk.jsx)(pe, {
-            store: ek,
-            protectionEndsAt: Ck.spawnProtectionEndsAt
-          }), (0, Zk.jsx)(Je, {}), (0, Zk.jsx)(xe, {
-            endsAt: Ck.spawnProtectionEndsAt
+        children: [(0, ph.jsx)(uh, {
+          wire: Oh,
+          endsAt: Bh.endsAt,
+          leaderboard: Vh
+        }), vh && (0, ph.jsxs)(ph.Fragment, {
+          children: [(0, ph.jsx)(Ob, {
+            wire: Oh
+          }), (0, ph.jsx)(Yb, {
+            store: bh,
+            protectionEndsAt: Bh.spawnProtectionEndsAt
+          }), (0, ph.jsx)(tb, {}), (0, ph.jsx)(Xb, {
+            endsAt: Bh.spawnProtectionEndsAt
           })]
         })]
       })
     }
 
-    function pe(kk) {
+    function Yb(hh) {
       let {
-        store: ek,
-        protectionEndsAt: Ck
-      } = kk;
+        store: bh,
+        protectionEndsAt: Bh
+      } = hh;
       const {
-        isTouchScreen: Xk
-      } = (0, Ik.r)(["isTouchScreen"]), Sk = (0, tk.i)("aimingOverlay", "none"), Tk = (0, Zk.jsx)(Pe, {
-        endsAt: Ck
-      }), wk = (0, Zk.jsx)(de, {
-        store: ek
-      }), ik = (0, Zk.jsx)(Ye, {
-        store: ek
+        isTouchScreen: xh
+      } = (0, Dh.m)(["isTouchScreen"]), Vh = (0, jh.i)("aimingOverlay", "none"), kh = (0, ph.jsx)(fb, {
+        endsAt: Bh
+      }), Oh = (0, ph.jsx)(ob, {
+        store: bh
+      }), vh = (0, ph.jsx)(nb, {
+        store: bh
       });
-      if (!Xk) return (0, Zk.jsxs)(Ae.d, {
+      if (!xh) return (0, ph.jsxs)(mb.d, {
         place: "OverHotbar",
-        children: [Tk, wk, ik]
+        children: [kh, Oh, vh]
       });
-      const Gk = "sniper" === Sk;
-      return (0, Zk.jsxs)(Zk.Fragment, {
-        children: [(0, Zk.jsxs)(Ae.d, {
+      const Zh = "sniper" === Vh;
+      return (0, ph.jsxs)(ph.Fragment, {
+        children: [(0, ph.jsxs)(mb.d, {
           place: "AboveCrosshair",
-          hidden: Gk,
-          children: [Tk, ik]
-        }), (0, Zk.jsx)(Ae.d, {
+          hidden: Zh,
+          children: [kh, vh]
+        }), (0, ph.jsx)(mb.d, {
           place: "BelowCrosshair",
-          hidden: Gk,
-          children: wk
+          hidden: Zh,
+          children: Oh
         })]
       })
     }
-    var ne = Ck(66319),
-      fe = Ck(447),
-      Ze = Ck(1369),
-      ae = Ck(2007),
-      qe = Ck(66322),
-      be = Ck(66314);
+    var Qb = Bh(66147),
+      Lb = Bh(429),
+      pb = Bh(1334),
+      db = Bh(1924),
+      Ib = Bh(66150),
+      Jb = Bh(66141);
 
-    function re(kk) {
-      var ek;
+    function Sb(hh) {
+      var bh;
       let {
-        store: Ck,
-        variation: Xk,
-        state: Sk
-      } = kk;
+        store: Bh,
+        variation: xh,
+        state: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), wk = (0, fk.e)(Ck, "death"), ik = (0, fk.e)(Ck, "leaderboard"), Gk = (0, Pk.q)(), Vk = (0, be.f)(wk, Sk.alive), [, Yk, dk, Kk, Jk, xk, yk, Uk, Rk] = null !== Vk && void 0 !== Vk ? Vk : [], lk = "player" === Yk && "" !== dk, pk = null === (ek = ik.find((kk => kk[0] === dk))) || void 0 === ek ? void 0 : ek[2];
-      return (0, Zk.jsxs)("div", {
+        t: kh
+      } = (0, Hh.D)(), Oh = (0, Lh.e)(Bh, "death"), vh = (0, Lh.e)(Bh, "leaderboard"), Zh = (0, fh.o)(), Rh = (0, Jb.e)(Oh, Vh.alive), [, nh, oh, Th, th, Xh, wh, lh, Ch] = null !== Rh && void 0 !== Rh ? Rh : [], ih = "player" === nh && "" !== oh, Yh = null === (bh = vh.find((hh => hh[0] === oh))) || void 0 === bh ? void 0 : bh[2];
+      return (0, ph.jsxs)("div", {
         className: "ShootingDeathCard MatchDeathCard",
         style: {
-          "--team": lk && pk ? Ak(pk, Xk) : void 0
+          "--team": ih && Yh ? mh(Yh, xh) : void 0
         },
-        children: [(0, Zk.jsx)(qe.b, {
-          killerId: lk && null !== dk && void 0 !== dk ? dk : null,
-          eyebrow: lk && Tk(`${ck}killedBy`),
-          title: lk ? Gk(null !== Kk && void 0 !== Kk ? Kk : "") : Tk(Me(Yk)),
-          detail: Jk && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsx)("span", {
+        children: [(0, ph.jsx)(Ib.b, {
+          killerId: ih && null !== oh && void 0 !== oh ? oh : null,
+          eyebrow: ih && kh(`${Kh}killedBy`),
+          title: ih ? Zh(null !== Th && void 0 !== Th ? Th : "") : kh(ab(nh)),
+          detail: th && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsx)("span", {
               className: "ShootingDeathGun",
-              children: (0, Zk.jsx)(Nk.d, {
-                itemName: Jk,
+              children: (0, ph.jsx)(Ah.e, {
+                itemName: th,
                 amount: 0,
                 gunTransform: "none"
               })
-            }), (0, Zk.jsx)("span", {
-              children: Jk
-            }), xk && (0, Zk.jsxs)("span", {
+            }), (0, ph.jsx)("span", {
+              children: th
+            }), Xh && (0, ph.jsxs)("span", {
               className: "ShootingDeathHeadshot",
-              children: [(0, Zk.jsx)(uk.c, {
+              children: [(0, ph.jsx)(Wh.b, {
                 name: "crosshairs"
-              }), " ", Tk(`${ck}headshot`)]
+              }), " ", kh(`${Kh}headshot`)]
             })]
           }),
-          state: Sk
-        }), Vk && (0, Zk.jsxs)("div", {
+          state: Vh
+        }), Rh && (0, ph.jsxs)("div", {
           className: "ShootingDeathLife",
-          children: [(0, Zk.jsx)(Pk.f, {
+          children: [(0, ph.jsx)(fh.i, {
             surface: "card",
-            value: String(yk),
-            label: Tk(`${ck}killsThisLife`)
-          }), (0, Zk.jsx)(Pk.f, {
+            value: String(wh),
+            label: kh(`${Kh}killsThisLife`)
+          }), (0, ph.jsx)(fh.i, {
             surface: "card",
-            icon: (0, Zk.jsx)(uk.c, {
+            icon: (0, ph.jsx)(Wh.b, {
               name: "crosshairs"
             }),
-            value: String(Uk),
-            label: Tk(`${ck}streakPoints`)
-          }), (0, Zk.jsx)(Pk.f, {
+            value: String(lh),
+            label: kh(`${Kh}streakPoints`)
+          }), (0, ph.jsx)(fh.i, {
             surface: "card",
-            icon: (0, Zk.jsx)(uk.c, {
+            icon: (0, ph.jsx)(Wh.b, {
               name: "coins"
             }),
-            value: `+${Rk}`,
-            label: Tk(`${ck}goldEarned`),
+            value: `+${Ch}`,
+            label: kh(`${Kh}goldEarned`),
             gold: !0
           })]
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "ShootingDeathActions",
-          children: [(0, Zk.jsx)(ae.d, {
+          children: [(0, ph.jsx)(db.c, {
             className: "ShootingDeathLoadout",
             onClick: () => {
-              Ze.g.openPage(fe.q.SHOP)
+              pb.f.openPage(Lb.o.SHOP)
             },
             touchPressOn: "pointerup",
-            children: (0, Zk.jsxs)("span", {
+            children: (0, ph.jsxs)("span", {
               className: "ShootingDeathLoadoutText",
-              children: [Tk(`${ck}changeLoadout`), (0, Zk.jsx)(ye.c, {
+              children: [kh(`${Kh}changeLoadout`), (0, ph.jsx)(wb.e, {
                 noaAction: "OpenShop",
                 padHidesKey: !0
               })]
             })
-          }), (0, Zk.jsx)("div", {
+          }), (0, ph.jsx)("div", {
             className: "ShootingDeathStatus FullyFancyText",
-            children: Sk.status
+            children: Vh.status
           })]
         })]
       })
     }
 
-    function Me(kk) {
-      switch (kk) {
+    function ab(hh) {
+      switch (hh) {
         case "self":
-          return `${ck}diedSelf`;
+          return `${Kh}diedSelf`;
         case "void":
-          return `${ck}diedVoid`;
+          return `${Kh}diedVoid`;
         default:
           return "respawnPage:youDied"
       }
     }
-    var je = Ck(2816);
-    const Le = [1, 0, 2],
-      ze = [`${ck}place1`, `${ck}place2`, `${ck}place3`],
-      he = [`${ck}place1Short`, `${ck}place2Short`, `${ck}place3Short`],
-      De = {
-        streak: `${ck}reasonTimeUp_streak`,
-        diamonds: `${ck}reasonTimeUp_diamonds`,
-        kills: `${ck}reasonTimeUp_kills`
+    var Nb = Bh(2706);
+    const gb = [1, 0, 2],
+      Fb = [`${Kh}place1`, `${Kh}place2`, `${Kh}place3`],
+      sb = [`${Kh}place1Short`, `${Kh}place2Short`, `${Kh}place3Short`],
+      qb = {
+        streak: `${Kh}reasonTimeUp_streak`,
+        diamonds: `${Kh}reasonTimeUp_diamonds`,
+        kills: `${Kh}reasonTimeUp_kills`
       },
-      Ee = {
+      zb = {
         streak: null,
-        diamonds: `${ck}reasonTarget_diamonds`,
-        kills: `${ck}reasonTarget_kills`
+        diamonds: `${Kh}reasonTarget_diamonds`,
+        kills: `${Kh}reasonTarget_kills`
       };
 
-    function se(kk) {
+    function cb(hh) {
       let {
-        store: ek
-      } = kk;
-      const Ck = (0, fk.e)(ek, "roundEnd"),
-        Xk = (0, fk.e)(ek, "hud").wire,
-        Sk = (0, je.i)("localPlayerAlive"),
-        Tk = (0, Kk.g)(Ck.lobbyAt),
-        wk = (0, Pk.m)();
-      return "roundEnd" !== Ck.wire[0] || !Xk || !Sk || Tk <= 0 || wk ? null : (0, Zk.jsx)(Ie, {
-        wire: Ck.wire,
-        hud: Xk,
-        lobbyAt: Ck.lobbyAt,
-        secondsLeft: Tk
-      }, Ck.lobbyAt)
+        store: bh
+      } = hh;
+      const Bh = (0, Lh.e)(bh, "roundEnd"),
+        xh = (0, Lh.e)(bh, "hud").wire,
+        Vh = (0, Nb.m)("localPlayerAlive"),
+        kh = (0, Th.i)(Bh.lobbyAt),
+        Oh = (0, fh.k)();
+      return "roundEnd" !== Bh.wire[0] || !xh || !Vh || kh <= 0 || Oh ? null : (0, ph.jsx)(Db, {
+        wire: Bh.wire,
+        hud: xh,
+        lobbyAt: Bh.lobbyAt,
+        secondsLeft: kh
+      }, Bh.lobbyAt)
     }
-    const Ie = (0, Xk.memo)((function(kk) {
+    const Db = (0, xh.memo)((function(hh) {
       let {
-        wire: ek,
-        hud: Ck,
-        lobbyAt: Sk,
-        secondsLeft: Tk
-      } = kk;
+        wire: bh,
+        hud: Bh,
+        lobbyAt: Vh,
+        secondsLeft: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, Qk.D)(), [ik] = (0, Xk.useState)((() => Math.max(0, Sk - performance.now()))), Gk = (0, Pk.q)(), [, Vk, Yk, Kk, , Jk, xk, Ak, Rk, lk, , pk, fk, ak, qk, bk, rk, Mk] = ek, [, , jk, Lk, , zk, hk, Dk] = Ck, Ek = "tdm" === jk, sk = kk => kk === hk ? wk(`${ck}teamYours`, {
-        team: wk(Uk[kk])
-      }) : wk(Uk[kk]);
-      return (0, Zk.jsxs)("div", {
-        className: dk()("ShootingResults", "win" === Vk ? "Won" : "Lost"),
+        t: Oh
+      } = (0, Hh.D)(), [vh] = (0, xh.useState)((() => Math.max(0, Vh - performance.now()))), Zh = (0, fh.o)(), [, Rh, nh, Th, , th, Xh, mh, Ch, ih, , Yh, Lh, dh, Ih, Jh, Sh, ah] = bh, [, , Nh, gh, , Fh, sh, qh] = Bh, zh = "tdm" === Nh, ch = hh => hh === sh ? Oh(`${Kh}teamYours`, {
+        team: Oh(lh[hh])
+      }) : Oh(lh[hh]);
+      return (0, ph.jsxs)("div", {
+        className: oh()("ShootingResults", "win" === Rh ? "Won" : "Lost"),
         style: {
-          "--lobbyMs": `${Mk}ms`,
-          "--lobbyElapsedMs": `${Math.max(0,Mk-ik)}ms`
+          "--lobbyMs": `${ah}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,ah-vh)}ms`
         },
-        children: [(0, Zk.jsx)(Pk.e, {
-          children: te(wk, ek, Ek, Dk, Gk)
-        }), (0, Zk.jsxs)("div", {
+        children: [(0, ph.jsx)(fh.h, {
+          children: jb(Oh, bh, zh, qh, Zh)
+        }), (0, ph.jsxs)("div", {
           className: "ShootingResultsScore FullyFancyText",
-          children: [Ek && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsx)("span", {
+          children: [zh && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: sk("Red")
-            }), (0, Zk.jsx)("b", {
-              style: yk("Red", "tdm"),
-              children: Ak
-            }), (0, Zk.jsx)("span", {
+              children: ch("Red")
+            }), (0, ph.jsx)("b", {
+              style: wh("Red", "tdm"),
+              children: mh
+            }), (0, ph.jsx)("span", {
               className: "ShootingResultsDash",
               children: "\u2013"
-            }), (0, Zk.jsx)("b", {
-              style: yk("Blue", "tdm"),
-              children: Rk
-            }), (0, Zk.jsx)("span", {
+            }), (0, ph.jsx)("b", {
+              style: wh("Blue", "tdm"),
+              children: Ch
+            }), (0, ph.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: sk("Blue")
+              children: ch("Blue")
             })]
-          }), !Ek && ("win" === Vk || "" !== Jk) && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsx)("span", {
+          }), !zh && ("win" === Rh || "" !== th) && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: "win" === Vk ? wk(`${ck}youWonWith`) : wk(`${ck}playerWonWith`, {
-                name: Gk(Jk)
+              children: "win" === Rh ? Oh(`${Kh}youWonWith`) : Oh(`${Kh}playerWonWith`, {
+                name: Zh(th)
               })
-            }), (0, Zk.jsx)("b", {
-              style: yk(Kk, "ffa"),
-              children: lk
+            }), (0, ph.jsx)("b", {
+              style: wh(Th, "ffa"),
+              children: ih
             })]
           })]
-        }), (0, Zk.jsx)("div", {
+        }), (0, ph.jsx)("div", {
           className: "ShootingResultsWhy SmallTextBold",
-          children: We(wk, xk, Ek, nk(Lk), zk)
-        }), pk.length > 0 && (0, Zk.jsx)("div", {
+          children: eb(Oh, Xh, zh, Qh(gh), Fh)
+        }), Yh.length > 0 && (0, ph.jsx)("div", {
           className: "ShootingResultsPodium",
-          children: Le.filter((kk => kk < pk.length)).map((kk => (0, Zk.jsx)(He, {
-            entry: pk[kk],
-            place: kk,
-            mvp: pk[kk][0] === fk,
-            tdm: Ek
-          }, kk)))
-        }), !Dk && (0, Zk.jsxs)("div", {
+          children: gb.filter((hh => hh < Yh.length)).map((hh => (0, ph.jsx)(Gb, {
+            entry: Yh[hh],
+            place: hh,
+            mvp: Yh[hh][0] === Lh,
+            tdm: zh
+          }, hh)))
+        }), !qh && (0, ph.jsxs)("div", {
           className: "ShootingResultsYou",
-          children: [(0, Zk.jsx)(Pk.f, {
+          children: [(0, ph.jsx)(fh.i, {
             surface: "hud",
-            value: String(ak),
-            label: wk(`${ck}kills`)
-          }), (0, Zk.jsx)(Pk.f, {
+            value: String(dh),
+            label: Oh(`${Kh}kills`)
+          }), (0, ph.jsx)(fh.i, {
             surface: "hud",
-            value: String(qk),
-            label: wk(`${ck}deaths`)
-          }), (0, Zk.jsx)(Pk.f, {
+            value: String(Ih),
+            label: Oh(`${Kh}deaths`)
+          }), (0, ph.jsx)(fh.i, {
             surface: "hud",
-            icon: (0, Zk.jsx)(uk.c, {
+            icon: (0, ph.jsx)(Wh.b, {
               name: "crosshairs"
             }),
-            value: String(bk),
-            label: wk(`${ck}bestStreak`)
-          }), (0, Zk.jsx)(Pk.f, {
+            value: String(Jh),
+            label: Oh(`${Kh}bestStreak`)
+          }), (0, ph.jsx)(fh.i, {
             surface: "hud",
-            icon: (0, Zk.jsx)(uk.c, {
+            icon: (0, ph.jsx)(Wh.b, {
               name: "coins"
             }),
-            value: `+${rk}`,
-            label: wk(`${ck}goldEarned`),
+            value: `+${Sh}`,
+            label: Oh(`${Kh}goldEarned`),
             gold: !0
           })]
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "ShootingResultsNext SmallTextBold",
-          children: [(0, Zk.jsx)("span", {
-            children: wk(`${ck}backToLobby`, {
-              seconds: String(Tk)
+          children: [(0, ph.jsx)("span", {
+            children: Oh(`${Kh}backToLobby`, {
+              seconds: String(kh)
             })
-          }), (0, Zk.jsx)("span", {
+          }), (0, ph.jsx)("span", {
             className: "ShootingResultsBar",
-            children: (0, Zk.jsx)("i", {})
+            children: (0, ph.jsx)("i", {})
           })]
         })]
       })
     }));
 
-    function te(kk, ek, Ck, Xk, Sk) {
-      const [, Tk, wk, ik, , Gk] = ek;
-      return Xk && Ck ? kk(`${ck}teamWins`, {
-        team: lk(ik) ? kk(Uk[ik]) : ik
-      }) : Xk ? "" === Gk ? kk(`${ck}matchOver`) : kk(`${ck}playerWins`, {
-        name: Sk(Gk)
-      }) : "win" === Tk ? kk(`${ck}victory`) : Ck || 0 === wk ? kk(`${ck}defeat`) : wk <= ze.length ? kk(ze[wk - 1]) : kk(`${ck}placeNth`, {
-        place: String(wk)
+    function jb(hh, bh, Bh, xh, Vh) {
+      const [, kh, Oh, vh, , Zh] = bh;
+      return xh && Bh ? hh(`${Kh}teamWins`, {
+        team: ih(vh) ? hh(lh[vh]) : vh
+      }) : xh ? "" === Zh ? hh(`${Kh}matchOver`) : hh(`${Kh}playerWins`, {
+        name: Vh(Zh)
+      }) : "win" === kh ? hh(`${Kh}victory`) : Bh || 0 === Oh ? hh(`${Kh}defeat`) : Oh <= Fb.length ? hh(Fb[Oh - 1]) : hh(`${Kh}placeNth`, {
+        place: String(Oh)
       })
     }
 
-    function We(kk, ek, Ck, Xk, Sk) {
-      switch (ek) {
+    function eb(hh, bh, Bh, xh, Vh) {
+      switch (bh) {
         case "timeUp":
-          return kk(De[Xk]);
+          return hh(qb[xh]);
         case "target": {
-          const ek = Ee[Xk];
-          return ek && Sk > 0 ? kk(ek, {
-            target: String(Sk)
-          }) : kk(`${ck}reasonTarget`)
+          const bh = zb[xh];
+          return bh && Vh > 0 ? hh(bh, {
+            target: String(Vh)
+          }) : hh(`${Kh}reasonTarget`)
         }
         case "lastTeam":
-          return kk(Ck ? `${ck}reasonLastTeam` : `${ck}reasonLastPlayer`)
+          return hh(Bh ? `${Kh}reasonLastTeam` : `${Kh}reasonLastPlayer`)
       }
     }
 
-    function He(kk) {
+    function Gb(hh) {
       let {
-        entry: ek,
-        place: Ck,
-        mvp: Xk,
-        tdm: Sk
-      } = kk;
+        entry: bh,
+        place: Bh,
+        mvp: xh,
+        tdm: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Qk.D)(), wk = (0, Pk.q)(), [ik, Gk, Vk, Yk, Kk] = ek, Jk = (0, Pk.j)();
-      return (0, Zk.jsxs)(Bk.e, {
+        t: kh
+      } = (0, Hh.D)(), Oh = (0, fh.o)(), [vh, Zh, Rh, nh, Th] = bh, th = (0, fh.j)();
+      return (0, ph.jsxs)(Mh.c, {
         level: 3,
         surface: "page",
-        className: dk()("ShootingPodiumCard", `Place${Ck+1}`, {
-          Mvp: Xk,
-          Mine: ik === Jk,
-          Team: Sk
+        className: oh()("ShootingPodiumCard", `Place${Bh+1}`, {
+          Mvp: xh,
+          Mine: vh === th,
+          Team: Vh
         }),
-        style: Sk ? yk(Vk, "tdm") : void 0,
-        children: [Xk && (0, Zk.jsx)("span", {
+        style: Vh ? wh(Rh, "tdm") : void 0,
+        children: [xh && (0, ph.jsx)("span", {
           className: "ShootingPodiumCrown",
-          children: (0, Zk.jsx)(uk.c, {
+          children: (0, ph.jsx)(Wh.b, {
             name: "crown"
           })
-        }), (0, Zk.jsx)("div", {
+        }), (0, ph.jsx)("div", {
           className: "ShootingPodiumHead",
-          children: (0, Zk.jsx)(Pk.b, {
-            playerId: ik
+          children: (0, ph.jsx)(fh.e, {
+            playerId: vh
           })
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "ShootingPodiumPlace SmallTextBold",
-          children: [Tk(he[Ck]), Xk && ` \xb7 ${Tk(`${ck}mvp`)}`]
-        }), (0, Zk.jsx)("div", {
+          children: [kh(sb[Bh]), xh && ` \xb7 ${kh(`${Kh}mvp`)}`]
+        }), (0, ph.jsx)("div", {
           className: "ShootingPodiumName SmallTextBold",
-          children: wk(Gk)
-        }), (0, Zk.jsx)("div", {
+          children: Oh(Zh)
+        }), (0, ph.jsx)("div", {
           className: "ShootingPodiumStats SmallTextBold",
-          children: Tk(`${ck}podiumStats`, {
-            kills: String(Yk),
-            score: String(Kk)
+          children: kh(`${Kh}podiumStats`, {
+            kills: String(nh),
+            score: String(Th)
           })
         })]
       })
     }
 
-    function ve(kk) {
-      var ek, Ck;
+    function yb(hh) {
+      var bh, Bh;
       let {
-        store: Sk,
-        variation: Tk
-      } = kk;
-      const ik = "lobby" !== (null !== (ek = null === (Ck = (0, fk.e)(Sk, "hud").wire) || void 0 === Ck ? void 0 : Ck[1]) && void 0 !== ek ? ek : "lobby");
-      return (0, ne.b)(ik), (0, Xk.useEffect)((() => (0, wk.L)((kk => (0, Zk.jsx)(re, {
-        store: Sk,
-        variation: Tk,
-        state: kk
-      })))), [Sk, Tk]), (0, Zk.jsx)(se, {
-        store: Sk
+        store: Vh,
+        variation: kh
+      } = hh;
+      const vh = "lobby" !== (null !== (bh = null === (Bh = (0, Lh.e)(Vh, "hud").wire) || void 0 === Bh ? void 0 : Bh[1]) && void 0 !== bh ? bh : "lobby");
+      return (0, Qb.b)(vh), (0, xh.useEffect)((() => (0, Oh.R)((hh => (0, ph.jsx)(Sb, {
+        store: Vh,
+        variation: kh,
+        state: hh
+      })))), [Vh, kh]), (0, ph.jsx)(cb, {
+        store: Vh
       })
     }
 
-    function me(kk) {
-      return (0, Zk.jsxs)(Zk.Fragment, {
-        children: [(0, Zk.jsx)(le, {
-          ...kk
-        }), (0, Zk.jsx)(ve, {
-          ...kk
-        }), (0, Zk.jsx)(Ek, {
-          ...kk
-        }), (0, Zk.jsx)(vk, {
-          ...kk
+    function Pb(hh) {
+      return (0, ph.jsxs)(ph.Fragment, {
+        children: [(0, ph.jsx)(ib, {
+          ...hh
+        }), (0, ph.jsx)(yb, {
+          ...hh
+        }), (0, ph.jsx)(zh, {
+          ...hh
+        }), (0, ph.jsx)(yh, {
+          ...hh
         })]
       })
     }
-    const Oe = "CubeWarfareUi",
-      ge = "CubeWarfareFfa",
-      Ne = function(kk, ek, Ck, Tk) {
+    const rb = "CubeWarfareUi",
+      Ub = "CubeWarfareFfa",
+      Ab = function(hh, bh, Bh, kh) {
         let {
-          localPlayerId: Yk
-        } = Tk;
-        const dk = new Lk,
-          uk = "tdm" === Ck ? "tdm" : "ffa";
-        let Kk = null,
-          Qk = null,
-          Jk = null;
+          localPlayerId: nh
+        } = kh;
+        const oh = new gh,
+          Wh = "tdm" === Bh ? "tdm" : "ffa";
+        let Th = null,
+          Hh = null,
+          th = null;
         return {
-          onCreate: kk => {
-            document.body.classList.add(Oe), document.body.classList.toggle(ge, "ffa" === uk), Qk = new Gk.d(kk, Yk), Jk = (0, Vk.i)(kk), Kk = (0, wk.P)((0, Xk.createElement)(Xk.Fragment, null, (0, Xk.createElement)(ik.c, {
-              controller: Qk
-            }), (0, Xk.createElement)(me, {
-              store: dk,
-              votes: Jk,
-              variation: uk
+          onCreate: hh => {
+            document.body.classList.add(rb), document.body.classList.toggle(Ub, "ffa" === Wh), Hh = new Zh.c(hh, nh), th = (0, Rh.f)(hh), Th = (0, Oh.U)((0, xh.createElement)(xh.Fragment, null, (0, xh.createElement)(vh.b, {
+              controller: Hh
+            }), (0, xh.createElement)(Pb, {
+              store: oh,
+              votes: th,
+              variation: Wh
             })), {
-              content: (0, Xk.createElement)(bk, {
-                store: dk,
-                variation: uk
+              content: (0, xh.createElement)(Jh, {
+                store: oh,
+                variation: Wh
               })
             })
           },
           onClose: () => {
-            var kk, ek, Ck;
-            document.body.classList.remove(Oe, ge), null === (kk = Kk) || void 0 === kk || kk(), Kk = null, null === (ek = Qk) || void 0 === ek || ek.dispose(), Qk = null, null === (Ck = Jk) || void 0 === Ck || Ck.dispose(), Jk = null
+            var hh, bh, Bh;
+            document.body.classList.remove(rb, Ub), null === (hh = Th) || void 0 === hh || hh(), Th = null, null === (bh = Hh) || void 0 === bh || bh.dispose(), Hh = null, null === (Bh = th) || void 0 === Bh || Bh.dispose(), th = null
           },
-          onAfterRender: (kk, ek) => {
-            var Ck;
-            null === (Ck = Qk) || void 0 === Ck || Ck.frame(ek.cameraHeading)
+          onAfterRender: (hh, bh) => {
+            var Bh;
+            null === (Bh = Hh) || void 0 === Bh || Bh.frame(bh.cameraHeading)
           },
-          onReceivedMessageFromServer: (kk, ek) => {
-            if (dk.Rd(kk, ek), kk === Sk) {
-              var Ck;
-              const kk = dk.get("lobby").wire;
-              null === (Ck = Jk) || void 0 === Ck || Ck.onCards("lobby" === kk[0] ? kk[9] : [])
+          onReceivedMessageFromServer: (hh, bh) => {
+            if (oh.QW(hh, bh), hh === Vh) {
+              var Bh;
+              const hh = oh.get("lobby").wire;
+              null === (Bh = th) || void 0 === Bh || Bh.onCards("lobby" === hh[0] ? hh[9] : [])
             }
           }
         }
       }
   },
-  66610: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Tk
+  66407: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => kh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1402);
-    const Tk = (0, Xk.memo)((function(kk) {
+    var xh = Bh(52),
+      Vh = Bh(1364);
+    const kh = (0, xh.memo)((function(hh) {
       let {
-        controller: ek
-      } = kk;
-      return (0, Sk.jsxs)("div", {
+        controller: bh
+      } = hh;
+      return (0, Vh.jsxs)("div", {
         className: "DamageFeedback",
-        ref: ek.bindElement,
-        children: [(0, Sk.jsx)("div", {
+        ref: bh.bindElement,
+        children: [(0, Vh.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, Sk.jsx)("div", {
+          children: (0, Vh.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, Sk.jsx)("div", {
+        }), (0, Vh.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  66602: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Vk
+  66405: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Rh
     });
-    var Xk = Ck(4769),
-      Sk = Ck(26);
-    const Tk = "DamageFeedbackArcsShown",
-      wk = "DamageFeedbackLowShown",
-      ik = .45,
-      Gk = .2;
-    class Vk {
-      constructor(kk, ek) {
+    var xh = Bh(4882),
+      Vh = Bh(23);
+    const kh = "DamageFeedbackArcsShown",
+      Oh = "DamageFeedbackLowShown",
+      vh = .45,
+      Zh = .2;
+    class Rh {
+      constructor(hh, bh) {
         let {
-          arcs: Ck = !0,
-          edgeGlow: Xk = !0,
-          lowHealthShade: Tk = !0,
-          enabled: wk = !0
+          arcs: Bh = !0,
+          edgeGlow: xh = !0,
+          lowHealthShade: kh = !0,
+          enabled: Oh = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = kk, this.localPlayerId = ek, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = hh, this.localPlayerId = bh, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.zT = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = kk => {
-          var ek, Ck;
-          this.clearHits(), this.root = kk, this.lowLayer = null !== (ek = null === kk || void 0 === kk ? void 0 : kk.querySelector(".DamageFeedbackLow")) && void 0 !== ek ? ek : null, this.arcLayer = null !== (Ck = null === kk || void 0 === kk ? void 0 : kk.querySelector(".DamageFeedbackArcs")) && void 0 !== Ck ? Ck : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.LO = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = hh => {
+          var bh, Bh;
+          this.clearHits(), this.root = hh, this.lowLayer = null !== (bh = null === hh || void 0 === hh ? void 0 : hh.querySelector(".DamageFeedbackLow")) && void 0 !== bh ? bh : null, this.arcLayer = null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.querySelector(".DamageFeedbackArcs")) && void 0 !== Bh ? Bh : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: Ck,
-          edgeGlow: Xk,
-          lowHealthShade: Tk
-        }, this.enabled = wk, this.token = Sk.k.subscribe("damagedByOtherPlayer", (kk => {
+          arcs: Bh,
+          edgeGlow: xh,
+          lowHealthShade: kh
+        }, this.enabled = Oh, this.token = Vh.i.subscribe("damagedByOtherPlayer", (hh => {
           let {
-            direction: ek,
-            MT: Ck
-          } = kk;
-          this.onHurt(ek, Ck)
+            direction: bh,
+            YO: Bh
+          } = hh;
+          this.onHurt(bh, Bh)
         })), this.syncHealth(), this.showBodyClasses()
       }
-      HZ(kk) {
-        kk !== this.enabled && (this.enabled = kk, this.showBodyClasses(), kk || this.clearHits(), this.showRoot())
+      vI(hh) {
+        hh !== this.enabled && (this.enabled = hh, this.showBodyClasses(), hh || this.clearHits(), this.showRoot())
       }
-      frame(kk) {
-        this.syncHealth(), this.cameraHeading = kk;
-        for (const ek of this.arcs) this.drawArcAngle(ek)
+      frame(hh) {
+        this.syncHealth(), this.cameraHeading = hh;
+        for (const bh of this.arcs) this.drawArcAngle(bh)
       }
       dispose() {
-        Sk.k.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(Tk, wk)
+        Vh.i.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(kh, Oh)
       }
       showBodyClasses() {
-        document.body.classList.toggle(Tk, this.enabled && this.parts.arcs), document.body.classList.toggle(wk, this.enabled && this.parts.lowHealthShade)
+        document.body.classList.toggle(kh, this.enabled && this.parts.arcs), document.body.classList.toggle(Oh, this.enabled && this.parts.lowHealthShade)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        var kk;
-        const ek = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          Ck = null !== (kk = null === ek || void 0 === ek ? void 0 : ek.watchingId) && void 0 !== kk ? kk : null;
-        Ck !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+        var hh;
+        const bh = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          Bh = null !== (hh = null === bh || void 0 === bh ? void 0 : bh.watchingId) && void 0 !== hh ? hh : null;
+        Bh !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.clearHits()), this.readWatching = Ck);
-        const Sk = (0, Xk.i)(ek, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          Tk = (0, Xk.i)(ek, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          wk = (0, Xk.i)(ek, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(Sk, this.readHealth) && Object.is(Tk, this.readShield) && Object.is(wk, this.readMaxHealth)) return;
-        if (this.readHealth = Sk, this.readShield = Tk, this.readMaxHealth = wk, null === Sk || void 0 === Sk || !wk) return this.lastHealthPool = null, this.maxHealth = null, this.zT = 1, this.dead = !1, void this.drawLow();
-        const ik = Sk + (null !== Tk && void 0 !== Tk ? Tk : 0);
-        if (null !== this.lastHealthPool && ik < this.lastHealthPool) {
-          const kk = performance.now(),
-            ek = (this.lastHealthPool - ik) / wk;
-          this.lastDrop = kk - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + ek,
+        }, this.clearHits()), this.readWatching = Bh);
+        const Vh = (0, xh.f)(bh, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          kh = (0, xh.f)(bh, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          Oh = (0, xh.f)(bh, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(Vh, this.readHealth) && Object.is(kh, this.readShield) && Object.is(Oh, this.readMaxHealth)) return;
+        if (this.readHealth = Vh, this.readShield = kh, this.readMaxHealth = Oh, null === Vh || void 0 === Vh || !Oh) return this.lastHealthPool = null, this.maxHealth = null, this.LO = 1, this.dead = !1, void this.drawLow();
+        const vh = Vh + (null !== kh && void 0 !== kh ? kh : 0);
+        if (null !== this.lastHealthPool && vh < this.lastHealthPool) {
+          const hh = performance.now(),
+            bh = (this.lastHealthPool - vh) / Oh;
+          this.lastDrop = hh - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + bh,
             at: this.lastDrop.at
           } : {
-            frac: ek,
-            at: kk
+            frac: bh,
+            at: hh
           }
         }
-        this.dead = Sk <= 0, this.dead && this.clearHits(), this.lastHealthPool = ik, this.maxHealth = wk, this.zT = Sk > 0 ? Sk / wk : 1, this.drawLow()
+        this.dead = Vh <= 0, this.dead && this.clearHits(), this.lastHealthPool = vh, this.maxHealth = Oh, this.LO = Vh > 0 ? Vh / Oh : 1, this.drawLow()
       }
-      onHurt(kk, ek) {
+      onHurt(hh, bh) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const Ck = Math.min(1, this.takeDamageFrac(ek) / .3);
-        null !== kk && this.parts.arcs && this.showArc(kk, Ck), this.parts.edgeGlow && this.flashEdge(null === kk ? null : kk - this.cameraHeading, .4 + .6 * Ck)
+        const Bh = Math.min(1, this.takeDamageFrac(bh) / .3);
+        null !== hh && this.parts.arcs && this.showArc(hh, Bh), this.parts.edgeGlow && this.flashEdge(null === hh ? null : hh - this.cameraHeading, .4 + .6 * Bh)
       }
-      takeDamageFrac(kk) {
-        if (void 0 !== kk && this.maxHealth) return kk / this.maxHealth;
+      takeDamageFrac(hh) {
+        if (void 0 !== hh && this.maxHealth) return hh / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: ek
+          frac: bh
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, ek
+        }, bh
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const kk = dk((ik - this.zT) / .25),
-          ek = dk((Gk - this.zT) / .15000000000000002),
-          Ck = this.zT < ik;
-        this.lowLayer.classList.toggle("Active", Ck), this.lowLayer.classList.toggle("Critical", this.zT < Gk), this.lowLayer.style.opacity = String(Ck ? .55 + .3 * kk + .15 * ek : 0)
+        const hh = oh((vh - this.LO) / .25),
+          bh = oh((Zh - this.LO) / .15000000000000002),
+          Bh = this.LO < vh;
+        this.lowLayer.classList.toggle("Active", Bh), this.lowLayer.classList.toggle("Critical", this.LO < Zh), this.lowLayer.style.opacity = String(Bh ? .55 + .3 * hh + .15 * bh : 0)
       }
-      showArc(kk, ek) {
-        var Ck, Xk;
+      showArc(hh, bh) {
+        var Bh, xh;
         if (!this.arcLayer) return;
-        let Sk = this.arcs.find((ek => Yk(ek.direction, kk) < .6));
-        if (!Sk) {
-          const ek = document.createElement("div");
-          ek.className = "DamageFeedbackArc", ek.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(ek), Sk = {
-            element: ek,
-            direction: kk,
+        let Vh = this.arcs.find((bh => nh(bh.direction, hh) < .6));
+        if (!Vh) {
+          const bh = document.createElement("div");
+          bh.className = "DamageFeedbackArc", bh.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(bh), Vh = {
+            element: bh,
+            direction: hh,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(Sk)
+          }, this.arcs.push(Vh)
         }
-        Sk.direction = kk, this.drawArcAngle(Sk);
-        const Tk = Sk.fade ? Number(getComputedStyle(Sk.element).opacity) : 0;
-        null === (Ck = Sk.fade) || void 0 === Ck || Ck.cancel(), null === (Xk = Sk.pop) || void 0 === Xk || Xk.cancel(), Sk.element.style.opacity = "1";
-        const wk = Sk.element.animate([{
-          opacity: Tk
+        Vh.direction = hh, this.drawArcAngle(Vh);
+        const kh = Vh.fade ? Number(getComputedStyle(Vh.element).opacity) : 0;
+        null === (Bh = Vh.fade) || void 0 === Bh || Bh.cancel(), null === (xh = Vh.pop) || void 0 === xh || xh.cancel(), Vh.element.style.opacity = "1";
+        const Oh = Vh.element.animate([{
+          opacity: kh
         }, {
           opacity: 1
         }], 144);
-        Sk.fade = wk, Sk.pop = Sk.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * ek
+        Vh.fade = Oh, Vh.pop = Vh.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * bh
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const ik = Sk;
-        wk.onfinish = () => {
-          if (ik.fade !== wk) return;
-          const kk = ik.element.animate([{
+        const vh = Vh;
+        Oh.onfinish = () => {
+          if (vh.fade !== Oh) return;
+          const hh = vh.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1664,120 +1664,120 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          kk.startTime = wk.startTime, ik.fade = kk, kk.onfinish = () => {
-            ik.fade === kk && (ik.element.remove(), uk(this.arcs, ik))
+          hh.startTime = Oh.startTime, vh.fade = hh, hh.onfinish = () => {
+            vh.fade === hh && (vh.element.remove(), Wh(this.arcs, vh))
           }
         }
       }
-      drawArcAngle(kk) {
-        const ek = kk.direction - this.cameraHeading;
-        (null === kk.drawnAngle || Math.abs(ek - kk.drawnAngle) > .005) && (kk.drawnAngle = ek, kk.element.style.rotate = `${ek}rad`)
+      drawArcAngle(hh) {
+        const bh = hh.direction - this.cameraHeading;
+        (null === hh.drawnAngle || Math.abs(bh - hh.drawnAngle) > .005) && (hh.drawnAngle = bh, hh.element.style.rotate = `${bh}rad`)
       }
-      flashEdge(kk, ek) {
-        var Ck, Xk, Sk;
+      flashEdge(hh, bh) {
+        var Bh, xh, Vh;
         if (!this.root) return;
-        let Tk = this.flashes.find((ek => null === ek.angle || null === kk ? ek.angle === kk : Yk(ek.angle, kk) < .5));
-        if (!Tk) {
-          const ek = document.createElement("div");
-          ek.className = "DamageFeedbackFlash";
-          const Ck = ek.appendChild(document.createElement("div"));
-          Ck.className = "DamageFeedbackFlashGlow", this.root.insertBefore(ek, this.arcLayer), Tk = {
-            element: ek,
-            glow: Ck,
-            angle: kk,
+        let kh = this.flashes.find((bh => null === bh.angle || null === hh ? bh.angle === hh : nh(bh.angle, hh) < .5));
+        if (!kh) {
+          const bh = document.createElement("div");
+          bh.className = "DamageFeedbackFlash";
+          const Bh = bh.appendChild(document.createElement("div"));
+          Bh.className = "DamageFeedbackFlashGlow", this.root.insertBefore(bh, this.arcLayer), kh = {
+            element: bh,
+            glow: Bh,
+            angle: hh,
             level: 0,
             animation: null
-          }, this.flashes.push(Tk)
+          }, this.flashes.push(kh)
         }
-        const wk = null === (Ck = Tk.animation) || void 0 === Ck || null === (Xk = Ck.effect) || void 0 === Xk ? void 0 : Xk.getComputedTiming().progress,
-          ik = null === wk || void 0 === wk ? 0 : Tk.level * (1 - wk);
-        Tk.level = Math.min(1, Math.max(ek, ik + .6 * ek)), Tk.angle = kk;
+        const Oh = null === (Bh = kh.animation) || void 0 === Bh || null === (xh = Bh.effect) || void 0 === xh ? void 0 : xh.getComputedTiming().progress,
+          vh = null === Oh || void 0 === Oh ? 0 : kh.level * (1 - Oh);
+        kh.level = Math.min(1, Math.max(bh, vh + .6 * bh)), kh.angle = hh;
         const {
-          x: Gk,
-          y: Vk,
-          rx: dk,
-          ry: Kk
-        } = function(kk, ek) {
-          const Ck = window.innerWidth,
-            Xk = window.innerHeight;
-          if (null === kk) return {
-            x: Ck / 2,
-            y: Xk / 2,
+          x: Zh,
+          y: Rh,
+          rx: oh,
+          ry: Th
+        } = function(hh, bh) {
+          const Bh = window.innerWidth,
+            xh = window.innerHeight;
+          if (null === hh) return {
+            x: Bh / 2,
+            y: xh / 2,
             rx: 0,
             ry: 0
           };
-          const Sk = Math.sin(kk),
-            Tk = -Math.cos(kk),
-            wk = Ck / 2 / Math.max(1e-6, Math.abs(Sk)),
-            ik = Xk / 2 / Math.max(1e-6, Math.abs(Tk)),
-            Gk = Math.min(wk, ik),
-            Vk = Math.round(Ck / 2 + Sk * Gk),
-            Yk = Math.round(Xk / 2 + Tk * Gk),
-            dk = Xk / 100 * (.85 + .25 * ek),
-            uk = wk <= ik,
-            Kk = Math.round((uk ? 30 : 74) * dk),
-            Qk = Math.round((uk ? 58 : 26) * dk);
+          const Vh = Math.sin(hh),
+            kh = -Math.cos(hh),
+            Oh = Bh / 2 / Math.max(1e-6, Math.abs(Vh)),
+            vh = xh / 2 / Math.max(1e-6, Math.abs(kh)),
+            Zh = Math.min(Oh, vh),
+            Rh = Math.round(Bh / 2 + Vh * Zh),
+            nh = Math.round(xh / 2 + kh * Zh),
+            oh = xh / 100 * (.85 + .25 * bh),
+            Wh = Oh <= vh,
+            Th = Math.round((Wh ? 30 : 74) * oh),
+            Hh = Math.round((Wh ? 58 : 26) * oh);
           return {
-            x: Vk,
-            y: Yk,
-            rx: Kk,
-            ry: Qk
+            x: Rh,
+            y: nh,
+            rx: Th,
+            ry: Hh
           }
-        }(kk, Tk.level), {
-          style: Qk
-        } = Tk.glow;
-        Tk.glow.classList.toggle("Everywhere", null === kk), Qk.setProperty("--glowX", `${Gk}px`), Qk.setProperty("--glowY", `${Vk}px`), Qk.setProperty("--glowRx", `${dk}px`), Qk.setProperty("--glowRy", `${Kk}px`), Tk.element.style.transformOrigin = `${Gk}px ${Vk}px`, null === (Sk = Tk.animation) || void 0 === Sk || Sk.cancel();
-        const Jk = Tk.element.animate([{
+        }(hh, kh.level), {
+          style: Hh
+        } = kh.glow;
+        kh.glow.classList.toggle("Everywhere", null === hh), Hh.setProperty("--glowX", `${Zh}px`), Hh.setProperty("--glowY", `${Rh}px`), Hh.setProperty("--glowRx", `${oh}px`), Hh.setProperty("--glowRy", `${Th}px`), kh.element.style.transformOrigin = `${Zh}px ${Rh}px`, null === (Vh = kh.animation) || void 0 === Vh || Vh.cancel();
+        const th = kh.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: Tk.level,
+          opacity: kh.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * Tk.level,
+          opacity: .8 * kh.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * Tk.level
+          duration: 520 + 180 * kh.level
         });
-        Tk.animation = Jk;
-        const Pk = Tk;
-        Jk.onfinish = () => {
-          Pk.animation === Jk && (Pk.element.remove(), uk(this.flashes, Pk))
+        kh.animation = th;
+        const fh = kh;
+        th.onfinish = () => {
+          fh.animation === th && (fh.element.remove(), Wh(this.flashes, fh))
         }
       }
       clearHits() {
-        for (const Xk of this.arcs) {
-          var kk, ek;
-          null === (kk = Xk.fade) || void 0 === kk || kk.cancel(), Xk.fade = null, null === (ek = Xk.pop) || void 0 === ek || ek.cancel(), Xk.element.remove()
+        for (const xh of this.arcs) {
+          var hh, bh;
+          null === (hh = xh.fade) || void 0 === hh || hh.cancel(), xh.fade = null, null === (bh = xh.pop) || void 0 === bh || bh.cancel(), xh.element.remove()
         }
         this.arcs.length = 0;
-        for (const Xk of this.flashes) {
-          var Ck;
-          null === (Ck = Xk.animation) || void 0 === Ck || Ck.cancel(), Xk.element.remove()
+        for (const xh of this.flashes) {
+          var Bh;
+          null === (Bh = xh.animation) || void 0 === Bh || Bh.cancel(), xh.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function Yk(kk, ek) {
-      return Math.abs(Math.atan2(Math.sin(kk - ek), Math.cos(kk - ek)))
+    function nh(hh, bh) {
+      return Math.abs(Math.atan2(Math.sin(hh - bh), Math.cos(hh - bh)))
     }
 
-    function dk(kk) {
-      return Math.max(0, Math.min(1, kk))
+    function oh(hh) {
+      return Math.max(0, Math.min(1, hh))
     }
 
-    function uk(kk, ek) {
-      const Ck = kk.indexOf(ek); - 1 !== Ck && kk.splice(Ck, 1)
+    function Wh(hh, bh) {
+      const Bh = hh.indexOf(bh); - 1 !== Bh && hh.splice(Bh, 1)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

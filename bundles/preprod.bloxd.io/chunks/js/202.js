@@ -1,396 +1,396 @@
 export const id = 202;
 export const ids = [202, 210];
 export const modules = {
-  11193: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      SHADER_PACK_PRESETS: () => Gk,
-      isShaderPackPreset: () => Vk,
-      loadShaderPackPreset: () => dk,
-      shippedPresetOf: () => Yk,
-      toStoredPreset: () => uk,
-      turnOffFailedPreset: () => Qk,
-      withCurrentPreset: () => Kk
+  10911: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      SHADER_PACK_PRESETS: () => Zh,
+      isShaderPackPreset: () => Rh,
+      loadShaderPackPreset: () => oh,
+      shippedPresetOf: () => nh,
+      toStoredPreset: () => Wh,
+      turnOffFailedPreset: () => Hh,
+      withCurrentPreset: () => Th
     });
-    var Xk = Ck(11162),
-      Sk = Ck(11200),
-      Tk = Ck(11207),
-      wk = Ck(1244),
-      ik = Ck(6471);
-    const Gk = ["low", "high", "ultra"];
+    var xh = Bh(10877),
+      Vh = Bh(10913),
+      kh = Bh(10922),
+      Oh = Bh(1204),
+      vh = Bh(6306);
+    const Zh = ["low", "high", "ultra"];
 
-    function Vk(kk) {
-      return Gk.includes(kk)
+    function Rh(hh) {
+      return Zh.includes(hh)
     }
 
-    function Yk(kk) {
-      return Vk(kk.preset) ? kk.preset : void 0
+    function nh(hh) {
+      return Rh(hh.preset) ? hh.preset : void 0
     }
-    async function dk(kk) {
+    async function oh(hh) {
       const {
-        PRESET_SOURCES: ek
-      } = await Ck.e(341).then((() => Ck(44569)));
-      return (0, Xk.c)(ek[kk])
+        PRESET_SOURCES: bh
+      } = await Bh.e(341).then((() => Bh(44324)));
+      return (0, xh.d)(bh[hh])
     }
 
-    function uk(kk, ek, Ck) {
+    function Wh(hh, bh, Bh) {
       return {
-        ...(0, Sk.toStoredShaderPack)(kk, ek),
-        preset: Ck
+        ...(0, Vh.toStoredShaderPack)(hh, bh),
+        preset: Bh
       }
     }
-    async function Kk(kk, ek) {
-      if (!Vk(kk.preset)) return kk;
-      const Ck = await Jk(kk.preset);
-      return null === Ck || Pk(kk, Ck) && !(0, ik.s)(kk.validation) ? kk : await (0, Sk.replaceShaderPack)(kk, Ck, ek) ? Ck : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), kk)
+    async function Th(hh, bh) {
+      if (!Rh(hh.preset)) return hh;
+      const Bh = await th(hh.preset);
+      return null === Bh || fh(hh, Bh) && !(0, vh.s)(hh.validation) ? hh : await (0, Vh.replaceShaderPack)(hh, Bh, bh) ? Bh : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), hh)
     }
-    async function Qk(kk) {
-      var ek, Ck;
-      if (!Vk(kk.preset)) return;
-      const Xk = null !== (0, ik.k)(kk),
-        Gk = Xk ? await Jk(kk.preset) : null,
-        Yk = await (0, Tk.e)(!0);
-      if ((null === Yk || void 0 === Yk ? void 0 : Yk.preset) !== kk.preset) return;
-      if (!Xk && (!0 !== (null === (ek = Yk.validation) || void 0 === ek ? void 0 : ek.ok) || !Pk(Yk, kk))) return;
-      const dk = null !== Gk && void 0 !== Gk ? Gk : Yk,
-        uk = {
-          clientBuild: (0, wk.h)()
+    async function Hh(hh) {
+      var bh, Bh;
+      if (!Rh(hh.preset)) return;
+      const xh = null !== (0, vh.o)(hh),
+        Zh = xh ? await th(hh.preset) : null,
+        nh = await (0, kh.e)(!0);
+      if ((null === nh || void 0 === nh ? void 0 : nh.preset) !== hh.preset) return;
+      if (!xh && (!0 !== (null === (bh = nh.validation) || void 0 === bh ? void 0 : bh.ok) || !fh(nh, hh))) return;
+      const oh = null !== Zh && void 0 !== Zh ? Zh : nh,
+        Wh = {
+          clientBuild: (0, Oh.e)()
         };
-      await (0, Sk.replaceShaderPack)(Yk, {
-        ...dk,
+      await (0, Vh.replaceShaderPack)(nh, {
+        ...oh,
         validation: {
-          ...null !== (Ck = Yk.validation) && void 0 !== Ck ? Ck : ik.c,
+          ...null !== (Bh = nh.validation) && void 0 !== Bh ? Bh : vh.c,
           ok: !1,
-          failedInGame: uk
+          failedInGame: Wh
         }
       }, null)
     }
-    async function Jk(kk) {
+    async function th(hh) {
       try {
-        return uk(await dk(kk), null, kk)
-      } catch (ek) {
-        return console.error(`Failed to load shader pack preset ${kk}`, ek), null
+        return Wh(await oh(hh), null, hh)
+      } catch (bh) {
+        return console.error(`Failed to load shader pack preset ${hh}`, bh), null
       }
     }
 
-    function Pk(kk, ek) {
-      const Ck = Object.keys(kk.files);
-      return JSON.stringify(kk.manifest) === JSON.stringify(ek.manifest) && Ck.length === Object.keys(ek.files).length && Ck.every((Ck => Object.hasOwn(ek.files, Ck) && kk.files[Ck] === ek.files[Ck]))
+    function fh(hh, bh) {
+      const Bh = Object.keys(hh.files);
+      return JSON.stringify(hh.manifest) === JSON.stringify(bh.manifest) && Bh.length === Object.keys(bh.files).length && Bh.every((Bh => Object.hasOwn(bh.files, Bh) && hh.files[Bh] === bh.files[Bh]))
     }
   },
-  11162: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Vk,
-      c: () => Yk
+  10877: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Rh,
+      d: () => nh
     });
-    var Xk = Ck(8863),
-      Sk = Ck(8856),
-      Tk = Ck(6782);
-    const wk = 33554432,
-      ik = 1024,
-      Gk = 65536;
-    async function Vk(kk) {
-      const ek = (0, Tk.p)(kk);
-      if (ek) {
-        if (ek.size > wk) throw new Tk.c("shaderPack:loadZipTooBig", {
-          megabytes: String(wk / 1048576)
+    var xh = Bh(8616),
+      Vh = Bh(8612),
+      kh = Bh(6666);
+    const Oh = 33554432,
+      vh = 1024,
+      Zh = 65536;
+    async function Rh(hh) {
+      const bh = (0, kh.r)(hh);
+      if (bh) {
+        if (bh.size > Oh) throw new kh.e("shaderPack:loadZipTooBig", {
+          megabytes: String(Oh / 1048576)
         });
-        return async function(kk) {
-          return dk((0, Tk.f)(kk, ik).map((ek => ({
-            path: ek.path,
-            read: Ck => (0, Tk.l)(kk, ek, Ck)
+        return async function(hh) {
+          return oh((0, kh.j)(hh, vh).map((bh => ({
+            path: bh.path,
+            read: Bh => (0, kh.p)(hh, bh, Bh)
           }))))
-        }(new Uint8Array(await ek.arrayBuffer()))
+        }(new Uint8Array(await bh.arrayBuffer()))
       }
-      return dk(kk.map((kk => ({
-        path: (0, Tk.j)(kk),
-        read: ek => async function(kk, ek) {
-          return kk.size > ek ? null : new Uint8Array(await kk.arrayBuffer())
-        }(kk, ek)
+      return oh(hh.map((hh => ({
+        path: (0, kh.n)(hh),
+        read: bh => async function(hh, bh) {
+          return hh.size > bh ? null : new Uint8Array(await hh.arrayBuffer())
+        }(hh, bh)
       }))))
     }
-    async function Yk(kk) {
-      return dk(Object.keys(kk).map((ek => {
-        const Ck = (new TextEncoder).encode(kk[ek]);
+    async function nh(hh) {
+      return oh(Object.keys(hh).map((bh => {
+        const Bh = (new TextEncoder).encode(hh[bh]);
         return {
-          path: ek,
-          read: async kk => Ck.byteLength > kk ? null : Ck
+          path: bh,
+          read: async hh => Bh.byteLength > hh ? null : Bh
         }
       })))
     }
-    async function dk(kk) {
-      const ek = function(kk) {
-          const ek = kk.length > 0 ? kk[0].path.indexOf("/") : -1;
-          if (-1 === ek) return kk;
-          const Ck = kk[0].path.slice(0, ek + 1);
-          if (!kk.every((kk => kk.path.startsWith(Ck)))) return kk;
-          return kk.map((kk => ({
-            ...kk,
-            path: kk.path.slice(Ck.length)
+    async function oh(hh) {
+      const bh = function(hh) {
+          const bh = hh.length > 0 ? hh[0].path.indexOf("/") : -1;
+          if (-1 === bh) return hh;
+          const Bh = hh[0].path.slice(0, bh + 1);
+          if (!hh.every((hh => hh.path.startsWith(Bh)))) return hh;
+          return hh.map((hh => ({
+            ...hh,
+            path: hh.path.slice(Bh.length)
           })))
-        }(kk.filter((kk => !(0, Tk.d)(kk.path)))),
-        Ck = ek.filter((kk => "pack.json" === kk.path.toLowerCase()));
-      if (0 === Ck.length) throw new Tk.c("shaderPack:loadNoManifest");
-      if (Ck.length > 1) throw new Tk.c("shaderPack:loadDuplicateManifest");
-      const wk = Ck[0],
-        ik = await wk.read(Gk);
-      if (null === ik) throw new Tk.c("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Gk / 1024)
+        }(hh.filter((hh => !(0, kh.f)(hh.path)))),
+        Bh = bh.filter((hh => "pack.json" === hh.path.toLowerCase()));
+      if (0 === Bh.length) throw new kh.e("shaderPack:loadNoManifest");
+      if (Bh.length > 1) throw new kh.e("shaderPack:loadDuplicateManifest");
+      const Oh = Bh[0],
+        vh = await Oh.read(Zh);
+      if (null === vh) throw new kh.e("shaderPack:loadManifestTooBig", {
+        kilobytes: String(Zh / 1024)
       });
-      const Vk = function(kk) {
-          let ek;
+      const Rh = function(hh) {
+          let bh;
           try {
-            ek = JSON.parse(kk)
-          } catch (Vk) {
-            throw new Tk.c("shaderPack:loadManifestNotJson", {
-              error: Vk.message
+            bh = JSON.parse(hh)
+          } catch (Rh) {
+            throw new kh.e("shaderPack:loadManifestNotJson", {
+              error: Rh.message
             }, {
-              cause: Vk
+              cause: Rh
             })
           }
-          if ("object" !== typeof ek || null === ek || Array.isArray(ek)) throw new Tk.c("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof bh || null === bh || Array.isArray(bh)) throw new kh.e("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: Ck,
-            name: Xk,
-            author: wk,
-            description: ik,
-            keepCircleShadows: Gk
-          } = ek;
-          if (void 0 === Ck) throw new Tk.c("shaderPack:loadNoApiVersion", {
-            version: String(Sk.b)
+            apiVersion: Bh,
+            name: xh,
+            author: Oh,
+            description: vh,
+            keepCircleShadows: Zh
+          } = bh;
+          if (void 0 === Bh) throw new kh.e("shaderPack:loadNoApiVersion", {
+            version: String(Vh.e)
           });
-          if (!(0, Sk.e)(Ck)) throw new Tk.c("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(Ck),
-            version: String(Sk.b)
+          if (!(0, Vh.k)(Bh)) throw new kh.e("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(Bh),
+            version: String(Vh.e)
           });
-          if ("string" !== typeof Xk || "" === Xk.trim()) throw new Tk.c("shaderPack:loadNoName");
-          if (void 0 !== wk && null !== wk && "string" !== typeof wk) throw new Tk.c("shaderPack:loadAuthorNotString");
-          if (void 0 !== ik && null !== ik && "string" !== typeof ik) throw new Tk.c("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Gk && "boolean" !== typeof Gk) throw new Tk.c("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof xh || "" === xh.trim()) throw new kh.e("shaderPack:loadNoName");
+          if (void 0 !== Oh && null !== Oh && "string" !== typeof Oh) throw new kh.e("shaderPack:loadAuthorNotString");
+          if (void 0 !== vh && null !== vh && "string" !== typeof vh) throw new kh.e("shaderPack:loadDescriptionNotString");
+          if (void 0 !== Zh && "boolean" !== typeof Zh) throw new kh.e("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: Ck,
-            name: Xk,
-            author: "string" === typeof wk ? wk : null,
-            description: "string" === typeof ik && "" !== ik.trim() ? ik : null,
-            keepCircleShadows: !0 === Gk
+            apiVersion: Bh,
+            name: xh,
+            author: "string" === typeof Oh ? Oh : null,
+            description: "string" === typeof vh && "" !== vh.trim() ? vh : null,
+            keepCircleShadows: !0 === Zh
           }
-        }(uk(ik, wk.path)),
-        Yk = ek.filter((kk => kk.path.toLowerCase().endsWith(".wgsl"))).sort(((kk, ek) => (0, Xk.o)(kk.path, ek.path)));
-      if (0 === Yk.length) throw new Tk.c("shaderPack:loadNoWgsl");
-      if (Yk.length > Xk.d) throw new Tk.c("shaderPack:loadTooManyWgsl", {
-        count: String(Xk.d)
+        }(Wh(vh, Oh.path)),
+        nh = bh.filter((hh => hh.path.toLowerCase().endsWith(".wgsl"))).sort(((hh, bh) => (0, xh.k)(hh.path, bh.path)));
+      if (0 === nh.length) throw new kh.e("shaderPack:loadNoWgsl");
+      if (nh.length > xh.b) throw new kh.e("shaderPack:loadTooManyWgsl", {
+        count: String(xh.b)
       });
-      const dk = Yk.find(((kk, ek) => ek > 0 && kk.path === Yk[ek - 1].path));
-      if (dk) throw new Tk.c("shaderPack:loadDuplicatePath", {
-        path: dk.path
+      const oh = nh.find(((hh, bh) => bh > 0 && hh.path === nh[bh - 1].path));
+      if (oh) throw new kh.e("shaderPack:loadDuplicatePath", {
+        path: oh.path
       });
-      const Kk = [];
-      let Qk = Xk.h;
-      for (const Sk of Yk) {
-        const kk = await Sk.read(Qk);
-        if (null === kk) throw new Tk.c("shaderPack:loadSourceTooBig", {
-          kilobytes: String(Xk.h / 1024)
+      const Th = [];
+      let Hh = xh.d;
+      for (const Vh of nh) {
+        const hh = await Vh.read(Hh);
+        if (null === hh) throw new kh.e("shaderPack:loadSourceTooBig", {
+          kilobytes: String(xh.d / 1024)
         });
-        Qk -= kk.byteLength, Kk.push({
-          path: Sk.path,
-          source: uk(kk, Sk.path)
+        Hh -= hh.byteLength, Th.push({
+          path: Vh.path,
+          source: Wh(hh, Vh.path)
         })
       }
       return {
-        manifest: Vk,
-        files: Kk
+        manifest: Rh,
+        files: Th
       }
     }
 
-    function uk(kk, ek) {
+    function Wh(hh, bh) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(kk)
-      } catch (Ck) {
-        throw new Tk.c("shaderPack:loadNotUtf8", {
-          path: ek
+        }).decode(hh)
+      } catch (Bh) {
+        throw new kh.e("shaderPack:loadNotUtf8", {
+          path: bh
         }, {
-          cause: Ck
+          cause: Bh
         })
       }
     }
   },
-  11200: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      forgetOwnShaderPack: () => Uk,
-      forgetShaderPackActiveHint: () => jk,
-      isOtherApiVersion: () => qk,
-      isShaderPackActive: () => Zk,
-      loadOwnShaderPack: () => yk,
-      pageShaderPackValidationVersion: () => bk,
-      reconcileStoredShaderPackHint: () => Mk,
-      removeShaderPack: () => nk,
-      removeShaderPackIf: () => fk,
-      replaceShaderPack: () => Rk,
-      restoreOwnShaderPack: () => Ak,
-      saveShaderPack: () => xk,
-      shaderPackNeedsCheck: () => rk,
-      storedPackOutcome: () => ak,
-      storedShaderPackFiles: () => Qk,
-      switchShaderPack: () => ck,
-      toStoredShaderPack: () => Kk
+  10913: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      forgetOwnShaderPack: () => lh,
+      forgetShaderPackActiveHint: () => Nh,
+      isOtherApiVersion: () => Ih,
+      isShaderPackActive: () => ph,
+      loadOwnShaderPack: () => wh,
+      pageShaderPackValidationVersion: () => Jh,
+      reconcileStoredShaderPackHint: () => ah,
+      removeShaderPack: () => Qh,
+      removeShaderPackIf: () => Lh,
+      replaceShaderPack: () => Ch,
+      restoreOwnShaderPack: () => mh,
+      saveShaderPack: () => Xh,
+      shaderPackNeedsCheck: () => Sh,
+      storedPackOutcome: () => dh,
+      storedShaderPackFiles: () => Hh,
+      switchShaderPack: () => Kh,
+      toStoredShaderPack: () => Th
     });
-    var Xk = Ck(8863),
-      Sk = Ck(8856),
-      Tk = Ck(34),
-      wk = Ck(6471),
-      ik = Ck(1108),
-      Gk = Ck(6439),
-      Vk = Ck(11207),
-      Yk = Ck(11176);
-    const dk = "shaderPackOwn";
-    let uk = null;
+    var xh = Bh(8616),
+      Vh = Bh(8612),
+      kh = Bh(34),
+      Oh = Bh(6306),
+      vh = Bh(1052),
+      Zh = Bh(6275),
+      Rh = Bh(10922),
+      nh = Bh(10894);
+    const oh = "shaderPackOwn";
+    let Wh = null;
 
-    function Kk(kk, ek, Ck) {
+    function Th(hh, bh, Bh) {
       return {
-        manifest: kk.manifest,
-        files: (0, Xk.z)(kk.files),
-        validation: ek,
-        ...Ck && {
-          listing: Ck
+        manifest: hh.manifest,
+        files: (0, xh.t)(hh.files),
+        validation: bh,
+        ...Bh && {
+          listing: Bh
         }
       }
     }
 
-    function Qk(kk) {
-      return Object.keys(kk.files).map((ek => ({
-        path: ek,
-        source: kk.files[ek]
+    function Hh(hh) {
+      return Object.keys(hh.files).map((bh => ({
+        path: bh,
+        source: hh.files[bh]
       })))
     }
-    let Jk = Promise.resolve();
+    let th = Promise.resolve();
 
-    function Pk(kk) {
-      const ek = Jk.then(kk);
-      return Jk = ek.catch((() => {})), ek
+    function fh(hh) {
+      const bh = th.then(hh);
+      return th = bh.catch((() => {})), bh
     }
 
-    function xk(kk, ek) {
-      return Pk((async () => {
-        const Ck = await lk(kk, ek);
-        return Ck && void 0 === kk.preset && await Tk.d.removeItem(dk), Ck
+    function Xh(hh, bh) {
+      return fh((async () => {
+        const Bh = await ih(hh, bh);
+        return Bh && void 0 === hh.preset && await kh.c.removeItem(oh), Bh
       }))
     }
 
-    function ck(kk, ek) {
-      return Pk((async () => {
-        const Ck = await (0, Vk.e)(!0);
-        return !(null !== Ck && void 0 === Ck.preset && !await Tk.d.setItem(dk, Ck)) && (null === kk ? (await pk(), !0) : lk(kk, ek))
+    function Kh(hh, bh) {
+      return fh((async () => {
+        const Bh = await (0, Rh.e)(!0);
+        return !(null !== Bh && void 0 === Bh.preset && !await kh.c.setItem(oh, Bh)) && (null === hh ? (await Yh(), !0) : ih(hh, bh))
       }))
     }
 
-    function Ak(kk) {
-      return Pk((async () => {
-        var ek;
-        const Ck = null !== (ek = await Tk.d.getItem(dk)) && void 0 !== ek ? ek : null;
-        return null !== Ck && await lk(Ck, kk) ? (await Tk.d.removeItem(dk), Ck) : null
+    function mh(hh) {
+      return fh((async () => {
+        var bh;
+        const Bh = null !== (bh = await kh.c.getItem(oh)) && void 0 !== bh ? bh : null;
+        return null !== Bh && await ih(Bh, hh) ? (await kh.c.removeItem(oh), Bh) : null
       }))
     }
-    async function yk() {
-      var kk;
-      return null !== (kk = await Tk.d.getItem(dk)) && void 0 !== kk ? kk : null
+    async function wh() {
+      var hh;
+      return null !== (hh = await kh.c.getItem(oh)) && void 0 !== hh ? hh : null
     }
 
-    function Uk() {
-      return Pk((async () => {
-        await Tk.d.removeItem(dk)
-      }))
-    }
-
-    function Rk(kk, ek, Ck) {
-      return Pk((async () => JSON.stringify(await (0, Vk.e)()) === JSON.stringify(kk) && (null === ek ? (await pk(), !0) : lk(ek, Ck))))
-    }
-    async function lk(kk, ek) {
-      const Ck = await Tk.d.setItem(Vk.c, kk);
-      return Ck && Lk(kk, ek), Ck
-    }
-    async function pk() {
-      await Tk.d.removeItem(Vk.c), (0, ik.j)(null)
-    }
-
-    function nk() {
-      return Pk(pk)
-    }
-
-    function fk(kk) {
-      return Pk((async () => {
-        const ek = await (0, Vk.e)(!0);
-        return !(null === ek || !kk(ek)) && (await pk(), !0)
+    function lh() {
+      return fh((async () => {
+        await kh.c.removeItem(oh)
       }))
     }
 
-    function Zk(kk, ek) {
-      return "active" === ak(kk, ek).kind
+    function Ch(hh, bh, Bh) {
+      return fh((async () => JSON.stringify(await (0, Rh.e)()) === JSON.stringify(hh) && (null === bh ? (await Yh(), !0) : ih(bh, Bh))))
+    }
+    async function ih(hh, bh) {
+      const Bh = await kh.c.setItem(Rh.d, hh);
+      return Bh && gh(hh, bh), Bh
+    }
+    async function Yh() {
+      await kh.c.removeItem(Rh.d), (0, vh.j)(null)
     }
 
-    function ak(kk, ek) {
-      var Ck;
-      if (null === kk) return {
+    function Qh() {
+      return fh(Yh)
+    }
+
+    function Lh(hh) {
+      return fh((async () => {
+        const bh = await (0, Rh.e)(!0);
+        return !(null === bh || !hh(bh)) && (await Yh(), !0)
+      }))
+    }
+
+    function ph(hh, bh) {
+      return "active" === dh(hh, bh).kind
+    }
+
+    function dh(hh, bh) {
+      var Bh;
+      if (null === hh) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, wk.h)(kk)) return {
+      if ((0, Oh.k)(hh)) return {
         kind: "active"
       };
-      if (qk(kk)) return {
+      if (Ih(hh)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Ck = kk.validation) || void 0 === Ck ? void 0 : Ck.ok) && (kk.validation.failedInGame || !kk.validation.fromRecheck)) return {
+      if (!1 === (null === (Bh = hh.validation) || void 0 === Bh ? void 0 : Bh.ok) && (hh.validation.failedInGame || !hh.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === ek) return {
+      if (null === bh) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Xk = rk(kk, ek);
-      return !Xk && kk.validation.ok ? {
+      const xh = Sh(hh, bh);
+      return !xh && hh.validation.ok ? {
         kind: "active"
-      } : void 0 !== kk.preset ? {
+      } : void 0 !== hh.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Xk ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: xh ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function qk(kk) {
-      return !(0, Sk.e)(kk.manifest.apiVersion)
+    function Ih(hh) {
+      return !(0, Vh.k)(hh.manifest.apiVersion)
     }
 
-    function bk(kk) {
-      return uk ??= kk.lE((0, Yk.shaderPackTextures)()), uk
+    function Jh(hh) {
+      return Wh ??= hh.Qq((0, nh.shaderPackTextures)()), Wh
     }
 
-    function rk(kk, ek) {
-      var Ck;
-      return (null === (Ck = kk.validation) || void 0 === Ck ? void 0 : Ck.headerVersion) !== bk(ek)
+    function Sh(hh, bh) {
+      var Bh;
+      return (null === (Bh = hh.validation) || void 0 === Bh ? void 0 : Bh.headerVersion) !== Jh(bh)
     }
 
-    function Mk(kk) {
-      return Pk((async () => {
-        const ek = await (0, Vk.e)(!0);
-        (null !== kk || null !== ek && null !== (0, wk.k)(ek)) && Lk(ek, kk)
+    function ah(hh) {
+      return fh((async () => {
+        const bh = await (0, Rh.e)(!0);
+        (null !== hh || null !== bh && null !== (0, Oh.o)(bh)) && gh(bh, hh)
       }))
     }
 
-    function jk() {
-      return Pk((async () => {
-        (0, ik.j)(null)
+    function Nh() {
+      return fh((async () => {
+        (0, vh.j)(null)
       }))
     }
 
-    function Lk(kk, ek) {
-      null !== kk && Zk(kk, ek) && !(0, Gk.shaderPackPresetTestStopsForcing)(kk) ? (0, ik.j)(null !== (0, wk.k)(kk) ? "builtIn" : "active") : (0, ik.j)(null)
+    function gh(hh, bh) {
+      null !== hh && ph(hh, bh) && !(0, Zh.shaderPackPresetTestStopsForcing)(hh) ? (0, vh.j)(null !== (0, Oh.o)(hh) ? "builtIn" : "active") : (0, vh.j)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

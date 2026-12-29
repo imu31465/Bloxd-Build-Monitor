@@ -1,300 +1,300 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  44712: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Xk,
-      h: () => Sk
+  44446: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh,
+      i: () => Vh
     });
-    const Xk = "The world isn't loaded, so no blocks can be seen.",
-      Sk = "The world isn't loaded, so nothing in it can be seen."
+    const xh = "The world isn't loaded, so no blocks can be seen.",
+      Vh = "The world isn't loaded, so nothing in it can be seen."
   },
-  44845: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      B: () => bk,
-      E: () => gk,
-      F: () => zk,
-      G: () => Ek,
-      J: () => Dk,
-      N: () => Ge,
-      O: () => Lk,
-      R: () => Ik,
-      U: () => sk,
-      V: () => jk,
-      X: () => ke,
-      _: () => Se,
-      ab: () => Xe,
-      b: () => oe,
-      bb: () => hk,
-      c: () => Bk,
-      f: () => rk,
-      j: () => Te,
-      m: () => Wk,
-      o: () => Hk,
-      p: () => mk,
-      s: () => vk,
-      w: () => Mk,
-      x: () => tk
+  44587: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      C: () => zh,
+      E: () => qh,
+      G: () => Zb,
+      J: () => gh,
+      K: () => Dh,
+      N: () => ch,
+      O: () => Nh,
+      Q: () => uh,
+      R: () => xb,
+      S: () => Bb,
+      T: () => sh,
+      d: () => Vb,
+      e: () => Mh,
+      f: () => Sh,
+      g: () => kb,
+      h: () => eh,
+      i: () => Gh,
+      k: () => Ph,
+      o: () => yh,
+      q: () => ah,
+      r: () => jh,
+      s: () => Jh,
+      w: () => Uh,
+      y: () => Fh
     });
-    var Xk = Ck(1935),
-      Sk = Ck(1175),
-      Tk = Ck(26),
-      wk = Ck(1627),
-      ik = Ck(4728),
-      Gk = Ck(8398),
-      Vk = Ck(8602),
-      Yk = Ck(981),
-      dk = Ck(7096);
-    let uk, Kk = !1,
-      Qk = !1,
-      Jk = !1,
-      Pk = !1;
-    const xk = 1300,
-      ck = 3e3;
-    let Ak = 0,
-      yk = !1;
-    const Uk = new dk.b(Xe);
-    let Rk = !1,
-      lk = 0;
-    const pk = 2;
-    let nk = !1,
-      fk = !1,
-      Zk = !1;
-    const ak = new Set,
-      qk = new Set;
+    var xh = Bh(1851),
+      Vh = Bh(1123),
+      kh = Bh(23),
+      Oh = Bh(1578),
+      vh = Bh(4835),
+      Zh = Bh(8185),
+      Rh = Bh(8378),
+      nh = Bh(971),
+      oh = Bh(6939);
+    let Wh, Th = !1,
+      Hh = !1,
+      th = !1,
+      fh = !1;
+    const Xh = 1300,
+      Kh = 3e3;
+    let mh = 0,
+      wh = !1;
+    const lh = new oh.e(Bb);
+    let Ch = !1,
+      ih = 0;
+    const Yh = 2;
+    let Qh = !1,
+      Lh = !1,
+      ph = !1;
+    const dh = new Set,
+      Ih = new Set;
 
-    function bk() {
-      return Kk
+    function Jh() {
+      return Th
     }
 
-    function rk() {
-      return Rk
+    function Sh() {
+      return Ch
     }
 
-    function Mk() {
-      return Zk
+    function ah() {
+      return ph
     }
 
-    function jk() {
-      return (0, wk.q)() && !Zk
+    function Nh() {
+      return (0, Oh.E)() && !ph
     }
 
-    function Lk(kk) {
-      let ek = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (kk !== Zk) {
-        Zk = kk;
-        for (const kk of [...qk]) kk(Zk);
-        ek && Xe()
+    function gh(hh) {
+      let bh = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (hh !== ph) {
+        ph = hh;
+        for (const hh of [...Ih]) hh(ph);
+        bh && Bb()
       }
     }
 
-    function zk(kk) {
-      return qk.add(kk), () => {
-        qk.delete(kk)
+    function Fh(hh) {
+      return Ih.add(hh), () => {
+        Ih.delete(hh)
       }
     }
 
-    function hk() {
-      (0, Gk.h)(ik.x.Menu, (0, wk.q)() ? 0 : ik.x.Menu)
+    function sh() {
+      (0, Zh.e)(vh.z.Menu, (0, Oh.E)() ? 0 : vh.z.Menu)
     }
 
-    function Dk() {
-      Rk = !1, lk = 0, hk(), Xe()
+    function qh() {
+      Ch = !1, ih = 0, sh(), Bb()
     }
 
-    function Ek(kk) {
-      return ak.add(kk), () => {
-        ak.delete(kk)
+    function zh(hh) {
+      return dh.add(hh), () => {
+        dh.delete(hh)
       }
     }
 
-    function sk(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-      Qk = !1, kk !== Kk && (Kk = kk, Nk(), Jk = !Kk && nk, Kk ? (mk(), Rk = !1, lk = 0) : jk() && !nk && (Rk = !0), nk = !1, Kk && !jk() && ie(), Ve(ek), Jk && Xe())
+    function ch(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+      Hh = !1, hh !== Th && (Th = hh, Ah(), th = !Th && Qh, Th ? (Ph(), Ch = !1, ih = 0) : Nh() && !Qh && (Ch = !0), Qh = !1, Th && !Nh() && vb(), Rb(bh), th && Bb())
     }
 
-    function Ik(kk) {
-      fk = kk
+    function Dh(hh) {
+      Lh = hh
     }
 
-    function tk() {
-      return fk
+    function jh() {
+      return Lh
     }
 
-    function Wk() {
-      yk = !0
+    function eh() {
+      wh = !0
     }
 
-    function Hk() {
-      yk = !1, Uk.start()
+    function Gh() {
+      wh = !1, lh.start()
     }
 
-    function vk() {
-      document.fullscreenElement ? (Rk = !1, Xe()) : yk = !1
+    function yh() {
+      document.fullscreenElement ? (Ch = !1, Bb()) : wh = !1
     }
 
-    function mk() {
-      yk = !1, Uk.cancel()
+    function Ph() {
+      wh = !1, lh.cancel()
     }
 
-    function Ok() {
-      return yk || Uk.isPending()
+    function rh() {
+      return wh || lh.isPending()
     }
 
-    function gk() {
-      Qk = !1, Pk || !0 !== (0, dk.g)() || (Pk = !0, uk = setTimeout(Fk, xk))
+    function Uh() {
+      Hh = !1, fh || !0 !== (0, oh.n)() || (fh = !0, Wh = setTimeout(Eh, Xh))
     }
 
-    function Nk() {
-      Pk = !1, clearTimeout(uk), uk = void 0
+    function Ah() {
+      fh = !1, clearTimeout(Wh), Wh = void 0
     }
 
-    function Bk() {
-      return (!Qk || performance.now() - Ak > ck) && (Qk = (0, Vk.K)().lockPointer(), Ak = performance.now()), Qk
+    function Mh() {
+      return (!Hh || performance.now() - mh > Kh) && (Hh = (0, Rh.B)().lockPointer(), mh = performance.now()), Hh
     }
 
-    function Fk() {
-      uk = void 0, ee() && Ce() && Bk()
+    function Eh() {
+      Wh = void 0, hb() && bb() && Mh()
     }
-    async function ke() {
-      if ((0, dk.e)()) return;
-      const kk = performance.now() + ck;
+    async function uh() {
+      if ((0, oh.j)()) return;
+      const hh = performance.now() + Kh;
       for (;
-        (Qk || Ok() || void 0 !== uk) && performance.now() < kk;) await (0, Sk.g)()
+        (Hh || rh() || void 0 !== Wh) && performance.now() < hh;) await (0, Vh.g)()
     }
 
-    function ee() {
-      return jk() && !Kk && !Ok() && !fk && !(0, Xk.m)()
+    function hb() {
+      return Nh() && !Th && !rh() && !Lh && !(0, xh.i)()
     }
 
-    function Ce() {
-      return ((0, Yk.g)(navigator.userAgent) ? Boolean(document.fullscreenElement) : Jk) || (0, dk.c)()
+    function bb() {
+      return ((0, nh.d)(navigator.userAgent) ? Boolean(document.fullscreenElement) : th) || (0, oh.f)()
     }
 
-    function Xe() {
-      jk() ? ee() && !Rk && Ce() && Bk() : Kk && !nk && ie()
+    function Bb() {
+      Nh() ? hb() && !Ch && bb() && Mh() : Th && !Qh && vb()
     }
 
-    function Se() {
-      Rk ? (0, dk.e)() ? we() : lk = pk : Xe()
+    function xb() {
+      Ch ? (0, oh.j)() ? Ob() : ih = Yh : Bb()
     }
 
-    function oe() {
-      lk > 0 && 0 === --lk && we()
+    function Vb() {
+      ih > 0 && 0 === --ih && Ob()
     }
 
-    function Te() {
-      lk = 0
+    function kb() {
+      ih = 0
     }
 
-    function we() {
-      ee() && !0 === (0, dk.g)() && Bk()
+    function Ob() {
+      hb() && !0 === (0, oh.n)() && Mh()
     }
 
-    function ie() {
-      nk = !0, (0, Vk.K)().unlockPointer()
+    function vb() {
+      Qh = !0, (0, Rh.B)().unlockPointer()
     }
 
-    function Ge() {
-      Qk = !1, Jk = !1, Nk(), mk(), fk = !1, Rk = !1, lk = 0, nk = !1;
-      const kk = Kk;
-      Kk = !1, kk && Ve(performance.now())
+    function Zb() {
+      Hh = !1, th = !1, Ah(), Ph(), Lh = !1, Ch = !1, ih = 0, Qh = !1;
+      const hh = Th;
+      Th = !1, hh && Rb(performance.now())
     }
 
-    function Ve(kk) {
-      for (const ek of [...ak]) ek(Kk, kk);
-      Tk.k.Xd("pointerLockUpdate", Kk)
+    function Rb(hh) {
+      for (const bh of [...dh]) bh(Th, hh);
+      kh.i.OW("pointerLockUpdate", Th)
     }
   },
-  43558: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Jk,
-      e: () => Pk,
-      g: () => xk,
-      j: () => Yk,
-      k: () => Qk,
-      l: () => uk,
-      o: () => Vk,
-      q: () => Kk,
-      r: () => dk
+  43273: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => th,
+      g: () => fh,
+      k: () => Xh,
+      o: () => nh,
+      p: () => Hh,
+      s: () => Wh,
+      v: () => Rh,
+      w: () => Th,
+      y: () => oh
     });
-    var Xk = Ck(42255);
-    const Sk = {
+    var xh = Bh(41996);
+    const Vh = {
       memoryBytes: () => 0,
       busy: () => !1
     };
-    let Tk = null,
-      wk = null,
-      ik = null,
-      Gk = Sk;
+    let kh = null,
+      Oh = null,
+      vh = null,
+      Zh = Vh;
 
-    function Vk(kk) {
-      Tk = kk
+    function Rh(hh) {
+      kh = hh
     }
 
-    function Yk() {
-      return Tk
+    function nh() {
+      return kh
     }
 
-    function dk(kk) {
-      wk = kk, Gk = null === kk ? Sk : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sk
+    function oh(hh) {
+      Oh = hh, Zh = null === hh ? Vh : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vh
     }
 
-    function uk() {
-      return wk
+    function Wh() {
+      return Oh
     }
 
-    function Kk(kk) {
-      ik = kk
+    function Th(hh) {
+      vh = hh
     }
 
-    function Qk() {
-      return ik
+    function Hh() {
+      return vh
     }
 
-    function Jk() {
-      var kk, ek;
-      return !0 === (null === (kk = wk) || void 0 === kk || null === (ek = kk.currentViewer) || void 0 === ek ? void 0 : ek.inPlayback)
+    function th() {
+      var hh, bh;
+      return !0 === (null === (hh = Oh) || void 0 === hh || null === (bh = hh.currentViewer) || void 0 === bh ? void 0 : bh.inPlayback)
     }
 
-    function Pk(kk, ek, Ck) {
-      let Sk = "off";
-      return !0 === (null === kk || void 0 === kk ? void 0 : kk.recording) ? Sk = "rec" : ek ? Sk = "busy" : !0 === (null === kk || void 0 === kk ? void 0 : kk.clipping) && (Sk = "clip"), "off" === Sk && 0 === Ck ? null : {
-        recState: Sk,
-        recorderMiB: Math.round(Ck / Xk.g)
+    function fh(hh, bh, Bh) {
+      let Vh = "off";
+      return !0 === (null === hh || void 0 === hh ? void 0 : hh.recording) ? Vh = "rec" : bh ? Vh = "busy" : !0 === (null === hh || void 0 === hh ? void 0 : hh.clipping) && (Vh = "clip"), "off" === Vh && 0 === Bh ? null : {
+        recState: Vh,
+        recorderMiB: Math.round(Bh / xh.c)
       }
     }
 
-    function xk() {
-      var kk, ek;
-      return Pk(null !== (kk = null === (ek = wk) || void 0 === ek ? void 0 : ek.recorder.current) && void 0 !== kk ? kk : null, Gk.busy(), Gk.memoryBytes())
+    function Xh() {
+      var hh, bh;
+      return fh(null !== (hh = null === (bh = Oh) || void 0 === bh ? void 0 : bh.recorder.current) && void 0 !== hh ? hh : null, Zh.busy(), Zh.memoryBytes())
     }
   },
-  44703: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Gk
+  44440: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Zh
     });
-    var Xk = Ck(44712),
-      Sk = Ck(43151);
+    var xh = Bh(44446),
+      Vh = Bh(42923);
 
-    function Tk(kk) {
+    function kh(hh) {
       return {
-        current: () => kk,
+        current: () => hh,
         watch: () => () => {}
       }
     }
 
-    function wk() {}
-    const ik = Object.freeze([0, 0, 0]),
-      Gk = {
+    function Oh() {}
+    const vh = Object.freeze([0, 0, 0]),
+      Zh = {
         states: {
-          health: Tk({
+          health: kh({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: Tk({
+          inventory: kh({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -302,59 +302,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: Tk({
+          hotbar: kh({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: Tk({
+          stationItems: kh({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: Tk({}),
-          creativeVisibility: Tk({
+          itemInfo: kh({}),
+          creativeVisibility: kh({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: Tk(null),
-          heldItemAim: Tk({
+          aura: kh(null),
+          heldItemAim: kh({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: Tk(!1),
-          gliderBoostFuel: Tk(0),
-          flight: Tk({
+          crouching: kh(!1),
+          gliderBoostFuel: kh(0),
+          flight: kh({
             canFly: !1,
             flying: !1
           }),
-          crafting: Tk({
+          crafting: kh({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: Tk({
+          players: kh({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: Tk({}),
-          fullInventory: Tk(!1),
-          crosshairTarget: Tk({
+          lobbyLeaderboardRows: kh({}),
+          fullInventory: kh(!1),
+          crosshairTarget: kh({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: Tk(!0),
-          freeCamera: Tk({
+          localPlayerAlive: kh(!0),
+          freeCamera: kh({
             allowed: !1,
             movesFly: !1
           }),
-          replay: Tk(null),
-          replayEdits: Tk(null),
-          replayRecorder: Tk(Sk.e),
-          replayVideoExporting: Tk(!1)
+          replay: kh(null),
+          replayEdits: kh(null),
+          replayRecorder: kh(Vh.e),
+          replayVideoExporting: kh(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -419,92 +419,92 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: wk,
+          selectHotbarSlot: Oh,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: wk,
-          setInventoryOpen: wk,
-          changeIronChestPasskey: wk,
-          dragReplayCamera: wk,
-          applyTemporaryThirdPerson: wk,
-          holdEmoteWheel: wk,
-          recordFlyingMiddleText: wk,
-          focusCrafting: wk,
+          closeChest: Oh,
+          setInventoryOpen: Oh,
+          changeIronChestPasskey: Oh,
+          dragReplayCamera: Oh,
+          applyTemporaryThirdPerson: Oh,
+          holdEmoteWheel: Oh,
+          recordFlyingMiddleText: Oh,
+          focusCrafting: Oh,
           craftRecipe: () => ({
-            CG: 0,
-            ti: null,
+            qZ: 0,
+            LZ: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: wk,
-          setShopOpen: wk,
-          buyShopItem: wk,
-          saveBedwarsQuickBuy: wk,
-          setLobbyPromoShown: wk,
-          lobbyManage: wk,
+          enchantItem: Oh,
+          setShopOpen: Oh,
+          buyShopItem: Oh,
+          saveBedwarsQuickBuy: Oh,
+          setLobbyPromoShown: Oh,
+          lobbyManage: Oh,
           sendChatMessage: () => !1,
-          ignorePlayer: wk,
-          reportPlayer: wk,
-          reportWorldCodeChat: wk,
-          requestDiscordReportKey: wk,
-          reportLobbyOrGame: wk,
-          playEmote: wk,
-          updateMyCosmetic: wk,
-          writeOnBoard: wk,
-          writeBook: wk,
-          writeNameTag: wk,
-          setCustomLobbyBlock: wk,
-          openIronChest: wk,
-          sendCodeCollab: wk,
-          clickCodeBlock: wk,
-          bindCustomButtonKeys: wk,
-          pressCustomButton: wk,
-          moveReplayFreecam: wk,
-          holdReplayFreecamVertical: wk,
-          respawn: wk,
-          wakeUp: wk,
-          requestLeaderboard: wk,
-          completeTask: wk,
-          setServerCookie: wk,
-          achievementRequest: wk,
-          answerUiRequest: wk,
-          chooseRewardedAd: wk,
-          answerCreatorPurchase: wk,
-          setCameraZoom: wk,
-          setFreeCameraMovesFly: wk,
-          setBlockHighlight: wk,
-          setCrosshairInteractPrompt: wk,
-          setLookSensitivity: wk,
-          replayAction: wk,
-          setReplayPlaying: wk,
-          seekReplay: wk,
-          setReplayCameraMode: wk,
-          syncReplayCameraMode: wk,
-          setReplayCameraKeyframe: wk,
-          moveReplayCameraKeyframe: wk,
-          deleteReplayCameraKeyframes: wk,
-          setReplayPlaybackMark: wk,
-          playReplayFromStart: wk,
+          ignorePlayer: Oh,
+          reportPlayer: Oh,
+          reportWorldCodeChat: Oh,
+          requestDiscordReportKey: Oh,
+          reportLobbyOrGame: Oh,
+          playEmote: Oh,
+          updateMyCosmetic: Oh,
+          writeOnBoard: Oh,
+          writeBook: Oh,
+          writeNameTag: Oh,
+          setCustomLobbyBlock: Oh,
+          openIronChest: Oh,
+          sendCodeCollab: Oh,
+          clickCodeBlock: Oh,
+          bindCustomButtonKeys: Oh,
+          pressCustomButton: Oh,
+          moveReplayFreecam: Oh,
+          holdReplayFreecamVertical: Oh,
+          respawn: Oh,
+          wakeUp: Oh,
+          requestLeaderboard: Oh,
+          completeTask: Oh,
+          setServerCookie: Oh,
+          achievementRequest: Oh,
+          answerUiRequest: Oh,
+          chooseRewardedAd: Oh,
+          answerCreatorPurchase: Oh,
+          setCameraZoom: Oh,
+          setFreeCameraMovesFly: Oh,
+          setBlockHighlight: Oh,
+          setCrosshairInteractPrompt: Oh,
+          setLookSensitivity: Oh,
+          replayAction: Oh,
+          setReplayPlaying: Oh,
+          seekReplay: Oh,
+          setReplayCameraMode: Oh,
+          syncReplayCameraMode: Oh,
+          setReplayCameraKeyframe: Oh,
+          moveReplayCameraKeyframe: Oh,
+          deleteReplayCameraKeyframes: Oh,
+          setReplayPlaybackMark: Oh,
+          playReplayFromStart: Oh,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: wk,
-          exportReplayVideo: wk,
-          toggleRecording: wk,
-          saveClip: wk,
-          setRecorderPrefs: wk,
-          setReplayViewerOpen: wk
+          holdReplayForShaderPackFailure: Oh,
+          exportReplayVideo: Oh,
+          toggleRecording: Oh,
+          saveClip: Oh,
+          setRecorderPrefs: Oh,
+          setReplayViewerOpen: Oh
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => Xk.d,
-          worldCodeAiGameState: () => Xk.h
+          worldCodeAiChunk: () => xh.e,
+          worldCodeAiGameState: () => xh.i
         },
         lookups: {
-          localPos: () => ik,
+          localPos: () => vh,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -522,36 +522,36 @@ export const modules = {
         }
       }
   },
-  44638: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      A: () => nk,
-      C: () => lk,
-      E: () => qk,
-      G: () => yk,
-      H: () => Uk,
-      K: () => Pk,
-      M: () => fk,
-      P: () => rk,
-      Q: () => Qk,
-      S: () => hk,
-      U: () => ck,
-      X: () => xk,
-      Y: () => Ak,
-      Z: () => Rk,
-      c: () => Sk,
-      g: () => jk,
-      h: () => Mk,
-      j: () => bk,
-      l: () => Kk,
-      n: () => Jk,
-      p: () => ak,
-      r: () => zk,
-      v: () => pk,
-      y: () => Lk,
-      z: () => Zk
+  44393: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      B: () => Qh,
+      E: () => ih,
+      I: () => Ih,
+      J: () => wh,
+      N: () => lh,
+      Q: () => fh,
+      R: () => Lh,
+      T: () => Sh,
+      W: () => Hh,
+      _: () => sh,
+      c: () => Vh,
+      cb: () => Kh,
+      d: () => Nh,
+      g: () => ah,
+      gb: () => Xh,
+      j: () => Jh,
+      jb: () => mh,
+      k: () => Th,
+      nb: () => Ch,
+      o: () => th,
+      q: () => dh,
+      s: () => Fh,
+      v: () => Yh,
+      x: () => gh,
+      z: () => ph
     });
-    var Xk = Ck(4130);
-    const Sk = {
+    var xh = Bh(4579);
+    const Vh = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -583,148 +583,148 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function Tk(kk, ek) {
-      return !ArrayBuffer.isView(kk) || kk instanceof DataView ? Array.isArray(kk) ? kk.map((kk => ek(kk))) : kk : Array.from(kk, (kk => ek(kk)))
+    function kh(hh, bh) {
+      return !ArrayBuffer.isView(hh) || hh instanceof DataView ? Array.isArray(hh) ? hh.map((hh => bh(hh))) : hh : Array.from(hh, (hh => bh(hh)))
     }
 
-    function wk(kk) {
-      if ("string" !== typeof kk) return kk;
-      for (let ek = 0; ek < kk.length; ek++) {
-        const Ck = kk.charCodeAt(ek);
-        if (Ck >= 55296 && Ck <= 57343) return Gk.decode(ik.encode(kk))
+    function Oh(hh) {
+      if ("string" !== typeof hh) return hh;
+      for (let bh = 0; bh < hh.length; bh++) {
+        const Bh = hh.charCodeAt(bh);
+        if (Bh >= 55296 && Bh <= 57343) return Zh.decode(vh.encode(hh))
       }
-      return kk
+      return hh
     }
-    const ik = new TextEncoder,
-      Gk = new TextDecoder;
+    const vh = new TextEncoder,
+      Zh = new TextDecoder;
 
-    function Vk(kk) {
-      return kk
+    function Rh(hh) {
+      return hh
     }
-    let Yk;
+    let nh;
 
-    function dk(kk) {
-      return null === kk || "object" !== typeof kk ? kk : [wk(kk.policy), wk(kk.zi)]
-    }
-
-    function uk(kk) {
-      return null === kk || "object" !== typeof kk ? kk : [Tk(kk.CT, Vk), Tk(kk.bi, Vk)]
+    function oh(hh) {
+      return null === hh || "object" !== typeof hh ? hh : [Oh(hh.policy), Oh(hh.lZ)]
     }
 
-    function Kk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.Qw), wk(ek.Jw)];
-      var ek
+    function Wh(hh) {
+      return null === hh || "object" !== typeof hh ? hh : [kh(hh.yk, Rh), kh(hh.fZ, Rh)]
     }
 
-    function Qk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [ek.id, ek.accepted];
-      var ek
+    function Th(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.kv), Oh(bh.Ov)];
+      var bh
     }
 
-    function Jk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [ek.VX, wk(ek.YX), ek.dX, wk(ek.QX), ek.cX, ek.AX, ek.sG, wk(ek.IG), wk(ek.tG)];
-      var ek
+    function Hh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.id, bh.accepted];
+      var bh
     }
 
-    function Pk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [Tk(ek.Di, Vk), ek.Ei];
-      var ek
+    function th(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.Zx, Oh(bh.Rx), bh.nx, Oh(bh.Tx), bh.mx, bh.wx, bh.iR, Oh(bh.YR), Oh(bh.QR)];
+      var bh
     }
 
-    function xk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [Tk(ek.xw, (kk => wk(kk))), wk(ek.Aw), ek.yw];
-      var ek
+    function fh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.CZ, Rh), bh.iZ];
+      var bh
     }
 
-    function ck(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [Tk(ek.TG, Vk), wk(ek.wG), wk(ek.iG), ek.GG];
-      var ek
+    function Xh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.Zv, (hh => Oh(hh))), Oh(bh.Rv), bh.nv];
+      var bh
     }
 
-    function Ak(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.CS), wk(ek.XS)];
-      var ek
+    function Kh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.jZ, Rh), Oh(bh.eZ), Oh(bh.GZ), bh.yZ];
+      var bh
     }
 
-    function yk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.QG)];
-      var ek
+    function mh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.RV), Oh(bh.nV)];
+      var bh
     }
 
-    function Uk(kk) {
-      return wk(kk)
+    function wh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.EZ)];
+      var bh
     }
 
-    function Rk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.Wi), wk(ek.Hi), wk(ek.policy), wk(ek.zi), Tk(ek.mi, (kk => wk(kk)))];
-      var ek
+    function lh(hh) {
+      return Oh(hh)
     }
 
-    function lk(kk) {
-      return dk(kk)
+    function Ch(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.pZ), Oh(bh.dZ), Oh(bh.policy), Oh(bh.lZ), kh(bh.IZ, (hh => Oh(hh)))];
+      var bh
     }
 
-    function pk(kk) {
-      return dk(kk)
+    function ih(hh) {
+      return oh(hh)
     }
 
-    function nk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.Pw)];
-      var ek
+    function Yh(hh) {
+      return oh(hh)
     }
 
-    function fk(kk) {
-      return kk
+    function Qh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.vv)];
+      var bh
     }
 
-    function Zk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.Oi), wk(ek.gi)];
-      var ek
+    function Lh(hh) {
+      return hh
     }
 
-    function ak(kk) {
-      return wk(kk)
+    function ph(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.JZ), Oh(bh.SZ)];
+      var bh
     }
 
-    function qk(kk) {
-      return uk(kk)
+    function dh(hh) {
+      return Oh(hh)
     }
 
-    function bk(kk) {
-      return uk(kk)
+    function Ih(hh) {
+      return Wh(hh)
     }
 
-    function rk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.BY)];
-      var ek
+    function Jh(hh) {
+      return Wh(hh)
     }
 
-    function Mk(kk) {
-      return (Yk ??= (0, Xk.h)().map((kk => kk.name)), Yk).map((ek => {
-        return "string" === typeof(Ck = kk[ek]) ? wk(Ck) : Tk(Ck, Vk);
-        var Ck
+    function Sh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.bW)];
+      var bh
+    }
+
+    function ah(hh) {
+      return (nh ??= (0, xh.e)().map((hh => hh.name)), nh).map((bh => {
+        return "string" === typeof(Bh = hh[bh]) ? Oh(Bh) : kh(Bh, Rh);
+        var Bh
       }))
     }
 
-    function jk(kk) {
-      return wk(kk)
+    function Nh(hh) {
+      return Oh(hh)
     }
 
-    function Lk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.Uw), wk(ek.Rw)];
-      var ek
+    function gh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.ov), Oh(bh.Wv)];
+      var bh
     }
 
-    function zk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [wk(ek.Ww), ek.accepted, ek.Hw];
-      var ek
+    function Fh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.Sv), bh.accepted, bh.av];
+      var bh
     }
 
-    function hk(kk) {
-      return null === (ek = kk) || "object" !== typeof ek ? ek : [ek.lw, ek.pw, ek.nw];
-      var ek
+    function sh(hh) {
+      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.Tv, bh.Hv, bh.tv];
+      var bh
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

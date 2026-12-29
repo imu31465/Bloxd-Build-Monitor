@@ -1,180 +1,180 @@
 export const id = 198;
 export const ids = [198];
 export const modules = {
-  11122: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => ik
+  10827: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => vh
     });
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(1510),
-      wk = Ck(1402);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(1467),
+      Oh = Bh(1364);
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        item: ek,
-        className: Ck
-      } = kk;
+        item: bh,
+        className: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, Tk.D)();
-      return null === ek.renderId || ek.previewsOutdated ? (0, wk.jsx)("div", {
-        className: Sk()("ShaderPackPreviewsNotice", Ck),
-        children: (0, wk.jsx)("span", {
-          children: Xk(null === ek.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: xh
+      } = (0, kh.D)();
+      return null === bh.renderId || bh.previewsOutdated ? (0, Oh.jsx)("div", {
+        className: Vh()("ShaderPackPreviewsNotice", Bh),
+        children: (0, Oh.jsx)("span", {
+          children: xh(null === bh.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  11135: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Vk
+  10846: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Rh
     });
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(11114),
-      wk = Ck(1510),
-      ik = Ck(11109),
-      Gk = Ck(1402);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(10820),
+      Oh = Bh(1467),
+      vh = Bh(10815),
+      Zh = Bh(1364);
 
-    function Vk(kk) {
+    function Rh(hh) {
       let {
-        selected: ek,
-        onSelect: Ck,
-        imageUrl: Xk
-      } = kk;
+        selected: bh,
+        onSelect: Bh,
+        imageUrl: xh
+      } = hh;
       const {
-        t: Vk
-      } = (0, wk.D)();
-      return (0, Gk.jsx)("div", {
+        t: Rh
+      } = (0, Oh.D)();
+      return (0, Zh.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: Tk.T.map((kk => {
-          const Tk = Xk(kk);
-          return (0, Gk.jsxs)("button", {
+        children: kh.z.map((hh => {
+          const kh = xh(hh);
+          return (0, Zh.jsxs)("button", {
             type: "button",
-            "aria-pressed": kk === ek,
-            className: Sk()("ShaderPackViewOption", {
-              Selected: kk === ek
+            "aria-pressed": hh === bh,
+            className: Vh()("ShaderPackViewOption", {
+              Selected: hh === bh
             }),
             onClick: () => {
-              Ck(kk)
+              Bh(hh)
             },
-            children: [null !== Tk && (0, Gk.jsx)("img", {
-              src: Tk,
+            children: [null !== kh && (0, Zh.jsx)("img", {
+              src: kh,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, Gk.jsx)("span", {
+            }), (0, Zh.jsx)("span", {
               className: "SmallTextBold",
-              children: Vk(ik.V[kk])
+              children: Rh(vh.cb[hh])
             })]
-          }, kk)
+          }, hh)
         }))
       })
     }
   },
-  11128: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => dk,
-      f: () => Yk,
-      i: () => uk
+  10836: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => oh,
+      f: () => nh,
+      i: () => Wh
     });
-    var Xk = Ck(62),
-      Sk = Ck(11114),
-      Tk = Ck(2058),
-      wk = Ck(11132),
-      ik = Ck(1414);
-    const Gk = "shaderPackListingView",
-      Vk = "shaderPackListingFilterOpen";
+    var xh = Bh(52),
+      Vh = Bh(10820),
+      kh = Bh(1965),
+      Oh = Bh(10838),
+      vh = Bh(1388);
+    const Zh = "shaderPackListingView",
+      Rh = "shaderPackListingFilterOpen";
 
-    function Yk() {
-      var kk;
-      const [ek, Ck] = (0, wk.b)(Gk, Sk.T[0]);
-      return [null !== (kk = Sk.T.find((kk => kk === ek))) && void 0 !== kk ? kk : Sk.T[0], Ck]
+    function nh() {
+      var hh;
+      const [bh, Bh] = (0, Oh.e)(Zh, Vh.z[0]);
+      return [null !== (hh = Vh.z.find((hh => hh === bh))) && void 0 !== hh ? hh : Vh.z[0], Bh]
     }
 
-    function dk() {
-      return (0, wk.b)(Vk, !1)
+    function oh() {
+      return (0, Oh.e)(Rh, !1)
     }
 
-    function uk() {
+    function Wh() {
       const {
-        userContext: kk,
-        isUserContextUpdating: ek
-      } = (0, ik.b)(), [Ck, Sk] = (0, Xk.useState)(null), wk = (0, Xk.useRef)(new Set);
+        userContext: hh,
+        isUserContextUpdating: bh
+      } = (0, vh.e)(), [Bh, Vh] = (0, xh.useState)(null), Oh = (0, xh.useRef)(new Set);
 
-      function Gk(kk, ek) {
-        Sk((Ck => {
-          const Xk = new Set(Ck);
-          return ek ? Xk.add(kk) : Xk.delete(kk), Xk
+      function Zh(hh, bh) {
+        Vh((Bh => {
+          const xh = new Set(Bh);
+          return bh ? xh.add(hh) : xh.delete(hh), xh
         }))
       }
-      return (0, Xk.useEffect)((() => {
-        if (ek) return;
-        let Ck = !1;
-        return Tk.c.getFavouriteShaderPacks(kk).then((kk => {
-          Ck || Sk(new Set(kk))
-        })).catch((kk => {
-          console.error("Failed to get favourite shader packs", kk), Ck || Sk(new Set)
+      return (0, xh.useEffect)((() => {
+        if (bh) return;
+        let Bh = !1;
+        return kh.c.getFavouriteShaderPacks(hh).then((hh => {
+          Bh || Vh(new Set(hh))
+        })).catch((hh => {
+          console.error("Failed to get favourite shader packs", hh), Bh || Vh(new Set)
         })), () => {
-          Ck = !0
+          Bh = !0
         }
-      }), [kk, ek]), {
-        isFavourite: kk => null === Ck ? null : Ck.has(kk),
-        toggle: function(ek) {
-          if (null === Ck || wk.current.has(ek)) return;
-          wk.current.add(ek);
-          const Xk = !Ck.has(ek);
-          Gk(ek, Xk), (Xk ? Tk.c.favouriteShaderPack(kk, ek) : Tk.c.unfavouriteShaderPack(kk, ek)).catch((kk => {
-            console.error("Failed to change a favourite shader pack", kk), Gk(ek, !Xk)
+      }), [hh, bh]), {
+        isFavourite: hh => null === Bh ? null : Bh.has(hh),
+        toggle: function(bh) {
+          if (null === Bh || Oh.current.has(bh)) return;
+          Oh.current.add(bh);
+          const xh = !Bh.has(bh);
+          Zh(bh, xh), (xh ? kh.c.favouriteShaderPack(hh, bh) : kh.c.unfavouriteShaderPack(hh, bh)).catch((hh => {
+            console.error("Failed to change a favourite shader pack", hh), Zh(bh, !xh)
           })).finally((() => {
-            wk.current.delete(ek)
+            Oh.current.delete(bh)
           }))
         }
       }
     }
   },
-  11109: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      B: () => pk,
-      C: () => fk,
-      E: () => uk,
-      I: () => Lk,
-      M: () => Mk,
-      P: () => jk,
-      Q: () => Vk,
-      T: () => ik,
-      U: () => bk,
-      V: () => rk,
-      W: () => Pk,
-      _: () => nk,
-      b: () => Gk,
-      d: () => Jk,
-      g: () => Rk,
-      i: () => Kk,
-      k: () => Zk,
-      o: () => Yk,
-      s: () => ak,
-      t: () => zk,
-      w: () => dk,
-      x: () => Qk
+  10815: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => oh,
+      E: () => Hh,
+      H: () => Yh,
+      I: () => Lh,
+      K: () => Wh,
+      O: () => gh,
+      R: () => ah,
+      V: () => Nh,
+      Z: () => Rh,
+      _: () => vh,
+      bb: () => Jh,
+      c: () => Zh,
+      cb: () => Sh,
+      g: () => th,
+      gb: () => fh,
+      j: () => Ch,
+      kb: () => Qh,
+      n: () => Th,
+      p: () => ph,
+      s: () => nh,
+      v: () => dh,
+      w: () => Fh
     });
-    var Xk = Ck(11114),
-      Sk = Ck(417),
-      Tk = Ck(7741),
-      wk = Ck(8025);
-    const ik = `${wk.f}/publish`,
-      Gk = "/docs/shaders";
+    var xh = Bh(10820),
+      Vh = Bh(395),
+      kh = Bh(7534),
+      Oh = Bh(7786);
+    const vh = `${Oh.g}/publish`,
+      Zh = "/docs/shaders";
 
-    function Vk(kk) {
-      return `${wk.f}/${encodeURIComponent(kk)}`
+    function Rh(hh) {
+      return `${Oh.g}/${encodeURIComponent(hh)}`
     }
 
-    function Yk(kk) {
-      return kk.playerHasRank("developer") || kk.playerHasRank("admin")
+    function nh(hh) {
+      return hh.playerHasRank("developer") || hh.playerHasRank("admin")
     }
-    const dk = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      uk = {
+    const oh = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      Wh = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -183,89 +183,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Kk(kk, ek) {
-      return kk.withFeatures.includes(ek) ? "with" : kk.withoutFeatures.includes(ek) ? "without" : null
+    function Th(hh, bh) {
+      return hh.withFeatures.includes(bh) ? "with" : hh.withoutFeatures.includes(bh) ? "without" : null
     }
 
-    function Qk(kk) {
-      return null === kk ? "with" : "with" === kk ? "without" : null
+    function Hh(hh) {
+      return null === hh ? "with" : "with" === hh ? "without" : null
     }
 
-    function Jk(kk) {
-      return "with" === kk ? "only" : null === kk ? "include" : void 0
+    function th(hh) {
+      return "with" === hh ? "only" : null === hh ? "include" : void 0
     }
 
-    function Pk(kk, ek) {
-      const Ck = Kk(kk, ek),
-        Xk = kk => kk.filter((kk => kk !== ek));
+    function fh(hh, bh) {
+      const Bh = Th(hh, bh),
+        xh = hh => hh.filter((hh => hh !== bh));
       return {
-        withFeatures: null === Ck ? [...kk.withFeatures, ek] : Xk(kk.withFeatures),
-        withoutFeatures: "with" === Ck ? [...kk.withoutFeatures, ek] : Xk(kk.withoutFeatures)
+        withFeatures: null === Bh ? [...hh.withFeatures, bh] : xh(hh.withFeatures),
+        withoutFeatures: "with" === Bh ? [...hh.withoutFeatures, bh] : xh(hh.withoutFeatures)
       }
     }
-    const xk = "section",
-      ck = "sort",
-      Ak = "filters",
-      yk = "q",
-      Uk = "banned",
-      Rk = "popular",
-      lk = "strict";
+    const Xh = "section",
+      Kh = "sort",
+      mh = "filters",
+      wh = "q",
+      lh = "banned",
+      Ch = "popular",
+      ih = "strict";
 
-    function pk(kk) {
-      var ek, Ck, Sk;
-      const wk = kk.get(xk),
-        ik = (null !== (ek = kk.get(Ak)) && void 0 !== ek ? ek : lk).split(","),
-        Gk = kk.get(Uk);
+    function Yh(hh) {
+      var bh, Bh, Vh;
+      const Oh = hh.get(Xh),
+        vh = (null !== (bh = hh.get(mh)) && void 0 !== bh ? bh : ih).split(","),
+        Zh = hh.get(lh);
       return {
-        section: "favourites" === wk || "mine" === wk ? wk : "explore",
-        sort: null !== (Ck = Xk.L.find((ek => ek === kk.get(ck)))) && void 0 !== Ck ? Ck : Rk,
-        withFeatures: dk.filter((kk => ik.includes(kk) && !ik.includes(`-${kk}`))),
-        withoutFeatures: dk.filter((kk => ik.includes(`-${kk}`))),
-        searchQuery: (null === (Sk = kk.get(yk)) || void 0 === Sk ? void 0 : Sk.slice(0, Xk.Y)) || null,
-        pageNumber: (0, Tk.e)(kk.get(Tk.c)),
-        banned: "only" === Gk ? "with" : "include" === Gk ? null : "without"
+        section: "favourites" === Oh || "mine" === Oh ? Oh : "explore",
+        sort: null !== (Bh = xh.t.find((bh => bh === hh.get(Kh)))) && void 0 !== Bh ? Bh : Ch,
+        withFeatures: oh.filter((hh => vh.includes(hh) && !vh.includes(`-${hh}`))),
+        withoutFeatures: oh.filter((hh => vh.includes(`-${hh}`))),
+        searchQuery: (null === (Vh = hh.get(wh)) || void 0 === Vh ? void 0 : Vh.slice(0, xh.F)) || null,
+        pageNumber: (0, kh.f)(hh.get(kh.d)),
+        banned: "only" === Zh ? "with" : "include" === Zh ? null : "without"
       }
     }
 
-    function nk(kk, ek) {
-      var Ck;
-      const Xk = qk(ek);
-      (0, Tk.g)(kk, xk, "explore" === ek.section ? null : ek.section), (0, Tk.g)(kk, ck, ek.sort === Rk ? null : ek.sort), (0, Tk.g)(kk, Ak, Xk === lk ? null : Xk), (0, Tk.g)(kk, yk, ek.searchQuery), (0, Tk.g)(kk, Uk, null !== (Ck = Jk(ek.banned)) && void 0 !== Ck ? Ck : null), (0, Tk.k)(kk, ek.pageNumber)
+    function Qh(hh, bh) {
+      var Bh;
+      const xh = Ih(bh);
+      (0, kh.j)(hh, Xh, "explore" === bh.section ? null : bh.section), (0, kh.j)(hh, Kh, bh.sort === Ch ? null : bh.sort), (0, kh.j)(hh, mh, xh === ih ? null : xh), (0, kh.j)(hh, wh, bh.searchQuery), (0, kh.j)(hh, lh, null !== (Bh = th(bh.banned)) && void 0 !== Bh ? Bh : null), (0, kh.k)(hh, bh.pageNumber)
     }
 
-    function fk(kk) {
-      const ek = new URLSearchParams;
-      return nk(ek, {
+    function Lh(hh) {
+      const bh = new URLSearchParams;
+      return Qh(bh, {
         section: "explore",
-        sort: Rk,
-        withFeatures: "strict" === kk ? [kk] : [kk, "strict"],
+        sort: Ch,
+        withFeatures: "strict" === hh ? [hh] : [hh, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${wk.f}?${ek.toString()}`
+      }), `${Oh.g}?${bh.toString()}`
     }
 
-    function Zk(kk) {
-      return qk(kk) === lk
+    function ph(hh) {
+      return Ih(hh) === ih
     }
 
-    function ak(kk) {
-      return null !== kk.searchQuery || "with" === kk.banned || qk(kk) !== lk
+    function dh(hh) {
+      return null !== hh.searchQuery || "with" === hh.banned || Ih(hh) !== ih
     }
 
-    function qk(kk) {
-      return dk.flatMap((ek => {
-        const Ck = Kk(kk, ek);
-        return "with" === Ck ? [ek] : "without" === Ck ? [`-${ek}`] : []
+    function Ih(hh) {
+      return oh.flatMap((bh => {
+        const Bh = Th(hh, bh);
+        return "with" === Bh ? [bh] : "without" === Bh ? [`-${bh}`] : []
       })).join(",")
     }
-    const bk = {
+    const Jh = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      rk = {
+      Sh = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -273,95 +273,95 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function Mk(kk) {
-      return Math.round(100 * Math.max(0, 1 - 1 / kk))
+    function ah(hh) {
+      return Math.round(100 * Math.max(0, 1 - 1 / hh))
     }
 
-    function jk(kk, ek, Ck, Sk) {
-      const Tk = [];
-      kk.isBanned && Tk.push({
+    function Nh(hh, bh, Bh, Vh) {
+      const kh = [];
+      hh.isBanned && kh.push({
         tone: "warning",
-        text: Sk("shaderPackListing:ownerBanned"),
+        text: Vh("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: wk
-      } = kk;
-      if (null === kk.brokenError || wk && !wk.error || Tk.push({
+        pending: Oh
+      } = hh;
+      if (null === hh.brokenError || Oh && !Oh.error || kh.push({
           tone: "warning",
-          text: Sk("shaderPackListing:ownerBroken"),
-          detail: kk.brokenError
-        }), null !== wk && void 0 !== wk && wk.error) Tk.push({
+          text: Vh("shaderPackListing:ownerBroken"),
+          detail: hh.brokenError
+        }), null !== Oh && void 0 !== Oh && Oh.error) kh.push({
         tone: "warning",
-        text: Sk(ek ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, Xk.q)(wk.error) ? null : wk.error
+        text: Vh(bh ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, xh.j)(Oh.error) ? null : Oh.error
       });
-      else if (wk) {
-        const kk = null === wk.renderNotBefore ? 0 : wk.renderNotBefore - Ck,
-          Xk = String(Math.ceil(kk / 6e4)),
-          ik = Sk(ek ? kk > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : kk > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: Xk
+      else if (Oh) {
+        const hh = null === Oh.renderNotBefore ? 0 : Oh.renderNotBefore - Bh,
+          xh = String(Math.ceil(hh / 6e4)),
+          vh = Vh(bh ? hh > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : hh > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: xh
           });
-        Tk.push({
+        kh.push({
           tone: "info",
-          text: ik,
+          text: vh,
           detail: null
         })
       }
-      return kk.listed || Tk.push({
+      return hh.listed || kh.push({
         tone: "info",
-        text: Sk("shaderPackListing:ownerUnlisted"),
+        text: Vh("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), Tk
+      }), kh
     }
 
-    function Lk(kk) {
-      return Math.max(1, Math.round(kk / 1024))
+    function gh(hh) {
+      return Math.max(1, Math.round(hh / 1024))
     }
 
-    function zk(kk, ek, Ck) {
-      return kk instanceof Sk.b && kk.errorMessageForUser ? kk.errorMessageForUser : ek(Ck)
+    function Fh(hh, bh, Bh) {
+      return hh instanceof Vh.d && hh.errorMessageForUser ? hh.errorMessageForUser : bh(Bh)
     }
   },
-  11132: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Tk
+  10838: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => kh
     });
-    var Xk = Ck(62),
-      Sk = Ck(34);
+    var xh = Bh(52),
+      Vh = Bh(34);
 
-    function Tk(kk, ek) {
-      var Ck;
-      const [Tk, wk] = (0, Xk.useState)(null !== (Ck = Sk.f.getItem(kk)) && void 0 !== Ck ? Ck : ek);
-      return [Tk, ek => {
-        Sk.f.setItem(kk, ek), wk(ek)
+    function kh(hh, bh) {
+      var Bh;
+      const [kh, Oh] = (0, xh.useState)(null !== (Bh = Vh.e.getItem(hh)) && void 0 !== Bh ? Bh : bh);
+      return [kh, bh => {
+        Vh.e.setItem(hh, bh), Oh(bh)
       }]
     }
   },
-  11114: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      C: () => Gk,
-      E: () => Sk,
-      H: () => Rk,
-      L: () => Tk,
-      O: () => ik,
-      R: () => wk,
-      T: () => Xk,
-      V: () => uk,
-      Y: () => Yk,
-      Z: () => Uk,
-      _: () => dk,
-      bb: () => Vk,
-      e: () => Jk,
-      g: () => xk,
-      i: () => Pk,
-      m: () => Kk,
-      q: () => yk,
-      u: () => Qk,
-      y: () => lk
+  10820: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      C: () => Wh,
+      F: () => nh,
+      G: () => lh,
+      I: () => oh,
+      L: () => Rh,
+      d: () => th,
+      e: () => Xh,
+      f: () => fh,
+      g: () => Th,
+      j: () => wh,
+      l: () => Hh,
+      m: () => ih,
+      n: () => Zh,
+      o: () => Vh,
+      r: () => Ch,
+      t: () => kh,
+      v: () => vh,
+      x: () => Oh,
+      z: () => xh
     });
-    const Xk = ["forest", "desert", "water", "night", "cave"];
-    const Sk = {
+    const xh = ["forest", "desert", "water", "night", "cave"];
+    const Vh = {
         full: {
           width: 3840,
           height: 2160
@@ -375,59 +375,59 @@ export const modules = {
           height: 360
         }
       },
-      Tk = ["popular", "updated", "newest"],
-      wk = 3,
-      ik = 32,
-      Gk = 300;
+      kh = ["popular", "updated", "newest"],
+      Oh = 3,
+      vh = 32,
+      Zh = 300;
 
-    function Vk(kk, ek) {
-      return kk.slice(0, ek).replace(/[\uD800-\uDBFF]$/, "")
+    function Rh(hh, bh) {
+      return hh.slice(0, bh).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Yk = 64,
-      dk = 512,
-      uk = 18e5;
+    const nh = 64,
+      oh = 512,
+      Wh = 18e5;
 
-    function Kk(kk) {
-      const ek = kk,
-        Ck = null === ek || void 0 === ek ? void 0 : ek.files;
-      return "number" === typeof(null === ek || void 0 === ek ? void 0 : ek.apiVersion) && "string" === typeof ek.name && (null === ek.author || "string" === typeof ek.author) && (void 0 === ek.keepCircleShadows || "boolean" === typeof ek.keepCircleShadows) && "object" === typeof Ck && null !== Ck && Object.values(Ck).every((kk => "string" === typeof kk))
+    function Th(hh) {
+      const bh = hh,
+        Bh = null === bh || void 0 === bh ? void 0 : bh.files;
+      return "number" === typeof(null === bh || void 0 === bh ? void 0 : bh.apiVersion) && "string" === typeof bh.name && (null === bh.author || "string" === typeof bh.author) && (void 0 === bh.keepCircleShadows || "boolean" === typeof bh.keepCircleShadows) && "object" === typeof Bh && null !== Bh && Object.values(Bh).every((hh => "string" === typeof hh))
     }
 
-    function Qk(kk, ek) {
+    function Hh(hh, bh) {
       return {
-        apiVersion: ek.apiVersion,
-        name: kk.name,
-        author: kk.ownerName,
-        description: kk.description || null,
-        keepCircleShadows: !0 === ek.keepCircleShadows
+        apiVersion: bh.apiVersion,
+        name: hh.name,
+        author: hh.ownerName,
+        description: hh.description || null,
+        keepCircleShadows: !0 === bh.keepCircleShadows
       }
     }
-    const Jk = "Bloxdhub",
-      Pk = "https://bloxdhub.com/shaders";
+    const th = "Bloxdhub",
+      fh = "https://bloxdhub.com/shaders";
 
-    function xk(kk) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(kk)}`
+    function Xh(hh) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(hh)}`
     }
-    const ck = "Screenshot generation failed.",
-      Ak = "Its screenshots couldn't be generated:";
+    const Kh = "Screenshot generation failed.",
+      mh = "Its screenshots couldn't be generated:";
 
-    function yk(kk) {
-      var ek;
-      return kk === ck || null !== (ek = null === kk || void 0 === kk ? void 0 : kk.startsWith(Ak)) && void 0 !== ek && ek
-    }
-
-    function Uk(kk, ek) {
-      return `shaderPacks/${kk}/${ek}.json`
+    function wh(hh) {
+      var bh;
+      return hh === Kh || null !== (bh = null === hh || void 0 === hh ? void 0 : hh.startsWith(mh)) && void 0 !== bh && bh
     }
 
-    function Rk(kk, ek, Ck, Xk) {
-      return null === ek.renderId ? lk(kk, ek.baselineVersion, Ck, Xk) : `${kk}/${function(kk,ek,Ck,Xk){return`shaderPacks/${kk}/${ek}/${Ck}-${Xk}.webp`}(ek.packId,ek.renderId,Ck,Xk)}`
+    function lh(hh, bh) {
+      return `shaderPacks/${hh}/${bh}.json`
     }
 
-    function lk(kk, ek, Ck, Xk) {
-      return `${kk}/${function(kk,ek,Ck){return`shaderPacks/baseline/${kk}/${ek}-${Ck}.webp`}(ek,Ck,Xk)}`
+    function Ch(hh, bh, Bh, xh) {
+      return null === bh.renderId ? ih(hh, bh.baselineVersion, Bh, xh) : `${hh}/${function(hh,bh,Bh,xh){return`shaderPacks/${hh}/${bh}/${Bh}-${xh}.webp`}(bh.packId,bh.renderId,Bh,xh)}`
+    }
+
+    function ih(hh, bh, Bh, xh) {
+      return `${hh}/${function(hh,bh,Bh){return`shaderPacks/baseline/${hh}/${bh}-${Bh}.webp`}(bh,Bh,xh)}`
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

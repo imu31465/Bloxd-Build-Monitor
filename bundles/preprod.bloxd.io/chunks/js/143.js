@@ -1,85 +1,85 @@
 export const id = 143;
 export const ids = [143];
 export const modules = {
-  8708: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => uk
+  8484: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Wh
     });
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(1917),
-      wk = Ck(2019),
-      ik = Ck(5812),
-      Gk = Ck(814),
-      Vk = Ck(5784),
-      Yk = Ck(7178),
-      dk = Ck(1402);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(1835),
+      Oh = Bh(1937),
+      vh = Bh(5793),
+      Zh = Bh(810),
+      Rh = Bh(5768),
+      nh = Bh(7014),
+      oh = Bh(1364);
 
-    function uk(kk) {
+    function Wh(hh) {
       let {
-        game: ek,
-        defer: Ck = !1
-      } = kk;
-      const Xk = (0, Gk.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        uk = (0, Vk.g)(ek, Xk),
-        Kk = (0, ik.e)(uk, {
-          defer: Ck
+        game: bh,
+        defer: Bh = !1
+      } = hh;
+      const xh = (0, Zh.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Wh = (0, Rh.e)(bh, xh),
+        Th = (0, vh.f)(Wh, {
+          defer: Bh
         }),
-        Qk = void 0 !== Kk.blurhash;
-      return (0, dk.jsxs)("div", {
+        Hh = void 0 !== Th.blurhash;
+      return (0, oh.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Kk.isLoading && !Qk && (0, dk.jsx)(wk.b, {
+        children: [Th.isLoading && !Hh && (0, oh.jsx)(Oh.c, {
           loaderType: "Secondary"
-        }), !Kk.failed && (null !== Kk.src || Qk) && (0, dk.jsx)("div", {
-          className: Sk()("SchematicImage", Yk.j, {
-            SchematicImageFadeIn: Kk.fadeIn && !Qk
+        }), !Th.failed && (null !== Th.src || Hh) && (0, oh.jsx)("div", {
+          className: Vh()("SchematicImage", nh.e, {
+            SchematicImageFadeIn: Th.fadeIn && !Hh
           }),
-          style: (0, Yk.h)(Kk),
-          children: (0, dk.jsx)(Yk.d, {
-            image: Kk
+          style: (0, nh.d)(Th),
+          children: (0, oh.jsx)(nh.b, {
+            image: Th
           })
-        }), Kk.failed && (0, dk.jsx)("div", {
+        }), Th.failed && (0, oh.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, dk.jsx)(Tk.c, {
+          children: (0, oh.jsx)(kh.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10479: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => sk
+  10214: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => ch
     });
-    Ck(8701);
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(447),
-      ik = Ck(10471),
-      Gk = Ck(1340),
-      Vk = Ck(745),
-      Yk = Ck(1334),
-      dk = Ck(1510),
-      uk = Ck(2058),
-      Kk = Ck(7196),
-      Qk = Ck(1414),
-      Jk = Ck(8708),
-      Pk = Ck(5535),
-      xk = Ck(5539),
-      ck = Ck(2007),
-      Ak = Ck(7747),
-      yk = Ck(8715),
-      Uk = Ck(2019),
-      Rk = Ck(2079),
-      lk = Ck(7741),
-      pk = Ck(5001),
-      nk = Ck(10487),
-      fk = Ck(8724),
-      Zk = Ck(10261),
-      ak = Ck(2102),
-      qk = Ck(1402);
-    const bk = [{
+    Bh(8482);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(429),
+      vh = Bh(10209),
+      Zh = Bh(1305),
+      Rh = Bh(734),
+      nh = Bh(1296),
+      oh = Bh(1467),
+      Wh = Bh(1965),
+      Th = Bh(7038),
+      Hh = Bh(1388),
+      th = Bh(8484),
+      fh = Bh(3306),
+      Xh = Bh(3651),
+      Kh = Bh(1924),
+      mh = Bh(7543),
+      wh = Bh(8489),
+      lh = Bh(1937),
+      Ch = Bh(1974),
+      ih = Bh(7534),
+      Yh = Bh(5084),
+      Qh = Bh(10216),
+      Lh = Bh(8498),
+      ph = Bh(10029),
+      dh = Bh(2007),
+      Ih = Bh(1364);
+    const Jh = [{
         scope: "customGames",
         title: "studio:leaderboardCustomGames"
       }, {
@@ -89,527 +89,527 @@ export const modules = {
         scope: "dormantGames",
         title: "studio:leaderboardDormantGames"
       }],
-      rk = 25,
-      Mk = "scope",
-      jk = "category",
-      Lk = "customGames";
-    const zk = {
+      Sh = 25,
+      ah = "scope",
+      Nh = "category",
+      gh = "customGames";
+    const Fh = {
       playsPerDay: null,
       avgPlaytimeMinutes: null,
       retention: null
     };
 
-    function hk(kk) {
+    function sh(hh) {
       let {
-        position: ek
-      } = kk;
-      const Ck = Zk.d[ek];
-      return (0, qk.jsxs)("td", {
-        className: Tk()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== Ck,
-          [`StudioLeaderboardTopPosition${ek}`]: void 0 !== Ck
+        position: bh
+      } = hh;
+      const Bh = ph.e[bh];
+      return (0, Ih.jsxs)("td", {
+        className: kh()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== Bh,
+          [`StudioLeaderboardTopPosition${bh}`]: void 0 !== Bh
         }),
-        children: [void 0 !== Ck && (0, qk.jsx)("img", {
+        children: [void 0 !== Bh && (0, Ih.jsx)("img", {
           className: "StudioLeaderboardPositionItem",
-          src: Ck,
+          src: Bh,
           alt: ""
-        }), ek]
+        }), bh]
       })
     }
 
-    function Dk(kk) {
+    function qh(hh) {
       let {
-        discoverability: ek
-      } = kk;
+        discoverability: bh
+      } = hh;
       const {
-        playsPerDay: Ck,
-        avgPlaytimeMinutes: Sk,
-        retention: Tk
-      } = null === ek ? zk : (0, Kk.n)(ek);
-      return (0, qk.jsxs)(Xk.Fragment, {
-        children: [(0, qk.jsx)("td", {
-          children: null !== Ck ? (0, Kk.e)(Ck) : "-"
-        }), (0, qk.jsx)("td", {
-          children: null !== Sk ? (0, Kk.i)(Sk) : "-"
-        }), (0, qk.jsx)("td", {
-          children: null !== Tk ? (0, Kk.k)(Tk) : "-"
+        playsPerDay: Bh,
+        avgPlaytimeMinutes: Vh,
+        retention: kh
+      } = null === bh ? Fh : (0, Th.k)(bh);
+      return (0, Ih.jsxs)(xh.Fragment, {
+        children: [(0, Ih.jsx)("td", {
+          children: null !== Bh ? (0, Th.e)(Bh) : "-"
+        }), (0, Ih.jsx)("td", {
+          children: null !== Vh ? (0, Th.g)(Vh) : "-"
+        }), (0, Ih.jsx)("td", {
+          children: null !== kh ? (0, Th.j)(kh) : "-"
         })]
       })
     }
 
-    function Ek(kk) {
+    function zh(hh) {
       let {
-        discoverability: ek
-      } = kk;
-      return (0, qk.jsx)("td", {
+        discoverability: bh
+      } = hh;
+      return (0, Ih.jsx)("td", {
         className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === ek || void 0 === ek ? void 0 : ek.engagementScore) ? (0, Vk.K)(Math.round(ek.engagementScore)) : "-"
+        children: void 0 !== (null === bh || void 0 === bh ? void 0 : bh.engagementScore) ? (0, Rh.B)(Math.round(bh.engagementScore)) : "-"
       })
     }
 
-    function sk() {
-      var kk, ek;
+    function ch() {
+      var hh, bh;
       const {
-        t: Ck
-      } = (0, dk.D)(), Sk = (0, Rk.useNavigatePreserveSearch)(), {
-        userContext: Tk,
-        isUserContextUpdating: Zk
-      } = (0, Qk.b)(), zk = (0, pk.h)(), [sk, Ik] = (0, lk.o)(), tk = (Wk = sk.get(Mk), bk.some((kk => kk.scope === Wk)) ? Wk : Lk);
-      var Wk;
-      const Hk = function(kk) {
-          return wk.gb.includes(kk) ? kk : null
-        }(sk.get(jk)),
-        vk = (0, lk.e)(sk.get(lk.c)),
-        [mk, Ok] = (0, Xk.useState)(null),
-        [gk, Nk] = (0, Xk.useState)(!1);
+        t: Bh
+      } = (0, oh.D)(), Vh = (0, Ch.useNavigatePreserveSearch)(), {
+        userContext: kh,
+        isUserContextUpdating: ph
+      } = (0, Hh.e)(), Fh = (0, Yh.o)(), [ch, Dh] = (0, ih.l)(), jh = (eh = ch.get(ah), Jh.some((hh => hh.scope === eh)) ? eh : gh);
+      var eh;
+      const Gh = function(hh) {
+          return Oh.nb.includes(hh) ? hh : null
+        }(ch.get(Nh)),
+        yh = (0, ih.f)(ch.get(ih.d)),
+        [Ph, rh] = (0, xh.useState)(null),
+        [Uh, Ah] = (0, xh.useState)(!1);
 
-      function Bk(kk) {
-        Ik((ek => {
-          (0, lk.g)(ek, Mk, kk.scope === Lk ? null : kk.scope), (0, lk.g)(ek, jk, kk.category), (0, lk.k)(ek, kk.page)
+      function Mh(hh) {
+        Dh((bh => {
+          (0, ih.j)(bh, ah, hh.scope === gh ? null : hh.scope), (0, ih.j)(bh, Nh, hh.category), (0, ih.k)(bh, hh.page)
         }))
       }
-      const Fk = !Zk && Tk.playerHasRank("developer"),
-        ke = Fk && "allGames" === tk,
-        ee = Fk && "dormantGames" === tk;
-      (0, Xk.useEffect)((() => {
-        if (Zk) return;
-        let kk = !1;
-        return Ok(null), Nk(!1), uk.c.getPublishedGamePreviews(Tk, {
+      const Eh = !ph && kh.playerHasRank("developer"),
+        uh = Eh && "allGames" === jh,
+        hb = Eh && "dormantGames" === jh;
+      (0, xh.useEffect)((() => {
+        if (ph) return;
+        let hh = !1;
+        return rh(null), Ah(!1), Wh.c.getPublishedGamePreviews(kh, {
           searchQuery: null,
-          pageNumber: vk,
-          pageSize: rk,
+          pageNumber: yh,
+          pageSize: Sh,
           onlyFavouriteGames: !1,
           onlyOwnedGames: !1,
           onlyApprovedGames: !1,
           schematicIdsToExclude: [],
-          gameCategories: null !== Hk ? [Hk] : [],
+          gameCategories: null !== Gh ? [Gh] : [],
           upAndComing: !1,
-          dormantGames: ee,
+          dormantGames: hb,
           sortByEngagementScore: !0,
-          firstPartyGameNames: ke ? Yk.e : void 0,
+          firstPartyGameNames: uh ? nh.e : void 0,
           includeOwners: !0
-        }).then((ek => {
-          kk || Ok(ek)
-        })).catch((ek => {
-          console.error("Failed to load the studio leaderboard", ek), kk || Nk(!0)
+        }).then((bh => {
+          hh || rh(bh)
+        })).catch((bh => {
+          console.error("Failed to load the studio leaderboard", bh), hh || Ah(!0)
         })), () => {
-          kk = !0
+          hh = !0
         }
-      }), [Zk, ke, ee, Hk, vk, Tk]);
-      const Ce = null !== (kk = null === mk || void 0 === mk ? void 0 : mk.results) && void 0 !== kk ? kk : null,
-        Xe = function(kk, ek, Ck) {
-          const [Sk, Tk] = (0, Xk.useState)({}), wk = Ck ? (null !== kk && void 0 !== kk ? kk : []).flatMap((kk => "firstPartyGame" === kk.type ? [(0, Gk.c)(kk.gameNameWithVariation, !0)] : [])).join(",") : "", ik = (0, Xk.useMemo)((() => "" === wk ? [] : wk.split(",")), [wk]);
-          return (0, Xk.useEffect)((() => {
-            if (0 === ik.length) return void Tk({});
-            let kk = !1;
-            return uk.c.getGamesByAnalyticsIds(ek, ik).then((ek => {
-              kk || Tk(ek)
-            })).catch((kk => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", kk)
+      }), [ph, uh, hb, Gh, yh, kh]);
+      const bb = null !== (hh = null === Ph || void 0 === Ph ? void 0 : Ph.results) && void 0 !== hh ? hh : null,
+        Bb = function(hh, bh, Bh) {
+          const [Vh, kh] = (0, xh.useState)({}), Oh = Bh ? (null !== hh && void 0 !== hh ? hh : []).flatMap((hh => "firstPartyGame" === hh.type ? [(0, Zh.i)(hh.gameNameWithVariation, !0)] : [])).join(",") : "", vh = (0, xh.useMemo)((() => "" === Oh ? [] : Oh.split(",")), [Oh]);
+          return (0, xh.useEffect)((() => {
+            if (0 === vh.length) return void kh({});
+            let hh = !1;
+            return Wh.c.getGamesByAnalyticsIds(bh, vh).then((bh => {
+              hh || kh(bh)
+            })).catch((hh => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", hh)
             })), () => {
-              kk = !0
+              hh = !0
             }
-          }), [ik, ek]), Sk
-        }(Ce, Tk, Fk),
-        Se = null !== Ce ? function(kk, ek, Ck, Xk, Sk) {
-          return kk.map(((kk, Tk) => {
-            var wk;
-            const Vk = Xk + Tk + 1;
-            if ("customGame" === kk.type) {
-              const ek = kk.preview,
-                Ck = (0, Kk.s)(ek) ? ek : null;
+          }), [vh, bh]), Vh
+        }(bb, kh, Eh),
+        xb = null !== bb ? function(hh, bh, Bh, xh, Vh) {
+          return hh.map(((hh, kh) => {
+            var Oh;
+            const Rh = xh + kh + 1;
+            if ("customGame" === hh.type) {
+              const bh = hh.preview,
+                Bh = (0, Th.r)(bh) ? bh : null;
               return {
-                key: ek.schematicId,
-                position: Vk,
-                thumbnail: (0, qk.jsx)(Jk.e, {
-                  game: ek
+                key: bh.schematicId,
+                position: Rh,
+                thumbnail: (0, Ih.jsx)(th.c, {
+                  game: bh
                 }),
-                name: ek.name,
-                owner: kk.owner,
-                category: ek.gameCategory,
-                ccu: ek.ccu,
-                favourites: ek.favourites,
-                discoverability: Ck,
-                earnings: null !== Ck ? (0, ik.g)(Ck) : null,
-                url: (0, ak.s)((0, Gk.b)(ek.schematicId))
+                name: bh.name,
+                owner: hh.owner,
+                category: bh.gameCategory,
+                ccu: bh.ccu,
+                favourites: bh.favourites,
+                discoverability: Bh,
+                earnings: null !== Bh ? (0, vh.e)(Bh) : null,
+                url: (0, dh.l)((0, Zh.e)(bh.schematicId))
               }
             }
-            const Yk = kk.gameNameWithVariation,
-              dk = (0, Gk.c)(Yk, !0);
+            const nh = hh.gameNameWithVariation,
+              oh = (0, Zh.i)(nh, !0);
             return {
-              key: Yk,
-              position: Vk,
-              thumbnail: (0, qk.jsx)(fk.c, {
-                game: Yk
+              key: nh,
+              position: Rh,
+              thumbnail: (0, Ih.jsx)(Lh.e, {
+                game: nh
               }),
-              name: (0, ak.o)(Yk, Sk),
+              name: (0, dh.k)(nh, Vh),
               owner: null,
-              category: (0, ak.h)(Yk),
-              ccu: (0, pk.b)(Yk, ek),
+              category: (0, dh.e)(nh),
+              ccu: (0, Yh.e)(nh, bh),
               favourites: null,
-              discoverability: null !== (wk = Ck[dk]) && void 0 !== wk ? wk : null,
+              discoverability: null !== (Oh = Bh[oh]) && void 0 !== Oh ? Oh : null,
               earnings: null,
-              url: (0, ak.s)(dk)
+              url: (0, dh.l)(oh)
             }
           }))
-        }(Ce, zk, Xe, (vk - 1) * rk, Ck) : [],
-        oe = !gk && null === mk,
-        Te = !oe && !gk && 0 === Se.length,
-        we = null !== (ek = null === mk || void 0 === mk ? void 0 : mk.totalPages) && void 0 !== ek ? ek : 1;
-      return (0, qk.jsxs)("div", {
+        }(bb, Fh, Bb, (yh - 1) * Sh, Bh) : [],
+        Vb = !Uh && null === Ph,
+        kb = !Vb && !Uh && 0 === xb.length,
+        Ob = null !== (bh = null === Ph || void 0 === Ph ? void 0 : Ph.totalPages) && void 0 !== bh ? bh : 1;
+      return (0, Ih.jsxs)("div", {
         className: "StudioPage StudioLeaderboard",
-        children: [(0, qk.jsx)("div", {
+        children: [(0, Ih.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, qk.jsx)("h1", {
+          children: (0, Ih.jsx)("h1", {
             className: "StudioPageTitle",
-            children: Ck("studio:leaderboard")
+            children: Bh("studio:leaderboard")
           })
-        }), (0, qk.jsxs)("div", {
+        }), (0, Ih.jsxs)("div", {
           className: "StudioLeaderboardBanner",
-          children: [!ee && (0, qk.jsx)("div", {
-            children: Ck("studio:leaderboardBanner")
-          }), ee && (0, qk.jsx)("div", {
-            children: Ck("studio:leaderboardDormantBanner")
-          }), (0, qk.jsx)("div", {
-            children: Ck("studio:leaderboardMetricsBanner", {
-              days: wk.ob
+          children: [!hb && (0, Ih.jsx)("div", {
+            children: Bh("studio:leaderboardBanner")
+          }), hb && (0, Ih.jsx)("div", {
+            children: Bh("studio:leaderboardDormantBanner")
+          }), (0, Ih.jsx)("div", {
+            children: Bh("studio:leaderboardMetricsBanner", {
+              days: Oh.vb
             })
           })]
-        }), Fk && (0, qk.jsx)("div", {
+        }), Eh && (0, Ih.jsx)("div", {
           className: "StudioLeaderboardScopes",
-          children: bk.map((kk => (0, qk.jsx)(ck._, {
-            active: tk === kk.scope,
+          children: Jh.map((hh => (0, Ih.jsx)(Kh._, {
+            active: jh === hh.scope,
             onClick: () => {
-              Bk({
-                scope: kk.scope,
-                category: Hk,
+              Mh({
+                scope: hh.scope,
+                category: Gh,
                 page: 1
               })
             },
-            children: Ck(kk.title)
-          }, kk.scope)))
-        }), (0, qk.jsxs)("div", {
+            children: Bh(hh.title)
+          }, hh.scope)))
+        }), (0, Ih.jsxs)("div", {
           className: "StudioLeaderboardCategories",
-          children: [(0, qk.jsx)(ck._, {
-            active: null === Hk,
+          children: [(0, Ih.jsx)(Kh._, {
+            active: null === Gh,
             onClick: () => {
-              Bk({
-                scope: tk,
+              Mh({
+                scope: jh,
                 category: null,
                 page: 1
               })
             },
-            children: Ck("studio:leaderboardAllCategories")
-          }), wk.gb.map((kk => (0, qk.jsx)(ck._, {
-            active: Hk === kk,
+            children: Bh("studio:leaderboardAllCategories")
+          }), Oh.nb.map((hh => (0, Ih.jsx)(Kh._, {
+            active: Gh === hh,
             onClick: () => {
-              Bk({
-                scope: tk,
-                category: kk,
+              Mh({
+                scope: jh,
+                category: hh,
                 page: 1
               })
             },
-            children: (0, wk.zb)(kk)
-          }, kk)))]
-        }), oe && (0, qk.jsx)("div", {
+            children: (0, Oh.Eb)(hh)
+          }, hh)))]
+        }), Vb && (0, Ih.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, qk.jsx)(Uk.b, {})
-        }), gk && (0, qk.jsx)("div", {
+          children: (0, Ih.jsx)(lh.c, {})
+        }), Uh && (0, Ih.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Ck("studio:failedToLoadLeaderboard")
-        }), Te && (0, qk.jsx)("div", {
+          children: Bh("studio:failedToLoadLeaderboard")
+        }), kb && (0, Ih.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Ck("studio:leaderboardEmpty")
-        }), !oe && !gk && !Te && (0, qk.jsx)("div", {
+          children: Bh("studio:leaderboardEmpty")
+        }), !Vb && !Uh && !kb && (0, Ih.jsx)("div", {
           className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, qk.jsx)(yk.d, {
+          children: (0, Ih.jsx)(wh.b, {
             className: "StudioTable",
             columns: [{
               key: "position",
               header: "#"
             }, {
               key: "game",
-              header: Ck("general:game")
+              header: Bh("general:game")
             }, {
               key: "owner",
-              header: Ck("general:owner")
-            }, ...null === Hk ? [{
+              header: Bh("general:owner")
+            }, ...null === Gh ? [{
               key: "category",
-              header: Ck("general:category")
-            }] : [], ...Fk ? [{
+              header: Bh("general:category")
+            }] : [], ...Eh ? [{
               key: "engagementScore",
               header: "engagementScore"
             }] : [], {
               key: "playsPerDay",
-              header: Ck("studio:leaderboardPlaysPerDay")
+              header: Bh("studio:leaderboardPlaysPerDay")
             }, {
               key: "sessionLength",
-              header: Ck("studio:leaderboardSessionLength")
+              header: Bh("studio:leaderboardSessionLength")
             }, {
               key: "retention",
-              header: Ck("studio:leaderboardSessionsPerPlayer")
+              header: Bh("studio:leaderboardSessionsPerPlayer")
             }, {
               key: "earnings",
-              header: Ck("creatorMonetise:earningsPerPlayer_total")
+              header: Bh("creatorMonetise:earningsPerPlayer_total")
             }, {
               key: "favourites",
-              header: Ck("general:favourites")
+              header: Bh("general:favourites")
             }],
-            rows: Se,
-            getRowKey: kk => kk.key,
-            renderRow: kk => (0, qk.jsxs)("tr", {
+            rows: xb,
+            getRowKey: hh => hh.key,
+            renderRow: hh => (0, Ih.jsxs)("tr", {
               "data-click-sound": "on",
-              onClick: ek => {
-                null === ek.target.closest(`[${xk.g}]`) && Sk(kk.url)
+              onClick: bh => {
+                null === bh.target.closest(`[${Xh.f}]`) && Vh(hh.url)
               },
-              children: [(0, qk.jsx)(hk, {
-                position: kk.position
-              }), (0, qk.jsx)("td", {
-                children: (0, qk.jsx)(fk.e, {
-                  thumbnail: kk.thumbnail,
-                  name: kk.name,
-                  ccu: ee ? null : kk.ccu
+              children: [(0, Ih.jsx)(sh, {
+                position: hh.position
+              }), (0, Ih.jsx)("td", {
+                children: (0, Ih.jsx)(Lh.g, {
+                  thumbnail: hh.thumbnail,
+                  name: hh.name,
+                  ccu: hb ? null : hh.ccu
                 })
-              }), (0, qk.jsxs)("td", {
+              }), (0, Ih.jsxs)("td", {
                 className: "StudioLeaderboardOwner",
-                children: [null === kk.owner && "-", null !== kk.owner && (0, qk.jsx)(Pk.g, {
-                  playerSocialPreview: kk.owner,
+                children: [null === hh.owner && "-", null !== hh.owner && (0, Ih.jsx)(fh.f, {
+                  playerSocialPreview: hh.owner,
                   showLocation: !1
                 })]
-              }), null === Hk && (0, qk.jsx)("td", {
-                children: (0, wk.zb)(kk.category)
-              }), Fk && (0, qk.jsx)(Ek, {
-                discoverability: kk.discoverability
-              }), (0, qk.jsx)(Dk, {
-                discoverability: kk.discoverability
-              }), (0, qk.jsx)(nk.d, {
-                earnings: kk.earnings
-              }), (0, qk.jsx)("td", {
-                children: null !== kk.favourites ? (0, Vk.K)(kk.favourites) : "-"
+              }), null === Gh && (0, Ih.jsx)("td", {
+                children: (0, Oh.Eb)(hh.category)
+              }), Eh && (0, Ih.jsx)(zh, {
+                discoverability: hh.discoverability
+              }), (0, Ih.jsx)(qh, {
+                discoverability: hh.discoverability
+              }), (0, Ih.jsx)(Qh.c, {
+                earnings: hh.earnings
+              }), (0, Ih.jsx)("td", {
+                children: null !== hh.favourites ? (0, Rh.B)(hh.favourites) : "-"
               })]
             })
           })
-        }), !gk && (0, qk.jsx)(Ak.b, {
+        }), !Uh && (0, Ih.jsx)(mh.e, {
           className: "AnimFadeIn",
-          page: vk,
-          totalPages: we,
-          onSetPage: kk => {
-            Bk({
-              scope: tk,
-              category: Hk,
-              page: kk
+          page: yh,
+          totalPages: Ob,
+          onSetPage: hh => {
+            Mh({
+              scope: jh,
+              category: Gh,
+              page: hh
             })
           }
         })]
       })
     }
   },
-  8724: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Yk,
-      e: () => Vk
+  8498: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => nh,
+      g: () => Rh
     });
-    var Xk = Ck(745),
-      Sk = Ck(1510),
-      Tk = Ck(1884),
-      wk = Ck(2102),
-      ik = Ck(1402);
+    var xh = Bh(734),
+      Vh = Bh(1467),
+      kh = Bh(1815),
+      Oh = Bh(2007),
+      vh = Bh(1364);
 
-    function Gk(kk) {
+    function Zh(hh) {
       let {
-        ccu: ek
-      } = kk;
+        ccu: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Sk.D)(), wk = Ck("studio:liveCcu", {
-        players: (0, Xk.K)(ek)
+        t: Bh
+      } = (0, Vh.D)(), Oh = Bh("studio:liveCcu", {
+        players: (0, xh.B)(bh)
       });
-      return (0, ik.jsx)(Tk.g, {
-        tooltipInner: wk,
+      return (0, vh.jsx)(kh.f, {
+        tooltipInner: Oh,
         hoverOnly: !0,
-        children: (0, ik.jsx)("span", {
+        children: (0, vh.jsx)("span", {
           className: "StudioTableThumbnailCcu SmallTextBold",
           role: "img",
-          "aria-label": wk,
-          children: (0, Xk.K)(ek)
+          "aria-label": Oh,
+          children: (0, xh.B)(bh)
         })
       })
     }
 
-    function Vk(kk) {
+    function Rh(hh) {
       let {
-        thumbnail: ek,
-        name: Ck,
-        ccu: Xk = null
-      } = kk;
-      return (0, ik.jsxs)("div", {
+        thumbnail: bh,
+        name: Bh,
+        ccu: xh = null
+      } = hh;
+      return (0, vh.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, ik.jsxs)("div", {
+        children: [(0, vh.jsxs)("div", {
           className: "StudioTableThumbnail",
-          children: [ek, null !== Xk && (0, ik.jsx)(Gk, {
-            ccu: Xk
+          children: [bh, null !== xh && (0, vh.jsx)(Zh, {
+            ccu: xh
           })]
-        }), (0, ik.jsx)("span", {
+        }), (0, vh.jsx)("span", {
           className: "StudioTableGameName",
-          children: Ck
+          children: Bh
         })]
       })
     }
 
-    function Yk(kk) {
+    function nh(hh) {
       let {
-        game: ek
-      } = kk;
-      return (0, ik.jsx)("img", {
+        game: bh
+      } = hh;
+      return (0, vh.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, wk.m)(ek),
+        src: (0, Oh.h)(bh),
         alt: ""
       })
     }
   },
-  10487: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => dk,
-      g: () => Yk,
-      j: () => Vk
+  10216: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => oh,
+      f: () => nh,
+      h: () => Rh
     });
-    var Xk = Ck(10471),
-      Sk = Ck(745),
-      Tk = Ck(1510),
-      wk = Ck(4702),
-      ik = Ck(1884),
-      Gk = Ck(1402);
+    var xh = Bh(10209),
+      Vh = Bh(734),
+      kh = Bh(1467),
+      Oh = Bh(4803),
+      vh = Bh(1815),
+      Zh = Bh(1364);
 
-    function Vk(kk) {
-      const ek = (0, Xk.d)(kk);
-      return 0 === ek ? (0, Sk.K)(Math.round(kk)) : kk.toLocaleString(void 0, {
-        minimumFractionDigits: ek,
-        maximumFractionDigits: ek
+    function Rh(hh) {
+      const bh = (0, xh.b)(hh);
+      return 0 === bh ? (0, Vh.B)(Math.round(hh)) : hh.toLocaleString(void 0, {
+        minimumFractionDigits: bh,
+        maximumFractionDigits: bh
       })
     }
-    const Yk = [{
+    const nh = [{
       id: "superGems",
-      icon: (0, Gk.jsx)(wk.f, {})
+      icon: (0, Zh.jsx)(Oh.n, {})
     }, {
       id: "memberCores",
-      icon: (0, Gk.jsx)(wk.d, {})
+      icon: (0, Zh.jsx)(Oh.f, {})
     }];
 
-    function dk(kk) {
+    function oh(hh) {
       let {
-        earnings: ek
-      } = kk;
+        earnings: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)();
-      return null === ek ? (0, Gk.jsx)("td", {
+        t: Bh
+      } = (0, kh.D)();
+      return null === bh ? (0, Zh.jsx)("td", {
         children: "-"
-      }) : (0, Gk.jsxs)("td", {
+      }) : (0, Zh.jsxs)("td", {
         className: "StudioLeaderboardEarnings",
-        children: [(0, Gk.jsx)("div", {
+        children: [(0, Zh.jsx)("div", {
           className: "StudioLeaderboardEarningsTotal",
-          children: Vk(ek.total)
-        }), (0, Gk.jsx)("div", {
+          children: Rh(bh.total)
+        }), (0, Zh.jsx)("div", {
           className: "StudioLeaderboardEarningsParts",
-          children: Yk.map((kk => {
+          children: nh.map((hh => {
             let {
-              id: Xk,
-              icon: Sk
-            } = kk;
-            const Tk = Ck(`creatorMonetise:earningsPerPlayer_${Xk}`),
-              wk = Vk(ek[Xk]);
-            return (0, Gk.jsx)(ik.g, {
-              tooltipInner: Tk,
+              id: xh,
+              icon: Vh
+            } = hh;
+            const kh = Bh(`creatorMonetise:earningsPerPlayer_${xh}`),
+              Oh = Rh(bh[xh]);
+            return (0, Zh.jsx)(vh.f, {
+              tooltipInner: kh,
               hoverOnly: !0,
-              children: (0, Gk.jsxs)("span", {
+              children: (0, Zh.jsxs)("span", {
                 className: "StudioLeaderboardEarningsPart",
                 role: "img",
-                "aria-label": `${Tk}: ${wk}`,
-                children: [Sk, wk]
+                "aria-label": `${kh}: ${Oh}`,
+                children: [Vh, Oh]
               })
-            }, Xk)
+            }, xh)
           }))
         })]
       })
     }
   },
-  10261: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Xk
+  10029: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh
     });
-    const Xk = {
-      1: Ck(10267),
-      2: Ck(10272),
-      3: Ck(10281)
+    const xh = {
+      1: Bh(10038),
+      2: Bh(10042),
+      3: Bh(10045)
     }
   },
-  8715: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => ik
+  8489: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => vh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(1364);
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        columns: ek,
-        rows: Ck,
-        getRowKey: Sk,
-        renderRow: ik,
-        className: Gk,
-        style: Vk
-      } = kk;
-      return (0, wk.jsxs)("table", {
-        className: Tk()("Table", Gk),
-        style: Vk,
-        children: [(0, wk.jsx)("thead", {
-          children: (0, wk.jsx)("tr", {
-            children: ek.map((kk => (0, wk.jsx)("th", {
-              children: kk.header
-            }, kk.key)))
+        columns: bh,
+        rows: Bh,
+        getRowKey: Vh,
+        renderRow: vh,
+        className: Zh,
+        style: Rh
+      } = hh;
+      return (0, Oh.jsxs)("table", {
+        className: kh()("Table", Zh),
+        style: Rh,
+        children: [(0, Oh.jsx)("thead", {
+          children: (0, Oh.jsx)("tr", {
+            children: bh.map((hh => (0, Oh.jsx)("th", {
+              children: hh.header
+            }, hh.key)))
           })
-        }), (0, wk.jsx)("tbody", {
-          children: Ck.map(((kk, ek) => (0, wk.jsx)(Xk.Fragment, {
-            children: ik(kk, ek)
-          }, Sk(kk))))
+        }), (0, Oh.jsx)("tbody", {
+          children: Bh.map(((hh, bh) => (0, Oh.jsx)(xh.Fragment, {
+            children: vh(hh, bh)
+          }, Vh(hh))))
         })]
       })
     }
   },
-  10471: (kk, ek, Ck) => {
-    function Xk(kk) {
-      return Math.round(10 * kk) >= 1e3 ? 0 : Math.round(100 * kk) < 100 ? 2 : 1
+  10209: (hh, bh, Bh) => {
+    function xh(hh) {
+      return Math.round(10 * hh) >= 1e3 ? 0 : Math.round(100 * hh) < 100 ? 2 : 1
     }
 
-    function Sk(kk) {
+    function Vh(hh) {
       const {
-        earningsPerPlayer_total: ek,
-        earningsPerPlayer_superGems: Ck,
-        earningsPerPlayer_memberCores: Xk
-      } = kk;
-      return void 0 === ek || void 0 === Ck || void 0 === Xk ? null : {
-        total: ek,
-        superGems: Ck,
-        memberCores: Xk
+        earningsPerPlayer_total: bh,
+        earningsPerPlayer_superGems: Bh,
+        earningsPerPlayer_memberCores: xh
+      } = hh;
+      return void 0 === bh || void 0 === Bh || void 0 === xh ? null : {
+        total: bh,
+        superGems: Bh,
+        memberCores: xh
       }
     }
-    Ck.d(ek, {
-      d: () => Xk,
-      g: () => Sk
+    Bh.d(bh, {
+      b: () => xh,
+      e: () => Vh
     })
   },
-  8701: () => {},
-  10267: kk => {
-    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  8482: () => {},
+  10038: hh => {
+    hh.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  10272: kk => {
-    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  10042: hh => {
+    hh.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  10281: kk => {
-    kk.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  10045: hh => {
+    hh.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

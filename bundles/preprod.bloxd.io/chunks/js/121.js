@@ -1,252 +1,252 @@
 export const id = 121;
 export const ids = [121];
 export const modules = {
-  8653: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Pk,
-      d: () => xk
+  8437: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => fh,
+      i: () => Xh
     });
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(62),
-      wk = Ck(1510),
-      ik = Ck(8659),
-      Gk = Ck(2721),
-      Vk = Ck(4762),
-      Yk = Ck(8662),
-      dk = Ck(1402);
-    const uk = new WeakMap;
-    let Kk = 0;
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(52),
+      Oh = Bh(1467),
+      vh = Bh(8443),
+      Zh = Bh(2601),
+      Rh = Bh(4869),
+      nh = Bh(8451),
+      oh = Bh(1364);
+    const Wh = new WeakMap;
+    let Th = 0;
 
-    function Qk(kk) {
-      let ek = uk.get(kk);
-      return void 0 === ek && (ek = Kk++, uk.set(kk, ek)), ek
+    function Hh(hh) {
+      let bh = Wh.get(hh);
+      return void 0 === bh && (bh = Th++, Wh.set(hh, bh)), bh
     }
 
-    function Jk(kk) {
+    function th(hh) {
       let {
-        piece: ek
-      } = kk;
-      return "space" === ek.kind ? (0, dk.jsx)(dk.Fragment, {
-        children: ek.text
-      }) : (0, dk.jsx)("span", {
+        piece: bh
+      } = hh;
+      return "space" === bh.kind ? (0, oh.jsx)(oh.Fragment, {
+        children: bh.text
+      }) : (0, oh.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${ek.delayMs}ms`
+          "--word-delay": `${bh.delayMs}ms`
         },
-        children: (0, dk.jsx)(ik.e, {
-          text: "icon" === ek.kind ? `[[${ek.icon}]]` : ek.text
+        children: (0, oh.jsx)(vh.d, {
+          text: "icon" === bh.kind ? `[[${bh.icon}]]` : bh.text
         })
       })
     }
 
-    function Pk(kk) {
+    function fh(hh) {
       let {
-        display: ek
-      } = kk;
+        display: bh
+      } = hh;
       const {
-        selectedLanguage: Ck
-      } = (0, wk.D)(), Xk = (0, Tk.useMemo)((() => (0, Yk.e)((0, Yk.i)(ek).plan.pieces)), [ek, Ck.code]);
-      return (0, dk.jsxs)("div", {
-        className: Sk()("Dialogue", {
-          DialogueAnimateIn: !1 !== ek.animateIn
+        selectedLanguage: Bh
+      } = (0, Oh.D)(), xh = (0, kh.useMemo)((() => (0, nh.d)((0, nh.e)(bh).plan.pieces)), [bh, Bh.code]);
+      return (0, oh.jsxs)("div", {
+        className: Vh()("Dialogue", {
+          DialogueAnimateIn: !1 !== bh.animateIn
         }),
-        children: [ek.speakerName && (0, dk.jsx)(Gk.c, {
-          text: ek.speakerName,
+        children: [bh.speakerName && (0, oh.jsx)(Zh.c, {
+          text: bh.speakerName,
           className: "DialogueSpeaker"
-        }), (0, dk.jsx)("p", {
+        }), (0, oh.jsx)("p", {
           className: "DialogueLine",
-          children: Xk.map(((kk, ek) => 1 === kk.length && "space" === kk[0].kind ? kk[0].text : (0, dk.jsx)("span", {
+          children: xh.map(((hh, bh) => 1 === hh.length && "space" === hh[0].kind ? hh[0].text : (0, oh.jsx)("span", {
             className: "DialogueGlue",
-            children: kk.map(((kk, ek) => (0, dk.jsx)(Jk, {
-              piece: kk
-            }, ek)))
-          }, ek)))
+            children: hh.map(((hh, bh) => (0, oh.jsx)(th, {
+              piece: hh
+            }, bh)))
+          }, bh)))
         })]
       })
     }
-    const xk = (0, Tk.memo)((function() {
-      const kk = (0, Vk.i)("dialogue");
-      return (0, dk.jsx)("div", {
+    const Xh = (0, kh.memo)((function() {
+      const hh = (0, Rh.h)("dialogue");
+      return (0, oh.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: kk && (0, dk.jsx)(Pk, {
-          display: kk
-        }, Qk(kk))
+        children: hh && (0, oh.jsx)(fh, {
+          display: hh
+        }, Hh(hh))
       })
     }))
   },
-  8659: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => ik
+  8443: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh
     });
-    var Xk = Ck(62),
-      Sk = Ck(447),
-      Tk = Ck(2921),
-      wk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(429),
+      kh = Bh(2802),
+      Oh = Bh(1364);
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        text: ek
-      } = kk;
-      const Ck = [];
-      let ik = "";
-      return (0, Sk.Lc)(ek).forEach(((kk, ek) => {
-        if ("string" === typeof kk || !(0, Tk.h)(kk.icon)) return void(ik += "string" === typeof kk ? kk : kk.icon);
-        const Sk = Math.max(0, ik.trimEnd().search(/\S{1,12}$/));
-        Ck.push((0, wk.jsxs)(Xk.Fragment, {
-          children: [ik.slice(0, Sk), (0, wk.jsxs)("span", {
+        text: bh
+      } = hh;
+      const Bh = [];
+      let vh = "";
+      return (0, Vh.Hc)(bh).forEach(((hh, bh) => {
+        if ("string" === typeof hh || !(0, kh.g)(hh.icon)) return void(vh += "string" === typeof hh ? hh : hh.icon);
+        const Vh = Math.max(0, vh.trimEnd().search(/\S{1,12}$/));
+        Bh.push((0, Oh.jsxs)(xh.Fragment, {
+          children: [vh.slice(0, Vh), (0, Oh.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [ik.slice(Sk), (0, wk.jsx)("span", {
+            children: [vh.slice(Vh), (0, Oh.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": kk.icon,
-              children: (0, wk.jsx)(Tk.d, {
-                itemName: kk.icon,
+              "aria-label": hh.icon,
+              children: (0, Oh.jsx)(kh.e, {
+                itemName: hh.icon,
                 amount: 0
               })
             })]
           })]
-        }, ek)), ik = ""
-      })), Ck.push(ik), (0, wk.jsx)(wk.Fragment, {
-        children: Ck
+        }, bh)), vh = ""
+      })), Bh.push(vh), (0, Oh.jsx)(Oh.Fragment, {
+        children: Bh
       })
     }
   },
-  8579: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      f: () => ck,
-      e: () => xk
+  8358: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      f: () => Kh,
+      e: () => Xh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1994),
-      Tk = Ck(2721),
-      wk = Ck(8588),
-      ik = Ck(1402);
-    const Gk = (0, Xk.memo)((function(kk) {
+    var xh = Bh(52),
+      Vh = Bh(1910),
+      kh = Bh(2601),
+      Oh = Bh(8367),
+      vh = Bh(1364);
+    const Zh = (0, xh.memo)((function(hh) {
       let {
-        initialParameters: ek
-      } = kk;
-      const Ck = (0, Xk.useRef)(null),
-        Sk = (0, Xk.useRef)(null),
-        Gk = (0, Xk.useRef)(0),
-        Vk = (0, Xk.useRef)(null),
-        Yk = ek.description,
-        dk = ek.bS,
+        initialParameters: bh
+      } = hh;
+      const Bh = (0, xh.useRef)(null),
+        Vh = (0, xh.useRef)(null),
+        Zh = (0, xh.useRef)(0),
+        Rh = (0, xh.useRef)(null),
+        nh = bh.description,
+        oh = bh.NV,
         {
-          scale: uk,
-          rotation: Kk
-        } = null !== ek && void 0 !== ek ? ek : {},
-        Qk = (0, wk.e)();
-      return (0, Xk.useEffect)((() => {
-        const kk = Qk.onFrame((() => {
-          const kk = Qk.getState();
-          if (!kk.isActive || !Ck.current || !Sk.current) return;
-          const ek = kk.state;
-          if (Ck.current.value = ek.progress, ek.clickCount > Gk.current) {
-            Gk.current = ek.clickCount;
-            const kk = Sk.current;
-            kk.classList.add("pulse"), Vk.current = setTimeout((() => {
-              kk.classList.remove("pulse")
+          scale: Wh,
+          rotation: Th
+        } = null !== bh && void 0 !== bh ? bh : {},
+        Hh = (0, Oh.i)();
+      return (0, xh.useEffect)((() => {
+        const hh = Hh.onFrame((() => {
+          const hh = Hh.getState();
+          if (!hh.isActive || !Bh.current || !Vh.current) return;
+          const bh = hh.state;
+          if (Bh.current.value = bh.progress, bh.clickCount > Zh.current) {
+            Zh.current = bh.clickCount;
+            const hh = Vh.current;
+            hh.classList.add("pulse"), Rh.current = setTimeout((() => {
+              hh.classList.remove("pulse")
             }), 100)
           }
         }));
         return () => {
-          clearTimeout(Vk.current), kk()
+          clearTimeout(Rh.current), hh()
         }
-      }), [Qk]), (0, ik.jsx)(ik.Fragment, {
-        children: (0, ik.jsxs)("div", {
+      }), [Hh]), (0, vh.jsx)(vh.Fragment, {
+        children: (0, vh.jsxs)("div", {
           className: "QTEProgressBarWrapper",
           style: {
-            ...null !== uk && {
-              "--scale": uk
+            ...null !== Wh && {
+              "--scale": Wh
             },
-            ...null !== Kk && {
-              "--rotation": `${Kk}deg`
+            ...null !== Th && {
+              "--rotation": `${Th}deg`
             }
           },
-          children: [(0, ik.jsx)("progress", {
+          children: [(0, vh.jsx)("progress", {
             id: "catch",
             max: 100,
             className: "QTEProgressBar",
-            ref: Ck
-          }), (0, ik.jsx)("span", {
+            ref: Bh
+          }), (0, vh.jsx)("span", {
             className: "QTEProgressBarInteractionIndicator",
-            ref: Sk,
-            children: (0, ik.jsx)(Tk.c, {
+            ref: Vh,
+            children: (0, vh.jsx)(kh.c, {
               text: [{
-                icon: dk
+                icon: oh
               }]
             })
-          }), (0, ik.jsx)("div", {
+          }), (0, vh.jsx)("div", {
             className: "QTEProgressBarDescription",
-            children: (0, ik.jsx)(Tk.c, {
-              text: Yk
+            children: (0, vh.jsx)(kh.c, {
+              text: nh
             })
           })]
         })
       })
     }));
-    var Vk = Ck(1363),
-      Yk = Ck.n(Vk);
-    const dk = 2 * Math.PI * 90,
-      uk = (0, Xk.memo)((function(kk) {
+    var Rh = Bh(1326),
+      nh = Bh.n(Rh);
+    const oh = 2 * Math.PI * 90,
+      Wh = (0, xh.memo)((function(hh) {
         let {
-          initialParameters: ek
-        } = kk;
-        const Ck = (0, Xk.useRef)(null),
-          Sk = (0, Xk.useRef)(null),
-          Gk = (0, Xk.useRef)(null),
-          Vk = ek.label,
-          uk = ek.icon,
-          Kk = ek.jS,
+          initialParameters: bh
+        } = hh;
+        const Bh = (0, xh.useRef)(null),
+          Vh = (0, xh.useRef)(null),
+          Zh = (0, xh.useRef)(null),
+          Rh = bh.label,
+          Wh = bh.icon,
+          Th = bh.sV,
           {
-            scale: Qk,
-            rotation: Jk,
-            LS: Pk
-          } = null !== ek && void 0 !== ek ? ek : {},
-          xk = (0, wk.e)();
-        return (0, Xk.useEffect)((() => {
-          const kk = xk.onFrame((() => {
-            var kk, ek;
-            const Xk = xk.getState();
-            if (!Xk.isActive || !Sk.current) return;
-            const Tk = Xk.state,
-              wk = null !== (kk = Tk.timeRemaining) && void 0 !== kk ? kk : 0,
-              ik = null !== (ek = Tk.MS) && void 0 !== ek ? ek : 1,
-              Vk = dk * (1 - wk / ik);
-            Sk.current.style.strokeDashoffset = `${Vk}`, Ck.current && (Ck.current.style.opacity = wk > 0 ? "1" : "0"), Gk.current && Kk && (Gk.current.textContent = `${(wk/1e3).toFixed(1)}s`)
+            scale: Hh,
+            rotation: th,
+            qV: fh
+          } = null !== bh && void 0 !== bh ? bh : {},
+          Xh = (0, Oh.i)();
+        return (0, xh.useEffect)((() => {
+          const hh = Xh.onFrame((() => {
+            var hh, bh;
+            const xh = Xh.getState();
+            if (!xh.isActive || !Vh.current) return;
+            const kh = xh.state,
+              Oh = null !== (hh = kh.timeRemaining) && void 0 !== hh ? hh : 0,
+              vh = null !== (bh = kh.FV) && void 0 !== bh ? bh : 1,
+              Rh = oh * (1 - Oh / vh);
+            Vh.current.style.strokeDashoffset = `${Rh}`, Bh.current && (Bh.current.style.opacity = Oh > 0 ? "1" : "0"), Zh.current && Th && (Zh.current.textContent = `${(Oh/1e3).toFixed(1)}s`)
           }));
           return () => {
-            kk()
+            hh()
           }
-        }), [xk, Kk]), (0, ik.jsxs)("div", {
+        }), [Xh, Th]), (0, vh.jsxs)("div", {
           className: "QTETimedClick",
-          ref: Ck,
+          ref: Bh,
           style: {
-            ...null !== Qk && {
-              "--scale": Qk
+            ...null !== Hh && {
+              "--scale": Hh
             },
-            ...null !== Jk && {
-              "--rotation": `${Jk}deg`
+            ...null !== th && {
+              "--rotation": `${th}deg`
             }
           },
-          children: [(0, ik.jsxs)("div", {
+          children: [(0, vh.jsxs)("div", {
             className: "QTETimedClickCircleContainer",
-            children: [(0, ik.jsxs)("svg", {
+            children: [(0, vh.jsxs)("svg", {
               className: "QTETimedClickCircularProgress",
               viewBox: "0 0 200 200",
-              children: [(0, ik.jsx)("circle", {
+              children: [(0, vh.jsx)("circle", {
                 className: "QTETimedClickProgressTrack",
                 cx: "100",
                 cy: "100",
                 r: 90,
                 fill: "none",
                 strokeWidth: "12"
-              }), (0, ik.jsx)("circle", {
+              }), (0, vh.jsx)("circle", {
                 className: "QTETimedClickProgressArc",
                 cx: "100",
                 cy: "100",
@@ -254,80 +254,80 @@ export const modules = {
                 fill: "none",
                 strokeWidth: "12",
                 strokeLinecap: "square",
-                strokeDasharray: dk,
-                ref: Sk
+                strokeDasharray: oh,
+                ref: Vh
               })]
-            }), (0, ik.jsx)("div", {
+            }), (0, vh.jsx)("div", {
               className: "QTETimedClickCenterContent",
-              children: (0, ik.jsx)(Tk.c, {
+              children: (0, vh.jsx)(kh.c, {
                 text: [{
-                  icon: uk
+                  icon: Wh
                 }],
-                className: Yk()("QTETimedClickInnerText", {
-                  QTETimedClickBreathe: Pk
+                className: nh()("QTETimedClickInnerText", {
+                  QTETimedClickBreathe: fh
                 })
               })
             })]
-          }), (0, ik.jsxs)("div", {
+          }), (0, vh.jsxs)("div", {
             className: "QTETimedClickRightTextContainer",
-            children: [(0, ik.jsx)(Tk.c, {
-              text: Vk,
+            children: [(0, vh.jsx)(kh.c, {
+              text: Rh,
               className: "QTETimedClickLabelText"
-            }), Kk && (0, ik.jsx)("span", {
+            }), Th && (0, vh.jsx)("span", {
               className: "QTETimedClickTimeText",
-              ref: Gk
+              ref: Zh
             })]
           })]
         })
       })),
-      Kk = (0, Xk.memo)((function(kk) {
+      Th = (0, xh.memo)((function(hh) {
         let {
-          initialParameters: ek
-        } = kk;
-        const Ck = (0, Xk.useRef)(null),
-          Sk = (0, Xk.useRef)(null),
-          Gk = (0, Xk.useRef)(null),
-          Vk = (0, Xk.useRef)(!1),
-          Yk = ek.description,
-          dk = null === ek || void 0 === ek ? void 0 : ek.icon,
-          uk = (0, wk.e)();
-        return (0, Xk.useEffect)((() => {
-          const kk = uk.onFrame((() => {
-            const kk = uk.getState();
-            if (!kk.isActive) return;
-            const ek = kk.state;
-            if (Ck.current) {
-              const kk = 100 * (ek.catchZonePosition - ek.hS / 2);
-              Ck.current.style.left = `${kk}%`, Ck.current.style.width = 100 * ek.hS + "%", ek.isCatching !== Vk.current && (Vk.current = ek.isCatching, ek.isCatching ? Ck.current.classList.add("catching") : Ck.current.classList.remove("catching"))
+          initialParameters: bh
+        } = hh;
+        const Bh = (0, xh.useRef)(null),
+          Vh = (0, xh.useRef)(null),
+          Zh = (0, xh.useRef)(null),
+          Rh = (0, xh.useRef)(!1),
+          nh = bh.description,
+          oh = null === bh || void 0 === bh ? void 0 : bh.icon,
+          Wh = (0, Oh.i)();
+        return (0, xh.useEffect)((() => {
+          const hh = Wh.onFrame((() => {
+            const hh = Wh.getState();
+            if (!hh.isActive) return;
+            const bh = hh.state;
+            if (Bh.current) {
+              const hh = 100 * (bh.catchZonePosition - bh.cV / 2);
+              Bh.current.style.left = `${hh}%`, Bh.current.style.width = 100 * bh.cV + "%", bh.isCatching !== Rh.current && (Rh.current = bh.isCatching, bh.isCatching ? Bh.current.classList.add("catching") : Bh.current.classList.remove("catching"))
             }
-            Sk.current && (Sk.current.style.left = 100 * ek.moverPosition + "%"), Gk.current && (Gk.current.value = ek.progress)
+            Vh.current && (Vh.current.style.left = 100 * bh.moverPosition + "%"), Zh.current && (Zh.current.value = bh.progress)
           }));
           return () => {
-            kk()
+            hh()
           }
-        }), [uk]), (0, ik.jsxs)("div", {
+        }), [Wh]), (0, vh.jsxs)("div", {
           className: "QTEGravityBar",
-          children: [(0, ik.jsx)("div", {
+          children: [(0, vh.jsx)("div", {
             className: "QTEGravityBarDescription",
-            children: (0, ik.jsx)(Tk.c, {
-              text: Yk
+            children: (0, vh.jsx)(kh.c, {
+              text: nh
             })
-          }), (0, ik.jsx)("progress", {
+          }), (0, vh.jsx)("progress", {
             max: 100,
             className: "QTEGravityBarProgress",
-            ref: Gk
-          }), (0, ik.jsxs)("div", {
+            ref: Zh
+          }), (0, vh.jsxs)("div", {
             className: "QTEGravityBarTrack",
-            children: [(0, ik.jsx)("div", {
+            children: [(0, vh.jsx)("div", {
               className: "QTEGravityBarCatchZone",
-              ref: Ck
-            }), (0, ik.jsx)("div", {
+              ref: Bh
+            }), (0, vh.jsx)("div", {
               className: "QTEGravityBarMover",
-              ref: Sk,
-              children: (0, ik.jsx)("span", {
-                children: dk && (0, ik.jsx)(Tk.c, {
+              ref: Vh,
+              children: (0, vh.jsx)("span", {
+                children: oh && (0, vh.jsx)(kh.c, {
                   text: [{
-                    icon: dk,
+                    icon: oh,
                     style: {
                       fontSize: "4rem"
                     }
@@ -338,463 +338,463 @@ export const modules = {
           })]
         })
       }));
-    var Qk = Ck(435);
-    const Jk = (0, Xk.memo)((function(kk) {
+    var Hh = Bh(419);
+    const th = (0, xh.memo)((function(hh) {
         let {
-          initialParameters: ek
-        } = kk;
-        const Ck = (0, Xk.useRef)(null),
-          Sk = ek.label,
-          Gk = ek.mS,
+          initialParameters: bh
+        } = hh;
+        const Bh = (0, xh.useRef)(null),
+          Vh = bh.label,
+          Zh = bh.rV,
           {
-            icon: Vk,
-            scale: Yk,
-            rotation: dk
-          } = null !== ek && void 0 !== ek ? ek : {},
-          uk = 100 * (.5 - Gk / 2),
-          Kk = 100 * Gk,
-          Jk = (0, wk.e)();
-        return (0, Xk.useEffect)((() => {
-          const kk = Jk.onFrame((() => {
-            const kk = Jk.getState();
-            if (!kk.isActive || !Ck.current) return;
-            const ek = kk.state;
-            Ck.current.style.left = 100 * ek.markerPosition + "%"
+            icon: Rh,
+            scale: nh,
+            rotation: oh
+          } = null !== bh && void 0 !== bh ? bh : {},
+          Wh = 100 * (.5 - Zh / 2),
+          Th = 100 * Zh,
+          th = (0, Oh.i)();
+        return (0, xh.useEffect)((() => {
+          const hh = th.onFrame((() => {
+            const hh = th.getState();
+            if (!hh.isActive || !Bh.current) return;
+            const bh = hh.state;
+            Bh.current.style.left = 100 * bh.markerPosition + "%"
           }));
           return () => {
-            kk()
+            hh()
           }
-        }), [Jk]), (0, ik.jsxs)("div", {
+        }), [th]), (0, vh.jsxs)("div", {
           className: "QTEPrecisionBarWrapper",
           style: {
-            ...!(0, Qk.L)(Yk) && {
-              "--scale": Yk
+            ...!(0, Hh.K)(nh) && {
+              "--scale": nh
             },
-            ...!(0, Qk.L)(dk) && {
-              "--rotation": `${dk}deg`
+            ...!(0, Hh.K)(oh) && {
+              "--rotation": `${oh}deg`
             }
           },
-          children: [Vk && (0, ik.jsx)(Tk.c, {
+          children: [Rh && (0, vh.jsx)(kh.c, {
             text: [{
-              icon: Vk
+              icon: Rh
             }],
             className: "QTEPrecisionBarIcon"
-          }), (0, ik.jsxs)("div", {
+          }), (0, vh.jsxs)("div", {
             className: "QTEPrecisionBarTrack",
-            children: [(0, ik.jsx)("div", {
+            children: [(0, vh.jsx)("div", {
               className: "QTEPrecisionBarSuccessZone",
               style: {
-                left: `${uk}%`,
-                width: `${Kk}%`
+                left: `${Wh}%`,
+                width: `${Th}%`
               }
-            }), (0, ik.jsx)("div", {
+            }), (0, vh.jsx)("div", {
               className: "QTEPrecisionBarMarker",
-              ref: Ck
+              ref: Bh
             })]
-          }), (0, ik.jsx)("div", {
+          }), (0, vh.jsx)("div", {
             className: "QTEPrecisionBarLabel",
-            children: (0, ik.jsx)(Tk.c, {
-              text: Sk
+            children: (0, vh.jsx)(kh.c, {
+              text: Vh
             })
           })]
         })
       })),
-      Pk = (0, Xk.memo)((function(kk) {
+      fh = (0, xh.memo)((function(hh) {
         let {
-          initialParameters: ek
-        } = kk;
-        const Ck = (0, Xk.useRef)(null),
-          [Sk, Gk] = (0, Xk.useState)((() => new Array(ek.gS).fill("pending"))),
-          [Vk, Yk] = (0, Xk.useState)((() => {
-            const kk = ek.FS;
-            return (0, Qk.L)(kk) || kk <= 0 ? [] : new Array(kk).fill("pending")
+          initialParameters: bh
+        } = hh;
+        const Bh = (0, xh.useRef)(null),
+          [Vh, Zh] = (0, xh.useState)((() => new Array(bh.MV).fill("pending"))),
+          [Rh, nh] = (0, xh.useState)((() => {
+            const hh = bh.hk;
+            return (0, Hh.K)(hh) || hh <= 0 ? [] : new Array(hh).fill("pending")
           })),
-          dk = ek.label,
+          oh = bh.label,
           {
-            icon: uk
-          } = ek,
-          Kk = (0, Xk.useRef)(0),
-          Jk = (0, Xk.useRef)(0),
-          Pk = (0, Xk.useRef)([]),
-          xk = (0, wk.e)();
-        return (0, Xk.useEffect)((() => {
-          const kk = xk.onFrame((() => {
-            const kk = xk.getState();
-            if (!kk.isActive || !Ck.current) return;
-            const ek = kk.state,
-              Xk = 30 + 60 * ek.outerCircleProgress;
-            if (Ck.current.setAttribute("r", String(Xk)), !0 === ek.lastClickResult && ek.successes > Kk.current) {
-              Ck.current.classList.remove("QTERhythmClickOuterCircle--miss"), Ck.current.classList.add("QTERhythmClickOuterCircle--hit");
-              const kk = setTimeout((() => {
-                var kk;
-                null === (kk = Ck.current) || void 0 === kk || kk.classList.remove("QTERhythmClickOuterCircle--hit")
+            icon: Wh
+          } = bh,
+          Th = (0, xh.useRef)(0),
+          th = (0, xh.useRef)(0),
+          fh = (0, xh.useRef)([]),
+          Xh = (0, Oh.i)();
+        return (0, xh.useEffect)((() => {
+          const hh = Xh.onFrame((() => {
+            const hh = Xh.getState();
+            if (!hh.isActive || !Bh.current) return;
+            const bh = hh.state,
+              xh = 30 + 60 * bh.outerCircleProgress;
+            if (Bh.current.setAttribute("r", String(xh)), !0 === bh.lastClickResult && bh.successes > Th.current) {
+              Bh.current.classList.remove("QTERhythmClickOuterCircle--miss"), Bh.current.classList.add("QTERhythmClickOuterCircle--hit");
+              const hh = setTimeout((() => {
+                var hh;
+                null === (hh = Bh.current) || void 0 === hh || hh.classList.remove("QTERhythmClickOuterCircle--hit")
               }), 200);
-              Pk.current.push(kk)
-            } else if (!1 === ek.lastClickResult && ek.misses > Jk.current) {
-              Ck.current.classList.remove("QTERhythmClickOuterCircle--hit"), Ck.current.classList.add("QTERhythmClickOuterCircle--miss");
-              const kk = setTimeout((() => {
-                var kk;
-                null === (kk = Ck.current) || void 0 === kk || kk.classList.remove("QTERhythmClickOuterCircle--miss")
+              fh.current.push(hh)
+            } else if (!1 === bh.lastClickResult && bh.misses > th.current) {
+              Bh.current.classList.remove("QTERhythmClickOuterCircle--hit"), Bh.current.classList.add("QTERhythmClickOuterCircle--miss");
+              const hh = setTimeout((() => {
+                var hh;
+                null === (hh = Bh.current) || void 0 === hh || hh.classList.remove("QTERhythmClickOuterCircle--miss")
               }), 200);
-              Pk.current.push(kk)
+              fh.current.push(hh)
             }
-            ek.successes === Kk.current && ek.misses === Jk.current || (Kk.current = ek.successes, Jk.current = ek.misses, Gk((kk => {
-              const Ck = [...kk];
-              for (let Xk = 0; Xk < ek.gS; Xk++) Ck[Xk] = Xk < ek.successes ? "success" : "pending";
-              return Ck
-            })), Yk((kk => {
-              if (0 === kk.length) return kk;
-              const Ck = [...kk];
-              for (let Xk = 0; Xk < Ck.length; Xk++) Ck[Xk] = Xk < ek.misses ? "miss" : "pending";
-              return Ck
+            bh.successes === Th.current && bh.misses === th.current || (Th.current = bh.successes, th.current = bh.misses, Zh((hh => {
+              const Bh = [...hh];
+              for (let xh = 0; xh < bh.MV; xh++) Bh[xh] = xh < bh.successes ? "success" : "pending";
+              return Bh
+            })), nh((hh => {
+              if (0 === hh.length) return hh;
+              const Bh = [...hh];
+              for (let xh = 0; xh < Bh.length; xh++) Bh[xh] = xh < bh.misses ? "miss" : "pending";
+              return Bh
             })))
           }));
           return () => {
-            kk();
-            for (const kk of Pk.current) clearTimeout(kk);
-            Pk.current = []
+            hh();
+            for (const hh of fh.current) clearTimeout(hh);
+            fh.current = []
           }
-        }), [xk]), (0, ik.jsxs)("div", {
+        }), [Xh]), (0, vh.jsxs)("div", {
           className: "QTERhythmClickWrapper",
-          children: [(0, ik.jsx)("div", {
+          children: [(0, vh.jsx)("div", {
             className: "QTERhythmClickProgress",
-            children: Sk.map(((kk, ek) => (0, ik.jsx)("div", {
-              className: "QTERhythmClickDot" + ("success" === kk ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-            }, ek)))
-          }), (0, ik.jsxs)("div", {
+            children: Vh.map(((hh, bh) => (0, vh.jsx)("div", {
+              className: "QTERhythmClickDot" + ("success" === hh ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+            }, bh)))
+          }), (0, vh.jsxs)("div", {
             className: "QTERhythmClickCircleContainer",
-            children: [(0, ik.jsxs)("svg", {
+            children: [(0, vh.jsxs)("svg", {
               className: "QTERhythmClickSvg",
               viewBox: "0 0 200 200",
-              children: [(0, ik.jsx)("circle", {
+              children: [(0, vh.jsx)("circle", {
                 className: "QTERhythmClickInnerCircle",
                 cx: "100",
                 cy: "100",
                 r: 30
-              }), (0, ik.jsx)("circle", {
+              }), (0, vh.jsx)("circle", {
                 className: "QTERhythmClickOuterCircle",
                 cx: "100",
                 cy: "100",
                 r: 90,
-                ref: Ck
+                ref: Bh
               })]
-            }), uk && (0, ik.jsx)("div", {
+            }), Wh && (0, vh.jsx)("div", {
               className: "QTERhythmClickCenterContent",
-              children: (0, ik.jsx)(Tk.c, {
+              children: (0, vh.jsx)(kh.c, {
                 text: [{
-                  icon: uk
+                  icon: Wh
                 }],
                 className: "QTERhythmClickIcon"
               })
             })]
-          }), Vk.length > 0 && (0, ik.jsx)("div", {
+          }), Rh.length > 0 && (0, vh.jsx)("div", {
             className: "QTERhythmClickProgress",
-            children: Vk.map(((kk, ek) => (0, ik.jsx)("div", {
-              className: "QTERhythmClickDot" + ("miss" === kk ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-            }, ek)))
-          }), (0, ik.jsx)("div", {
+            children: Rh.map(((hh, bh) => (0, vh.jsx)("div", {
+              className: "QTERhythmClickDot" + ("miss" === hh ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+            }, bh)))
+          }), (0, vh.jsx)("div", {
             className: "QTERhythmClickLabel",
-            children: (0, ik.jsx)(Tk.c, {
-              text: dk
+            children: (0, vh.jsx)(kh.c, {
+              text: oh
             })
           })]
         })
       }));
 
-    function xk(kk) {
+    function Xh(hh) {
       let {
-        qte: ek
-      } = kk;
-      switch (ek.type) {
+        qte: bh
+      } = hh;
+      switch (bh.type) {
         case "progressBar":
-          return (0, ik.jsx)(Gk, {
-            initialParameters: ek.parameters
+          return (0, vh.jsx)(Zh, {
+            initialParameters: bh.parameters
           });
         case "timedClick":
-          return (0, ik.jsx)(uk, {
-            initialParameters: ek.parameters
+          return (0, vh.jsx)(Wh, {
+            initialParameters: bh.parameters
           });
         case "gravityBar":
-          return (0, ik.jsx)(Kk, {
-            initialParameters: ek.parameters
+          return (0, vh.jsx)(Th, {
+            initialParameters: bh.parameters
           });
         case "precisionBar":
-          return (0, ik.jsx)(Jk, {
-            initialParameters: ek.parameters
+          return (0, vh.jsx)(th, {
+            initialParameters: bh.parameters
           });
         case "rhythmClick":
-          return (0, ik.jsx)(Pk, {
-            initialParameters: ek.parameters
+          return (0, vh.jsx)(fh, {
+            initialParameters: bh.parameters
           });
         default:
           return console.warn("Unknown QTE type"), null
       }
     }
-    const ck = (0, Xk.memo)((function() {
-      const [kk, ek] = (0, Xk.useState)({
+    const Kh = (0, xh.memo)((function() {
+      const [hh, bh] = (0, xh.useState)({
         type: null,
         parameters: null,
         state: null,
         isActive: !1
       });
-      return (0, Sk.h)("qteStateUpdated", (kk => {
-        ek(kk)
-      })), kk.isActive && kk.type ? (0, ik.jsx)("div", {
+      return (0, Vh.h)("qteStateUpdated", (hh => {
+        bh(hh)
+      })), hh.isActive && hh.type ? (0, vh.jsx)("div", {
         className: "QTE",
         "data-camera-keeper": "",
-        children: (0, ik.jsx)(xk, {
-          qte: kk
+        children: (0, vh.jsx)(Xh, {
+          qte: hh
         })
       }) : null
     }))
   },
-  8588: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ik,
-      e: () => Gk
+  8367: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh,
+      i: () => Zh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1635),
-      Tk = Ck(8593);
-    const wk = {
-        getState: () => Tk.e.getCurrentState(),
-        onFrame: Sk.ib
+    var xh = Bh(52),
+      Vh = Bh(1594),
+      kh = Bh(8375);
+    const Oh = {
+        getState: () => kh.d.getCurrentState(),
+        onFrame: Vh.yb
       },
-      ik = (0, Xk.createContext)(wk);
+      vh = (0, xh.createContext)(Oh);
 
-    function Gk() {
-      return (0, Xk.useContext)(ik)
+    function Zh() {
+      return (0, xh.useContext)(vh)
     }
   },
-  8662: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => jk,
-      i: () => Mk
+  8451: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Nh,
+      e: () => ah
     });
-    var Xk = Ck(8667),
-      Sk = Ck(447);
-    const Tk = 120,
-      wk = 260,
-      ik = 1.15,
-      Gk = 1.2,
-      Vk = 2,
-      Yk = 1.08,
-      dk = .8,
-      uk = .95,
-      Kk = 8,
-      Qk = "[\"')\\]\u300d\u300f\uff09]*",
-      Jk = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Qk}$`),
-      Pk = new RegExp(`[?\uff1f]${Qk}$`),
-      xk = new RegExp(`[!\uff01]${Qk}$`),
-      ck = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      Ak = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      yk = new RegExp(`[${Ak}]`),
-      Uk = new RegExp(`[${Ak}]|[^${Ak}]+`, "g"),
-      Rk = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var xh = Bh(8454),
+      Vh = Bh(429);
+    const kh = 120,
+      Oh = 260,
+      vh = 1.15,
+      Zh = 1.2,
+      Rh = 2,
+      nh = 1.08,
+      oh = .8,
+      Wh = .95,
+      Th = 8,
+      Hh = "[\"')\\]\u300d\u300f\uff09]*",
+      th = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Hh}$`),
+      fh = new RegExp(`[?\uff1f]${Hh}$`),
+      Xh = new RegExp(`[!\uff01]${Hh}$`),
+      Kh = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      mh = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      wh = new RegExp(`[${mh}]`),
+      lh = new RegExp(`[${mh}]|[^${mh}]+`, "g"),
+      Ch = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function lk(kk) {
-      let ek = 2166136261;
-      for (let Ck = 0; Ck < kk.length; Ck++) ek ^= kk.charCodeAt(Ck), ek = Math.imul(ek, 16777619);
-      return (ek >>> 0) / 4294967295 * 2 - 1
+    function ih(hh) {
+      let bh = 2166136261;
+      for (let Bh = 0; Bh < hh.length; Bh++) bh ^= hh.charCodeAt(Bh), bh = Math.imul(bh, 16777619);
+      return (bh >>> 0) / 4294967295 * 2 - 1
     }
 
-    function pk(kk) {
-      var ek;
-      if (yk.test(kk)) return 1;
-      const Ck = kk.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        Xk = Ck.replace(/[^0-9]/g, "");
-      if (Xk.length > 0 && !/\p{L}/u.test(Ck)) return Math.min(Xk.length, 4);
-      const Sk = null !== (ek = Ck.match(Rk)) && void 0 !== ek ? ek : [];
-      if (0 === Sk.length) {
-        var Tk, wk;
-        const kk = null !== (Tk = null === (wk = Ck.match(/\p{L}/gu)) || void 0 === wk ? void 0 : wk.length) && void 0 !== Tk ? Tk : 0;
-        return 0 === kk ? 0 : Math.min(Math.max(1, Math.round(kk / 2.5)), Kk)
+    function Yh(hh) {
+      var bh;
+      if (wh.test(hh)) return 1;
+      const Bh = hh.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        xh = Bh.replace(/[^0-9]/g, "");
+      if (xh.length > 0 && !/\p{L}/u.test(Bh)) return Math.min(xh.length, 4);
+      const Vh = null !== (bh = Bh.match(Ch)) && void 0 !== bh ? bh : [];
+      if (0 === Vh.length) {
+        var kh, Oh;
+        const hh = null !== (kh = null === (Oh = Bh.match(/\p{L}/gu)) || void 0 === Oh ? void 0 : Oh.length) && void 0 !== kh ? kh : 0;
+        return 0 === hh ? 0 : Math.min(Math.max(1, Math.round(hh / 2.5)), Th)
       }
-      const ik = Ck.replace(/[^\p{L}]/gu, ""),
-        Gk = Sk.length > 1 && "e" === Sk.at(-1) && ik.endsWith("e") && !ik.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(kk.replace(/[^\p{L}]/gu, ""));
-      return Math.min(Sk.length - (Gk ? 1 : 0), Kk)
+      const vh = Bh.replace(/[^\p{L}]/gu, ""),
+        Zh = Vh.length > 1 && "e" === Vh.at(-1) && vh.endsWith("e") && !vh.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(hh.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Vh.length - (Zh ? 1 : 0), Th)
     }
 
-    function nk(kk) {
-      return kk.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Qh(hh) {
+      return hh.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function fk(kk) {
-      const ek = kk.replace(/[^\p{L}]/gu, "");
-      return ek.length >= 2 && ek === ek.toUpperCase() && ek !== ek.toLowerCase()
+    function Lh(hh) {
+      const bh = hh.replace(/[^\p{L}]/gu, "");
+      return bh.length >= 2 && bh === bh.toUpperCase() && bh !== bh.toLowerCase()
     }
 
-    function Zk(kk, ek) {
-      var Ck;
-      const Kk = ek && (0, Xk.j)(ek),
-        Qk = null !== (Ck = null === Kk || void 0 === Kk ? void 0 : Kk.syllableMs) && void 0 !== Ck ? Ck : Xk.c,
-        Ak = function(kk) {
-          const ek = [];
-          for (const Xk of (0, Sk.Lc)(kk))
-            if ("string" === typeof Xk)
-              for (const kk of Xk.split(/(\s+)/)) {
-                if ("" === kk) continue;
-                if (/^\s+$/.test(kk)) {
-                  ek.push({
+    function ph(hh, bh) {
+      var Bh;
+      const Th = bh && (0, xh.j)(bh),
+        Hh = null !== (Bh = null === Th || void 0 === Th ? void 0 : Th.syllableMs) && void 0 !== Bh ? Bh : xh.e,
+        mh = function(hh) {
+          const bh = [];
+          for (const xh of (0, Vh.Hc)(hh))
+            if ("string" === typeof xh)
+              for (const hh of xh.split(/(\s+)/)) {
+                if ("" === hh) continue;
+                if (/^\s+$/.test(hh)) {
+                  bh.push({
                     kind: "space",
-                    text: kk
+                    text: hh
                   });
                   continue
                 }
-                if (!yk.test(kk)) {
-                  ek.push({
+                if (!wh.test(hh)) {
+                  bh.push({
                     kind: "word",
-                    text: kk,
+                    text: hh,
                     delayMs: 0
                   });
                   continue
                 }
-                let Xk = !0;
-                for (const Sk of null !== (Ck = kk.match(Uk)) && void 0 !== Ck ? Ck : []) {
-                  var Ck;
-                  const kk = ek.at(-1);
-                  Xk || "word" !== (null === kk || void 0 === kk ? void 0 : kk.kind) || yk.test(Sk) || /[\p{L}\p{N}]/u.test(Sk) ? (Xk || ek.push({
+                let xh = !0;
+                for (const Vh of null !== (Bh = hh.match(lh)) && void 0 !== Bh ? Bh : []) {
+                  var Bh;
+                  const hh = bh.at(-1);
+                  xh || "word" !== (null === hh || void 0 === hh ? void 0 : hh.kind) || wh.test(Vh) || /[\p{L}\p{N}]/u.test(Vh) ? (xh || bh.push({
                     kind: "space",
                     text: "\u200b"
-                  }), ek.push({
+                  }), bh.push({
                     kind: "word",
-                    text: Sk,
+                    text: Vh,
                     delayMs: 0
-                  }), Xk = !1) : kk.text += Sk
+                  }), xh = !1) : hh.text += Vh
                 }
-              } else ek.push({
+              } else bh.push({
                 kind: "icon",
-                text: Xk.icon,
+                text: xh.icon,
                 delayMs: 0
               });
-          return ek
-        }(kk),
-        Rk = [];
-      let Zk = [];
-      for (const Xk of Ak) "space" !== Xk.kind && (Zk.push(Xk), Jk.test(Xk.text) && (Rk.push(Zk), Zk = []));
-      Rk.push(Zk);
-      const ak = [];
-      let qk = 0;
-      for (const Xk of Rk) {
-        var bk, rk;
-        const kk = null !== (bk = null === (rk = Xk.at(-1)) || void 0 === rk ? void 0 : rk.text) && void 0 !== bk ? bk : "",
-          ek = Pk.test(kk),
-          Ck = xk.test(kk),
-          Sk = Xk.map((kk => "word" === kk.kind ? pk(kk.text) : 1)),
-          Ak = Sk.findLastIndex((kk => kk > 0));
-        for (const [Pk, xk] of Xk.entries()) {
-          const kk = "word" === xk.kind,
-            Xk = Sk[Pk];
-          xk.delayMs = qk;
-          for (let Sk = 0; Kk && Sk < Xk; Sk++) {
+          return bh
+        }(hh),
+        Ch = [];
+      let ph = [];
+      for (const xh of mh) "space" !== xh.kind && (ph.push(xh), th.test(xh.text) && (Ch.push(ph), ph = []));
+      Ch.push(ph);
+      const dh = [];
+      let Ih = 0;
+      for (const xh of Ch) {
+        var Jh, Sh;
+        const hh = null !== (Jh = null === (Sh = xh.at(-1)) || void 0 === Sh ? void 0 : Sh.text) && void 0 !== Jh ? Jh : "",
+          bh = fh.test(hh),
+          Bh = Xh.test(hh),
+          Vh = xh.map((hh => "word" === hh.kind ? Yh(hh.text) : 1)),
+          mh = Vh.findLastIndex((hh => hh > 0));
+        for (const [fh, Xh] of xh.entries()) {
+          const hh = "word" === Xh.kind,
+            xh = Vh[fh];
+          Xh.delayMs = Ih;
+          for (let Vh = 0; Th && Vh < xh; Vh++) {
             const {
-              intonation: Tk
-            } = Kk;
-            let wk = Ak > 0 ? -Tk.declineSemitones * (Pk / Ak) : 0;
-            wk += lk(`${nk(xk.text)}|${Sk}`) * Tk.variationSemitones;
-            const Jk = Math.min(1, Tk.variationSemitones);
-            let ck = Kk.glideSemitones,
-              yk = 1;
-            Ck && (wk += Tk.exclaimLiftSemitones, yk *= ik), ek && Pk === Ak && (wk += Tk.questionRiseSemitones * (Xk > 1 ? .5 + .5 * Sk / (Xk - 1) : 1), Sk === Xk - 1 && (ck = Math.abs(ck) + Tk.questionRiseSemitones / 2)), kk && fk(xk.text) && (wk += Vk * Jk, yk *= Gk), Xk > 1 && 0 === Sk && (wk += dk * Jk, yk *= Yk), ak.push({
-              atMs: qk + Sk * Qk,
-              semitones: wk,
-              glideSemitones: ck,
-              durationMs: Sk < Xk - 1 ? Math.min(Kk.durationMs, Qk * uk) : Kk.durationMs,
-              level: yk
+              intonation: kh
+            } = Th;
+            let Oh = mh > 0 ? -kh.declineSemitones * (fh / mh) : 0;
+            Oh += ih(`${Qh(Xh.text)}|${Vh}`) * kh.variationSemitones;
+            const th = Math.min(1, kh.variationSemitones);
+            let Kh = Th.glideSemitones,
+              wh = 1;
+            Bh && (Oh += kh.exclaimLiftSemitones, wh *= vh), bh && fh === mh && (Oh += kh.questionRiseSemitones * (xh > 1 ? .5 + .5 * Vh / (xh - 1) : 1), Vh === xh - 1 && (Kh = Math.abs(Kh) + kh.questionRiseSemitones / 2)), hh && Lh(Xh.text) && (Oh += Rh * th, wh *= Zh), xh > 1 && 0 === Vh && (Oh += oh * th, wh *= nh), dh.push({
+              atMs: Ih + Vh * Hh,
+              semitones: Oh,
+              glideSemitones: Kh,
+              durationMs: Vh < xh - 1 ? Math.min(Th.durationMs, Hh * Wh) : Th.durationMs,
+              level: wh
             })
           }
-          qk += Xk * Qk + (Jk.test(xk.text) ? wk : ck.test(xk.text) ? Tk : 0)
+          Ih += xh * Hh + (th.test(Xh.text) ? Oh : Kh.test(Xh.text) ? kh : 0)
         }
       }
       return {
-        pieces: Ak.map((kk => "space" === kk.kind ? kk : "icon" === kk.kind ? {
+        pieces: mh.map((hh => "space" === hh.kind ? hh : "icon" === hh.kind ? {
           kind: "icon",
-          icon: kk.text,
-          delayMs: kk.delayMs
+          icon: hh.text,
+          delayMs: hh.delayMs
         } : {
           kind: "word",
-          text: kk.text,
-          delayMs: kk.delayMs
+          text: hh.text,
+          delayMs: hh.delayMs
         })),
-        blips: ak
+        blips: dh
       }
     }
-    var ak = Ck(1510),
-      qk = Ck(1554),
-      bk = Ck(2764);
+    var dh = Bh(1467),
+      Ih = Bh(1514),
+      Jh = Bh(2647);
 
-    function rk(kk) {
-      if ("string" === typeof kk) return kk;
-      const ek = qk.e.get().getCurrentLanguageCode();
-      return (0, ak.u)(ek, kk.translationKey, (0, ak.s)(kk.params, bk.e.shown))
+    function Sh(hh) {
+      if ("string" === typeof hh) return hh;
+      const bh = Ih.f.get().getCurrentLanguageCode();
+      return (0, dh.u)(bh, hh.translationKey, (0, dh.t)(hh.params, Jh.e.shown))
     }
 
-    function Mk(kk) {
-      const ek = void 0 === kk.voice ? null : (0, Xk.l)(kk.voice),
-        Ck = ek && (0, Xk.j)(ek);
+    function ah(hh) {
+      const bh = void 0 === hh.voice ? null : (0, xh.l)(hh.voice),
+        Bh = bh && (0, xh.j)(bh);
       return {
-        plan: Zk(rk(kk.line), Ck),
-        synth: Ck
+        plan: ph(Sh(hh.line), Bh),
+        synth: Bh
       }
     }
 
-    function jk(kk) {
-      const ek = [];
-      let Ck = [];
-      for (const [Sk, Tk] of kk.entries()) {
-        var Xk;
-        "space" === Tk.kind && (" " !== Tk.text || "icon" !== (null === (Xk = kk[Sk + 1]) || void 0 === Xk ? void 0 : Xk.kind)) ? (Ck.length > 0 && ek.push(Ck), ek.push([Tk]), Ck = []) : Ck.push(Tk)
+    function Nh(hh) {
+      const bh = [];
+      let Bh = [];
+      for (const [Vh, kh] of hh.entries()) {
+        var xh;
+        "space" === kh.kind && (" " !== kh.text || "icon" !== (null === (xh = hh[Vh + 1]) || void 0 === xh ? void 0 : xh.kind)) ? (Bh.length > 0 && bh.push(Bh), bh.push([kh]), Bh = []) : Bh.push(kh)
       }
-      return Ck.length > 0 && ek.push(Ck), ek
+      return Bh.length > 0 && bh.push(Bh), bh
     }
   },
-  8593: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => yk,
-      h: () => xk
+  8375: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => wh,
+      e: () => Xh
     });
-    var Xk = Ck(1782),
-      Sk = Ck(26);
-    var Tk = Ck(156);
-    var wk = Ck(435);
-    var ik = Ck(4728),
-      Gk = Ck(8602),
-      Vk = Ck(8620),
-      Yk = Ck(8398);
-    class dk {
-      constructor(kk, ek, Ck, Xk, Sk, Tk) {
-        this.id = kk, this.type = ek, this.parameters = Ck, this.tearDownNotification = Xk, this.onDonePromise = Sk, this.resolveRequest = Tk
+    var xh = Bh(1731),
+      Vh = Bh(23);
+    var kh = Bh(133);
+    var Oh = Bh(419);
+    var vh = Bh(4835),
+      Zh = Bh(8378),
+      Rh = Bh(8399),
+      nh = Bh(8185);
+    class oh {
+      constructor(hh, bh, Bh, xh, Vh, kh) {
+        this.id = hh, this.type = bh, this.parameters = Bh, this.tearDownNotification = xh, this.onDonePromise = Vh, this.resolveRequest = kh
       }
     }
-    const uk = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class Kk {
-      constructor(kk, ek, Ck, Xk, Sk, Tk) {
-        this.id = kk, this.type = ek, this.parameters = Ck, this.resolveRequest = Xk, this.onDonePromise = Sk, this.tearDownNotification = Tk, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const wk = xk[ek];
-        if (!wk) throw console.error(`No QTE implementation registered for type: ${ek}`), new Error(`No QTE implementation registered for type: ${ek}`);
-        this.implementation = new wk(Ck, (kk => {
-          this.isCompleted = !0, this.resolveRequest(kk)
+    const Wh = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Th {
+      constructor(hh, bh, Bh, xh, Vh, kh) {
+        this.id = hh, this.type = bh, this.parameters = Bh, this.resolveRequest = xh, this.onDonePromise = Vh, this.tearDownNotification = kh, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const Oh = Xh[bh];
+        if (!Oh) throw console.error(`No QTE implementation registered for type: ${bh}`), new Error(`No QTE implementation registered for type: ${bh}`);
+        this.implementation = new Oh(Bh, (hh => {
+          this.isCompleted = !0, this.resolveRequest(hh)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = Sk.k.subscribe("QTEMouseState", (kk => {
+        this.mouseSub = Vh.i.subscribe("QTEMouseState", (hh => {
           let {
-            isDown: ek
-          } = kk;
-          this.isCompleted || this.implementation.handleMouseInput(ek)
-        })), this.stopInputActions = (0, Vk.g)((kk => {
-          this.isCompleted || !uk.has(kk.action) && !(0, Vk.f)(kk) || this.implementation.handleMouseInput(kk.down)
-        })), this.tickSub = Sk.k.subscribe("noaTick", (kk => {
+            isDown: bh
+          } = hh;
+          this.isCompleted || this.implementation.handleMouseInput(bh)
+        })), this.stopInputActions = (0, Rh.i)((hh => {
+          this.isCompleted || !Wh.has(hh.action) && !(0, Rh.f)(hh) || this.implementation.handleMouseInput(hh.down)
+        })), this.tickSub = Vh.i.subscribe("noaTick", (hh => {
           if (this.isCompleted) return;
-          const ek = kk / 1e3;
-          this.implementation.handleTick(ek)
-        })), this.stopShellTicks = (0, Gk.w)((() => {
-          this.isCompleted || this.implementation.handleTick(ik.t / 1e3)
+          const bh = hh / 1e3;
+          this.implementation.handleTick(bh)
+        })), this.stopShellTicks = (0, Zh.r)((() => {
+          this.isCompleted || this.implementation.handleTick(vh.s / 1e3)
         }))
       }
       cleanup() {
-        var kk, ek;
-        this.mouseSub && (Sk.k.unsubscribe(this.mouseSub), this.mouseSub = null), null === (kk = this.stopInputActions) || void 0 === kk || kk.call(this), this.stopInputActions = null, null === (ek = this.stopShellTicks) || void 0 === ek || ek.call(this), this.stopShellTicks = null, this.tickSub && (Sk.k.unsubscribe(this.tickSub), this.tickSub = null)
+        var hh, bh;
+        this.mouseSub && (Vh.i.unsubscribe(this.mouseSub), this.mouseSub = null), null === (hh = this.stopInputActions) || void 0 === hh || hh.call(this), this.stopInputActions = null, null === (bh = this.stopShellTicks) || void 0 === bh || bh.call(this), this.stopShellTicks = null, this.tickSub && (Vh.i.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -806,28 +806,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const Qk = new Xk.b,
-      Jk = new Map;
-    let Pk = null;
-    const xk = {
+    const Hh = new xh.e,
+      th = new Map;
+    let fh = null;
+    const Xh = {
       progressBar: class {
-        constructor(kk, ek, Ck) {
-          var Xk, Sk, Tk, wk;
-          this.resolveRequest = ek, this.tearDownNotification = Ck, this.progress = 0, this.ZS = void 0, this.aS = void 0, this.qS = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const ik = kk;
-          this.ZS = null !== (Xk = ik.ZS) && void 0 !== Xk ? Xk : .075, this.aS = null !== (Sk = ik.aS) && void 0 !== Sk ? Sk : 1, this.progress = null !== (Tk = ik.fS) && void 0 !== Tk ? Tk : 30, this.qS = null !== (wk = ik.qS) && void 0 !== wk && wk, this.parameters = ik
+        constructor(hh, bh, Bh) {
+          var xh, Vh, kh, Oh;
+          this.resolveRequest = bh, this.tearDownNotification = Bh, this.progress = 0, this.JV = void 0, this.SV = void 0, this.aV = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const vh = hh;
+          this.JV = null !== (xh = vh.JV) && void 0 !== xh ? xh : .075, this.SV = null !== (Vh = vh.SV) && void 0 !== Vh ? Vh : 1, this.progress = null !== (kh = vh.IV) && void 0 !== kh ? kh : 30, this.aV = null !== (Oh = vh.aV) && void 0 !== Oh && Oh, this.parameters = vh
         }
-        handleMouseInput(kk) {
-          kk && !this.isCompleted && (this.clickCount++, this.progress += this.aS, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(hh) {
+          hh && !this.isCompleted && (this.clickCount++, this.progress += this.SV, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.ZS, this.qS && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.JV, this.aV && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(kk) {
-          this.isCompleted = !0, this.resolveRequest(kk)
+        complete(hh) {
+          this.isCompleted = !0, this.resolveRequest(hh)
         }
         getState() {
           return {
@@ -845,30 +845,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(kk, ek, Ck) {
-          var Xk;
-          this.resolveRequest = ek, this.tearDownNotification = Ck, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = kk, this.timeWindowMs = null !== (Xk = this.parameters.MS) && void 0 !== Xk ? Xk : 3e3, this.startTime = Date.now()
+        constructor(hh, bh, Bh) {
+          var xh;
+          this.resolveRequest = bh, this.tearDownNotification = Bh, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = hh, this.timeWindowMs = null !== (xh = this.parameters.FV) && void 0 !== xh ? xh : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(kk) {
-          if (!kk || this.isCompleted) return;
+        handleMouseInput(hh) {
+          if (!hh || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(kk) {
-          this.isCompleted = !0, this.resolveRequest(kk)
+        complete(hh) {
+          this.isCompleted = !0, this.resolveRequest(hh)
         }
         getState() {
-          const kk = Date.now() - this.startTime,
-            ek = Math.max(0, this.timeWindowMs - kk);
+          const hh = Date.now() - this.startTime,
+            bh = Math.max(0, this.timeWindowMs - hh);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: ek,
-              MS: this.timeWindowMs
+              timeRemaining: bh,
+              FV: this.timeWindowMs
             },
             isActive: !0
           }
@@ -878,49 +878,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(kk, ek, Ck) {
-          var Xk;
-          this.resolveRequest = ek, this.tearDownNotification = Ck, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const Sk = kk;
+        constructor(hh, bh, Bh) {
+          var xh;
+          this.resolveRequest = bh, this.tearDownNotification = Bh, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const Vh = hh;
           this.parameters = {
-            ...Sk,
-            hS: Tk.e.clamp(Sk.hS, .05, 1)
-          }, this.progress = null !== (Xk = Sk.fS) && void 0 !== Xk ? Xk : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...Vh,
+            cV: kh.e.clamp(Vh.cV, .05, 1)
+          }, this.progress = null !== (xh = Vh.IV) && void 0 !== xh ? xh : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(kk) {
-          this.isMouseDown = kk
+        handleMouseInput(hh) {
+          this.isMouseDown = hh
         }
-        handleTick(kk) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(kk))
+        handleTick(hh) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(hh))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const kk = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += kk * this.parameters.DS * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const hh = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += hh * this.parameters.DV * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const kk = Tk.e.clamp(1 - .7 * this.parameters.sS, 0, 1.4);
-          return Math.floor(60 * kk + 40 * Math.random())
+          const hh = kh.e.clamp(1 - .7 * this.parameters.jV, 0, 1.4);
+          return Math.floor(60 * hh + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.tS : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = Tk.e.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const kk = this.parameters.hS / 2,
-            ek = kk,
-            Ck = 1 - kk;
-          this.catchZonePosition <= ek ? (this.catchZonePosition = ek, this.catchZoneVelocity = 0) : this.catchZonePosition >= Ck && (this.catchZonePosition = Ck, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.eV : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = kh.e.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const hh = this.parameters.cV / 2,
+            bh = hh,
+            Bh = 1 - hh;
+          this.catchZonePosition <= bh ? (this.catchZonePosition = bh, this.catchZoneVelocity = 0) : this.catchZonePosition >= Bh && (this.catchZonePosition = Bh, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const kk = this.parameters.hS / 2;
-          return this.moverPosition >= this.catchZonePosition - kk && this.moverPosition <= this.catchZonePosition + kk
+          const hh = this.parameters.cV / 2;
+          return this.moverPosition >= this.catchZonePosition - hh && this.moverPosition <= this.catchZonePosition + hh
         }
-        updateProgress(kk) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.WS * kk : this.progress -= this.parameters.HS * kk, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.qS && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(hh) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.GV * hh : this.progress -= this.parameters.yV * hh, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.aV && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(kk) {
-          this.isCompleted = !0, this.resolveRequest(kk)
+        complete(hh) {
+          this.isCompleted = !0, this.resolveRequest(hh)
         }
         getState() {
           return {
@@ -928,7 +928,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              hS: this.parameters.hS,
+              cV: this.parameters.cV,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -941,38 +941,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(kk, ek, Ck) {
-          var Xk, Sk, wk, ik, Gk;
-          this.resolveRequest = ek, this.tearDownNotification = Ck, this.startTime = void 0, this.speed = void 0, this.mS = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const Vk = kk;
+        constructor(hh, bh, Bh) {
+          var xh, Vh, Oh, vh, Zh;
+          this.resolveRequest = bh, this.tearDownNotification = Bh, this.startTime = void 0, this.speed = void 0, this.rV = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const Rh = hh;
           this.parameters = {
-            ...Vk,
-            speed: null !== (Xk = Vk.speed) && void 0 !== Xk ? Xk : .5,
-            mS: Tk.e.clamp(Vk.mS, .05, 1),
-            label: null !== (Sk = Vk.label) && void 0 !== Sk ? Sk : [{
+            ...Rh,
+            speed: null !== (xh = Rh.speed) && void 0 !== xh ? xh : .5,
+            rV: kh.e.clamp(Rh.rV, .05, 1),
+            label: null !== (Vh = Rh.label) && void 0 !== Vh ? Vh : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (wk = Vk.icon) && void 0 !== wk ? wk : null,
-            scale: null !== (ik = Vk.scale) && void 0 !== ik ? ik : 1,
-            rotation: null !== (Gk = Vk.rotation) && void 0 !== Gk ? Gk : 0
-          }, this.speed = this.parameters.speed, this.mS = this.parameters.mS, this.startTime = Date.now()
+            icon: null !== (Oh = Rh.icon) && void 0 !== Oh ? Oh : null,
+            scale: null !== (vh = Rh.scale) && void 0 !== vh ? vh : 1,
+            rotation: null !== (Zh = Rh.rotation) && void 0 !== Zh ? Zh : 0
+          }, this.speed = this.parameters.speed, this.rV = this.parameters.rV, this.startTime = Date.now()
         }
-        handleMouseInput(kk) {
-          if (kk) {
+        handleMouseInput(hh) {
+          if (hh) {
             this.updateMarkerPosition();
-            const kk = Math.abs(this.markerPosition - .5) <= this.mS / 2;
-            this.complete(kk)
+            const hh = Math.abs(this.markerPosition - .5) <= this.rV / 2;
+            this.complete(hh)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const kk = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = kk <= .5 ? 2 * kk : 2 - 2 * kk
+          const hh = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = hh <= .5 ? 2 * hh : 2 - 2 * hh
         }
-        complete(kk) {
-          this.isCompleted = !0, this.resolveRequest(kk)
+        complete(hh) {
+          this.isCompleted = !0, this.resolveRequest(hh)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -989,29 +989,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(kk, ek, Ck) {
-          this.resolveRequest = ek, this.tearDownNotification = Ck, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = kk, this.shrinkStartTime = Date.now()
+        constructor(hh, bh, Bh) {
+          this.resolveRequest = bh, this.tearDownNotification = Bh, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = hh, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(kk) {
-          if (!kk || this.isCompleted) return;
-          const ek = this.getOuterCircleProgress();
-          if (ek <= this.parameters.BS && ek >= -this.parameters.BS) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.gS) return void this.complete(!0)
+        handleMouseInput(hh) {
+          if (!hh || this.isCompleted) return;
+          const bh = this.getOuterCircleProgress();
+          if (bh <= this.parameters.uV && bh >= -this.parameters.uV) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.MV) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, wk.L)(this.parameters.FS) && this.misses > this.parameters.FS ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, Oh.K)(this.parameters.hk) && this.misses > this.parameters.hk ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.BS && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.uV && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.NS
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.EV
         }
-        complete(kk) {
-          this.isCompleted = !0, this.resolveRequest(kk)
+        complete(hh) {
+          this.isCompleted = !0, this.resolveRequest(hh)
         }
         getState() {
           return {
@@ -1020,7 +1020,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              gS: this.parameters.gS,
+              MV: this.parameters.MV,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -1033,61 +1033,61 @@ export const modules = {
       }
     };
 
-    function ck() {
-      (0, Yk.h)(ik.x.Qte, Pk ? ik.x.Qte : 0), Pk ? Sk.k.Xd("qteStateUpdated", Pk.getState()) : Sk.k.Xd("qteStateUpdated", {
+    function Kh() {
+      (0, nh.e)(vh.z.Qte, fh ? vh.z.Qte : 0), fh ? Vh.i.OW("qteStateUpdated", fh.getState()) : Vh.i.OW("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class Ak {
-      constructor(kk, ek) {
-        this.resultPromise = kk, this.tearDownQTE = ek
+    class mh {
+      constructor(hh, bh) {
+        this.resultPromise = hh, this.tearDownQTE = bh
       }
-      static create(kk, ek, Ck) {
-        const Xk = Promise.race([kk, ek]);
-        return new Ak(Xk, Ck)
+      static create(hh, bh, Bh) {
+        const xh = Promise.race([hh, bh]);
+        return new mh(xh, Bh)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class yk {
-      static queueQTE(kk, ek, Ck) {
-        let Xk, Sk;
-        const Tk = new Promise((kk => {
-            Xk = kk
+    class wh {
+      static queueQTE(hh, bh, Bh) {
+        let xh, Vh;
+        const kh = new Promise((hh => {
+            xh = hh
           })),
-          wk = new Promise((kk => {
-            Sk = () => {
-              kk("qteTornDown")
+          Oh = new Promise((hh => {
+            Vh = () => {
+              hh("qteTornDown")
             }
           })),
-          ik = Promise.race([Tk, wk]).then((() => {})),
-          Gk = new dk(kk, ek, Ck, Sk, ik, Xk);
-        return Jk.set(kk, Gk), Qk.enqueue(Gk), Pk || this.processNextQTE(), Ak.create(Tk, wk, Sk)
+          vh = Promise.race([kh, Oh]).then((() => {})),
+          Zh = new oh(hh, bh, Bh, Vh, vh, xh);
+        return th.set(hh, Zh), Hh.enqueue(Zh), fh || this.processNextQTE(), mh.create(kh, Oh, Vh)
       }
       static async processNextQTE() {
-        if (Pk || Qk.isEmpty()) return void(Qk.isEmpty() && Pk && (Pk = null, ck()));
-        const kk = await Qk.dequeue();
-        if (!Jk.has(kk.id)) return void await this.processNextQTE();
-        Jk.delete(kk.id);
-        const ek = new Kk(kk.id, kk.type, kk.parameters, kk.resolveRequest, kk.onDonePromise, kk.tearDownNotification);
-        Pk = ek, ck();
+        if (fh || Hh.isEmpty()) return void(Hh.isEmpty() && fh && (fh = null, Kh()));
+        const hh = await Hh.dequeue();
+        if (!th.has(hh.id)) return void await this.processNextQTE();
+        th.delete(hh.id);
+        const bh = new Th(hh.id, hh.type, hh.parameters, hh.resolveRequest, hh.onDonePromise, hh.tearDownNotification);
+        fh = bh, Kh();
         try {
-          await ek.waitUntilDone()
-        } catch (Ck) {
-          console.error("Error while waiting for QTE to resolve:", Ck.stack)
+          await bh.waitUntilDone()
+        } catch (Bh) {
+          console.error("Error while waiting for QTE to resolve:", Bh.stack)
         }
-        Pk === ek && (Pk.cleanup(), Pk = null, ck()), await this.processNextQTE()
+        fh === bh && (fh.cleanup(), fh = null, Kh()), await this.processNextQTE()
       }
-      static cancelQTE(kk) {
-        if (Pk && Pk.id === kk) return Pk.tearDown(), Pk = null, ck(), void this.processNextQTE();
-        const ek = Jk.get(kk);
-        ek && (Jk.delete(kk), ek.tearDownNotification())
+      static cancelQTE(hh) {
+        if (fh && fh.id === hh) return fh.tearDown(), fh = null, Kh(), void this.processNextQTE();
+        const bh = th.get(hh);
+        bh && (th.delete(hh), bh.tearDownNotification())
       }
       static getCurrentState() {
-        return Pk ? Pk.getState() : {
+        return fh ? fh.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -1095,23 +1095,23 @@ export const modules = {
         }
       }
       static reset() {
-        Pk && (Pk.tearDown(), Pk = null), Jk.forEach(((kk, ek) => {
-          this.cancelQTE(ek)
-        })), Qk.emptyQueue(), Jk.clear(), ck()
+        fh && (fh.tearDown(), fh = null), th.forEach(((hh, bh) => {
+          this.cancelQTE(bh)
+        })), Hh.emptyQueue(), th.clear(), Kh()
       }
     }
   },
-  8667: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Sk,
-      e: () => Xk,
-      g: () => Tk,
-      j: () => Gk,
-      l: () => wk
+  8454: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Vh,
+      h: () => xh,
+      i: () => kh,
+      j: () => Zh,
+      l: () => Oh
     });
-    const Xk = ["sine", "triangle", "square", "sawtooth"],
-      Sk = 55,
-      Tk = {
+    const xh = ["sine", "triangle", "square", "sawtooth"],
+      Vh = 55,
+      kh = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1250,39 +1250,39 @@ export const modules = {
         }
       };
 
-    function wk(kk) {
-      return "string" !== typeof kk ? kk : Object.hasOwn(Tk, kk) ? Tk[kk] : null
+    function Oh(hh) {
+      return "string" !== typeof hh ? hh : Object.hasOwn(kh, hh) ? kh[hh] : null
     }
 
-    function ik(kk, ek, Ck) {
-      return Math.min(Ck, Math.max(ek, kk))
+    function vh(hh, bh, Bh) {
+      return Math.min(Bh, Math.max(bh, hh))
     }
 
-    function Gk(kk) {
-      const ek = ik(kk.durationMs, 10, 500),
-        Ck = ik(kk.attackMs, 0, ek),
+    function Zh(hh) {
+      const bh = vh(hh.durationMs, 10, 500),
+        Bh = vh(hh.attackMs, 0, bh),
         {
-          intonation: Sk
-        } = kk;
+          intonation: Vh
+        } = hh;
       return {
-        waveform: Xk.includes(kk.waveform) ? kk.waveform : "sine",
-        pitchHz: ik(kk.pitchHz, 20, 4e3),
-        glideSemitones: ik(kk.glideSemitones, -24, 24),
-        durationMs: ek,
-        attackMs: Ck,
-        releaseMs: ik(kk.releaseMs, 0, ek - Ck),
-        lowpassHz: null === kk.lowpassHz ? null : ik(kk.lowpassHz, 20, 2e4),
-        volume: ik(kk.volume, 0, 2),
+        waveform: xh.includes(hh.waveform) ? hh.waveform : "sine",
+        pitchHz: vh(hh.pitchHz, 20, 4e3),
+        glideSemitones: vh(hh.glideSemitones, -24, 24),
+        durationMs: bh,
+        attackMs: Bh,
+        releaseMs: vh(hh.releaseMs, 0, bh - Bh),
+        lowpassHz: null === hh.lowpassHz ? null : vh(hh.lowpassHz, 20, 2e4),
+        volume: vh(hh.volume, 0, 2),
         intonation: {
-          variationSemitones: ik(Sk.variationSemitones, 0, 6),
-          declineSemitones: ik(Sk.declineSemitones, 0, 12),
-          questionRiseSemitones: ik(Sk.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: ik(Sk.exclaimLiftSemitones, 0, 12)
+          variationSemitones: vh(Vh.variationSemitones, 0, 6),
+          declineSemitones: vh(Vh.declineSemitones, 0, 12),
+          questionRiseSemitones: vh(Vh.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: vh(Vh.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: ik(kk.syllableMs, 25, 200)
+        syllableMs: vh(hh.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

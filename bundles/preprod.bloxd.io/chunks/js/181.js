@@ -1,559 +1,559 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  10787: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => ik,
-      i: () => Gk
+  10516: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh,
+      h: () => Zh
     });
-    var Xk = Ck(5607),
-      Sk = Ck(4274),
-      Tk = Ck(5803),
-      wk = Ck(1402);
+    var xh = Bh(5596),
+      Vh = Bh(4715),
+      kh = Bh(5781),
+      Oh = Bh(1364);
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        item: ek
-      } = kk;
-      if ("giftVoucher" === ek.kind) {
-        const kk = (0, Xk.d)(ek.pack);
-        return null === kk ? null : (0, wk.jsx)("img", {
+        item: bh
+      } = hh;
+      if ("giftVoucher" === bh.kind) {
+        const hh = (0, xh.c)(bh.pack);
+        return null === hh ? null : (0, Oh.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: kk,
+          src: hh,
           alt: "",
           draggable: !1
         })
       }
-      const Ck = function(kk) {
-        switch (kk.kind) {
+      const Bh = function(hh) {
+        switch (hh.kind) {
           case "xpBoost":
             return {
-              kind: "xpBoost", multiplier: kk.multiplier
+              kind: "xpBoost", multiplier: hh.multiplier
             };
           case "gameGold":
             return {
-              kind: "gameCurrency", currency: kk.currency, amount: kk.amount
+              kind: "gameCurrency", currency: hh.currency, amount: hh.amount
             };
           default:
             return null
         }
-      }(ek);
-      return null === Ck ? null : (0, wk.jsx)(Tk.b, {
-        reward: Ck
+      }(bh);
+      return null === Bh ? null : (0, Oh.jsx)(kh.b, {
+        reward: Bh
       })
     }
 
-    function Gk(kk, ek) {
-      switch (kk.kind) {
+    function Zh(hh, bh) {
+      switch (hh.kind) {
         case "giftVoucher":
           return {
-            title: (0, Sk.j)(kk.pack), detail: ek("metaInventory:voucherDetail")
+            title: (0, Vh.f)(hh.pack), detail: bh("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: ek("metaInventory:xpBoostTitle", {
-              multiplier: kk.multiplier
-            }), detail: ek("metaInventory:xpBoostDetail", {
-              minutes: kk.minutes
+            title: bh("metaInventory:xpBoostTitle", {
+              multiplier: hh.multiplier
+            }), detail: bh("metaInventory:xpBoostDetail", {
+              minutes: hh.minutes
             })
           };
         case "gameGold":
           return {
-            title: ek(`metaInventory:goldTitle_${kk.currency}`, {
-              amount: kk.amount
-            }), detail: ek(`metaInventory:goldArrives_${kk.currency}`)
+            title: bh(`metaInventory:goldTitle_${hh.currency}`, {
+              amount: hh.amount
+            }), detail: bh(`metaInventory:goldArrives_${hh.currency}`)
           }
       }
     }
   },
-  10782: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => sk
+  10512: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => ch
     });
-    Ck(10784);
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(7963),
-      wk = Ck(62),
-      ik = Ck(753),
-      Gk = Ck(7969),
-      Vk = Ck(1510),
-      Yk = Ck(2278),
-      dk = Ck(1917),
-      uk = Ck(2019),
-      Kk = Ck(2079),
-      Qk = Ck(2007),
-      Jk = Ck(8035),
-      Pk = Ck(1414),
-      xk = Ck(7350),
-      ck = Ck(1573),
-      Ak = Ck(2261),
-      yk = Ck(1874),
-      Uk = Ck(4274),
-      Rk = Ck(6028),
-      lk = Ck(1618),
-      pk = Ck(2391),
-      nk = Ck(5908),
-      fk = Ck(5912),
-      Zk = Ck(10787),
-      ak = Ck(5155),
-      qk = Ck(1402);
+    Bh(10514);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(7724),
+      Oh = Bh(52),
+      vh = Bh(745),
+      Zh = Bh(7726),
+      Rh = Bh(1467),
+      nh = Bh(2150),
+      oh = Bh(1835),
+      Wh = Bh(1937),
+      Th = Bh(1974),
+      Hh = Bh(1924),
+      th = Bh(7792),
+      fh = Bh(1388),
+      Xh = Bh(7174),
+      Kh = Bh(1535),
+      mh = Bh(2139),
+      wh = Bh(1804),
+      lh = Bh(4715),
+      Ch = Bh(3860),
+      ih = Bh(1569),
+      Yh = Bh(2240),
+      Qh = Bh(5878),
+      Lh = Bh(5882),
+      ph = Bh(10516),
+      dh = Bh(5208),
+      Ih = Bh(1364);
 
-    function bk(kk) {
+    function Jh(hh) {
       let {
-        item: ek,
-        close: Ck
-      } = kk;
+        item: bh,
+        close: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, Vk.D)(), {
-        userContext: Sk
-      } = (0, Pk.b)(), {
-        friends: Tk
-      } = (0, Ak.m)(), ik = (0, wk.useMemo)((() => (0, Ak.h)(Tk).slice(0, 5)), [Tk]), [Gk, uk] = (0, wk.useState)(""), [Kk, Jk] = (0, wk.useState)(null), [xk, yk] = (0, wk.useState)(null), bk = (0, wk.useRef)(null), rk = (0, fk.f)(), {
-        suggestions: Mk,
-        loaded: jk
-      } = (0, fk.g)({
-        selfName: Sk.getPlayerName(),
-        max: rk ? void 0 : 0
-      }), [Lk, zk] = (0, wk.useState)(null), {
-        showPicker: hk,
-        showChooseFriendLink: Dk,
-        typeNameInstead: Ek,
-        chooseFriendInstead: sk
-      } = (0, fk.d)({
-        pickerOn: rk,
-        suggestions: Mk,
-        loaded: jk,
+        t: xh
+      } = (0, Rh.D)(), {
+        userContext: Vh
+      } = (0, fh.e)(), {
+        friends: kh
+      } = (0, mh.n)(), vh = (0, Oh.useMemo)((() => (0, mh.g)(kh).slice(0, 5)), [kh]), [Zh, Wh] = (0, Oh.useState)(""), [Th, th] = (0, Oh.useState)(null), [Xh, wh] = (0, Oh.useState)(null), Jh = (0, Oh.useRef)(null), Sh = (0, Lh.k)(), {
+        suggestions: ah,
+        loaded: Nh
+      } = (0, Lh.m)({
+        selfName: Vh.getPlayerName(),
+        max: Sh ? void 0 : 0
+      }), [gh, Fh] = (0, Oh.useState)(null), {
+        showPicker: sh,
+        showChooseFriendLink: qh,
+        typeNameInstead: zh,
+        chooseFriendInstead: ch
+      } = (0, Lh.h)({
+        pickerOn: Sh,
+        suggestions: ah,
+        loaded: Nh,
         typedName: !1,
         friendChosen: !1,
-        inputRef: bk
-      }), Ik = async kk => {
-        const Tk = kk.trim();
-        if ("" === Tk || null !== Kk) return;
-        Jk(Tk), yk(null);
-        const wk = await (0, ak.e)(Sk, ek.id, Tk);
-        if (Jk(null), "gifted" === wk) return Yk.i.showMessage({
+        inputRef: Jh
+      }), Dh = async hh => {
+        const kh = hh.trim();
+        if ("" === kh || null !== Th) return;
+        th(kh), wh(null);
+        const Oh = await (0, dh.e)(Vh, bh.id, kh);
+        if (th(null), "gifted" === Oh) return nh.f.showMessage({
           translationKey: "metaInventory:gifted",
           params: {
-            name: Tk
+            name: kh
           }
-        }), void Ck();
-        yk(Xk(`metaInventory:giftError_${wk}`))
+        }), void Bh();
+        wh(xh(`metaInventory:giftError_${Oh}`))
       };
-      return (0, qk.jsxs)("div", {
+      return (0, Ih.jsxs)("div", {
         className: "PromptGenericPopup MetaInventoryGiftPopup",
-        children: [(0, qk.jsx)(lk.c, {
-          children: Xk("metaInventory:giftTitle", {
-            name: (0, Uk.j)(ek.pack)
+        children: [(0, Ih.jsx)(ih.e, {
+          children: xh("metaInventory:giftTitle", {
+            name: (0, lh.f)(bh.pack)
           })
-        }), (0, qk.jsxs)("div", {
+        }), (0, Ih.jsxs)("div", {
           className: "MetaInventoryGiftPopupItem",
-          children: [(0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)("div", {
             className: "MetaInventoryItemArt",
-            children: (0, qk.jsx)(Zk.e, {
-              item: ek
+            children: (0, Ih.jsx)(ph.e, {
+              item: bh
             })
-          }), (0, qk.jsx)("div", {
+          }), (0, Ih.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: Xk("metaInventory:giftFree")
+            children: xh("metaInventory:giftFree")
           })]
-        }), hk && (0, qk.jsxs)("div", {
+        }), sh && (0, Ih.jsxs)("div", {
           className: "MetaInventoryGiftPopupName MetaInventoryGiftPopupNamePicker",
-          children: [(0, qk.jsx)(nk.f, {
+          children: [(0, Ih.jsx)(Qh.f, {
             className: "MetaInventoryGiftPopupPicker",
-            suggestions: Mk,
-            loaded: jk,
-            chosenName: Lk,
-            onChoose: kk => {
-              zk(kk.name), yk(null)
+            suggestions: ah,
+            loaded: Nh,
+            chosenName: gh,
+            onChoose: hh => {
+              Fh(hh.name), wh(null)
             },
             onTypeNameInstead: () => {
-              uk(""), yk(null), Ek()
+              Wh(""), wh(null), zh()
             },
-            disabled: null !== Kk
-          }), (0, qk.jsx)(Qk.d, {
-            disabled: null !== Kk || null === Lk,
-            loading: null !== Kk && Kk === Lk,
+            disabled: null !== Th
+          }), (0, Ih.jsx)(Hh.c, {
+            disabled: null !== Th || null === gh,
+            loading: null !== Th && Th === gh,
             onClick: () => {
-              null !== Lk && Ik(Lk)
+              null !== gh && Dh(gh)
             },
-            children: Xk("metaInventory:gift")
+            children: xh("metaInventory:gift")
           })]
-        }), !rk && ik.length > 0 && (0, qk.jsx)("div", {
+        }), !Sh && vh.length > 0 && (0, Ih.jsx)("div", {
           className: "PlayerRows MetaInventoryGiftPopupFriends",
-          children: ik.map((kk => kk.isError ? null : (0, qk.jsx)(Rk.g, {
-            playerSocialPreview: kk,
+          children: vh.map((hh => hh.isError ? null : (0, Ih.jsx)(Ch.g, {
+            playerSocialPreview: hh,
             isFriend: !0,
             hideFriendBadge: !0,
             opensProfileCard: !1,
-            children: (0, qk.jsx)(Qk.d, {
-              disabled: null !== Kk,
-              loading: Kk === kk.name,
+            children: (0, Ih.jsx)(Hh.c, {
+              disabled: null !== Th,
+              loading: Th === hh.name,
               onClick: () => {
-                Ik(kk.name)
+                Dh(hh.name)
               },
-              children: Xk("metaInventory:gift")
+              children: xh("metaInventory:gift")
             })
-          }, kk.name)))
-        }), !hk && (0, qk.jsxs)("div", {
+          }, hh.name)))
+        }), !sh && (0, Ih.jsxs)("div", {
           className: "MetaInventoryGiftPopupName",
-          children: [(0, qk.jsx)(pk.c, {
+          children: [(0, Ih.jsx)(Yh.b, {
             className: "MetaInventoryGiftPopupInput",
-            domRef: bk,
-            placeholderText: Xk("metaInventory:giftSearch"),
-            maxLength: ck.g,
-            ariaLabel: Xk("metaInventory:giftSearch"),
+            domRef: Jh,
+            placeholderText: xh("metaInventory:giftSearch"),
+            maxLength: Kh.h,
+            ariaLabel: xh("metaInventory:giftSearch"),
             stopPropagation: !0,
-            onValueChange: kk => {
-              uk(kk)
+            onValueChange: hh => {
+              Wh(hh)
             },
             onEnter: () => {
-              Ik(Gk)
+              Dh(Zh)
             }
-          }), (0, qk.jsx)(Qk.d, {
-            disabled: null !== Kk || "" === Gk.trim(),
-            loading: null !== Kk && Kk === Gk.trim(),
+          }), (0, Ih.jsx)(Hh.c, {
+            disabled: null !== Th || "" === Zh.trim(),
+            loading: null !== Th && Th === Zh.trim(),
             onClick: () => {
-              Ik(Gk)
+              Dh(Zh)
             },
-            children: Xk("metaInventory:gift")
+            children: xh("metaInventory:gift")
           })]
-        }), Dk && (0, qk.jsx)(nk.e, {
-          disabled: null !== Kk,
+        }), qh && (0, Ih.jsx)(Qh.b, {
+          disabled: null !== Th,
           onClick: () => {
-            uk(""), yk(null), sk()
+            Wh(""), wh(null), ch()
           }
-        }), null !== xk && (0, qk.jsxs)("div", {
+        }), null !== Xh && (0, Ih.jsxs)("div", {
           className: "MetaInventoryGiftPopupError SmallTextBold",
-          children: [(0, qk.jsx)(dk.c, {
+          children: [(0, Ih.jsx)(oh.b, {
             name: "triangle-exclamation"
-          }), " ", xk]
+          }), " ", Xh]
         })]
       })
     }
-    var rk = Ck(5780);
+    var Sh = Bh(5764);
 
-    function Mk(kk, ek, Ck) {
-      if (null === kk.expiresAt) return ek("metaInventory:noExpiry");
-      if (kk.expiresAt <= Ck) return ek("metaInventory:expired");
-      const Xk = (0, rk.e)(Math.ceil((kk.expiresAt - Ck) / 6e4));
-      return "blockPass" === kk.source ? ek("metaInventory:expiresWithSeason", {
-        time: Xk
-      }) : ek("metaInventory:expiresIn", {
-        time: Xk
+    function ah(hh, bh, Bh) {
+      if (null === hh.expiresAt) return bh("metaInventory:noExpiry");
+      if (hh.expiresAt <= Bh) return bh("metaInventory:expired");
+      const xh = (0, Sh.e)(Math.ceil((hh.expiresAt - Bh) / 6e4));
+      return "blockPass" === hh.source ? bh("metaInventory:expiresWithSeason", {
+        time: xh
+      }) : bh("metaInventory:expiresIn", {
+        time: xh
       })
     }
-    var jk = Ck(10795);
+    var Nh = Bh(10518);
 
-    function Lk(kk) {
+    function gh(hh) {
       let {
-        item: ek,
-        busy: Ck,
-        onAct: Xk
-      } = kk;
+        item: bh,
+        busy: Bh,
+        onAct: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Vk.D)(), Tk = () => {
-        Xk(ek)
+        t: Vh
+      } = (0, Rh.D)(), kh = () => {
+        xh(bh)
       };
-      switch (ek.kind) {
+      switch (bh.kind) {
         case "xpBoost":
-          return (0, qk.jsx)(Qk.i, {
+          return (0, Ih.jsx)(Hh.l, {
             className: "MetaInventoryItemAction",
-            disabled: Ck,
-            onClick: Tk,
-            children: Sk("metaInventory:use")
+            disabled: Bh,
+            onClick: kh,
+            children: Vh("metaInventory:use")
           });
         case "giftVoucher":
         case "gameGold":
-          return (0, qk.jsx)(Qk.d, {
+          return (0, Ih.jsx)(Hh.c, {
             className: "MetaInventoryItemAction",
-            disabled: Ck,
-            onClick: Tk,
-            children: Sk("giftVoucher" === ek.kind ? "metaInventory:gift" : "metaInventory:claim")
+            disabled: Bh,
+            onClick: kh,
+            children: Vh("giftVoucher" === bh.kind ? "metaInventory:gift" : "metaInventory:claim")
           })
       }
     }
-    const zk = new Set;
+    const Fh = new Set;
 
-    function hk(kk) {
+    function sh(hh) {
       let {
-        stack: ek,
-        busy: Ck,
-        newIds: Xk,
-        onAct: Sk
-      } = kk;
+        stack: bh,
+        busy: Bh,
+        newIds: xh,
+        onAct: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, Vk.D)(), [ik, Gk] = (0, wk.useState)(!1), [Yk] = ek.items, dk = ek.items.some((kk => Xk.has(kk.id))), {
-        title: uk,
-        detail: Kk
-      } = (0, Zk.i)(Yk, Tk), Jk = () => {
-        Gk((kk => !kk))
+        t: kh
+      } = (0, Rh.D)(), [vh, Zh] = (0, Oh.useState)(!1), [nh] = bh.items, oh = bh.items.some((hh => xh.has(hh.id))), {
+        title: Wh,
+        detail: Th
+      } = (0, ph.h)(nh, kh), th = () => {
+        Zh((hh => !hh))
       };
-      return (0, qk.jsxs)("div", {
+      return (0, Ih.jsxs)("div", {
         className: "MetaInventoryItem",
         "data-click-sound": "on",
-        onClick: Jk,
-        children: [dk && (0, qk.jsx)("span", {
+        onClick: th,
+        children: [oh && (0, Ih.jsx)("span", {
           className: "MetaInventoryItemNew",
-          children: Tk("metaInventory:new")
-        }), (0, qk.jsxs)("div", {
+          children: kh("metaInventory:new")
+        }), (0, Ih.jsxs)("div", {
           className: "MetaInventoryItemArt",
-          children: [(0, qk.jsx)(Zk.e, {
-            item: Yk
-          }), ek.items.length > 1 && (0, qk.jsxs)("span", {
+          children: [(0, Ih.jsx)(ph.e, {
+            item: nh
+          }), bh.items.length > 1 && (0, Ih.jsxs)("span", {
             className: "MetaInventoryItemCount SmallTextBold",
-            children: ["\xd7", ek.items.length]
+            children: ["\xd7", bh.items.length]
           })]
-        }), (0, qk.jsxs)("div", {
-          ...(0, Qk.gb)(),
+        }), (0, Ih.jsxs)("div", {
+          ...(0, Hh.ib)(),
           "data-pad-focusable": !0,
-          "aria-expanded": ik,
+          "aria-expanded": vh,
           className: "MetaInventoryItemText",
-          onClick: kk => {
-            kk.stopPropagation(), Jk()
+          onClick: hh => {
+            hh.stopPropagation(), th()
           },
-          children: [(0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)("div", {
             className: "MetaInventoryItemTitle",
-            children: uk
-          }), (0, qk.jsx)("div", {
+            children: Wh
+          }), (0, Ih.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: Kk
-          }), ik && (0, qk.jsx)("div", {
+            children: Th
+          }), vh && (0, Ih.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: Mk(Yk, Tk, Date.now())
+            children: ah(nh, kh, Date.now())
           })]
-        }), (0, qk.jsx)("div", {
+        }), (0, Ih.jsx)("div", {
           className: "MetaInventoryItemActionSlot",
           "data-click-sound": "off",
-          onClick: kk => {
-            kk.stopPropagation()
+          onClick: hh => {
+            hh.stopPropagation()
           },
-          children: (0, qk.jsx)(Lk, {
-            item: Yk,
-            busy: Ck,
-            onAct: Sk
+          children: (0, Ih.jsx)(gh, {
+            item: nh,
+            busy: Bh,
+            onAct: Vh
           })
         })]
       })
     }
 
-    function Dk(kk) {
+    function qh(hh) {
       let {
-        boost: ek
-      } = kk;
+        boost: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Vk.D)();
-      return (0, qk.jsx)("span", {
+        t: Bh
+      } = (0, Rh.D)();
+      return (0, Ih.jsx)("span", {
         className: "MetaInventorySectionNote",
-        children: Ck("metaInventory:running", {
-          multiplier: ek.multiplier,
-          minutes: Math.max(1, Math.ceil(ek.endsInMs / 6e4))
+        children: Bh("metaInventory:running", {
+          multiplier: bh.multiplier,
+          minutes: Math.max(1, Math.ceil(bh.endsInMs / 6e4))
         })
       })
     }
 
-    function Ek(kk) {
+    function zh(hh) {
       let {
-        title: ek,
-        stacks: Ck,
-        busy: Xk,
-        newIds: Sk,
-        onAct: Tk,
-        note: wk
-      } = kk;
-      return 0 === Ck.length ? null : (0, qk.jsxs)("section", {
+        title: bh,
+        stacks: Bh,
+        busy: xh,
+        newIds: Vh,
+        onAct: kh,
+        note: Oh
+      } = hh;
+      return 0 === Bh.length ? null : (0, Ih.jsxs)("section", {
         className: "MetaInventorySection",
-        children: [(0, qk.jsxs)("h2", {
+        children: [(0, Ih.jsxs)("h2", {
           className: "MetaInventorySectionTitle SmallTextBold",
-          children: [ek, wk]
-        }), (0, qk.jsx)("div", {
+          children: [bh, Oh]
+        }), (0, Ih.jsx)("div", {
           className: "MetaInventoryGrid",
-          children: Ck.map((kk => (0, qk.jsx)(hk, {
-            stack: kk,
-            busy: Xk,
-            newIds: Sk,
-            onAct: Tk
-          }, kk.key)))
+          children: Bh.map((hh => (0, Ih.jsx)(sh, {
+            stack: hh,
+            busy: xh,
+            newIds: Vh,
+            onAct: kh
+          }, hh.key)))
         })]
       })
     }
 
-    function sk() {
+    function ch() {
       const {
-        t: kk
-      } = (0, Vk.D)(), ek = (0, Kk.useNavigatePreserveSearch)(), {
-        userContext: Ck,
-        isUserContextUpdating: Xk
-      } = (0, Pk.b)(), ck = (0, ak.E)(Ck), Ak = (0, ak.l)(), [Uk, Rk] = (0, wk.useState)(!1), lk = (0, Jk.e)(), pk = (0, ak.A)();
-      (0, wk.useEffect)((() => {
-        pk && ek((0, ik.h)({
-          name: Ck.getPlayerName()
+        t: hh
+      } = (0, Rh.D)(), bh = (0, Th.useNavigatePreserveSearch)(), {
+        userContext: Bh,
+        isUserContextUpdating: xh
+      } = (0, fh.e)(), Kh = (0, dh.u)(Bh), mh = (0, dh.k)(), [lh, Ch] = (0, Oh.useState)(!1), ih = (0, th.c)(), Yh = (0, dh.q)();
+      (0, Oh.useEffect)((() => {
+        Yh && bh((0, vh.e)({
+          name: Bh.getPlayerName()
         }), {
           replace: !0
         })
-      }), [pk, ek, Ck]);
-      const [nk, fk] = (0, wk.useState)(null);
-      (0, wk.useEffect)((() => {
-        fk(null)
-      }), [Ck]), (0, wk.useEffect)((() => {
-        if (null === ck || null !== nk) return;
-        const kk = ck.items.filter((kk => kk.isNew));
-        fk(kk.length < ck.items.length ? new Set(kk.map((kk => kk.id))) : zk), (0, ak.h)(Ck, !0)
-      }), [ck, nk, Ck]);
-      const Zk = async kk => {
-        if ("giftVoucher" !== kk.kind) {
-          if (Rk(!0), "xpBoost" === kk.kind) {
-            const ek = await (0, ak.w)(Ck, kk.id);
-            Yk.i.showMessage("used" === ek ? {
+      }), [Yh, bh, Bh]);
+      const [Qh, Lh] = (0, Oh.useState)(null);
+      (0, Oh.useEffect)((() => {
+        Lh(null)
+      }), [Bh]), (0, Oh.useEffect)((() => {
+        if (null === Kh || null !== Qh) return;
+        const hh = Kh.items.filter((hh => hh.isNew));
+        Lh(hh.length < Kh.items.length ? new Set(hh.map((hh => hh.id))) : Fh), (0, dh.j)(Bh, !0)
+      }), [Kh, Qh, Bh]);
+      const ph = async hh => {
+        if ("giftVoucher" !== hh.kind) {
+          if (Ch(!0), "xpBoost" === hh.kind) {
+            const bh = await (0, dh.p)(Bh, hh.id);
+            nh.f.showMessage("used" === bh ? {
               translationKey: "metaInventory:boostOn",
               params: {
-                minutes: String(kk.minutes)
+                minutes: String(hh.minutes)
               }
             } : {
-              translationKey: `metaInventory:useError_${ek}`
+              translationKey: `metaInventory:useError_${bh}`
             })
           } else {
-            const ek = await (0, ak.c)(Ck, kk.id);
-            Yk.i.showMessage("claimed" === ek ? {
-              translationKey: `metaInventory:goldClaimed_${kk.currency}`,
+            const bh = await (0, dh.d)(Bh, hh.id);
+            nh.f.showMessage("claimed" === bh ? {
+              translationKey: `metaInventory:goldClaimed_${hh.currency}`,
               params: {
-                amount: String(kk.amount)
+                amount: String(hh.amount)
               }
             } : {
-              translationKey: `metaInventory:claimError_${ek}`
+              translationKey: `metaInventory:claimError_${bh}`
             })
           }
-          Rk(!1)
-        } else ! function(kk) {
-          yk.NotificationProvider.showCustomPopup({
-            body: ek => (0, qk.jsx)(bk, {
-              item: kk,
-              close: ek
+          Ch(!1)
+        } else ! function(hh) {
+          wh.NotificationProvider.showCustomPopup({
+            body: bh => (0, Ih.jsx)(Jh, {
+              item: hh,
+              close: bh
             })
           })
-        }(kk)
-      }, rk = kk => {
-        Zk(kk)
-      }, Mk = null === ck ? [] : (0, jk.c)(ck.items), Lk = function() {
-        for (var kk = arguments.length, ek = new Array(kk), Ck = 0; Ck < kk; Ck++) ek[Ck] = arguments[Ck];
-        return Mk.filter((kk => ek.includes(kk.items[0].kind)))
-      }, hk = null === ck && (!Ak || Xk), sk = null !== nk && void 0 !== nk ? nk : zk;
-      return (0, qk.jsxs)("div", {
-        className: Sk()("MetaInventoryPage", (0, Tk.o)()),
-        children: [(0, qk.jsx)("div", {
+        }(hh)
+      }, Sh = hh => {
+        ph(hh)
+      }, ah = null === Kh ? [] : (0, Nh.b)(Kh.items), gh = function() {
+        for (var hh = arguments.length, bh = new Array(hh), Bh = 0; Bh < hh; Bh++) bh[Bh] = arguments[Bh];
+        return ah.filter((hh => bh.includes(hh.items[0].kind)))
+      }, sh = null === Kh && (!mh || xh), ch = null !== Qh && void 0 !== Qh ? Qh : Fh;
+      return (0, Ih.jsxs)("div", {
+        className: Vh()("MetaInventoryPage", (0, kh.o)()),
+        children: [(0, Ih.jsx)("div", {
           className: "MetaInventoryPageBackground",
-          children: (0, qk.jsx)("div", {
+          children: (0, Ih.jsx)("div", {
             className: "MetaInventoryPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Gk})`
+              backgroundImage: `url(${Zh})`
             }
           })
-        }), (0, qk.jsx)("div", {
+        }), (0, Ih.jsx)("div", {
           className: "MetaInventoryPageHeader",
-          children: (0, qk.jsx)(Qk.b, {
-            onClick: lk,
-            children: kk("general:back")
+          children: (0, Ih.jsx)(Hh.b, {
+            onClick: ih,
+            children: hh("general:back")
           })
-        }), (0, qk.jsxs)("div", {
+        }), (0, Ih.jsxs)("div", {
           className: "MetaInventoryPageBody",
-          children: [(0, qk.jsxs)("h1", {
+          children: [(0, Ih.jsxs)("h1", {
             className: "MetaInventoryPageTitle FullyFancyText",
-            children: [(0, qk.jsx)(xk.b, {}), kk("metaInventory:title")]
-          }), hk && (0, qk.jsx)("div", {
+            children: [(0, Ih.jsx)(Xh.e, {}), hh("metaInventory:title")]
+          }), sh && (0, Ih.jsx)("div", {
             className: "MetaInventoryPageMessage",
-            children: (0, qk.jsx)(uk.b, {})
-          }), null === ck && !hk && (0, qk.jsxs)("div", {
+            children: (0, Ih.jsx)(Wh.c, {})
+          }), null === Kh && !sh && (0, Ih.jsxs)("div", {
             className: "MetaInventoryPageMessage",
-            children: [(0, qk.jsx)(dk.c, {
+            children: [(0, Ih.jsx)(oh.b, {
               name: "face-dizzy"
-            }), (0, qk.jsx)("div", {
+            }), (0, Ih.jsx)("div", {
               className: "MetaInventoryPageMessageText",
-              children: kk("metaInventory:loadFailed")
-            }), (0, qk.jsx)(Qk.d, {
+              children: hh("metaInventory:loadFailed")
+            }), (0, Ih.jsx)(Hh.c, {
               onClick: () => {
-                (0, ak.s)(Ck)
+                (0, dh.o)(Bh)
               },
-              children: kk("general:tryAgain")
+              children: hh("general:tryAgain")
             })]
-          }), null !== ck && 0 === Mk.length && (0, qk.jsxs)("div", {
+          }), null !== Kh && 0 === ah.length && (0, Ih.jsxs)("div", {
             className: "MetaInventoryPageMessage",
-            children: [(0, qk.jsx)(xk.b, {
+            children: [(0, Ih.jsx)(Xh.e, {
               className: "MetaInventoryPageEmptyIcon"
-            }), (0, qk.jsx)("div", {
+            }), (0, Ih.jsx)("div", {
               className: "MetaInventoryPageMessageText",
-              children: kk("metaInventory:empty")
-            }), (0, qk.jsx)("div", {
+              children: hh("metaInventory:empty")
+            }), (0, Ih.jsx)("div", {
               className: "MetaInventoryPageMessageNote",
-              children: kk("metaInventory:emptyDetail")
+              children: hh("metaInventory:emptyDetail")
             })]
-          }), null !== ck && (0, qk.jsxs)("div", {
+          }), null !== Kh && (0, Ih.jsxs)("div", {
             className: "MetaInventorySections",
-            children: [(0, qk.jsx)(Ek, {
-              title: kk("metaInventory:boosts"),
-              stacks: Lk("xpBoost"),
-              busy: Uk,
-              newIds: sk,
-              onAct: rk,
-              note: null !== ck.runningBoost && (0, qk.jsx)(Dk, {
-                boost: ck.runningBoost
+            children: [(0, Ih.jsx)(zh, {
+              title: hh("metaInventory:boosts"),
+              stacks: gh("xpBoost"),
+              busy: lh,
+              newIds: ch,
+              onAct: Sh,
+              note: null !== Kh.runningBoost && (0, Ih.jsx)(qh, {
+                boost: Kh.runningBoost
               })
-            }), (0, qk.jsx)(Ek, {
-              title: kk("metaInventory:toGift"),
-              stacks: Lk("giftVoucher"),
-              busy: Uk,
-              newIds: sk,
-              onAct: rk
-            }), (0, qk.jsx)(Ek, {
-              title: kk("metaInventory:gold"),
-              stacks: Lk("gameGold"),
-              busy: Uk,
-              newIds: sk,
-              onAct: rk
+            }), (0, Ih.jsx)(zh, {
+              title: hh("metaInventory:toGift"),
+              stacks: gh("giftVoucher"),
+              busy: lh,
+              newIds: ch,
+              onAct: Sh
+            }), (0, Ih.jsx)(zh, {
+              title: hh("metaInventory:gold"),
+              stacks: gh("gameGold"),
+              busy: lh,
+              newIds: ch,
+              onAct: Sh
             })]
           })]
         })]
       })
     }
   },
-  10795: (kk, ek, Ck) => {
-    function Xk(kk) {
-      switch (kk.kind) {
+  10518: (hh, bh, Bh) => {
+    function xh(hh) {
+      switch (hh.kind) {
         case "giftVoucher":
-          return `voucher:${kk.pack}`;
+          return `voucher:${hh.pack}`;
         case "xpBoost":
-          return `boost:${kk.multiplier}:${kk.minutes}`;
+          return `boost:${hh.multiplier}:${hh.minutes}`;
         case "gameGold":
-          return `gold:${kk.currency}:${kk.amount}`
+          return `gold:${hh.currency}:${hh.amount}`
       }
     }
 
-    function Sk(kk) {
-      const ek = new Map;
-      for (const Sk of kk) {
-        var Ck;
-        const kk = Xk(Sk);
-        ek.set(kk, [...null !== (Ck = ek.get(kk)) && void 0 !== Ck ? Ck : [], Sk])
+    function Vh(hh) {
+      const bh = new Map;
+      for (const Vh of hh) {
+        var Bh;
+        const hh = xh(Vh);
+        bh.set(hh, [...null !== (Bh = bh.get(hh)) && void 0 !== Bh ? Bh : [], Vh])
       }
-      return [...ek.entries()].map((kk => {
-        let [ek, Ck] = kk;
+      return [...bh.entries()].map((hh => {
+        let [bh, Bh] = hh;
         return {
-          key: ek,
-          items: [...Ck].sort(((kk, ek) => {
-            var Ck, Xk;
-            return (null !== (Ck = kk.expiresAt) && void 0 !== Ck ? Ck : 1 / 0) - (null !== (Xk = ek.expiresAt) && void 0 !== Xk ? Xk : 1 / 0) || kk.createdAt - ek.createdAt
+          key: bh,
+          items: [...Bh].sort(((hh, bh) => {
+            var Bh, xh;
+            return (null !== (Bh = hh.expiresAt) && void 0 !== Bh ? Bh : 1 / 0) - (null !== (xh = bh.expiresAt) && void 0 !== xh ? xh : 1 / 0) || hh.createdAt - bh.createdAt
           }))
         }
       }))
     }
-    Ck.d(ek, {
-      c: () => Sk
+    Bh.d(bh, {
+      b: () => Vh
     })
   },
-  10784: () => {}
+  10514: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

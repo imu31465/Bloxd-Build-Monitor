@@ -1,582 +1,582 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  10787: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => ik,
-      i: () => Gk
+  10516: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh,
+      h: () => Zh
     });
-    var Xk = Ck(5607),
-      Sk = Ck(4274),
-      Tk = Ck(5803),
-      wk = Ck(1402);
+    var xh = Bh(5596),
+      Vh = Bh(4715),
+      kh = Bh(5781),
+      Oh = Bh(1364);
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        item: ek
-      } = kk;
-      if ("giftVoucher" === ek.kind) {
-        const kk = (0, Xk.d)(ek.pack);
-        return null === kk ? null : (0, wk.jsx)("img", {
+        item: bh
+      } = hh;
+      if ("giftVoucher" === bh.kind) {
+        const hh = (0, xh.c)(bh.pack);
+        return null === hh ? null : (0, Oh.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: kk,
+          src: hh,
           alt: "",
           draggable: !1
         })
       }
-      const Ck = function(kk) {
-        switch (kk.kind) {
+      const Bh = function(hh) {
+        switch (hh.kind) {
           case "xpBoost":
             return {
-              kind: "xpBoost", multiplier: kk.multiplier
+              kind: "xpBoost", multiplier: hh.multiplier
             };
           case "gameGold":
             return {
-              kind: "gameCurrency", currency: kk.currency, amount: kk.amount
+              kind: "gameCurrency", currency: hh.currency, amount: hh.amount
             };
           default:
             return null
         }
-      }(ek);
-      return null === Ck ? null : (0, wk.jsx)(Tk.b, {
-        reward: Ck
+      }(bh);
+      return null === Bh ? null : (0, Oh.jsx)(kh.b, {
+        reward: Bh
       })
     }
 
-    function Gk(kk, ek) {
-      switch (kk.kind) {
+    function Zh(hh, bh) {
+      switch (hh.kind) {
         case "giftVoucher":
           return {
-            title: (0, Sk.j)(kk.pack), detail: ek("metaInventory:voucherDetail")
+            title: (0, Vh.f)(hh.pack), detail: bh("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: ek("metaInventory:xpBoostTitle", {
-              multiplier: kk.multiplier
-            }), detail: ek("metaInventory:xpBoostDetail", {
-              minutes: kk.minutes
+            title: bh("metaInventory:xpBoostTitle", {
+              multiplier: hh.multiplier
+            }), detail: bh("metaInventory:xpBoostDetail", {
+              minutes: hh.minutes
             })
           };
         case "gameGold":
           return {
-            title: ek(`metaInventory:goldTitle_${kk.currency}`, {
-              amount: kk.amount
-            }), detail: ek(`metaInventory:goldArrives_${kk.currency}`)
+            title: bh(`metaInventory:goldTitle_${hh.currency}`, {
+              amount: hh.amount
+            }), detail: bh(`metaInventory:goldArrives_${hh.currency}`)
           }
       }
     }
   },
-  10795: (kk, ek, Ck) => {
-    function Xk(kk) {
-      switch (kk.kind) {
+  10518: (hh, bh, Bh) => {
+    function xh(hh) {
+      switch (hh.kind) {
         case "giftVoucher":
-          return `voucher:${kk.pack}`;
+          return `voucher:${hh.pack}`;
         case "xpBoost":
-          return `boost:${kk.multiplier}:${kk.minutes}`;
+          return `boost:${hh.multiplier}:${hh.minutes}`;
         case "gameGold":
-          return `gold:${kk.currency}:${kk.amount}`
+          return `gold:${hh.currency}:${hh.amount}`
       }
     }
 
-    function Sk(kk) {
-      const ek = new Map;
-      for (const Sk of kk) {
-        var Ck;
-        const kk = Xk(Sk);
-        ek.set(kk, [...null !== (Ck = ek.get(kk)) && void 0 !== Ck ? Ck : [], Sk])
+    function Vh(hh) {
+      const bh = new Map;
+      for (const Vh of hh) {
+        var Bh;
+        const hh = xh(Vh);
+        bh.set(hh, [...null !== (Bh = bh.get(hh)) && void 0 !== Bh ? Bh : [], Vh])
       }
-      return [...ek.entries()].map((kk => {
-        let [ek, Ck] = kk;
+      return [...bh.entries()].map((hh => {
+        let [bh, Bh] = hh;
         return {
-          key: ek,
-          items: [...Ck].sort(((kk, ek) => {
-            var Ck, Xk;
-            return (null !== (Ck = kk.expiresAt) && void 0 !== Ck ? Ck : 1 / 0) - (null !== (Xk = ek.expiresAt) && void 0 !== Xk ? Xk : 1 / 0) || kk.createdAt - ek.createdAt
+          key: bh,
+          items: [...Bh].sort(((hh, bh) => {
+            var Bh, xh;
+            return (null !== (Bh = hh.expiresAt) && void 0 !== Bh ? Bh : 1 / 0) - (null !== (xh = bh.expiresAt) && void 0 !== xh ? xh : 1 / 0) || hh.createdAt - bh.createdAt
           }))
         }
       }))
     }
-    Ck.d(ek, {
-      c: () => Sk
+    Bh.d(bh, {
+      b: () => Vh
     })
   },
-  39797: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Kk
+  39449: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Th
     });
-    var Xk = Ck(62),
-      Sk = Ck(1573),
-      Tk = Ck(1510),
-      wk = Ck(116),
-      ik = Ck(39801),
-      Gk = Ck(1414),
-      Vk = Ck(2007),
-      Yk = Ck(2391),
-      dk = Ck(1917),
-      uk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1535),
+      kh = Bh(1467),
+      Oh = Bh(87),
+      vh = Bh(39456),
+      Zh = Bh(1388),
+      Rh = Bh(1924),
+      nh = Bh(2240),
+      oh = Bh(1835),
+      Wh = Bh(1364);
 
-    function Kk(kk) {
-      var ek;
+    function Th(hh) {
+      var bh;
       let {
-        onRenamed: Ck,
-        passEscape: Kk = !1,
-        autoFocus: Qk = !1
-      } = kk;
+        onRenamed: Bh,
+        passEscape: Th = !1,
+        autoFocus: Hh = !1
+      } = hh;
       const {
-        t: Jk
-      } = (0, Tk.D)(), {
-        userContext: Pk
-      } = (0, Gk.b)(), [xk, ck] = (0, Xk.useState)(null !== (ek = Pk.getPlayerName()) && void 0 !== ek ? ek : ""), [Ak, yk] = (0, Xk.useState)(null), [Uk, Rk] = (0, Xk.useState)(!1), lk = (0, Xk.useRef)(null), pk = (0, Xk.useRef)(Ck);
-      pk.current = Ck;
-      const nk = (0, Xk.useRef)(!0);
+        t: th
+      } = (0, kh.D)(), {
+        userContext: fh
+      } = (0, Zh.e)(), [Xh, Kh] = (0, xh.useState)(null !== (bh = fh.getPlayerName()) && void 0 !== bh ? bh : ""), [mh, wh] = (0, xh.useState)(null), [lh, Ch] = (0, xh.useState)(!1), ih = (0, xh.useRef)(null), Yh = (0, xh.useRef)(Bh);
+      Yh.current = Bh;
+      const Qh = (0, xh.useRef)(!0);
 
-      function fk(kk) {
-        kk !== xk && ((0, Sk.m)(kk) ? (kk = (0, Sk.n)(kk), yk(Jk("homePage:nameCharacters"))) : yk(null), lk.current && (lk.current.value = kk), ck(kk))
+      function Lh(hh) {
+        hh !== Xh && ((0, Vh.p)(hh) ? (hh = (0, Vh.t)(hh), wh(th("homePage:nameCharacters"))) : wh(null), ih.current && (ih.current.value = hh), Kh(hh))
       }
-      return (0, Xk.useEffect)((() => (nk.current = !0, () => {
-        nk.current = !1
-      })), []), (0, Xk.useEffect)((() => {
-        var kk;
-        ck(null !== (kk = Pk.getPlayerName()) && void 0 !== kk ? kk : "")
-      }), [Pk]), (0, Xk.useEffect)((() => {
-        const kk = lk.current;
-        Qk && kk && (kk.focus(), kk.setSelectionRange(kk.value.length, kk.value.length))
-      }), []), (0, uk.jsxs)(uk.Fragment, {
-        children: [(0, uk.jsxs)("div", {
+      return (0, xh.useEffect)((() => (Qh.current = !0, () => {
+        Qh.current = !1
+      })), []), (0, xh.useEffect)((() => {
+        var hh;
+        Kh(null !== (hh = fh.getPlayerName()) && void 0 !== hh ? hh : "")
+      }), [fh]), (0, xh.useEffect)((() => {
+        const hh = ih.current;
+        Hh && hh && (hh.focus(), hh.setSelectionRange(hh.value.length, hh.value.length))
+      }), []), (0, Wh.jsxs)(Wh.Fragment, {
+        children: [(0, Wh.jsxs)("div", {
           className: "EnterAccNameDivWrapper",
           "data-pad-initial-area": !0,
-          children: [(0, uk.jsxs)("div", {
+          children: [(0, Wh.jsxs)("div", {
             className: "EnterAccNameInputRow",
-            children: [wk.featureFlags.canChangeName && (0, uk.jsx)(Yk.c, {
+            children: [Oh.featureFlags.canChangeName && (0, Wh.jsx)(nh.b, {
               className: "EnterName",
-              placeholderText: Jk("homePage:enterName"),
-              maxLength: Sk.g,
-              defaultValue: xk,
-              onValueChange: kk => {
-                fk(kk)
+              placeholderText: th("homePage:enterName"),
+              maxLength: Vh.h,
+              defaultValue: Xh,
+              onValueChange: hh => {
+                Lh(hh)
               },
-              forcedText: Uk || !wk.featureFlags.canChangeName ? xk : null,
+              forcedText: lh || !Oh.featureFlags.canChangeName ? Xh : null,
               blurOnEnter: !0,
-              passEscape: Kk,
-              domRef: lk
-            }), (0, uk.jsx)(Vk.d, {
+              passEscape: Th,
+              domRef: ih
+            }), (0, Wh.jsx)(Rh.c, {
               className: "ChooseRandomNameButton",
               onClick: () => {
-                fk((0, Sk.f)())
+                Lh((0, Vh.e)())
               },
-              children: (0, uk.jsx)(dk.c, {
+              children: (0, Wh.jsx)(oh.b, {
                 name: "dice",
                 className: "ChooseRandomNameIcon"
               })
-            }), !wk.featureFlags.canChangeName && (0, uk.jsx)("div", {
+            }), !Oh.featureFlags.canChangeName && (0, Wh.jsx)("div", {
               className: "EnterName NoInput",
-              children: (0, Sk.e)(xk, !wk.featureFlags.canSeeRealPlayerNames)
+              children: (0, Vh.c)(Xh, !Oh.featureFlags.canSeeRealPlayerNames)
             })]
-          }), (0, uk.jsx)(Vk.d, {
+          }), (0, Wh.jsx)(Rh.c, {
             className: "ChooseNameButton",
-            disabled: Uk || xk === Pk.getPlayerName(),
+            disabled: lh || Xh === fh.getPlayerName(),
             onClick: () => {
-              xk.length < Sk.i ? yk(Jk("homePage:changeNameMinLengthError", {
-                length: Sk.i
-              })) : xk.length > Sk.g ? yk(Jk("homePage:changeNameMaxLengthError", {
-                length: Sk.g
-              })) : (Rk(!0), yk(null), (0, ik.g)(Pk, xk).then((kk => {
-                var ek;
-                "changed" === kk.outcome && (null === (ek = pk.current) || void 0 === ek || ek.call(pk, kk.name));
-                nk.current && (Rk(!1), "taken" === kk.outcome ? yk(Jk("homePage:nameTaken")) : "refused" === kk.outcome ? yk(kk.message) : "failed" === kk.outcome && yk(Jk((0, ik.d)(kk.failure))))
+              Xh.length < Vh.l ? wh(th("homePage:changeNameMinLengthError", {
+                length: Vh.l
+              })) : Xh.length > Vh.h ? wh(th("homePage:changeNameMaxLengthError", {
+                length: Vh.h
+              })) : (Ch(!0), wh(null), (0, vh.e)(fh, Xh).then((hh => {
+                var bh;
+                "changed" === hh.outcome && (null === (bh = Yh.current) || void 0 === bh || bh.call(Yh, hh.name));
+                Qh.current && (Ch(!1), "taken" === hh.outcome ? wh(th("homePage:nameTaken")) : "refused" === hh.outcome ? wh(hh.message) : "failed" === hh.outcome && wh(th((0, vh.d)(hh.failure))))
               })))
             },
-            children: Jk("general:choose")
+            children: th("general:choose")
           })]
-        }), Ak && (0, uk.jsx)("div", {
+        }), mh && (0, Wh.jsx)("div", {
           className: "ChooseAccNameError",
-          children: Ak
+          children: mh
         })]
       })
     }
   },
-  39819: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => dk,
-      h: () => Yk
+  39468: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => oh,
+      f: () => nh
     });
-    var Xk = Ck(1510),
-      Sk = Ck(116),
-      Tk = Ck(7918),
-      wk = Ck(1414),
-      ik = Ck(2007),
-      Gk = Ck(1917),
-      Vk = Ck(1402);
+    var xh = Bh(1467),
+      Vh = Bh(87),
+      kh = Bh(7686),
+      Oh = Bh(1388),
+      vh = Bh(1924),
+      Zh = Bh(1835),
+      Rh = Bh(1364);
 
-    function Yk(kk) {
-      return Sk.featureFlags.useLogin && (null !== kk.loggedInInfo || kk.isLoggedIn())
+    function nh(hh) {
+      return Vh.featureFlags.useLogin && (null !== hh.loggedInInfo || hh.isLoggedIn())
     }
 
-    function dk(kk) {
+    function oh(hh) {
       let {
-        className: ek
-      } = kk;
+        className: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Xk.D)(), {
-        userContext: Sk
-      } = (0, wk.b)();
-      return Yk(Sk) ? (0, Vk.jsxs)(ik.S, {
+        t: Bh
+      } = (0, xh.D)(), {
+        userContext: Vh
+      } = (0, Oh.e)();
+      return nh(Vh) ? (0, Rh.jsxs)(vh.R, {
         onClick: () => {
-          (0, Tk.c)(Sk.whamm)
+          (0, kh.g)(Vh.whamm)
         },
         analyticsClick: {
           id: "auth.sign_out",
-          value: Sk.type
+          value: Vh.type
         },
-        className: ek,
-        children: [(0, Vk.jsx)(Gk.c, {
+        className: bh,
+        children: [(0, Rh.jsx)(Zh.b, {
           name: "right-from-bracket"
-        }), Ck("auth:signOut")]
+        }), Bh("auth:signOut")]
       }) : null
     }
   },
-  39789: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => AC
+  39442: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => mB
     });
-    var Xk = Ck(62),
-      Sk = Ck(2092),
-      Tk = Ck(753),
-      wk = Ck(2204),
-      ik = Ck(5053),
-      Gk = Ck(5011),
-      Vk = Ck(1411),
-      Yk = Ck(2199),
-      dk = Ck(5067),
-      uk = Ck(8038),
-      Kk = Ck(1414),
-      Qk = Ck(2721),
-      Jk = Ck(745),
-      Pk = Ck(2019),
-      xk = Ck(5016),
-      ck = Ck(5555),
-      Ak = Ck(7963),
-      yk = Ck(8305),
-      Uk = Ck(4277),
-      Rk = Ck(1363),
-      lk = Ck.n(Rk),
-      pk = Ck(1510),
-      nk = Ck(1917),
-      fk = Ck(2007),
-      Zk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1986),
+      kh = Bh(745),
+      Oh = Bh(2086),
+      vh = Bh(5121),
+      Zh = Bh(5107),
+      Rh = Bh(1384),
+      nh = Bh(2080),
+      oh = Bh(5125),
+      Wh = Bh(7799),
+      Th = Bh(1388),
+      Hh = Bh(2601),
+      th = Bh(734),
+      fh = Bh(1937),
+      Xh = Bh(3662),
+      Kh = Bh(3701),
+      mh = Bh(7724),
+      wh = Bh(8082),
+      lh = Bh(3319),
+      Ch = Bh(1326),
+      ih = Bh.n(Ch),
+      Yh = Bh(1467),
+      Qh = Bh(1835),
+      Lh = Bh(1924),
+      ph = Bh(1364);
 
-    function ak(kk) {
+    function dh(hh) {
       let {
-        status: ek,
-        shownName: Ck,
-        onRetry: Xk
-      } = kk;
+        status: bh,
+        shownName: Bh,
+        onRetry: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, pk.D)();
-      return (0, Zk.jsxs)("div", {
+        t: Vh
+      } = (0, Yh.D)();
+      return (0, ph.jsxs)("div", {
         className: "PlayerProfileCentredMessage PlayerProfileError",
-        children: [(0, Zk.jsx)(nk.c, {
+        children: [(0, ph.jsx)(Qh.b, {
           name: "face-dizzy"
-        }), (0, Zk.jsx)("div", {
+        }), (0, ph.jsx)("div", {
           className: "PlayerProfileErrorText",
-          children: "notFound" === ek ? Sk("socialBar:playerNotFound", {
-            playerName: Ck
-          }) : Sk("playerProfile:loadFailed")
-        }), "failed" === ek && (0, Zk.jsx)(fk.d, {
-          onClick: Xk,
-          children: Sk("general:tryAgain")
+          children: "notFound" === bh ? Vh("socialBar:playerNotFound", {
+            playerName: Bh
+          }) : Vh("playerProfile:loadFailed")
+        }), "failed" === bh && (0, ph.jsx)(Lh.c, {
+          onClick: xh,
+          children: Vh("general:tryAgain")
         })]
       })
     }
-    var qk = Ck(11040),
-      bk = Ck(7721),
-      rk = Ck(2058),
-      Mk = Ck(10908);
+    var Ih = Bh(10744),
+      Jh = Bh(7512),
+      Sh = Bh(1965),
+      ah = Bh(10637);
 
-    function jk(kk, ek, Ck) {
-      return rk.c.setProfileVisibility(kk, ek, Ck)
+    function Nh(hh, bh, Bh) {
+      return Sh.c.setProfileVisibility(hh, bh, Bh)
     }
-    var Lk = Ck(10905),
-      zk = Ck(2808),
-      hk = Ck(7212),
-      Dk = Ck(116),
-      Ek = Ck(7735),
-      sk = Ck(39797);
+    var gh = Bh(10628),
+      Fh = Bh(2699),
+      sh = Bh(7058),
+      qh = Bh(87),
+      zh = Bh(7526),
+      ch = Bh(39449);
 
-    function Ik(kk) {
+    function Dh(hh) {
       let {
-        player: ek,
-        isEditing: Ck,
-        onEdit: Xk,
-        onClose: Sk,
-        onRenamed: Tk
-      } = kk;
+        player: bh,
+        isEditing: Bh,
+        onEdit: xh,
+        onClose: Vh,
+        onRenamed: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, pk.D)();
-      if (Ck) return (0, Zk.jsxs)("div", {
+        t: Oh
+      } = (0, Yh.D)();
+      if (Bh) return (0, ph.jsxs)("div", {
         className: "PlayerProfileNameEditor",
-        children: [(0, Zk.jsx)(sk.d, {
-          onRenamed: Tk,
+        children: [(0, ph.jsx)(ch.c, {
+          onRenamed: kh,
           passEscape: !0,
           autoFocus: !0
-        }), (0, Zk.jsx)(fk._, {
+        }), (0, ph.jsx)(Lh._, {
           className: "PlayerProfileNameEditorCancel",
-          onClick: Sk,
-          children: wk("general:cancel")
+          onClick: Vh,
+          children: Oh("general:cancel")
         })]
       });
-      const ik = (0, Zk.jsx)(Qk.c, {
-          text: (0, Jk.r)(ek.ranks, ek.name, ek.nameColour),
+      const vh = (0, ph.jsx)(Hh.c, {
+          text: (0, th.m)(bh.ranks, bh.name, bh.nameColour),
           breakNamesAtGaps: !0
         }),
-        Gk = (0, Zk.jsx)(nk.c, {
+        Zh = (0, ph.jsx)(Qh.b, {
           name: "pen",
           className: "PlayerProfileOwnNamePen"
         });
-      return Xk ? (0, Zk.jsxs)("button", {
+      return xh ? (0, ph.jsxs)("button", {
         type: "button",
         className: "PlayerProfileName PlayerProfileOwnName FullyFancyText",
-        title: wk("playerProfile:changeName"),
-        onClick: Xk,
-        children: [ik, Gk]
-      }) : (0, Zk.jsxs)("div", {
+        title: Oh("playerProfile:changeName"),
+        onClick: xh,
+        children: [vh, Zh]
+      }) : (0, ph.jsxs)("div", {
         className: "PlayerProfileName PlayerProfileOwnName PlayerProfileOwnNameLoading FullyFancyText",
-        children: [ik, Gk]
+        children: [vh, Zh]
       })
     }
-    var tk = Ck(1369),
-      Wk = Ck(4600),
-      Hk = Ck(39810),
-      vk = Ck(2278);
-    const mk = 3e3;
+    var jh = Bh(1334),
+      eh = Bh(4732),
+      Gh = Bh(39464),
+      yh = Bh(2150);
+    const Ph = 3e3;
 
-    function Ok(kk) {
+    function rh(hh) {
       let {
-        previewRef: ek,
-        isProfileLoading: Ck,
-        isPageReady: Sk,
-        onClosed: Tk
-      } = kk;
+        previewRef: bh,
+        isProfileLoading: Bh,
+        isPageReady: Vh,
+        onClosed: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, pk.D)(), {
-        userContext: ik
-      } = (0, Kk.b)(), Gk = (0, tk.i)(), Vk = (0, Xk.useRef)(null);
-      (0, Xk.useEffect)((() => {
-        var kk;
-        const Ck = Vk.current;
-        !Gk && Ck && (Vk.current = null, null !== (kk = ek.current) && void 0 !== kk && kk.isReady() && ek.current.setAllCosmetics(ik.getPlayerCosmetics()), Ck.whenSaved().then((kk => {
-          "saved" === kk ? Tk() : "failed" === kk && vk.i.showMessage({
+        t: Oh
+      } = (0, Yh.D)(), {
+        userContext: vh
+      } = (0, Th.e)(), Zh = (0, jh.i)(), Rh = (0, xh.useRef)(null);
+      (0, xh.useEffect)((() => {
+        var hh;
+        const Bh = Rh.current;
+        !Zh && Bh && (Rh.current = null, null !== (hh = bh.current) && void 0 !== hh && hh.isReady() && bh.current.setAllCosmetics(vh.getPlayerCosmetics()), Bh.whenSaved().then((hh => {
+          "saved" === hh ? kh() : "failed" === hh && yh.f.showMessage({
             translationKey: "homePage:saveOutfitFailed"
           })
         })))
-      }), [Gk]);
-      const Yk = () => {
-          Vk.current = (0, Hk.g)(), (0, Wk.b)("profile")
+      }), [Zh]);
+      const nh = () => {
+          Rh.current = (0, Gh.h)(), (0, eh.d)("profile")
         },
-        dk = (0, Xk.useRef)(null);
-      return (0, Xk.useEffect)((() => {
-        Gk && (dk.current = null)
-      }), [Gk]), (0, Xk.useEffect)((() => {
-        if (!Sk || null === dk.current) return;
-        const kk = setTimeout((() => {
-          var kk;
-          const ek = performance.now() - (null !== (kk = dk.current) && void 0 !== kk ? kk : -1 / 0);
-          dk.current = null, ek <= mk && Yk()
+        oh = (0, xh.useRef)(null);
+      return (0, xh.useEffect)((() => {
+        Zh && (oh.current = null)
+      }), [Zh]), (0, xh.useEffect)((() => {
+        if (!Vh || null === oh.current) return;
+        const hh = setTimeout((() => {
+          var hh;
+          const bh = performance.now() - (null !== (hh = oh.current) && void 0 !== hh ? hh : -1 / 0);
+          oh.current = null, bh <= Ph && nh()
         }), 0);
         return () => {
-          clearTimeout(kk)
+          clearTimeout(hh)
         }
-      }), [Sk]), (0, Zk.jsxs)(fk.d, {
-        className: lk()("PlayerProfileCustomise", {
-          PlayerProfileCustomiseLoading: Ck
+      }), [Vh]), (0, ph.jsxs)(Lh.c, {
+        className: ih()("PlayerProfileCustomise", {
+          PlayerProfileCustomiseLoading: Bh
         }),
         onClick: () => {
-          Sk ? Yk() : dk.current = performance.now()
+          Vh ? nh() : oh.current = performance.now()
         },
-        children: [(0, Zk.jsx)(nk.c, {
+        children: [(0, ph.jsx)(Qh.b, {
           name: "shirt"
-        }), wk("general:customize")]
+        }), Oh("general:customize")]
       })
     }
-    var gk = Ck(2984),
-      Nk = Ck(3111),
-      Bk = Ck(39819),
-      Fk = Ck(1579);
+    var Uh = Bh(2861),
+      Ah = Bh(2981),
+      Mh = Bh(39468),
+      Eh = Bh(1546);
 
-    function ke(kk) {
+    function uh(hh) {
       let {
-        mode: ek
-      } = kk;
+        mode: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, pk.D)(), [Sk, Tk] = (0, Xk.useState)(!1);
-      return "prominent" === ek ? (0, Zk.jsxs)(Fk.e, {
+        t: Bh
+      } = (0, Yh.D)(), [Vh, kh] = (0, xh.useState)(!1);
+      return "prominent" === bh ? (0, ph.jsxs)(Eh.c, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "PlayerProfileLogin PlayerProfileLoginProminent",
-        children: [(0, Zk.jsxs)("div", {
+        children: [(0, ph.jsxs)("div", {
           className: "PlayerProfileLoginHeadline",
-          children: [(0, Zk.jsx)(nk.c, {
+          children: [(0, ph.jsx)(Qh.b, {
             name: "triangle-exclamation",
             className: "PlayerProfileLoginHeadlineIcon"
-          }), Ck("socialBar:logInToSaveProgress")]
-        }), (0, Zk.jsx)("div", {
+          }), Bh("socialBar:logInToSaveProgress")]
+        }), (0, ph.jsx)("div", {
           className: "PlayerProfileLoginBody SmallTextLight",
-          children: Ck("savePrompt:popupBodyNoMinutes")
-        }), (0, Zk.jsx)(Nk.e, {
+          children: Bh("savePrompt:popupBodyNoMinutes")
+        }), (0, ph.jsx)(Ah.e, {
           showProgressUpdateMessage: !0
-        }), (0, Zk.jsx)(Bk.e, {
+        }), (0, ph.jsx)(Mh.d, {
           className: "PlayerProfileLoginSignOut"
         })]
-      }) : (0, Zk.jsxs)("div", {
+      }) : (0, ph.jsxs)("div", {
         className: "PlayerProfileLogin PlayerProfileLoginQuiet",
-        children: [(0, Zk.jsxs)(Fk.e, {
+        children: [(0, ph.jsxs)(Eh.c, {
           as: "button",
           level: 3,
           surface: "control",
           type: "button",
           className: "PlayerProfileLoginRow",
-          "aria-expanded": Sk,
+          "aria-expanded": Vh,
           onClick: () => {
-            Tk(!Sk)
+            kh(!Vh)
           },
-          children: [(0, Zk.jsx)("span", {
+          children: [(0, ph.jsx)("span", {
             className: "PlayerProfileLoginRowIcon",
-            children: (0, Zk.jsx)(nk.c, {
+            children: (0, ph.jsx)(Qh.b, {
               name: "user"
             })
-          }), (0, Zk.jsxs)("span", {
+          }), (0, ph.jsxs)("span", {
             className: "PlayerProfileLoginRowText",
-            children: [(0, Zk.jsx)("span", {
+            children: [(0, ph.jsx)("span", {
               className: "PlayerProfileLoginRowTitle SmallTextBold",
-              children: Ck("homePage:account")
-            }), (0, Zk.jsx)("span", {
+              children: Bh("homePage:account")
+            }), (0, ph.jsx)("span", {
               className: "PlayerProfileLoginRowSubtitle SmallTextLight",
-              children: Ck("quietSignOutOnly" === ek ? "auth:signOut" : Dk.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
+              children: Bh("quietSignOutOnly" === bh ? "auth:signOut" : qh.featureFlags.useLogin ? "playerProfile:accountRowSubtitle" : "playerProfile:accountRowSubtitleNoSignOut")
             })]
-          }), (0, Zk.jsx)(nk.c, {
+          }), (0, ph.jsx)(Qh.b, {
             name: "angle-down",
             className: "PlayerProfileLoginRowArrow"
           })]
-        }), Sk && (0, Zk.jsxs)("div", {
+        }), Vh && (0, ph.jsxs)("div", {
           className: "PlayerProfileLoginOptions",
-          children: ["quietSignOutOnly" !== ek && (0, Zk.jsx)(Nk.e, {
+          children: ["quietSignOutOnly" !== bh && (0, ph.jsx)(Ah.e, {
             showProgressUpdateMessage: !0
-          }), (0, Zk.jsx)(Bk.e, {
+          }), (0, ph.jsx)(Mh.d, {
             className: "PlayerProfileLoginSignOut"
           })]
         })]
       })
     }
-    var ee = Ck(1179),
-      Ce = Ck(2832);
-    const Xe = "--profile-name-size",
-      Se = "PlayerProfileNameOwnRow";
+    var hb = Bh(1132),
+      bb = Bh(2727);
+    const Bb = "--profile-name-size",
+      xb = "PlayerProfileNameOwnRow";
 
-    function oe() {
-      const kk = (0, Xk.useRef)(null);
-      return (0, Xk.useLayoutEffect)((() => {
-        const ek = kk.current;
-        if (!ek) return;
-        const Ck = () => {
-          ! function(kk) {
-            var ek;
-            kk.style.removeProperty(Xe), kk.classList.remove(Se);
-            const Ck = kk.querySelector(".PlayerProfileName"),
-              Xk = null === Ck || void 0 === Ck ? void 0 : Ck.querySelector(".TextFromServerEntityName"),
-              Sk = kk.querySelector(".PlayerProfileModel");
-            if (!Ck || !Xk || !Sk || 0 === Sk.offsetWidth || !(0, ee.c)(Vk.c)) return;
-            const Tk = parseFloat(getComputedStyle(Ck).fontSize),
-              wk = kk.clientWidth;
-            Ck.style.width = "max-content", Ck.style.maxWidth = "none";
-            const ik = Math.max(0, Ck.getBoundingClientRect().width - Xk.getBoundingClientRect().width);
-            Ck.style.removeProperty("width"), Ck.style.removeProperty("max-width");
+    function Vb() {
+      const hh = (0, xh.useRef)(null);
+      return (0, xh.useLayoutEffect)((() => {
+        const bh = hh.current;
+        if (!bh) return;
+        const Bh = () => {
+          ! function(hh) {
+            var bh;
+            hh.style.removeProperty(Bb), hh.classList.remove(xb);
+            const Bh = hh.querySelector(".PlayerProfileName"),
+              xh = null === Bh || void 0 === Bh ? void 0 : Bh.querySelector(".TextFromServerEntityName"),
+              Vh = hh.querySelector(".PlayerProfileModel");
+            if (!Bh || !xh || !Vh || 0 === Vh.offsetWidth || !(0, hb.b)(Rh.g)) return;
+            const kh = parseFloat(getComputedStyle(Bh).fontSize),
+              Oh = hh.clientWidth;
+            Bh.style.width = "max-content", Bh.style.maxWidth = "none";
+            const vh = Math.max(0, Bh.getBoundingClientRect().width - xh.getBoundingClientRect().width);
+            Bh.style.removeProperty("width"), Bh.style.removeProperty("max-width");
             const {
-              fontPx: Gk,
-              ownRow: Yk
-            } = (0, Ce.d)(null !== (ek = Xk.textContent) && void 0 !== ek ? ek : "", {
-              besidePx: wk - Sk.offsetWidth - parseFloat(getComputedStyle(kk).columnGap),
-              rowPx: wk,
-              extraEm: ik / Tk,
-              letterSpacingPx: parseFloat(getComputedStyle(Xk).letterSpacing) || 0,
-              maxFontPx: Tk
+              fontPx: Zh,
+              ownRow: nh
+            } = (0, bb.c)(null !== (bh = xh.textContent) && void 0 !== bh ? bh : "", {
+              besidePx: Oh - Vh.offsetWidth - parseFloat(getComputedStyle(hh).columnGap),
+              rowPx: Oh,
+              extraEm: vh / kh,
+              letterSpacingPx: parseFloat(getComputedStyle(xh).letterSpacing) || 0,
+              maxFontPx: kh
             });
-            Gk < Tk && kk.style.setProperty(Xe, `${Gk}px`), kk.classList.toggle(Se, Yk)
-          }(ek)
+            Zh < kh && hh.style.setProperty(Bb, `${Zh}px`), hh.classList.toggle(xb, nh)
+          }(bh)
         };
-        Ck(), window.addEventListener("resize", Ck);
-        const Xk = ek.querySelector(".PlayerProfileModel"),
-          Sk = Xk && "undefined" !== typeof ResizeObserver ? new ResizeObserver(Ck) : null;
-        return Xk && (null === Sk || void 0 === Sk || Sk.observe(Xk)), () => {
-          window.removeEventListener("resize", Ck), null === Sk || void 0 === Sk || Sk.disconnect()
+        Bh(), window.addEventListener("resize", Bh);
+        const xh = bh.querySelector(".PlayerProfileModel"),
+          Vh = xh && "undefined" !== typeof ResizeObserver ? new ResizeObserver(Bh) : null;
+        return xh && (null === Vh || void 0 === Vh || Vh.observe(xh)), () => {
+          window.removeEventListener("resize", Bh), null === Vh || void 0 === Vh || Vh.disconnect()
         }
-      })), kk
+      })), hh
     }
-    var Te = Ck(413),
-      we = Ck(156);
-    const ie = (0, Ck(4988).d)() ? {
-      Loader: (0, Xk.lazy)((() => Promise.all([Ck.e(319), Ck.e(314), Ck.e(317), Ck.e(321), Ck.e(352), Ck.e(213)]).then((() => Ck(45234))))),
-      prefetch: (kk, ek) => {
-        Ck.e(320).then((() => Ck(42782))).then((Ck => {
-          Ck.prefetchPlayerAchievements(kk, ek)
-        })).catch((kk => {
-          console.warn("Failed to prefetch a profile's achievements", kk)
+    var kb = Bh(391),
+      Ob = Bh(133);
+    const vb = (0, Bh(5060).c)() ? {
+      Loader: (0, xh.lazy)((() => Promise.all([Bh.e(319), Bh.e(314), Bh.e(317), Bh.e(321), Bh.e(352), Bh.e(213)]).then((() => Bh(44942))))),
+      prefetch: (hh, bh) => {
+        Bh.e(320).then((() => Bh(42568))).then((Bh => {
+          Bh.prefetchPlayerAchievements(hh, bh)
+        })).catch((hh => {
+          console.warn("Failed to prefetch a profile's achievements", hh)
         }))
       }
     } : null;
-    var Ge = Ck(7638);
-    Ck(10784);
-    var Ve = Ck(2079),
-      Ye = Ck(7350),
-      de = Ck(10787),
-      ue = Ck(10795),
-      Ke = Ck(8313),
-      Qe = Ck(5155);
-    const Je = 6;
+    var Zb = Bh(7434);
+    Bh(10514);
+    var Rb = Bh(1974),
+      nb = Bh(7174),
+      ob = Bh(10516),
+      Wb = Bh(10518),
+      Tb = Bh(8090),
+      Hb = Bh(5208);
+    const tb = 6;
 
-    function Pe() {
+    function fb() {
       const {
-        t: kk
-      } = (0, pk.D)(), {
-        userContext: ek
-      } = (0, Kk.b)(), Ck = (0, Qe.E)(ek);
-      if (null === Ck || 0 === Ck.items.length) return null;
-      const Xk = (0, ue.c)(Ck.items),
-        Sk = function(kk) {
-          return kk.items.filter((kk => kk.isNew)).length
-        }(Ck) > 0;
-      return (0, Zk.jsxs)("section", {
+        t: hh
+      } = (0, Yh.D)(), {
+        userContext: bh
+      } = (0, Th.e)(), Bh = (0, Hb.u)(bh);
+      if (null === Bh || 0 === Bh.items.length) return null;
+      const xh = (0, Wb.b)(Bh.items),
+        Vh = function(hh) {
+          return hh.items.filter((hh => hh.isNew)).length
+        }(Bh) > 0;
+      return (0, ph.jsxs)("section", {
         className: "MetaInventoryProfileRow",
-        children: [(0, Zk.jsxs)("h2", {
+        children: [(0, ph.jsxs)("h2", {
           className: "MetaInventoryProfileRowTitle SmallTextBold",
-          children: [(0, Zk.jsx)(Ye.b, {}), kk("metaInventory:title")]
-        }), (0, Zk.jsxs)(Ve.LinkPreserveSearch, {
+          children: [(0, ph.jsx)(nb.e, {}), hh("metaInventory:title")]
+        }), (0, ph.jsxs)(Rb.LinkPreserveSearch, {
           className: "MetaInventoryProfileRowLink",
-          to: Ke.c,
+          to: Tb.b,
           "data-meta-inventory-row": !0,
           showPress: !0,
-          children: [(0, Zk.jsx)("span", {
+          children: [(0, ph.jsx)("span", {
             className: "MetaInventoryProfileRowItems",
-            children: Xk.slice(0, Je).map((kk => (0, Zk.jsxs)("span", {
+            children: xh.slice(0, tb).map((hh => (0, ph.jsxs)("span", {
               className: "MetaInventoryItemArt",
-              children: [(0, Zk.jsx)(de.e, {
-                item: kk.items[0]
-              }), kk.items.length > 1 && (0, Zk.jsxs)("span", {
+              children: [(0, ph.jsx)(ob.e, {
+                item: hh.items[0]
+              }), hh.items.length > 1 && (0, ph.jsxs)("span", {
                 className: "MetaInventoryItemCount SmallTextBold",
-                children: ["\xd7", kk.items.length]
+                children: ["\xd7", hh.items.length]
               })]
-            }, kk.key)))
-          }), (0, Zk.jsxs)("span", {
+            }, hh.key)))
+          }), (0, ph.jsxs)("span", {
             className: "MetaInventoryProfileRowMore SmallTextBold",
-            children: [Sk && (0, Zk.jsx)("span", {
+            children: [Vh && (0, ph.jsx)("span", {
               className: "MetaInventoryProfileRowNew",
-              children: kk("metaInventory:new")
-            }), kk("metaInventory:seeAll"), (0, Zk.jsx)(nk.c, {
+              children: hh("metaInventory:new")
+            }), hh("metaInventory:seeAll"), (0, ph.jsx)(Qh.b, {
               name: "arrow-right"
             })]
           })]
@@ -584,375 +584,375 @@ export const modules = {
       })
     }
 
-    function xe(kk) {
+    function Xb(hh) {
       let {
-        icon: ek,
-        label: Ck,
-        value: Xk,
-        tone: Sk
-      } = kk;
-      return (0, Zk.jsxs)(Fk.e, {
+        icon: bh,
+        label: Bh,
+        value: xh,
+        tone: Vh
+      } = hh;
+      return (0, ph.jsxs)(Eh.c, {
         level: 3,
-        className: `PlayerProfileStat PlayerProfileStat--${Sk}`,
-        children: [(0, Zk.jsx)(nk.c, {
-          name: ek,
+        className: `PlayerProfileStat PlayerProfileStat--${Vh}`,
+        children: [(0, ph.jsx)(Qh.b, {
+          name: bh,
           className: "PlayerProfileStatIcon"
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, Zk.jsx)("div", {
+          children: [(0, ph.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: Ck
-          }), (0, Zk.jsx)("div", {
+            children: Bh
+          }), (0, ph.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: Xk
+            children: xh
           })]
         })]
       })
     }
-    var ce = Ck(5780);
+    var Kb = Bh(5764);
 
-    function Ae(kk) {
-      var ek;
+    function mb(hh) {
+      var bh;
       let {
-        profile: Ck
-      } = kk;
+        profile: Bh
+      } = hh;
       const {
-        t: Xk,
-        selectedLanguage: Sk
-      } = (0, pk.D)();
-      let Tk = Xk("homePage:profileUnknown");
-      if (Ck.lastOnline) {
-        const kk = (0, pk.r)(Sk.code, "homePage:profileTimeAgo");
-        Tk = Xk("homePage:profileTimeAgo", {
-          time: (0, we.X)(kk, Ck.lastOnline, Date.now())
+        t: xh,
+        selectedLanguage: Vh
+      } = (0, Yh.D)();
+      let kh = xh("homePage:profileUnknown");
+      if (Bh.lastOnline) {
+        const hh = (0, Yh.p)(Vh.code, "homePage:profileTimeAgo");
+        kh = xh("homePage:profileTimeAgo", {
+          time: (0, Ob.R)(hh, Bh.lastOnline, Date.now())
         })
       }
-      let wk = Xk("homePage:profileUnknown");
-      Ck.accountCreatedAt && (wk = new Date(Ck.accountCreatedAt).toLocaleDateString(void 0, {
+      let Oh = xh("homePage:profileUnknown");
+      Bh.accountCreatedAt && (Oh = new Date(Bh.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const ik = null !== (ek = Ck.matchesPlayed) && void 0 !== ek ? ek : 0;
-      return (0, Zk.jsxs)("div", {
+      const vh = null !== (bh = Bh.matchesPlayed) && void 0 !== bh ? bh : 0;
+      return (0, ph.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [!0 !== Ck.timePlayedHidden && (0, Zk.jsx)(xe, {
+        children: [!0 !== Bh.timePlayedHidden && (0, ph.jsx)(Xb, {
           tone: "indigo",
           icon: "hourglass",
-          label: Xk("homePage:profileTimePlayed"),
-          value: (0, ce.e)(Ck.totalPlayMinutes)
-        }), (0, Zk.jsx)(xe, {
+          label: xh("homePage:profileTimePlayed"),
+          value: (0, Kb.e)(Bh.totalPlayMinutes)
+        }), (0, ph.jsx)(Xb, {
           tone: "teal",
           icon: "wifi",
-          label: Xk("homePage:profileLastOnline"),
-          value: Tk
-        }), (0, Zk.jsx)(xe, {
+          label: xh("homePage:profileLastOnline"),
+          value: kh
+        }), (0, ph.jsx)(Xb, {
           tone: "pink",
           icon: "calendar",
-          label: Xk("homePage:profileJoined"),
-          value: wk
-        }), ik > 0 && (0, Zk.jsx)(xe, {
+          label: xh("homePage:profileJoined"),
+          value: Oh
+        }), vh > 0 && (0, ph.jsx)(Xb, {
           tone: "orange",
           icon: "swords",
-          label: Xk("homePage:profileMatchesPlayed"),
-          value: ik.toLocaleString()
+          label: xh("homePage:profileMatchesPlayed"),
+          value: vh.toLocaleString()
         })]
       })
     }
-    var ye = Ck(7146);
+    var wb = Bh(6975);
 
-    function Ue(kk) {
+    function lb(hh) {
       let {
-        releasedGames: ek
-      } = kk;
+        releasedGames: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, pk.D)();
-      return (0, Zk.jsxs)("div", {
+        t: Bh
+      } = (0, Yh.D)();
+      return (0, ph.jsxs)("div", {
         className: "PlayerProfileGames",
-        children: [(0, Zk.jsx)("div", {
+        children: [(0, ph.jsx)("div", {
           className: "PlayerProfileSectionTitle SmallTextBold",
-          children: Ck("homePage:profileReleasedGames")
-        }), 0 === ek.length && (0, Zk.jsx)("div", {
+          children: Bh("homePage:profileReleasedGames")
+        }), 0 === bh.length && (0, ph.jsx)("div", {
           className: "PlayerProfileNoGames",
-          children: Ck("homePage:profileNoReleasedGames")
-        }), ek.length > 0 && (0, Zk.jsx)("div", {
+          children: Bh("homePage:profileNoReleasedGames")
+        }), bh.length > 0 && (0, ph.jsx)("div", {
           className: "PlayerProfileGamesGrid",
-          children: ek.map((kk => (0, Zk.jsx)(ye.g, {
+          children: bh.map((hh => (0, ph.jsx)(wb.g, {
             source: {
               type: "preview",
-              preview: kk
+              preview: hh
             },
             gameWidth: "100%",
             useLongRatio: !0,
             hideFavourites: !0,
             entrySource: "other"
-          }, kk.schematicId)))
+          }, hh.schematicId)))
         })]
       })
     }
-    var Re = Ck(39826),
-      le = Ck(7646);
-    var pe = Ck(5887),
-      ne = Ck(1884),
-      fe = Ck(7724),
-      Ze = Ck(7730);
+    var Cb = Bh(39477),
+      ib = Bh(7443);
+    var Yb = Bh(5858),
+      Qb = Bh(1815),
+      Lb = Bh(7518),
+      pb = Bh(7521);
 
-    function ae(kk, ek, Ck) {
-      const Xk = [];
-      for (let Sk = Ck - (0, le.r)(Ck); Sk + le.d > ek; Sk -= le.d) {
-        const Tk = [];
-        for (let Xk = Sk; Xk < Sk + le.d; Xk++) Tk.push(Xk < ek || Xk > Ck ? null : {
-          day: Xk,
-          played: kk.has(Xk)
+    function db(hh, bh, Bh) {
+      const xh = [];
+      for (let Vh = Bh - (0, ib.q)(Bh); Vh + ib.b > bh; Vh -= ib.b) {
+        const kh = [];
+        for (let xh = Vh; xh < Vh + ib.b; xh++) kh.push(xh < bh || xh > Bh ? null : {
+          day: xh,
+          played: hh.has(xh)
         });
-        Xk.push({
-          start: Sk,
-          days: Tk
+        xh.push({
+          start: Vh,
+          days: kh
         })
       }
-      return Xk
+      return xh
     }
-    const qe = {
+    const Ib = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function be(kk) {
-      return kk instanceof HTMLElement && void 0 !== kk.dataset.day ? {
-        element: kk,
-        day: Number(kk.dataset.day)
+    function Jb(hh) {
+      return hh instanceof HTMLElement && void 0 !== hh.dataset.day ? {
+        element: hh,
+        day: Number(hh.dataset.day)
       } : null
     }
-    const re = (0, Xk.memo)((function(kk) {
-        var ek, Ck, Sk, Tk;
+    const Sb = (0, xh.memo)((function(hh) {
+        var bh, Bh, Vh, kh;
         let {
-          playDays: wk,
-          hidden: ik,
-          extraPlayedDay: Gk,
-          visibility: Vk,
-          onVisibilityChange: Yk,
-          userContext: dk,
-          ownStreak: uk,
-          streakSaveWaitMs: Kk,
-          lastInGameDays: Qk,
-          onStreakSaved: Jk
-        } = kk;
+          playDays: Oh,
+          hidden: vh,
+          extraPlayedDay: Zh,
+          visibility: Rh,
+          onVisibilityChange: nh,
+          userContext: oh,
+          ownStreak: Wh,
+          streakSaveWaitMs: Th,
+          lastInGameDays: Hh,
+          onStreakSaved: th
+        } = hh;
         const {
-          t: Pk,
-          selectedLanguage: xk
-        } = (0, pk.D)(), [ck, Ak] = (0, Xk.useState)("last12Months"), [yk, Uk] = (0, Xk.useState)(null), [Rk, nk] = (0, Xk.useState)(null), {
-          played: fk,
-          lastDay: ak
-        } = (0, Xk.useMemo)((() => {
-          const kk = new Set((0, le.o)(wk));
-          return null !== Gk && kk.add(Gk), {
-            played: kk,
-            lastDay: Math.max((0, le.l)(), ...kk)
+          t: fh,
+          selectedLanguage: Xh
+        } = (0, Yh.D)(), [Kh, mh] = (0, xh.useState)("last12Months"), [wh, lh] = (0, xh.useState)(null), [Ch, Qh] = (0, xh.useState)(null), {
+          played: Lh,
+          lastDay: dh
+        } = (0, xh.useMemo)((() => {
+          const hh = new Set((0, ib.o)(Oh));
+          return null !== Zh && hh.add(Zh), {
+            played: hh,
+            lastDay: Math.max((0, ib.n)(), ...hh)
           }
-        }), [wk, Gk]), qk = (0, Xk.useMemo)((() => new Set(null === uk || void 0 === uk ? void 0 : uk.savedPlayDays)), [null === uk || void 0 === uk ? void 0 : uk.savedPlayDays]), rk = (0, Xk.useMemo)((() => new Set(null === uk || void 0 === uk ? void 0 : uk.frozenPlayDays)), [null === uk || void 0 === uk ? void 0 : uk.frozenPlayDays]), Mk = null !== (ek = null === uk || void 0 === uk ? void 0 : uk.streakSavePrice) && void 0 !== ek ? ek : null, jk = null !== (Ck = null === uk || void 0 === uk ? void 0 : uk.streakFreezePrice) && void 0 !== Ck ? Ck : null, Lk = null !== Mk, zk = (0, Xk.useMemo)((() => {
-          if (!Lk) return null;
-          const kk = function(kk, ek) {
-            let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let Xk = ek - 1; Xk >= ek - Ck; Xk--)
-              if (!kk.has(Xk)) return kk.has(Xk - 1) ? Xk : null;
+        }), [Oh, Zh]), Ih = (0, xh.useMemo)((() => new Set(null === Wh || void 0 === Wh ? void 0 : Wh.savedPlayDays)), [null === Wh || void 0 === Wh ? void 0 : Wh.savedPlayDays]), Sh = (0, xh.useMemo)((() => new Set(null === Wh || void 0 === Wh ? void 0 : Wh.frozenPlayDays)), [null === Wh || void 0 === Wh ? void 0 : Wh.frozenPlayDays]), ah = null !== (bh = null === Wh || void 0 === Wh ? void 0 : Wh.streakSavePrice) && void 0 !== bh ? bh : null, Nh = null !== (Bh = null === Wh || void 0 === Wh ? void 0 : Wh.streakFreezePrice) && void 0 !== Bh ? Bh : null, gh = null !== ah, Fh = (0, xh.useMemo)((() => {
+          if (!gh) return null;
+          const hh = function(hh, bh) {
+            let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            for (let xh = bh - 1; xh >= bh - Bh; xh--)
+              if (!hh.has(xh)) return hh.has(xh - 1) ? xh : null;
             return null
-          }(new Set((0, le.o)(wk)), ak);
-          return null !== kk && null !== Qk && kk >= Qk.first && kk <= Qk.last ? null : kk
-        }), [Lk, wk, ak, Qk]), hk = null !== zk || null !== jk, [Dk, Ek] = (0, Xk.useState)(0), sk = (0, Xk.useMemo)((() => {
-          var kk;
-          const ek = null === Qk ? null : null !== (kk = Qk.endedAt) && void 0 !== kk ? kk : Date.now(),
-            Ck = Math.max(Date.now() + Kk, null === ek ? 0 : ek + 3e5);
-          return Ck > Date.now() ? Ck : null
-        }), [Kk, Qk, wk, Dk]);
-        (0, Xk.useEffect)((() => {
-          if (null === sk || !hk) return;
-          const kk = setTimeout((() => {
-            Jk().finally((() => {
-              Ek((kk => kk + 1))
+          }(new Set((0, ib.o)(Oh)), dh);
+          return null !== hh && null !== Hh && hh >= Hh.first && hh <= Hh.last ? null : hh
+        }), [gh, Oh, dh, Hh]), sh = null !== Fh || null !== Nh, [qh, zh] = (0, xh.useState)(0), ch = (0, xh.useMemo)((() => {
+          var hh;
+          const bh = null === Hh ? null : null !== (hh = Hh.endedAt) && void 0 !== hh ? hh : Date.now(),
+            Bh = Math.max(Date.now() + Th, null === bh ? 0 : bh + 3e5);
+          return Bh > Date.now() ? Bh : null
+        }), [Th, Hh, Oh, qh]);
+        (0, xh.useEffect)((() => {
+          if (null === ch || !sh) return;
+          const hh = setTimeout((() => {
+            th().finally((() => {
+              zh((hh => hh + 1))
             }))
-          }), sk - Date.now());
+          }), ch - Date.now());
           return () => {
-            clearTimeout(kk)
+            clearTimeout(hh)
           }
-        }), [sk, hk, Jk]);
-        const Ik = (0, Xk.useCallback)(((kk, ek) => {
-            nk(null === kk ? null : {
-              refusal: kk,
-              day: ek
+        }), [ch, sh, th]);
+        const Dh = (0, xh.useCallback)(((hh, bh) => {
+            Qh(null === hh ? null : {
+              refusal: hh,
+              day: bh
             })
           }), []),
-          [tk, Wk] = (0, Xk.useState)(null),
-          Hk = null === Rk || null === zk || Rk.day !== zk && "dayChanged" !== Rk.refusal || "inGame" === Rk.refusal && null === sk ? null : Rk.refusal,
-          vk = (0, le.u)(ak),
+          [jh, eh] = (0, xh.useState)(null),
+          Gh = null === Ch || null === Fh || Ch.day !== Fh && "dayChanged" !== Ch.refusal || "inGame" === Ch.refusal && null === ch ? null : Ch.refusal,
+          yh = (0, ib.s)(dh),
           {
-            weeks: mk,
-            daysPlayed: Ok,
-            streak: gk
-          } = (0, Xk.useMemo)((() => {
+            weeks: Ph,
+            daysPlayed: rh,
+            streak: Uh
+          } = (0, xh.useMemo)((() => {
             const {
-              first: kk,
-              last: ek
-            } = (0, le.k)(ck, ak);
-            let Ck = 0;
-            for (const Xk of fk) Xk >= kk && Xk <= ek && !rk.has(Xk) && Ck++;
+              first: hh,
+              last: bh
+            } = (0, ib.j)(Kh, dh);
+            let Bh = 0;
+            for (const xh of Lh) xh >= hh && xh <= bh && !Sh.has(xh) && Bh++;
             return {
-              weeks: ae(fk, kk, ek),
-              daysPlayed: Ck,
-              streak: (0, le.j)(fk, ak)
+              weeks: db(Lh, hh, bh),
+              daysPlayed: Bh,
+              streak: (0, ib.h)(Lh, dh)
             }
-          }), [fk, ak, ck, rk]),
-          Nk = (0, Xk.useMemo)((() => {
-            const kk = [{
+          }), [Lh, dh, Kh, Sh]),
+          Ah = (0, xh.useMemo)((() => {
+            const hh = [{
               value: "last12Months",
-              label: Pk("homePage:profileDaysPlayedLast12Months")
+              label: fh("homePage:profileDaysPlayedLast12Months")
             }];
-            for (let ek = vk; ek >= le.h; ek--) kk.push({
-              value: String(ek),
-              label: String(ek)
+            for (let bh = yh; bh >= ib.d; bh--) hh.push({
+              value: String(bh),
+              label: String(bh)
             });
-            return kk
-          }), [vk, Pk]),
-          Bk = (0, Xk.useMemo)((() => new Intl.DateTimeFormat(xk.code, {
+            return hh
+          }), [yh, fh]),
+          Mh = (0, xh.useMemo)((() => new Intl.DateTimeFormat(Xh.code, {
             month: "short",
             timeZone: "UTC"
-          })), [xk.code]),
-          ke = (0, Xk.useMemo)((() => le.v.map((kk => ({
-            value: kk,
-            label: Pk(qe[kk])
-          })))), [Pk]),
-          ee = (0, Xk.useCallback)((kk => {
-            if ("mouse" !== kk.pointerType) return;
-            const ek = be(kk.target),
-              Ck = kk.target === kk.currentTarget || kk.target instanceof HTMLElement && kk.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === ek && Ck || Uk(ek)
+          })), [Xh.code]),
+          uh = (0, xh.useMemo)((() => ib.t.map((hh => ({
+            value: hh,
+            label: fh(Ib[hh])
+          })))), [fh]),
+          hb = (0, xh.useCallback)((hh => {
+            if ("mouse" !== hh.pointerType) return;
+            const bh = Jb(hh.target),
+              Bh = hh.target === hh.currentTarget || hh.target instanceof HTMLElement && hh.target.classList.contains("PlayerProfilePlayGraphWeek");
+            null === bh && Bh || lh(bh)
           }), []),
-          Ce = (0, Xk.useCallback)((kk => {
-            "mouse" === kk.pointerType && Uk(null)
+          bb = (0, xh.useCallback)((hh => {
+            "mouse" === hh.pointerType && lh(null)
           }), []),
-          Xe = (0, Xk.useCallback)((kk => {
-            Uk(be(kk.target))
+          Bb = (0, xh.useCallback)((hh => {
+            lh(Jb(hh.target))
           }), []),
-          Se = (0, Xk.useCallback)((() => {
-            Uk(null)
+          xb = (0, xh.useCallback)((() => {
+            lh(null)
           }), []);
-        return (0, Zk.jsxs)(Fk.e, {
+        return (0, ph.jsxs)(Eh.c, {
           level: 3,
           className: "PlayerProfilePlayGraph",
-          children: [ik && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsx)("div", {
+          children: [vh && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: Pk("homePage:profileDaysPlayed")
-            }), (0, Zk.jsx)("div", {
+              children: fh("homePage:profileDaysPlayed")
+            }), (0, ph.jsx)("div", {
               className: "PlayerProfilePlayGraphHidden",
-              children: Pk("homePage:profileDaysPlayedHidden")
+              children: fh("homePage:profileDaysPlayedHidden")
             })]
-          }), !ik && (0, Zk.jsxs)(Zk.Fragment, {
-            children: [(0, Zk.jsxs)("div", {
+          }), !vh && (0, ph.jsxs)(ph.Fragment, {
+            children: [(0, ph.jsxs)("div", {
               className: "PlayerProfilePlayGraphHeader",
-              children: [(0, Zk.jsx)("div", {
+              children: [(0, ph.jsx)("div", {
                 className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === Ok ? Pk("homePage:profileDaysPlayedCountOne") : Pk("homePage:profileDaysPlayedCount", {
-                  count: Ok.toLocaleString(xk.code)
+                children: 1 === rh ? fh("homePage:profileDaysPlayedCountOne") : fh("homePage:profileDaysPlayedCount", {
+                  count: rh.toLocaleString(Xh.code)
                 })
-              }), gk > 0 && (0, Zk.jsx)("div", {
+              }), Uh > 0 && (0, ph.jsx)("div", {
                 className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: Pk("homePage:profileDaysPlayedStreak", {
-                  count: gk.toLocaleString(xk.code)
+                children: fh("homePage:profileDaysPlayedStreak", {
+                  count: Uh.toLocaleString(Xh.code)
                 })
-              }), (null !== Mk || null !== jk) && (0, Zk.jsxs)("div", {
+              }), (null !== ah || null !== Nh) && (0, ph.jsxs)("div", {
                 className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== zk && null !== Mk && (0, Zk.jsx)(Ze.b, {
-                  day: zk,
-                  today: ak,
-                  played: fk,
-                  price: Mk,
-                  disabled: null !== sk,
-                  userContext: dk,
-                  onSaved: Jk,
-                  onError: Ik
-                }), null !== jk && (0, Zk.jsx)(bk.d, {
-                  held: null !== (Sk = null === uk || void 0 === uk ? void 0 : uk.streakFreezes) && void 0 !== Sk ? Sk : 0,
-                  price: jk,
-                  disabled: null !== sk,
-                  userContext: dk,
-                  onBought: Jk,
-                  onError: Wk
+                children: [null !== Fh && null !== ah && (0, ph.jsx)(pb.b, {
+                  day: Fh,
+                  today: dh,
+                  played: Lh,
+                  price: ah,
+                  disabled: null !== ch,
+                  userContext: oh,
+                  onSaved: th,
+                  onError: Dh
+                }), null !== Nh && (0, ph.jsx)(Jh.b, {
+                  held: null !== (Vh = null === Wh || void 0 === Wh ? void 0 : Wh.streakFreezes) && void 0 !== Vh ? Vh : 0,
+                  price: Nh,
+                  disabled: null !== ch,
+                  userContext: oh,
+                  onBought: th,
+                  onError: eh
                 })]
-              }), (0, Zk.jsxs)("div", {
+              }), (0, ph.jsxs)("div", {
                 className: "PlayerProfilePlayGraphControls",
-                children: [(0, Zk.jsx)(pe.c, {
-                  options: Nk,
-                  value: null !== (Tk = Nk.find((kk => kk.value === String(ck)))) && void 0 !== Tk ? Tk : Nk[0],
-                  onChange: kk => {
-                    Uk(null), Ak("last12Months" === kk.value ? "last12Months" : Number(kk.value))
+                children: [(0, ph.jsx)(Yb.e, {
+                  options: Ah,
+                  value: null !== (kh = Ah.find((hh => hh.value === String(Kh)))) && void 0 !== kh ? kh : Ah[0],
+                  onChange: hh => {
+                    lh(null), mh("last12Months" === hh.value ? "last12Months" : Number(hh.value))
                   },
                   compact: !0,
                   keyboard: !0
-                }), null !== Vk && (0, Zk.jsx)(pe.c, {
-                  options: ke,
-                  value: Vk,
-                  label: Pk("homePage:profileVisibility"),
-                  onChange: kk => {
-                    kk.value !== Vk && Yk(kk.value)
+                }), null !== Rh && (0, ph.jsx)(Yb.e, {
+                  options: uh,
+                  value: Rh,
+                  label: fh("homePage:profileVisibility"),
+                  onChange: hh => {
+                    hh.value !== Rh && nh(hh.value)
                   },
                   compact: !0,
                   keyboard: !0
                 })]
               })]
-            }), (0, Zk.jsx)("div", {
+            }), (0, ph.jsx)("div", {
               className: "PlayerProfilePlayGraphWeeks",
               "data-click-sound": "off",
-              onPointerOver: ee,
-              onPointerLeave: Ce,
-              onClick: Xe,
-              children: mk.map((kk => {
+              onPointerOver: hb,
+              onPointerLeave: bb,
+              onClick: Bb,
+              children: Ph.map((hh => {
                 let {
-                  start: ek,
-                  days: Ck
-                } = kk;
-                const Xk = function(kk) {
-                  for (const ek of kk)
-                    if (null !== ek && 1 === new Date(ek.day * we.f).getUTCDate()) return ek.day;
+                  start: bh,
+                  days: Bh
+                } = hh;
+                const xh = function(hh) {
+                  for (const bh of hh)
+                    if (null !== bh && 1 === new Date(bh.day * Ob.g).getUTCDate()) return bh.day;
                   return null
-                }(Ck);
-                return (0, Zk.jsxs)("div", {
+                }(Bh);
+                return (0, ph.jsxs)("div", {
                   className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, Zk.jsx)("div", {
+                  children: [(0, ph.jsx)("div", {
                     className: "PlayerProfilePlayGraphMonth",
-                    children: null === Xk ? null : Bk.format(Xk * we.f)
-                  }), Ck.map(((kk, ek) => (0, Zk.jsx)("div", {
-                    className: lk()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === kk || void 0 === kk ? void 0 : kk.played,
-                      PlayerProfilePlayGraphSaved: null !== kk && qk.has(kk.day),
-                      PlayerProfilePlayGraphFrozen: null !== kk && rk.has(kk.day),
-                      PlayerProfilePlayGraphOutside: null === kk,
-                      PlayerProfilePlayGraphShown: null !== kk && kk.day === (null === yk || void 0 === yk ? void 0 : yk.day)
+                    children: null === xh ? null : Mh.format(xh * Ob.g)
+                  }), Bh.map(((hh, bh) => (0, ph.jsx)("div", {
+                    className: ih()("PlayerProfilePlayGraphDay", {
+                      PlayerProfilePlayGraphPlayed: null === hh || void 0 === hh ? void 0 : hh.played,
+                      PlayerProfilePlayGraphSaved: null !== hh && Ih.has(hh.day),
+                      PlayerProfilePlayGraphFrozen: null !== hh && Sh.has(hh.day),
+                      PlayerProfilePlayGraphOutside: null === hh,
+                      PlayerProfilePlayGraphShown: null !== hh && hh.day === (null === wh || void 0 === wh ? void 0 : wh.day)
                     }),
-                    "data-day": null === kk ? void 0 : kk.day
-                  }, ek)))]
-                }, ek)
+                    "data-day": null === hh ? void 0 : hh.day
+                  }, bh)))]
+                }, bh)
               }))
-            }), null !== yk && (0, Zk.jsx)(ne.j, {
-              reference: yk.element,
+            }), null !== wh && (0, ph.jsx)(Qb.i, {
+              reference: wh.element,
               placement: "top",
               className: "",
-              onPressOutside: Se,
-              children: rk.has(yk.day) ? Pk("streakSave:frozenDay", {
-                day: (0, fe.b)(xk.code, yk.day)
-              }) : qk.has(yk.day) ? Pk("streakSave:savedDay", {
-                day: (0, fe.b)(xk.code, yk.day)
-              }) : (0, fe.b)(xk.code, yk.day)
-            }), null !== Hk && (0, Zk.jsx)(Ze.d, {
-              refusal: Hk
-            }), null === Hk && null !== tk && (0, Zk.jsx)(Ze.d, {
-              refusal: tk
-            }), null === Hk && null === tk && hk && null !== sk && (0, Zk.jsx)(Ze.g, {})]
+              onPressOutside: xb,
+              children: Sh.has(wh.day) ? fh("streakSave:frozenDay", {
+                day: (0, Lb.b)(Xh.code, wh.day)
+              }) : Ih.has(wh.day) ? fh("streakSave:savedDay", {
+                day: (0, Lb.b)(Xh.code, wh.day)
+              }) : (0, Lb.b)(Xh.code, wh.day)
+            }), null !== Gh && (0, ph.jsx)(pb.d, {
+              refusal: Gh
+            }), null === Gh && null !== jh && (0, ph.jsx)(pb.d, {
+              refusal: jh
+            }), null === Gh && null === jh && sh && null !== ch && (0, ph.jsx)(pb.g, {})]
           })]
         })
       })),
-      Me = {
+      ab = {
         teamRaceChampion: {
           nameKey: "homePage:profileTagTeamRaceChampion",
           descriptionKey: "homePage:profileTagTeamRaceChampionDescription",
@@ -988,101 +988,101 @@ export const modules = {
           onePerAccount: !0
         }
       },
-      je = (Object.keys(Me), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
+      Nb = (Object.keys(ab), /^(20[2-9]\d)-(0[1-9]|1[0-2])$/);
 
-    function Le(kk) {
-      if ("string" !== typeof kk) return null;
-      const ek = kk.indexOf(":"),
-        Ck = kk.slice(0, ek),
-        Xk = kk.slice(ek + 1);
-      return ek <= 0 || ! function(kk) {
-        return "string" === typeof kk && Object.prototype.hasOwnProperty.call(Me, kk)
-      }(Ck) || ! function(kk) {
-        return "string" === typeof kk && je.test(kk)
-      }(Xk) ? null : {
-        family: Ck,
-        month: Xk
+    function gb(hh) {
+      if ("string" !== typeof hh) return null;
+      const bh = hh.indexOf(":"),
+        Bh = hh.slice(0, bh),
+        xh = hh.slice(bh + 1);
+      return bh <= 0 || ! function(hh) {
+        return "string" === typeof hh && Object.prototype.hasOwnProperty.call(ab, hh)
+      }(Bh) || ! function(hh) {
+        return "string" === typeof hh && Nb.test(hh)
+      }(xh) ? null : {
+        family: Bh,
+        month: xh
       }
     }
 
-    function ze(kk) {
-      return null !== Le(kk)
+    function Fb(hh) {
+      return null !== gb(hh)
     }
 
-    function he(kk) {
-      return Me[Le(kk).family]
+    function sb(hh) {
+      return ab[gb(hh).family]
     }
 
-    function De(kk) {
-      const [ek, Ck] = kk.split("-").map(Number);
-      return Date.UTC(ek, Ck - 1, 1)
+    function qb(hh) {
+      const [bh, Bh] = hh.split("-").map(Number);
+      return Date.UTC(bh, Bh - 1, 1)
     }
-    var Ee = Ck(1874),
-      se = Ck(5601),
-      Ie = Ck(1618);
-    const te = {
+    var zb = Bh(1804),
+      cb = Bh(5575),
+      Db = Bh(1569);
+    const jb = {
       rare: "PlayerProfileTagRare",
       epic: "PlayerProfileTagEpic",
       legendary: "PlayerProfileTagLegendary"
     };
 
-    function We() {
+    function eb() {
       const {
-        t: kk,
-        selectedLanguage: ek
-      } = (0, pk.D)(), Ck = (0, Xk.useMemo)((() => new Intl.DateTimeFormat(ek.code, {
+        t: hh,
+        selectedLanguage: bh
+      } = (0, Yh.D)(), Bh = (0, xh.useMemo)((() => new Intl.DateTimeFormat(bh.code, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
-      })), [ek.code]);
-      return ek => {
+      })), [bh.code]);
+      return bh => {
         const {
-          month: Xk
-        } = Le(ek);
-        return kk(he(ek).nameKey, {
-          month: Ck.format(De(Xk))
+          month: xh
+        } = gb(bh);
+        return hh(sb(bh).nameKey, {
+          month: Bh.format(qb(xh))
         })
       }
     }
 
-    function He(kk) {
-      var ek;
+    function Gb(hh) {
+      var bh;
       let {
-        profileTags: Ck
-      } = kk;
+        profileTags: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, pk.D)(), Sk = We(), Tk = null !== (ek = null === Ck || void 0 === Ck ? void 0 : Ck.tags.filter(ze)) && void 0 !== ek ? ek : [];
-      return Ck && 0 !== Tk.length ? (0, Zk.jsxs)("div", {
+        t: xh
+      } = (0, Yh.D)(), Vh = eb(), kh = null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.tags.filter(Fb)) && void 0 !== bh ? bh : [];
+      return Bh && 0 !== kh.length ? (0, ph.jsxs)("div", {
         className: "PlayerProfileTags",
-        children: [(0, Zk.jsx)("div", {
+        children: [(0, ph.jsx)("div", {
           className: "PlayerProfileTagsTitle SmallTextBold",
-          children: Xk("homePage:profileTagsTitle")
-        }), (0, Zk.jsx)("div", {
+          children: xh("homePage:profileTagsTitle")
+        }), (0, ph.jsx)("div", {
           className: "PlayerProfileTagsList",
-          children: Tk.map((kk => {
-            const ek = Sk(kk);
-            return (0, Zk.jsx)("button", {
+          children: kh.map((hh => {
+            const bh = Vh(hh);
+            return (0, ph.jsx)("button", {
               type: "button",
-              className: lk()("PlayerProfileTag", te[he(kk).rarity]),
+              className: ih()("PlayerProfileTag", jb[sb(hh).rarity]),
               onClick: () => {
-                var ek;
-                Ee.NotificationProvider.showCustomPopup({
-                  body: (0, Zk.jsx)(me, {
-                    tag: kk,
-                    holders: Ck.holders[kk],
-                    detail: null === (ek = Ck.details) || void 0 === ek ? void 0 : ek[kk]
+                var bh;
+                zb.NotificationProvider.showCustomPopup({
+                  body: (0, ph.jsx)(Pb, {
+                    tag: hh,
+                    holders: Bh.holders[hh],
+                    detail: null === (bh = Bh.details) || void 0 === bh ? void 0 : bh[hh]
                   }),
                   middleScreenPopupClassName: "PlayerProfileTagPopup"
                 })
               },
-              children: ek
-            }, kk)
+              children: bh
+            }, hh)
           }))
         })]
       }) : null
     }
-    const ve = {
+    const yb = {
       sun: {
         team: "homePage:profileTagDetailTeamSun",
         won: "homePage:profileTagDetailTeamSunWon",
@@ -1095,917 +1095,917 @@ export const modules = {
       }
     };
 
-    function me(kk) {
+    function Pb(hh) {
       let {
-        tag: ek,
-        holders: Ck,
-        detail: Xk
-      } = kk;
+        tag: bh,
+        holders: Bh,
+        detail: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, pk.D)(), Tk = We(), {
-        rarity: wk,
-        descriptionKey: ik
-      } = he(ek), Gk = function(kk) {
+        t: Vh
+      } = (0, Yh.D)(), kh = eb(), {
+        rarity: Oh,
+        descriptionKey: vh
+      } = sb(bh), Zh = function(hh) {
         const {
-          t: ek
-        } = (0, pk.D)();
-        if (!kk) return null;
-        const Ck = [];
-        void 0 !== kk.place && Ck.push(ek("homePage:profileTagDetailPlace", {
-          place: kk.place
+          t: bh
+        } = (0, Yh.D)();
+        if (!hh) return null;
+        const Bh = [];
+        void 0 !== hh.place && Bh.push(bh("homePage:profileTagDetailPlace", {
+          place: hh.place
         }));
-        const Xk = void 0 !== kk.team ? ve[kk.team] : void 0;
-        return Xk && (Ck.push(ek(Xk.team)), void 0 !== kk.teamWon && Ck.push(ek(kk.teamWon ? Xk.won : Xk.lost))), Ck.length > 0 ? Ck.join(" \xb7 ") : null
-      }(Xk);
-      let Vk = null;
-      return 1 === Ck ? Vk = Sk("homePage:profileTagOnlyHolder") : void 0 !== Ck && (Vk = Sk("homePage:profileTagHolders", {
-        count: Ck
-      })), (0, Zk.jsxs)("div", {
-        className: lk()("PlayerProfileTagDetail", te[wk]),
-        children: [(0, Zk.jsxs)(Ie.c, {
-          children: [(0, Zk.jsx)(se.b, {
-            tier: wk,
+        const xh = void 0 !== hh.team ? yb[hh.team] : void 0;
+        return xh && (Bh.push(bh(xh.team)), void 0 !== hh.teamWon && Bh.push(bh(hh.teamWon ? xh.won : xh.lost))), Bh.length > 0 ? Bh.join(" \xb7 ") : null
+      }(xh);
+      let Rh = null;
+      return 1 === Bh ? Rh = Vh("homePage:profileTagOnlyHolder") : void 0 !== Bh && (Rh = Vh("homePage:profileTagHolders", {
+        count: Bh
+      })), (0, ph.jsxs)("div", {
+        className: ih()("PlayerProfileTagDetail", jb[Oh]),
+        children: [(0, ph.jsxs)(Db.e, {
+          children: [(0, ph.jsx)(cb.b, {
+            tier: Oh,
             className: "PlayerProfileTagDetailRarity"
-          }), (0, Zk.jsx)("div", {
+          }), (0, ph.jsx)("div", {
             className: "PlayerProfileTagDetailName",
-            children: Tk(ek)
+            children: kh(bh)
           })]
-        }), (0, Zk.jsxs)("div", {
+        }), (0, ph.jsxs)("div", {
           className: "PlayerProfileTagDetailBody",
-          children: [(0, Zk.jsx)("div", {
+          children: [(0, ph.jsx)("div", {
             className: "PlayerProfileTagDetailDescription",
-            children: Sk(ik)
-          }), null !== Gk && (0, Zk.jsx)("div", {
+            children: Vh(vh)
+          }), null !== Zh && (0, ph.jsx)("div", {
             className: "PlayerProfileTagDetailHolder",
-            children: Gk
-          }), null !== Vk && (0, Zk.jsx)("div", {
+            children: Zh
+          }), null !== Rh && (0, ph.jsx)("div", {
             className: "PlayerProfileTagDetailHolders",
-            children: Vk
+            children: Rh
           })]
         })]
       })
     }
-    var Oe = Ck(10923),
-      ge = Ck(11046);
+    var rb = Bh(10642),
+      Ub = Bh(10755);
 
-    function Ne(kk) {
+    function Ab(hh) {
       let {
-        name: ek,
-        isOwnProfile: Ck,
-        source: Xk,
-        goTo: Sk,
-        openFullList: Tk,
-        openOverlay: wk = Oe.f
-      } = kk;
+        name: bh,
+        isOwnProfile: Bh,
+        source: xh,
+        goTo: Vh,
+        openFullList: kh,
+        openOverlay: Oh = rb.g
+      } = hh;
       const {
-        t: ik
-      } = (0, pk.D)();
-      return (0, Zk.jsx)(ge.f, {
+        t: vh
+      } = (0, Yh.D)();
+      return (0, ph.jsx)(Ub.h, {
         className: "PlayerProfileMatchHistory",
-        title: ik("matchHistory:title"),
-        texts: (0, Oe.b)(ik, ek, Ck),
-        source: Xk,
-        onOpen: kk => {
-          wk({
-            name: ek,
-            isOwnProfile: Ck,
-            source: Xk,
+        title: vh("matchHistory:title"),
+        texts: (0, rb.e)(vh, bh, Bh),
+        source: xh,
+        onOpen: hh => {
+          Oh({
+            name: bh,
+            isOwnProfile: Bh,
+            source: xh,
             start: {
               kind: "match",
-              entry: kk
+              entry: hh
             },
-            goTo: Sk
+            goTo: Vh
           })
         },
-        onSeeMore: Tk,
+        onSeeMore: kh,
         seeMoreAnalytics: {
           id: "profile.match_history_see_more"
         }
       })
     }
-    var Be = Ck(8030),
-      Fe = Ck(11060),
-      kC = Ck(11072),
-      eC = Ck(11033),
-      CC = Ck(10900);
-    const XC = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
-      SC = le.v;
-    var oC = Ck(7345),
-      TC = Ck(5670);
-    const wC = {
+    var Mb = Bh(7789),
+      Eb = Bh(10773),
+      ub = Bh(10782),
+      hB = Bh(10738),
+      bB = Bh(10622);
+    const BB = ["playDays", "timePlayed", "matchesPlayed", "matchHistory"],
+      xB = ib.t;
+    var VB = Bh(7166),
+      kB = Bh(5662);
+    const OB = {
         playDays: "homePage:profileDaysPlayed",
         timePlayed: "homePage:profileTimePlayed",
         matchesPlayed: "homePage:profileMatchesPlayed",
         matchHistory: "playerProfile:privacyMatchHistory"
       },
-      iC = {
+      vB = {
         matchHistory: "playerProfile:privacyMatchHistoryNote"
       },
-      GC = {
+      ZB = {
         gameAndTime: "friendsFeed:playsGameAndTime",
         gameOnly: "friendsFeed:playsGameOnly",
         hidden: "friendsFeed:hidden"
       },
-      VC = {
+      RB = {
         shown: "friendsFeed:shown",
         hidden: "friendsFeed:hidden"
       };
 
-    function YC(kk) {
+    function nB(hh) {
       let {
-        labelKey: ek,
-        noteKey: Ck,
-        values: Xk,
-        valueLabelKeys: Sk,
-        value: Tk,
-        onChange: wk,
-        className: ik
-      } = kk;
+        labelKey: bh,
+        noteKey: Bh,
+        values: xh,
+        valueLabelKeys: Vh,
+        value: kh,
+        onChange: Oh,
+        className: vh
+      } = hh;
       const {
-        t: Gk
-      } = (0, pk.D)();
-      return (0, Zk.jsxs)("div", {
-        className: void 0 === ik ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${ik}`,
-        children: [(0, Zk.jsx)("div", {
+        t: Zh
+      } = (0, Yh.D)();
+      return (0, ph.jsxs)("div", {
+        className: void 0 === vh ? "PlayerProfilePrivacySection" : `PlayerProfilePrivacySection ${vh}`,
+        children: [(0, ph.jsx)("div", {
           className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-          children: Gk(ek)
-        }), void 0 !== Ck && (0, Zk.jsx)("div", {
+          children: Zh(bh)
+        }), void 0 !== Bh && (0, ph.jsx)("div", {
           className: "PlayerProfilePrivacySectionNote SmallTextLight",
-          children: Gk(Ck)
-        }), (0, Zk.jsx)(TC.e, {
-          options: Xk.map((kk => ({
-            value: kk,
-            label: Gk(Sk[kk])
+          children: Zh(Bh)
+        }), (0, ph.jsx)(kB.d, {
+          options: xh.map((hh => ({
+            value: hh,
+            label: Zh(Vh[hh])
           }))),
-          value: Tk,
-          onChange: wk,
-          ariaLabel: Gk(ek)
+          value: kh,
+          onChange: Oh,
+          ariaLabel: Zh(bh)
         })]
       })
     }
 
-    function dC(kk) {
+    function oB(hh) {
       let {
-        privacy: ek,
-        setPrivacy: Ck
-      } = kk;
+        privacy: bh,
+        setPrivacy: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, pk.D)();
-      return (0, Zk.jsxs)(Zk.Fragment, {
-        children: [(0, Zk.jsxs)("div", {
+        t: xh
+      } = (0, Yh.D)();
+      return (0, ph.jsxs)(ph.Fragment, {
+        children: [(0, ph.jsxs)("div", {
           className: "PlayerProfilePrivacyHeading",
-          children: [(0, Zk.jsx)("div", {
+          children: [(0, ph.jsx)("div", {
             className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-            children: Xk("friendsFeed:privacyTitle")
-          }), (0, Zk.jsx)("div", {
+            children: xh("friendsFeed:privacyTitle")
+          }), (0, ph.jsx)("div", {
             className: "PlayerProfilePrivacyHeadingSubtitle SmallTextLight",
-            children: Xk("friendsFeed:privacySubtitle")
+            children: xh("friendsFeed:privacySubtitle")
           })]
-        }), (0, Zk.jsx)(YC, {
+        }), (0, ph.jsx)(nB, {
           labelKey: "friendsFeed:privacyPlays",
           className: "PlayerProfilePrivacySectionLongOptions",
-          values: CC.f,
-          valueLabelKeys: GC,
-          value: ek.ffPlays,
-          onChange: kk => {
-            Ck("ffPlays", kk)
+          values: bB.f,
+          valueLabelKeys: ZB,
+          value: bh.ffPlays,
+          onChange: hh => {
+            Bh("ffPlays", hh)
           }
-        }), (0, Zk.jsx)(YC, {
+        }), (0, ph.jsx)(nB, {
           labelKey: "friendsFeed:privacyStreaks",
-          values: CC.j,
-          valueLabelKeys: VC,
-          value: ek.ffStreaks,
-          onChange: kk => {
-            Ck("ffStreaks", kk)
+          values: bB.j,
+          valueLabelKeys: RB,
+          value: bh.ffStreaks,
+          onChange: hh => {
+            Bh("ffStreaks", hh)
           }
         })]
       })
     }
 
-    function uC(kk) {
-      var ek;
+    function WB(hh) {
+      var bh;
       let {
-        privacy: Ck,
-        setVisibility: Xk,
-        setFeedPrivacy: Sk
-      } = kk;
+        privacy: Bh,
+        setVisibility: xh,
+        setFeedPrivacy: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, pk.D)(), wk = (0, oC.f)(Ck), ik = null === wk || void 0 === wk ? void 0 : wk.profile, Gk = null !== (ek = null === wk || void 0 === wk ? void 0 : wk.feed) && void 0 !== ek ? ek : null;
-      return (0, Zk.jsxs)("div", {
+        t: kh
+      } = (0, Yh.D)(), Oh = (0, VB.g)(Bh), vh = null === Oh || void 0 === Oh ? void 0 : Oh.profile, Zh = null !== (bh = null === Oh || void 0 === Oh ? void 0 : Oh.feed) && void 0 !== bh ? bh : null;
+      return (0, ph.jsxs)("div", {
         className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, Zk.jsx)(Ie.c, {
-          children: Tk("homePage:profilePrivacy")
-        }), (0, Zk.jsxs)("div", {
+        children: [(0, ph.jsx)(Db.e, {
+          children: kh("homePage:profilePrivacy")
+        }), (0, ph.jsxs)("div", {
           className: "PlayerProfilePrivacySections",
-          children: [XC.map((kk => {
-            var ek;
-            return (0, Zk.jsx)(YC, {
-              labelKey: wC[kk],
-              noteKey: iC[kk],
-              values: SC,
-              valueLabelKeys: qe,
-              value: null !== (ek = null === ik || void 0 === ik ? void 0 : ik[kk]) && void 0 !== ek ? ek : null,
-              onChange: ek => {
-                Xk(kk, ek)
+          children: [BB.map((hh => {
+            var bh;
+            return (0, ph.jsx)(nB, {
+              labelKey: OB[hh],
+              noteKey: vB[hh],
+              values: xB,
+              valueLabelKeys: Ib,
+              value: null !== (bh = null === vh || void 0 === vh ? void 0 : vh[hh]) && void 0 !== bh ? bh : null,
+              onChange: bh => {
+                xh(hh, bh)
               }
-            }, kk)
-          })), Gk && (0, Zk.jsx)(dC, {
-            privacy: Gk,
-            setPrivacy: Sk
+            }, hh)
+          })), Zh && (0, ph.jsx)(oB, {
+            privacy: Zh,
+            setPrivacy: Vh
           })]
         })]
       })
     }
 
-    function KC(kk) {
+    function TB(hh) {
       let {
-        privacy: ek,
-        setVisibility: Ck,
-        feedPrivacy: Sk,
-        setFeedPrivacy: Tk
-      } = kk;
+        privacy: bh,
+        setVisibility: Bh,
+        feedPrivacy: Vh,
+        setFeedPrivacy: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, pk.D)(), ik = (0, Xk.useMemo)((() => new oC.d), []);
-      (0, Xk.useEffect)((() => {
-        ik.set({
-          profile: ek,
-          feed: Sk
+        t: Oh
+      } = (0, Yh.D)(), vh = (0, xh.useMemo)((() => new VB.c), []);
+      (0, xh.useEffect)((() => {
+        vh.set({
+          profile: bh,
+          feed: Vh
         })
-      }), [ik, ek, Sk]);
-      const Gk = (0, Xk.useRef)(Ck);
-      Gk.current = Ck;
-      const Vk = (0, Xk.useRef)(Tk);
-      Vk.current = Tk;
-      const Yk = (0, Xk.useRef)(null);
-      return (0, Xk.useEffect)((() => () => {
-        var kk;
-        null === (kk = Yk.current) || void 0 === kk || kk.tearDownNotification()
-      }), []), (0, Zk.jsxs)(Fk.e, {
+      }), [vh, bh, Vh]);
+      const Zh = (0, xh.useRef)(Bh);
+      Zh.current = Bh;
+      const Rh = (0, xh.useRef)(kh);
+      Rh.current = kh;
+      const nh = (0, xh.useRef)(null);
+      return (0, xh.useEffect)((() => () => {
+        var hh;
+        null === (hh = nh.current) || void 0 === hh || hh.tearDownNotification()
+      }), []), (0, ph.jsxs)(Eh.c, {
         as: "button",
         level: 3,
         surface: "control",
         type: "button",
         className: "PlayerProfilePrivacyRow",
         onClick: () => {
-          var kk;
-          null === (kk = Yk.current) || void 0 === kk || kk.tearDownNotification(), Yk.current = Ee.NotificationProvider.showCustomPopup({
-            body: (0, Zk.jsx)(uC, {
-              privacy: ik,
-              setVisibility: (kk, ek) => {
-                Gk.current(kk, ek)
+          var hh;
+          null === (hh = nh.current) || void 0 === hh || hh.tearDownNotification(), nh.current = zb.NotificationProvider.showCustomPopup({
+            body: (0, ph.jsx)(WB, {
+              privacy: vh,
+              setVisibility: (hh, bh) => {
+                Zh.current(hh, bh)
               },
-              setFeedPrivacy: (kk, ek) => {
-                Vk.current(kk, ek)
+              setFeedPrivacy: (hh, bh) => {
+                Rh.current(hh, bh)
               }
             })
           })
         },
-        children: [(0, Zk.jsx)("span", {
+        children: [(0, ph.jsx)("span", {
           className: "PlayerProfilePrivacyRowIcon",
-          children: (0, Zk.jsx)(nk.c, {
+          children: (0, ph.jsx)(Qh.b, {
             name: "lock"
           })
-        }), (0, Zk.jsxs)("span", {
+        }), (0, ph.jsxs)("span", {
           className: "PlayerProfilePrivacyRowText",
-          children: [(0, Zk.jsx)("span", {
+          children: [(0, ph.jsx)("span", {
             className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: wk("homePage:profilePrivacy")
-          }), (0, Zk.jsx)("span", {
+            children: Oh("homePage:profilePrivacy")
+          }), (0, ph.jsx)("span", {
             className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: wk("homePage:profilePrivacyRowSubtitle")
+            children: Oh("homePage:profilePrivacyRowSubtitle")
           })]
-        }), (0, Zk.jsx)(nk.c, {
+        }), (0, ph.jsx)(Qh.b, {
           name: "caret-right",
           className: "PlayerProfilePrivacyRowArrow"
         })]
       })
     }
-    const QC = (0, Xk.lazy)(Lk.d),
-      JC = 2e3;
+    const HB = (0, xh.lazy)(gh.b),
+      tB = 2e3;
 
-    function PC(kk) {
-      var ek, Ck, Sk;
+    function fB(hh) {
+      var bh, Bh, Vh;
       let {
-        profile: Tk,
-        isOwnProfile: wk,
-        userContext: ik,
-        loginMode: Gk,
+        profile: kh,
+        isOwnProfile: Oh,
+        userContext: vh,
+        loginMode: Zh,
         ownPrivacy: {
-          privacy: Vk,
-          setVisibility: Yk
+          privacy: Rh,
+          setVisibility: nh
         },
-        friendsFeed: dk,
-        ownAchievementsPlayer: uk,
-        refetchProfile: Kk,
-        matchHistorySource: Qk
-      } = kk;
-      const Jk = (0, Ve.useNavigatePreserveSearch)(),
-        xk = (0, Xk.useCallback)((kk => {
-          Yk("playDays", kk)
-        }), [Yk]),
-        ck = (0, Fe.e)(wk, Tk ? (0, eC.Q)(Tk) : null),
-        Ak = Tk && (null !== (ek = Tk.urlId) && void 0 !== ek ? ek : Tk.player.name.toLowerCase()),
-        [yk, Uk] = (0, Xk.useState)(null),
-        Rk = (0, Xk.useCallback)((() => {
-          Uk(Ak)
-        }), [Ak]);
-      if ((0, Xk.useEffect)((() => {
-          if (null === Ak) return;
-          const kk = setTimeout((() => {
-            Uk(Ak)
-          }), JC);
+        friendsFeed: oh,
+        ownAchievementsPlayer: Wh,
+        refetchProfile: Th,
+        matchHistorySource: Hh
+      } = hh;
+      const th = (0, Rb.useNavigatePreserveSearch)(),
+        Xh = (0, xh.useCallback)((hh => {
+          nh("playDays", hh)
+        }), [nh]),
+        Kh = (0, Eb.e)(Oh, kh ? (0, hB.L)(kh) : null),
+        mh = kh && (null !== (bh = kh.urlId) && void 0 !== bh ? bh : kh.player.name.toLowerCase()),
+        [wh, lh] = (0, xh.useState)(null),
+        Ch = (0, xh.useCallback)((() => {
+          lh(mh)
+        }), [mh]);
+      if ((0, xh.useEffect)((() => {
+          if (null === mh) return;
+          const hh = setTimeout((() => {
+            lh(mh)
+          }), tB);
           return () => {
-            clearTimeout(kk)
+            clearTimeout(hh)
           }
-        }), [Ak]), !Tk) return null !== yk && Uk(null), (0, Zk.jsx)("div", {
+        }), [mh]), !kh) return null !== wh && lh(null), (0, ph.jsx)("div", {
         className: "PlayerProfileRight",
-        children: (0, Zk.jsx)("div", {
+        children: (0, ph.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, Zk.jsx)(Pk.b, {})
+          children: (0, ph.jsx)(fh.c, {})
         })
       });
-      const lk = wk && ik.playerHasRank("youtuber"),
-        pk = null === ie || void 0 === ie ? void 0 : ie.Loader,
-        nk = !pk || yk === Ak,
-        fk = ck.clips,
-        ak = (0, Be.k)({
-          urlId: Tk.urlId,
-          name: Tk.player.name
+      const ih = Oh && vh.playerHasRank("youtuber"),
+        Yh = null === vb || void 0 === vb ? void 0 : vb.Loader,
+        Qh = !Yh || wh === mh,
+        Lh = Kh.clips,
+        dh = (0, Mb.j)({
+          urlId: kh.urlId,
+          name: kh.player.name
         });
-      return (0, Zk.jsxs)("div", {
+      return (0, ph.jsxs)("div", {
         className: "PlayerProfileRight",
-        children: ["prominent" === Gk && (0, Zk.jsx)(ke, {
+        children: ["prominent" === Zh && (0, ph.jsx)(uh, {
           mode: "prominent"
-        }), (0, Zk.jsx)(Ae, {
-          profile: Tk
-        }), (0, Zk.jsx)(He, {
-          profileTags: Tk.profileTags
-        }), wk && (0, Zk.jsx)(Pe, {}), void 0 !== Tk.playDays && (0, Zk.jsx)(re, {
-          playDays: Tk.playDays,
-          hidden: !0 === Tk.playDaysHidden,
-          extraPlayedDay: wk && void 0 !== Tk.playDaysVisibility ? (0, Ge.e)(Tk.player.name) : null,
-          visibility: null !== (Ck = null === Vk || void 0 === Vk ? void 0 : Vk.playDays) && void 0 !== Ck ? Ck : null,
-          onVisibilityChange: xk,
-          userContext: ik,
-          ownStreak: wk ? Tk : null,
-          streakSaveWaitMs: wk && null !== (Sk = Tk.streakSaveWaitMs) && void 0 !== Sk ? Sk : 0,
-          lastInGameDays: wk ? (0, Ge.b)(Tk.player.name) : null,
-          onStreakSaved: Kk
-        }, Tk.player.name), null !== Qk && (0, Zk.jsx)(Ne, {
-          name: Tk.player.name,
-          isOwnProfile: wk,
-          source: Qk,
-          goTo: Jk,
+        }), (0, ph.jsx)(mb, {
+          profile: kh
+        }), (0, ph.jsx)(Gb, {
+          profileTags: kh.profileTags
+        }), Oh && (0, ph.jsx)(fb, {}), void 0 !== kh.playDays && (0, ph.jsx)(Sb, {
+          playDays: kh.playDays,
+          hidden: !0 === kh.playDaysHidden,
+          extraPlayedDay: Oh && void 0 !== kh.playDaysVisibility ? (0, Zb.d)(kh.player.name) : null,
+          visibility: null !== (Bh = null === Rh || void 0 === Rh ? void 0 : Rh.playDays) && void 0 !== Bh ? Bh : null,
+          onVisibilityChange: Xh,
+          userContext: vh,
+          ownStreak: Oh ? kh : null,
+          streakSaveWaitMs: Oh && null !== (Vh = kh.streakSaveWaitMs) && void 0 !== Vh ? Vh : 0,
+          lastInGameDays: Oh ? (0, Zb.c)(kh.player.name) : null,
+          onStreakSaved: Th
+        }, kh.player.name), null !== Hh && (0, ph.jsx)(Ab, {
+          name: kh.player.name,
+          isOwnProfile: Oh,
+          source: Hh,
+          goTo: th,
           openFullList: () => {
-            const kk = (0, Be.c)({
-              urlId: Tk.urlId,
-              name: Tk.player.name
+            const hh = (0, Mb.e)({
+              urlId: kh.urlId,
+              name: kh.player.name
             });
-            null === kk ? (0, Oe.f)({
-              name: Tk.player.name,
-              isOwnProfile: wk,
-              source: Qk,
+            null === hh ? (0, rb.g)({
+              name: kh.player.name,
+              isOwnProfile: Oh,
+              source: Hh,
               start: {
                 kind: "list"
               },
-              goTo: Jk
-            }) : Jk(kk)
+              goTo: th
+            }) : th(hh)
           }
-        }, `matchHistory:${Ak}`), null !== fk && (0, Zk.jsx)(kC.b, {
-          clips: fk,
-          saver: ck.saver,
-          goTo: Jk,
-          openFullList: null === ak ? null : () => {
-            Jk(ak)
+        }, `matchHistory:${mh}`), null !== Lh && (0, ph.jsx)(ub.d, {
+          clips: Lh,
+          saver: Kh.saver,
+          goTo: th,
+          openFullList: null === dh ? null : () => {
+            th(dh)
           }
-        }, `savedMatches:${Tk.player.name}:${String(ck.sample)}`), pk && (0, Zk.jsx)(Xk.Suspense, {
+        }, `savedMatches:${kh.player.name}:${String(Kh.sample)}`), Yh && (0, ph.jsx)(xh.Suspense, {
           fallback: null,
-          children: (0, Zk.jsx)(pk, {
-            player: wk ? uk : Tk.player,
-            isOwnProfile: wk,
-            onSettled: Rk
-          }, Ak)
-        }), nk && (0, Zk.jsxs)(Zk.Fragment, {
-          children: [(Tk.socialLinks.length > 0 || lk) && (0, Zk.jsx)(Re.b, {
-            socialLinks: Tk.socialLinks,
-            editable: lk,
-            userContext: ik,
-            onLinksUpdated: Kk
-          }), (0, Zk.jsx)(Ue, {
-            releasedGames: Tk.releasedGames
-          }), dk.feed && (0, Zk.jsx)(Xk.Suspense, {
+          children: (0, ph.jsx)(Yh, {
+            player: Oh ? Wh : kh.player,
+            isOwnProfile: Oh,
+            onSettled: Ch
+          }, mh)
+        }), Qh && (0, ph.jsxs)(ph.Fragment, {
+          children: [(kh.socialLinks.length > 0 || ih) && (0, ph.jsx)(Cb.c, {
+            socialLinks: kh.socialLinks,
+            editable: ih,
+            userContext: vh,
+            onLinksUpdated: Th
+          }), (0, ph.jsx)(lb, {
+            releasedGames: kh.releasedGames
+          }), oh.feed && (0, ph.jsx)(xh.Suspense, {
             fallback: null,
-            children: (0, Zk.jsx)(QC, {
-              feed: dk.feed
+            children: (0, ph.jsx)(HB, {
+              feed: oh.feed
             })
-          }), ("quiet" === Gk || "quietSignOutOnly" === Gk) && (0, Zk.jsx)(ke, {
-            mode: Gk
-          }), wk && void 0 !== Tk.privacy && null !== Vk && (0, Zk.jsx)(KC, {
-            privacy: Vk,
-            setVisibility: Yk,
-            feedPrivacy: dk.privacy,
-            setFeedPrivacy: dk.setPrivacy
+          }), ("quiet" === Zh || "quietSignOutOnly" === Zh) && (0, ph.jsx)(uh, {
+            mode: Zh
+          }), Oh && void 0 !== kh.privacy && null !== Rh && (0, ph.jsx)(TB, {
+            privacy: Rh,
+            setVisibility: nh,
+            feedPrivacy: oh.privacy,
+            setFeedPrivacy: oh.setPrivacy
           })]
         })]
       })
     }
-    var xC = Ck(6258),
-      cC = Ck(83);
+    var XB = Bh(3800),
+      KB = Bh(66);
 
-    function AC() {
-      var kk, ek, Ck, Rk;
-      const pk = (0, Vk.s)(),
+    function mB() {
+      var hh, bh, Bh, Ch;
+      const Yh = (0, Rh.v)(),
         {
-          playerName: nk,
-          playerUrlName: fk
-        } = (0, Sk.F)(),
-        rk = (0, Sk.x)(),
-        sk = (0, Tk.e)(rk.pathname),
-        tk = sk && ("urlId" in sk ? `urlId:${sk.urlId}` : `name:${sk.lowerCaseName}`),
-        Wk = (0, Xk.useRef)(tk);
-      Wk.current = tk;
+          playerName: Qh,
+          playerUrlName: Lh
+        } = (0, Vh.t)(),
+        Sh = (0, Vh.q)(),
+        ch = (0, kh.d)(Sh.pathname),
+        jh = ch && ("urlId" in ch ? `urlId:${ch.urlId}` : `name:${ch.lowerCaseName}`),
+        eh = (0, xh.useRef)(jh);
+      eh.current = jh;
       const {
-        userContext: Hk,
-        isUserContextUpdating: vk
-      } = (0, Kk.b)(), mk = (0, Xk.useRef)(null), Nk = (0, Xk.useRef)(null), Bk = (0, Xk.useRef)(null), Fk = (0, Xk.useRef)(!1), ke = (0, Xk.useRef)(null), [ee, Ce] = (0, Xk.useState)((() => {
-        const kk = sk && ck.e.peek(Hk, sk);
-        return kk ? {
+        userContext: Gh,
+        isUserContextUpdating: yh
+      } = (0, Th.e)(), Ph = (0, xh.useRef)(null), Ah = (0, xh.useRef)(null), Mh = (0, xh.useRef)(null), Eh = (0, xh.useRef)(!1), uh = (0, xh.useRef)(null), [hb, bb] = (0, xh.useState)((() => {
+        const hh = ch && Kh.d.peek(Gh, ch);
+        return hh ? {
           status: "loaded",
-          profile: kk,
-          playerKey: tk
+          profile: hh,
+          playerKey: jh
         } : {
           status: "loading"
         }
-      })), [Xe, Se] = (0, Xk.useState)(0);
-      (0, Xk.useEffect)(xk.l, []), (0, uk.b)();
-      const Ge = (0, Ak.o)(),
+      })), [Bb, xb] = (0, xh.useState)(0);
+      (0, xh.useEffect)(Xh.f, []), (0, Wh.e)();
+      const Zb = (0, mh.o)(),
         {
-          isOwnPath: Ye,
-          ownNamePlayer: de,
-          ownAchievementsPlayer: ue
-        } = function(kk, ek, Ck) {
-          var Sk;
-          const Tk = ek.getPlayerName(),
-            wk = !Ck && null !== kk && "lowerCaseName" in kk && "" !== Tk && kk.lowerCaseName === Tk.toLowerCase(),
-            ik = (0, Xk.useMemo)((() => ({
-              name: Tk
-            })), [Tk]);
-          (0, Xk.useEffect)((() => {
-            wk && (null === ie || void 0 === ie || ie.prefetch(ek, ik))
-          }), [wk, ek]);
-          const Gk = null !== (Sk = ek.getPlayerCosmetics().nameColour) && void 0 !== Sk ? Sk : Te.d,
-            Vk = (0, Xk.useMemo)((() => {
-              const kk = ek.getPlayerRanks();
+          isOwnPath: nb,
+          ownNamePlayer: ob,
+          ownAchievementsPlayer: Wb
+        } = function(hh, bh, Bh) {
+          var Vh;
+          const kh = bh.getPlayerName(),
+            Oh = !Bh && null !== hh && "lowerCaseName" in hh && "" !== kh && hh.lowerCaseName === kh.toLowerCase(),
+            vh = (0, xh.useMemo)((() => ({
+              name: kh
+            })), [kh]);
+          (0, xh.useEffect)((() => {
+            Oh && (null === vb || void 0 === vb || vb.prefetch(bh, vh))
+          }), [Oh, bh]);
+          const Zh = null !== (Vh = bh.getPlayerCosmetics().nameColour) && void 0 !== Vh ? Vh : kb.b,
+            Rh = (0, xh.useMemo)((() => {
+              const hh = bh.getPlayerRanks();
               return {
-                name: Tk,
-                ranks: kk,
-                nameColour: (0, we.Zb)(kk, Gk)
+                name: kh,
+                ranks: hh,
+                nameColour: (0, Ob.Mb)(hh, Zh)
               }
-            }), [ek, Tk, Gk]);
+            }), [bh, kh, Zh]);
           return {
-            isOwnPath: wk,
-            ownNamePlayer: Vk,
-            ownAchievementsPlayer: ik
+            isOwnPath: Oh,
+            ownNamePlayer: Rh,
+            ownAchievementsPlayer: vh
           }
-        }(sk, Hk, vk),
-        [Ke] = (0, Xk.useState)("loading" === ee.status && !Ye);
-      (0, Xk.useEffect)((() => {
-        var kk, ek;
-        if (vk) return;
-        if (!sk) return void Ce({
+        }(ch, Gh, yh),
+        [Tb] = (0, xh.useState)("loading" === hb.status && !nb);
+      (0, xh.useEffect)((() => {
+        var hh, bh;
+        if (yh) return;
+        if (!ch) return void bb({
           status: "notFound",
-          playerKey: tk
+          playerKey: jh
         });
-        const Ck = "urlId" in sk && (null === (kk = Nk.current) || void 0 === kk ? void 0 : kk.urlId) === sk.urlId && Bk.current === Hk;
-        if (Ck && Fk.current) return;
-        const Xk = Ck ? null : ck.e.peek(Hk, sk);
-        let Sk = !1;
-        const Tk = kk => "loaded" === kk.status && (kk.playerKey === tk || "urlId" in sk && kk.profile.urlId === sk.urlId);
-        Xk ? (Bk.current = Hk, Fk.current = !1, Ce({
+        const Bh = "urlId" in ch && (null === (hh = Ah.current) || void 0 === hh ? void 0 : hh.urlId) === ch.urlId && Mh.current === Gh;
+        if (Bh && Eh.current) return;
+        const xh = Bh ? null : Kh.d.peek(Gh, ch);
+        let Vh = !1;
+        const kh = hh => "loaded" === hh.status && (hh.playerKey === jh || "urlId" in ch && hh.profile.urlId === ch.urlId);
+        xh ? (Mh.current = Gh, Eh.current = !1, bb({
           status: "loaded",
-          profile: Xk,
-          playerKey: tk
-        }), ck.e.invalidate(sk)) : Ce((kk => Tk(kk) ? kk : {
+          profile: xh,
+          playerKey: jh
+        }), Kh.d.invalidate(ch)) : bb((hh => kh(hh) ? hh : {
           status: "loading"
         }));
-        return (null !== (ek = (0, Gk.j)(Hk, sk)) && void 0 !== ek ? ek : (0, ik.f)(Hk, sk)).then((kk => {
-          Sk || ("loaded" === kk.status && (Bk.current = Hk, Fk.current = !0), Ce((ek => "failed" === kk.status && Tk(ek) ? ek : {
-            ...kk,
-            playerKey: tk
+        return (null !== (bh = (0, Zh.m)(Gh, ch)) && void 0 !== bh ? bh : (0, vh.e)(Gh, ch)).then((hh => {
+          Vh || ("loaded" === hh.status && (Mh.current = Gh, Eh.current = !0), bb((bh => "failed" === hh.status && kh(bh) ? bh : {
+            ...hh,
+            playerKey: jh
           })))
         })), () => {
-          Sk = !0
+          Vh = !0
         }
-      }), [vk, tk, Hk, Xe]);
-      const Qe = "loading" === ee.status || ee.playerKey === tk || "loaded" === ee.status && !!sk && "urlId" in sk && ee.profile.urlId === sk.urlId ? ee : {
+      }), [yh, jh, Gh, Bb]);
+      const Hb = "loading" === hb.status || hb.playerKey === jh || "loaded" === hb.status && !!ch && "urlId" in ch && hb.profile.urlId === ch.urlId ? hb : {
           status: "loading"
         },
-        Je = "loaded" === Qe.status ? Qe.profile : null,
-        Pe = "loading" === Qe.status ? null : (0, ik.e)(Qe),
-        xe = null !== Je && void 0 !== Je && Je.urlId ? (0, Tk.h)({
-          urlId: Je.urlId,
-          name: Je.player.name
+        tb = "loaded" === Hb.status ? Hb.profile : null,
+        fb = "loading" === Hb.status ? null : (0, vh.c)(Hb),
+        Xb = null !== tb && void 0 !== tb && tb.urlId ? (0, kh.e)({
+          urlId: tb.urlId,
+          name: tb.player.name
         }) : null;
-      (0, Yk.g)(xe);
-      const ce = null !== Je && void 0 !== Je && Je.player.cosmetics.profileEffect ? Uk.g[Je.player.cosmetics.profileEffect] : void 0,
-        Ae = null !== Je && !vk && Hk.getPlayerName().toLowerCase() === Je.player.name.toLowerCase(),
-        ye = (0, zk.c)(null === Je || void 0 === Je ? void 0 : Je.player.name),
-        Ue = Ae || Ye;
-      Nk.current = Je;
-      const Re = (0, Xk.useCallback)((() => {
-          if (!sk) return Promise.resolve(!1);
-          ck.e.invalidate(sk);
-          const kk = ck.e.get(Hk, sk).then((ek => {
-            const Ck = ke.current;
-            return Ck && Ck !== kk ? Ck : Wk.current === tk && (Fk.current = !0, Ce({
+      (0, nh.e)(Xb);
+      const Kb = null !== tb && void 0 !== tb && tb.player.cosmetics.profileEffect ? lh.d[tb.player.cosmetics.profileEffect] : void 0,
+        mb = null !== tb && !yh && Gh.getPlayerName().toLowerCase() === tb.player.name.toLowerCase(),
+        wb = (0, Fh.b)(null === tb || void 0 === tb ? void 0 : tb.player.name),
+        lb = mb || nb;
+      Ah.current = tb;
+      const Cb = (0, xh.useCallback)((() => {
+          if (!ch) return Promise.resolve(!1);
+          Kh.d.invalidate(ch);
+          const hh = Kh.d.get(Gh, ch).then((bh => {
+            const Bh = uh.current;
+            return Bh && Bh !== hh ? Bh : eh.current === jh && (Eh.current = !0, bb({
               status: "loaded",
-              profile: ek,
-              playerKey: tk
+              profile: bh,
+              playerKey: jh
             }), !0)
-          })).catch((ek => {
-            console.error("Failed to refresh user profile", ek);
-            const Ck = ke.current;
-            return !(!Ck || Ck === kk) && Ck
+          })).catch((bh => {
+            console.error("Failed to refresh user profile", bh);
+            const Bh = uh.current;
+            return !(!Bh || Bh === hh) && Bh
           }));
-          return ke.current = kk, kk
-        }), [tk, Hk]),
-        le = (0, Xk.useMemo)((() => function(kk) {
-          return null !== kk && void 0 !== kk && kk.privacy ? kk.privacy : void 0 === (null === kk || void 0 === kk ? void 0 : kk.playDaysVisibility) ? null : {
-            playDays: kk.playDaysVisibility
+          return uh.current = hh, hh
+        }), [jh, Gh]),
+        ib = (0, xh.useMemo)((() => function(hh) {
+          return null !== hh && void 0 !== hh && hh.privacy ? hh.privacy : void 0 === (null === hh || void 0 === hh ? void 0 : hh.playDaysVisibility) ? null : {
+            playDays: hh.playDaysVisibility
           }
-        }(Je)), [Je]),
-        pe = (0, Lk.g)(Hk, Ue ? Lk.e : ye && null !== (kk = null === Je || void 0 === Je ? void 0 : Je.urlId) && void 0 !== kk ? kk : null),
-        ne = pe.refetch,
-        fe = (0, Xk.useCallback)((kk => ("playDays" !== kk && "timePlayed" !== kk || ne(), Re())), [Re, ne]),
-        Ze = function(kk, ek, Ck, Sk) {
+        }(tb)), [tb]),
+        Yb = (0, gh.g)(Gh, lb ? gh.e : wb && null !== (hh = null === tb || void 0 === tb ? void 0 : tb.urlId) && void 0 !== hh ? hh : null),
+        Qb = Yb.refetch,
+        Lb = (0, xh.useCallback)((hh => ("playDays" !== hh && "timePlayed" !== hh || Qb(), Cb())), [Cb, Qb]),
+        pb = function(hh, bh, Bh, Vh) {
           const {
-            picks: Tk,
-            setPick: wk
-          } = (0, Mk.e)(kk, ek, jk, Sk, "Failed to set profile visibility");
+            picks: kh,
+            setPick: Oh
+          } = (0, ah.b)(hh, bh, Nh, Vh, "Failed to set profile visibility");
           return {
-            privacy: (0, Xk.useMemo)((() => null === Ck ? null : {
-              ...Ck,
-              ...Tk
-            }), [Ck, Tk]),
-            setVisibility: wk
+            privacy: (0, xh.useMemo)((() => null === Bh ? null : {
+              ...Bh,
+              ...kh
+            }), [Bh, kh]),
+            setVisibility: Oh
           }
-        }(Hk, null !== (ek = null === Je || void 0 === Je ? void 0 : Je.player.name) && void 0 !== ek ? ek : null, le, fe),
-        ae = function(kk) {
+        }(Gh, null !== (bh = null === tb || void 0 === tb ? void 0 : tb.player.name) && void 0 !== bh ? bh : null, ib, Lb),
+        db = function(hh) {
           const {
-            userContext: ek,
-            isUserContextUpdating: Ck
-          } = (0, Kk.b)(), Xk = (0, gk.k)({
-            enabled: kk && !Ck
+            userContext: bh,
+            isUserContextUpdating: Bh
+          } = (0, Th.e)(), xh = (0, Uh.j)({
+            enabled: hh && !Bh
           });
-          return kk && null !== Xk ? ek.isLoggedIn() ? Xk.length > 0 ? "quiet" : Dk.featureFlags.useLogin ? "quietSignOutOnly" : null : Xk.length > 0 ? "prominent" : null : null
-        }(Ue),
+          return hh && null !== xh ? bh.isLoggedIn() ? xh.length > 0 ? "quiet" : qh.featureFlags.useLogin ? "quietSignOutOnly" : null : xh.length > 0 ? "prominent" : null : null
+        }(lb),
         {
-          isEditingName: qe,
-          startEditingName: be,
-          stopEditingName: re,
-          onOwnNameChanged: Me
-        } = function(kk, ek, Ck, Sk) {
-          const wk = (0, Ve.useNavigatePreserveSearch)(),
-            [ik, Gk] = (0, Xk.useState)(!1),
-            Vk = (0, Xk.useRef)(null);
-          return (0, Xk.useEffect)((() => {
-            Gk(!1)
-          }), [kk]), {
-            isEditingName: ik,
-            startEditingName: (0, Xk.useCallback)((kk => {
-              Vk.current = kk, Gk(!0)
+          isEditingName: Ib,
+          startEditingName: Jb,
+          stopEditingName: Sb,
+          onOwnNameChanged: ab
+        } = function(hh, bh, Bh, Vh) {
+          const Oh = (0, Rb.useNavigatePreserveSearch)(),
+            [vh, Zh] = (0, xh.useState)(!1),
+            Rh = (0, xh.useRef)(null);
+          return (0, xh.useEffect)((() => {
+            Zh(!1)
+          }), [hh]), {
+            isEditingName: vh,
+            startEditingName: (0, xh.useCallback)((hh => {
+              Rh.current = hh, Zh(!0)
             }), []),
-            stopEditingName: (0, Xk.useCallback)((() => {
-              Gk(!1)
+            stopEditingName: (0, xh.useCallback)((() => {
+              Zh(!1)
             }), []),
-            onOwnNameChanged: (0, Xk.useCallback)((kk => {
-              var Xk;
-              const ik = Vk.current;
-              Vk.current = null;
-              const Yk = null !== ik && (null === (Xk = ek.current) || void 0 === Xk ? void 0 : Xk.player.name) === ik.player.name && ek.current.urlId === ik.urlId;
-              (0, cC.unstable_batchedUpdates)((() => {
-                Gk(!1), Yk && ik.urlId && Ck((ek => "loaded" !== ek.status || ek.profile.urlId !== ik.urlId ? ek : {
-                  ...ek,
+            onOwnNameChanged: (0, xh.useCallback)((hh => {
+              var xh;
+              const vh = Rh.current;
+              Rh.current = null;
+              const nh = null !== vh && (null === (xh = bh.current) || void 0 === xh ? void 0 : xh.player.name) === vh.player.name && bh.current.urlId === vh.urlId;
+              (0, KB.unstable_batchedUpdates)((() => {
+                Zh(!1), nh && vh.urlId && Bh((bh => "loaded" !== bh.status || bh.profile.urlId !== vh.urlId ? bh : {
+                  ...bh,
                   profile: {
-                    ...ek.profile,
+                    ...bh.profile,
                     player: {
-                      ...ek.profile.player,
-                      name: kk
+                      ...bh.profile.player,
+                      name: hh
                     }
                   }
                 }))
-              })), Yk && (ik.urlId ? Sk() : wk((0, Tk.h)({
-                name: kk
+              })), nh && (vh.urlId ? Vh() : Oh((0, kh.e)({
+                name: hh
               }), {
                 replace: !0
               }))
-            }), [Sk, ek, Ck])
+            }), [Vh, bh, Bh])
           }
-        }(tk, Nk, Ce, Re);
-      ! function(kk, ek, Ck, Sk, wk) {
-        const ik = (0, Ve.useNavigatePreserveSearch)(),
-          Gk = (0, Xk.useRef)(null);
-        (0, Xk.useEffect)((() => {
-          if (wk || !kk) return;
-          if (ek) return void(Gk.current = {
-            playerKey: Ck,
-            userContext: Sk
+        }(jh, Ah, bb, Cb);
+      ! function(hh, bh, Bh, Vh, Oh) {
+        const vh = (0, Rb.useNavigatePreserveSearch)(),
+          Zh = (0, xh.useRef)(null);
+        (0, xh.useEffect)((() => {
+          if (Oh || !hh) return;
+          if (bh) return void(Zh.current = {
+            playerKey: Bh,
+            userContext: Vh
           });
-          const Xk = Gk.current;
-          if (Gk.current = null, (null === Xk || void 0 === Xk ? void 0 : Xk.playerKey) !== Ck || Xk.userContext === Sk) return;
-          const Vk = Sk.getPlayerName();
-          Vk ? ik((0, Tk.h)({
-            name: Vk
+          const xh = Zh.current;
+          if (Zh.current = null, (null === xh || void 0 === xh ? void 0 : xh.playerKey) !== Bh || xh.userContext === Vh) return;
+          const Rh = Vh.getPlayerName();
+          Rh ? vh((0, kh.e)({
+            name: Rh
           }), {
             replace: !0
-          }) : (0, Ve.navigateToHomePage)()
-        }), [wk, kk, ek, Ck, Sk])
-      }(Je, Ae, tk, Hk, vk), (0, Ek.c)((() => {
-        qe ? re() : (0, yk.h)()
+          }) : (0, Rb.navigateToHomePage)()
+        }), [Oh, hh, bh, Bh, Vh])
+      }(tb, mb, jh, Gh, yh), (0, zh.c)((() => {
+        Ib ? Sb() : (0, wh.i)()
       }));
-      const je = (0, Xk.useRef)(!1);
-      (0, Xk.useEffect)((() => {
-        je.current = (0, dk.d)(rk.state) || je.current && (0, Yk.d)(rk.state)
-      }), [rk.key]);
-      const Le = !(0, Yk.c)(xe, rk.pathname);
-      (0, Xk.useEffect)((() => {
-        je.current && Je && Ae && Le && (je.current = !1, be(Je))
-      }), [Je, Ae, Le, tk, be]), (0, bk.l)(Ae ? Je : null, Hk, Re);
-      const ze = (0, qk.o)().version;
-      (0, Xk.useEffect)((() => {
-        ze > 0 && Ae && Re()
-      }), [ze]);
-      const he = "loading" === Qe.status && Ye,
-        De = Hk.getPlayerCosmetics(),
-        Ee = (0, Xk.useRef)(null);
-      Ee.current = he ? De : null;
-      const se = Je ? Je.player.cosmetics : De,
-        Ie = function(kk, ek, Ck, Sk) {
-          const Tk = (0, Xk.useCallback)((() => {
-            var kk, Xk, Tk;
-            const wk = null !== (kk = null === (Xk = ek.current) || void 0 === Xk ? void 0 : Xk.player.cosmetics) && void 0 !== kk ? kk : null === Sk || void 0 === Sk ? void 0 : Sk.current;
-            return !(!wk || null === (Tk = Ck.current) || void 0 === Tk || !Tk.isReady()) && (Ck.current.setAllCosmetics(wk), !0)
-          }), [ek, Ck, Sk]);
-          return (0, Xk.useEffect)((() => {
-            if (!kk) return;
-            let ek, Ck = !1;
-            const Xk = () => {
-              Ck || Tk() || (ek = setTimeout(Xk, 100))
+      const Nb = (0, xh.useRef)(!1);
+      (0, xh.useEffect)((() => {
+        Nb.current = (0, oh.f)(Sh.state) || Nb.current && (0, nh.d)(Sh.state)
+      }), [Sh.key]);
+      const gb = !(0, nh.b)(Xb, Sh.pathname);
+      (0, xh.useEffect)((() => {
+        Nb.current && tb && mb && gb && (Nb.current = !1, Jb(tb))
+      }), [tb, mb, gb, jh, Jb]), (0, Jh.i)(mb ? tb : null, Gh, Cb);
+      const Fb = (0, Ih.n)().version;
+      (0, xh.useEffect)((() => {
+        Fb > 0 && mb && Cb()
+      }), [Fb]);
+      const sb = "loading" === Hb.status && nb,
+        qb = Gh.getPlayerCosmetics(),
+        zb = (0, xh.useRef)(null);
+      zb.current = sb ? qb : null;
+      const cb = tb ? tb.player.cosmetics : qb,
+        Db = function(hh, bh, Bh, Vh) {
+          const kh = (0, xh.useCallback)((() => {
+            var hh, xh, kh;
+            const Oh = null !== (hh = null === (xh = bh.current) || void 0 === xh ? void 0 : xh.player.cosmetics) && void 0 !== hh ? hh : null === Vh || void 0 === Vh ? void 0 : Vh.current;
+            return !(!Oh || null === (kh = Bh.current) || void 0 === kh || !kh.isReady()) && (Bh.current.setAllCosmetics(Oh), !0)
+          }), [bh, Bh, Vh]);
+          return (0, xh.useEffect)((() => {
+            if (!hh) return;
+            let bh, Bh = !1;
+            const xh = () => {
+              Bh || kh() || (bh = setTimeout(xh, 100))
             };
-            return Xk(), () => {
-              Ck = !0, clearTimeout(ek)
+            return xh(), () => {
+              Bh = !0, clearTimeout(bh)
             }
-          }), [kk, Tk]), Tk
-        }(Je, Nk, mk, Ee),
-        te = (0, xC.f)("matchHistory"),
-        We = (0, Xk.useMemo)((() => sk && !vk ? (0, Fe.d)(Hk, sk, Ae, te) : null), [tk, Hk, vk, Ae, te]),
-        He = oe();
-      return (0, Zk.jsxs)("div", {
-        className: lk()("PlayerProfile", Ge, {
-          PlayerProfilePortrait: pk,
-          PlayerProfileShownAtOnce: !Ke
+          }), [hh, kh]), kh
+        }(tb, Ah, Ph, zb),
+        jb = (0, XB.d)("matchHistory"),
+        eb = (0, xh.useMemo)((() => ch && !yh ? (0, Eb.b)(Gh, ch, mb, jb) : null), [jh, Gh, yh, mb, jb]),
+        Gb = Vb();
+      return (0, ph.jsxs)("div", {
+        className: ih()("PlayerProfile", Zb, {
+          PlayerProfilePortrait: Yh,
+          PlayerProfileShownAtOnce: !Tb
         }),
-        children: [Pe && (0, Zk.jsx)(wk.e, {
-          meta: Pe
-        }), (0, Zk.jsx)(yk.b, {
-          effect: ce && (0, Zk.jsx)(ce, {}),
-          children: Je && !vk && !Ae && Dk.featureFlags.useSocialFeatures && (0, Zk.jsx)("div", {
+        children: [fb && (0, ph.jsx)(Oh.b, {
+          meta: fb
+        }), (0, ph.jsx)(wh.c, {
+          effect: Kb && (0, ph.jsx)(Kb, {}),
+          children: tb && !yh && !mb && qh.featureFlags.useSocialFeatures && (0, ph.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, Zk.jsx)(hk.e, {
-              playerName: Je.player.name,
+            children: (0, ph.jsx)(sh.d, {
+              playerName: tb.player.name,
               className: "SmallTextLight"
             })
           })
-        }), "loading" === Qe.status && !he && (0, Zk.jsx)("div", {
+        }), "loading" === Hb.status && !sb && (0, ph.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, Zk.jsx)(Pk.b, {})
-        }), ("notFound" === Qe.status || "failed" === Qe.status) && (0, Zk.jsx)(ak, {
-          status: Qe.status,
-          shownName: null !== fk && void 0 !== fk ? fk : nk,
+          children: (0, ph.jsx)(fh.c, {})
+        }), ("notFound" === Hb.status || "failed" === Hb.status) && (0, ph.jsx)(dh, {
+          status: Hb.status,
+          shownName: null !== Lh && void 0 !== Lh ? Lh : Qh,
           onRetry: () => {
-            Se((kk => kk + 1))
+            xb((hh => hh + 1))
           }
-        }), (Je || he) && (0, Zk.jsxs)("div", {
-          className: lk()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== ie
+        }), (tb || sb) && (0, ph.jsxs)("div", {
+          className: ih()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== vb
           }),
-          children: [(0, Zk.jsxs)("div", {
-            ref: He,
+          children: [(0, ph.jsxs)("div", {
+            ref: Gb,
             className: "PlayerProfileLeft",
-            children: [(Ae || !Je) && (0, Zk.jsx)(Ik, {
-              player: null !== (Ck = null === Je || void 0 === Je ? void 0 : Je.player) && void 0 !== Ck ? Ck : de,
-              isEditing: null !== Je && qe,
-              onEdit: Je ? () => {
-                be(Je)
+            children: [(mb || !tb) && (0, ph.jsx)(Dh, {
+              player: null !== (Bh = null === tb || void 0 === tb ? void 0 : tb.player) && void 0 !== Bh ? Bh : ob,
+              isEditing: null !== tb && Ib,
+              onEdit: tb ? () => {
+                Jb(tb)
               } : void 0,
-              onClose: re,
-              onRenamed: Me
-            }), Je && !Ae && (0, Zk.jsx)("div", {
+              onClose: Sb,
+              onRenamed: ab
+            }), tb && !mb && (0, ph.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, Zk.jsx)(Qk.c, {
-                text: (0, Jk.r)(Je.player.ranks, Je.player.name, Je.player.nameColour),
-                friendBadgeFor: ye ? Je.player.name : void 0,
+              children: (0, ph.jsx)(Hh.c, {
+                text: (0, th.m)(tb.player.ranks, tb.player.name, tb.player.nameColour),
+                friendBadgeFor: wb ? tb.player.name : void 0,
                 breakNamesAtGaps: !0
               })
-            }), (0, Zk.jsx)("div", {
-              className: lk()("PlayerProfileModel", {
-                PlayerProfileModelWide: "back_none" !== (null !== (Rk = se.back) && void 0 !== Rk ? Rk : "back_none")
+            }), (0, ph.jsx)("div", {
+              className: ih()("PlayerProfileModel", {
+                PlayerProfileModelWide: "back_none" !== (null !== (Ch = cb.back) && void 0 !== Ch ? Ch : "back_none")
               }),
-              children: (0, Zk.jsx)(xk.e, {
-                ref: mk,
-                loadingOutfit: se,
+              children: (0, ph.jsx)(Xh.d, {
+                ref: Ph,
+                loadingOutfit: cb,
                 onReady: () => {
-                  Ie()
+                  Db()
                 }
               })
-            }), (Ae || !Je) && (0, Zk.jsx)(Ok, {
-              previewRef: mk,
-              isProfileLoading: !Je,
-              isPageReady: null !== Je && Le,
+            }), (mb || !tb) && (0, ph.jsx)(rh, {
+              previewRef: Ph,
+              isProfileLoading: !tb,
+              isPageReady: null !== tb && gb,
               onClosed: () => {
-                Re()
+                Cb()
               }
             })]
-          }), (0, Zk.jsx)(PC, {
-            profile: Je,
-            isOwnProfile: Ae,
-            userContext: Hk,
-            loginMode: ae,
-            ownPrivacy: Ze,
-            friendsFeed: pe,
-            ownAchievementsPlayer: ue,
-            refetchProfile: Re,
-            matchHistorySource: We
+          }), (0, ph.jsx)(fB, {
+            profile: tb,
+            isOwnProfile: mb,
+            userContext: Gh,
+            loginMode: db,
+            ownPrivacy: pb,
+            friendsFeed: Yb,
+            ownAchievementsPlayer: Wb,
+            refetchProfile: Cb,
+            matchHistorySource: eb
           })]
         })]
       })
     }
   },
-  11072: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Kk,
-      f: () => Jk,
-      i: () => Qk
+  10782: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Th,
+      h: () => th,
+      l: () => Hh
     });
-    Ck(10929);
-    var Xk = Ck(62),
-      Sk = Ck(11054),
-      Tk = Ck(1510),
-      wk = Ck(1874),
-      ik = Ck(2043),
-      Gk = Ck(2007),
-      Vk = Ck(1917),
-      Yk = Ck(11040),
-      dk = Ck(11033),
-      uk = Ck(1402);
+    Bh(10645);
+    var xh = Bh(52),
+      Vh = Bh(10764),
+      kh = Bh(1467),
+      Oh = Bh(1804),
+      vh = Bh(1950),
+      Zh = Bh(1924),
+      Rh = Bh(1835),
+      nh = Bh(10744),
+      oh = Bh(10738),
+      Wh = Bh(1364);
 
-    function Kk(kk) {
+    function Th(hh) {
       let {
-        clips: ek,
-        saver: Ck,
-        goTo: wk,
-        openFullList: Gk
-      } = kk;
+        clips: bh,
+        saver: Bh,
+        goTo: Oh,
+        openFullList: Zh
+      } = hh;
       const {
-        t: Vk
-      } = (0, Tk.D)(), [Yk, dk] = (0, Xk.useState)(!1), Kk = Qk(ek);
-      if (0 === Kk.length) return null;
-      const Pk = Kk.length > Sk.d && !Yk;
-      return (0, uk.jsxs)("div", {
+        t: Rh
+      } = (0, kh.D)(), [nh, oh] = (0, xh.useState)(!1), Th = Hh(bh);
+      if (0 === Th.length) return null;
+      const fh = Th.length > Vh.e && !nh;
+      return (0, Wh.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, uk.jsx)("div", {
+        children: [(0, Wh.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: Vk("matchHistory:savedMatches")
-        }), (0, uk.jsx)(Jk, {
-          clips: Pk ? Kk.slice(0, Sk.d) : Kk,
-          saver: Ck,
-          goTo: wk
-        }), Pk && (0, uk.jsx)("button", {
+          children: Rh("matchHistory:savedMatches")
+        }), (0, Wh.jsx)(th, {
+          clips: fh ? Th.slice(0, Vh.e) : Th,
+          saver: Bh,
+          goTo: Oh
+        }), fh && (0, Wh.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === Gk ? dk(!0) : Gk()
+            null === Zh ? oh(!0) : Zh()
           },
-          ...(0, ik.getAnalyticsClickAttributes)({
+          ...(0, vh.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: Vk("matchHistory:seeMore")
+          children: Rh("matchHistory:seeMore")
         })]
       })
     }
 
-    function Qk(kk) {
+    function Hh(hh) {
       const {
-        removed: ek
-      } = (0, Yk.o)();
-      return kk.filter((kk => !ek.has(kk.key)))
+        removed: bh
+      } = (0, nh.n)();
+      return hh.filter((hh => !bh.has(hh.key)))
     }
 
-    function Jk(kk) {
+    function th(hh) {
       let {
-        clips: ek,
-        saver: Ck,
-        goTo: Sk
-      } = kk;
+        clips: bh,
+        saver: Bh,
+        goTo: Vh
+      } = hh;
       const {
-        t: Kk,
-        selectedLanguage: Qk
-      } = (0, Tk.D)(), [Jk, Pk] = (0, Xk.useState)(new Set), [xk] = (0, Xk.useState)(Date.now), ck = (0, Tk.r)(Qk.code, "homePage:profileTimeAgo");
-      return (0, uk.jsx)("div", {
+        t: Th,
+        selectedLanguage: Hh
+      } = (0, kh.D)(), [th, fh] = (0, xh.useState)(new Set), [Xh] = (0, xh.useState)(Date.now), Kh = (0, kh.p)(Hh.code, "homePage:profileTimeAgo");
+      return (0, Wh.jsx)("div", {
         className: "MatchHistoryRows",
-        children: ek.map((kk => {
-          const ek = (0, dk.w)(kk.game);
-          return (0, uk.jsxs)("div", {
+        children: bh.map((hh => {
+          const bh = (0, oh.u)(hh.game);
+          return (0, Wh.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, uk.jsxs)("button", {
+            children: [(0, Wh.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                Sk((0, dk.D)(kk.key, kk.game))
+                Vh((0, oh.D)(hh.key, hh.game))
               },
-              ...(0, ik.getAnalyticsClickAttributes)({
+              ...(0, vh.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: kk.game
+                value: hh.game
               }),
-              children: [(0, uk.jsx)(Vk.c, {
+              children: [(0, Wh.jsx)(Rh.b, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, uk.jsxs)("span", {
+              }), (0, Wh.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, uk.jsx)("span", {
+                children: [(0, Wh.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === ek ? kk.game : Kk(ek)
-                }), (0, uk.jsx)("span", {
+                  children: null === bh ? hh.game : Th(bh)
+                }), (0, Wh.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: Kk("homePage:profileTimeAgo", {
-                    time: (0, dk.H)(ck, kk.at, xk)
+                  children: Th("homePage:profileTimeAgo", {
+                    time: (0, oh.F)(Kh, hh.at, Xh)
                   })
                 })]
-              }), (0, uk.jsx)("span", {
+              }), (0, Wh.jsx)("span", {
                 className: "VisuallyHidden",
-                children: Kk("matchHistory:watch")
+                children: Th("matchHistory:watch")
               })]
-            }), null !== Ck && (0, uk.jsx)(Gk.S, {
+            }), null !== Bh && (0, Wh.jsx)(Zh.R, {
               className: "SavedMatchRowRemove",
-              ariaLabel: Kk("matchHistory:removeSaved"),
-              title: Kk("matchHistory:removeSaved"),
+              ariaLabel: Th("matchHistory:removeSaved"),
+              title: Th("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: Jk.has(kk.clipId),
+              loading: th.has(hh.clipId),
               onClick: () => {
-                !async function(kk, ek) {
+                !async function(hh, bh) {
                   const {
-                    clipId: Ck
-                  } = ek;
-                  if (!0 !== await wk.NotificationProvider.showPromptPopup({
+                    clipId: Bh
+                  } = bh;
+                  if (!0 !== await Oh.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  Pk((kk => new Set([...kk, Ck])));
-                  const Xk = await kk.remove(Ck);
-                  Pk((kk => {
-                    const ek = new Set(kk);
-                    return ek.delete(Ck), ek
-                  })), Xk ? (0, Yk.f)(ek.key) : wk.NotificationProvider.showAlertPopup({
+                  fh((hh => new Set([...hh, Bh])));
+                  const xh = await hh.remove(Bh);
+                  fh((hh => {
+                    const bh = new Set(hh);
+                    return bh.delete(Bh), bh
+                  })), xh ? (0, nh.e)(bh.key) : Oh.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(Ck, kk)
+                }(Bh, hh)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: kk.game
+                value: hh.game
               },
-              children: (0, uk.jsx)(Vk.c, {
+              children: (0, Wh.jsx)(Rh.b, {
                 name: "trash-can"
               })
             })]
-          }, kk.clipId)
+          }, hh.clipId)
         }))
       })
     }
   },
-  39826: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => xk
+  39477: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Xh
     });
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(7791),
-      wk = Ck(1510),
-      ik = Ck(1917),
-      Gk = Ck(2007),
-      Vk = Ck(2058),
-      Yk = Ck(1874),
-      dk = Ck(4949),
-      uk = Ck(1579),
-      Kk = Ck(1402);
-    const Qk = {
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(7587),
+      Oh = Bh(1467),
+      vh = Bh(1835),
+      Zh = Bh(1924),
+      Rh = Bh(1965),
+      nh = Bh(1804),
+      oh = Bh(5022),
+      Wh = Bh(1546),
+      Th = Bh(1364);
+    const Hh = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -2033,514 +2033,514 @@ export const modules = {
       }
     };
 
-    function Jk(kk) {
+    function th(hh) {
       let {
-        platform: ek
-      } = kk;
-      const Ck = "youtube" === ek;
-      return (0, Kk.jsxs)("span", {
-        className: Sk()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: Ck
+        platform: bh
+      } = hh;
+      const Bh = "youtube" === bh;
+      return (0, Th.jsxs)("span", {
+        className: Vh()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: Bh
         }),
-        children: [Ck && (0, Kk.jsx)(dk.b, {
+        children: [Bh && (0, Th.jsx)(oh.c, {
           variant: "white"
-        }), !Ck && (0, Kk.jsx)(ik.c, {
-          name: Qk[ek].icon,
+        }), !Bh && (0, Th.jsx)(vh.b, {
+          name: Hh[bh].icon,
           kit: "brands"
         })]
       })
     }
 
-    function Pk(kk) {
+    function fh(hh) {
       let {
-        platform: ek,
-        link: Ck,
-        editable: Xk,
-        userContext: Sk,
-        onLinksUpdated: dk
-      } = kk;
+        platform: bh,
+        link: Bh,
+        editable: xh,
+        userContext: Vh,
+        onLinksUpdated: oh
+      } = hh;
       const {
-        t: Pk
-      } = (0, wk.D)(), xk = Qk[ek];
-      if (!Ck && !Xk) return null;
+        t: fh
+      } = (0, Oh.D)(), Xh = Hh[bh];
+      if (!Bh && !xh) return null;
 
-      function ck() {
-        var kk;
-        if (!Sk || !dk) return;
-        Yk.NotificationProvider.showInputPopup({
+      function Kh() {
+        var hh;
+        if (!Vh || !oh) return;
+        nh.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: xk.name
+              platform: Xh.name
             }
           },
-          prefixText: Tk.x[ek],
+          prefixText: kh.s[bh],
           placeholderText: "playBloxd",
-          initialValue: null !== (kk = null === Ck || void 0 === Ck ? void 0 : Ck.handle) && void 0 !== kk ? kk : "",
+          initialValue: null !== (hh = null === Bh || void 0 === Bh ? void 0 : Bh.handle) && void 0 !== hh ? hh : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: Ck ? "general:remove" : void 0
-        }).getResult().then((async kk => {
-          if ("notificationTornDown" !== kk && null !== kk) try {
-            "submit" === kk.type ? await Vk.c.setSocialLink(Sk, ek, kk.value) : await Vk.c.clearSocialLink(Sk, ek), dk()
-          } catch (Ck) {
-            console.error("Failed to update social link", Ck), Yk.NotificationProvider.showAlertPopup({
-              title: Ck.errorMessageForUser,
+          secondaryButtonText: Bh ? "general:remove" : void 0
+        }).getResult().then((async hh => {
+          if ("notificationTornDown" !== hh && null !== hh) try {
+            "submit" === hh.type ? await Rh.c.setSocialLink(Vh, bh, hh.value) : await Rh.c.clearSocialLink(Vh, bh), oh()
+          } catch (Bh) {
+            console.error("Failed to update social link", Bh), nh.NotificationProvider.showAlertPopup({
+              title: Bh.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (Ck) {
-        const kk = `@${Ck.handle}`;
-        return (0, Kk.jsxs)(uk.e, {
+      if (Bh) {
+        const hh = `@${Bh.handle}`;
+        return (0, Th.jsxs)(Wh.c, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": xk.color
+            "--boxBackground": Xh.color
           },
-          href: Ck.profileUrl,
+          href: Bh.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, Kk.jsxs)("div", {
+          children: [(0, Th.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, Kk.jsx)(Jk, {
-              platform: ek
-            }), (0, Kk.jsx)("span", {
+            children: [(0, Th.jsx)(th, {
+              platform: bh
+            }), (0, Th.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, Kk.jsx)("span", {
+              children: (0, Th.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: kk
+                children: hh
               })
             })]
-          }), Xk && (0, Kk.jsx)(uk.e, {
+          }), xh && (0, Th.jsx)(Wh.c, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, Gk.gb)({
+            ...(0, Zh.ib)({
               stopPropagation: !0
             }),
-            onClick: kk => {
-              kk.stopPropagation(), kk.preventDefault(), ck()
+            onClick: hh => {
+              hh.stopPropagation(), hh.preventDefault(), Kh()
             },
-            children: (0, Kk.jsx)(ik.c, {
+            children: (0, Th.jsx)(vh.b, {
               name: "pen-to-square"
             })
-          }), !Xk && (0, Kk.jsx)("span", {
+          }), !xh && (0, Th.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, Kk.jsx)(ik.c, {
+            children: (0, Th.jsx)(vh.b, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, Kk.jsxs)(uk.e, {
+      return (0, Th.jsxs)(Wh.c, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": xk.color
+          "--boxBackground": Xh.color
         },
-        ...(0, Gk.gb)(),
+        ...(0, Zh.ib)(),
         onClick: () => {
-          ck()
+          Kh()
         },
-        children: [(0, Kk.jsx)(Jk, {
-          platform: ek
-        }), (0, Kk.jsxs)("span", {
+        children: [(0, Th.jsx)(th, {
+          platform: bh
+        }), (0, Th.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, Kk.jsx)("span", {
+          children: [(0, Th.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: xk.name
-          }), (0, Kk.jsx)("span", {
+            children: Xh.name
+          }), (0, Th.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Pk("homePage:profileSocialLinkAdd")
+            children: fh("homePage:profileSocialLinkAdd")
           })]
-        }), (0, Kk.jsx)(uk.e, {
+        }), (0, Th.jsx)(Wh.c, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, Kk.jsx)(ik.c, {
+          children: (0, Th.jsx)(vh.b, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function xk(kk) {
+    function Xh(hh) {
       let {
-        socialLinks: ek,
-        editable: Ck = !1,
-        userContext: Xk,
-        onLinksUpdated: Sk
-      } = kk;
-      if (!Ck && 0 === ek.length) return null;
-      const wk = new Map(ek.map((kk => [kk.platform, kk]))),
-        ik = Ck ? Tk.t : ek.map((kk => kk.platform));
-      return (0, Kk.jsx)("div", {
+        socialLinks: bh,
+        editable: Bh = !1,
+        userContext: xh,
+        onLinksUpdated: Vh
+      } = hh;
+      if (!Bh && 0 === bh.length) return null;
+      const Oh = new Map(bh.map((hh => [hh.platform, hh]))),
+        vh = Bh ? kh.r : bh.map((hh => hh.platform));
+      return (0, Th.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, Kk.jsx)("div", {
+        children: (0, Th.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: ik.map((kk => (0, Kk.jsx)(Pk, {
-            platform: kk,
-            link: wk.get(kk),
-            editable: Ck,
-            userContext: Xk,
-            onLinksUpdated: Sk
-          }, kk)))
+          children: vh.map((hh => (0, Th.jsx)(fh, {
+            platform: hh,
+            link: Oh.get(hh),
+            editable: Bh,
+            userContext: xh,
+            onLinksUpdated: Vh
+          }, hh)))
         })
       })
     }
   },
-  10905: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => wk,
-      e: () => ik,
-      g: () => Vk
+  10628: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh,
+      e: () => vh,
+      g: () => Rh
     });
-    var Xk = Ck(62),
-      Sk = Ck(2058),
-      Tk = Ck(10908);
+    var xh = Bh(52),
+      Vh = Bh(1965),
+      kh = Bh(10637);
 
-    function wk() {
-      return Ck.e(187).then((() => Ck(44552)))
+    function Oh() {
+      return Bh.e(187).then((() => Bh(44313)))
     }
-    const ik = "own";
+    const vh = "own";
 
-    function Gk(kk, ek, Ck) {
-      return Sk.c.setFriendsFeedPrivacy(kk, ek, Ck)
+    function Zh(hh, bh, Bh) {
+      return Vh.c.setFriendsFeedPrivacy(hh, bh, Bh)
     }
 
-    function Vk(kk, ek) {
-      var Ck;
-      const [Vk, Yk] = (0, Xk.useState)(null), [dk, uk] = (0, Xk.useState)(null), Kk = (0, Xk.useRef)({
-        userContext: kk,
-        target: ek
+    function Rh(hh, bh) {
+      var Bh;
+      const [Rh, nh] = (0, xh.useState)(null), [oh, Wh] = (0, xh.useState)(null), Th = (0, xh.useRef)({
+        userContext: hh,
+        target: bh
       });
-      Kk.current = {
-        userContext: kk,
-        target: ek
+      Th.current = {
+        userContext: hh,
+        target: bh
       };
-      const Qk = (0, Xk.useRef)(0),
-        Jk = (0, Xk.useCallback)(((kk, ek) => {
-          const Ck = () => Kk.current.userContext === kk && Kk.current.target === ek;
-          if (!Ck()) return Promise.resolve(!1);
-          const Xk = ++Qk.current;
-          return uk(null), Sk.c.getFriendsFeed(kk, ek === ik ? null : ek).then((Sk => {
-            if (Xk !== Qk.current || !Ck()) return !1;
-            const Tk = null === Sk.ffEntries ? null : {
-              entries: Sk.ffEntries,
-              players: Sk.ffPlayers,
-              isOwn: ek === ik,
-              viewerName: kk.getPlayerName(),
+      const Hh = (0, xh.useRef)(0),
+        th = (0, xh.useCallback)(((hh, bh) => {
+          const Bh = () => Th.current.userContext === hh && Th.current.target === bh;
+          if (!Bh()) return Promise.resolve(!1);
+          const xh = ++Hh.current;
+          return Wh(null), Vh.c.getFriendsFeed(hh, bh === vh ? null : bh).then((Vh => {
+            if (xh !== Hh.current || !Bh()) return !1;
+            const kh = null === Vh.ffEntries ? null : {
+              entries: Vh.ffEntries,
+              players: Vh.ffPlayers,
+              isOwn: bh === vh,
+              viewerName: hh.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return Yk({
-              userContext: kk,
-              target: ek,
-              feed: Tk,
-              privacy: Sk.ffPrivacy
-            }), uk(null), !0
-          }), (Sk => (console.error("Failed to get the friends feed", Sk), Xk === Qk.current && Ck() && uk({
-            userContext: kk,
-            target: ek
+            return nh({
+              userContext: hh,
+              target: bh,
+              feed: kh,
+              privacy: Vh.ffPrivacy
+            }), Wh(null), !0
+          }), (Vh => (console.error("Failed to get the friends feed", Vh), xh === Hh.current && Bh() && Wh({
+            userContext: hh,
+            target: bh
           }), !1)))
         }), []),
-        Pk = (0, Xk.useCallback)((() => {
-          Qk.current++
+        fh = (0, xh.useCallback)((() => {
+          Hh.current++
         }), []),
-        xk = (0, Xk.useCallback)((() => null === ek ? Promise.resolve(!1) : Jk(kk, ek)), [kk, ek, Jk]),
+        Xh = (0, xh.useCallback)((() => null === bh ? Promise.resolve(!1) : th(hh, bh)), [hh, bh, th]),
         {
-          picks: ck,
-          setPick: Ak
-        } = (0, Tk.e)(kk, ek, Gk, xk, "Failed to set friends feed privacy");
-      (0, Xk.useEffect)((() => {
-        if (null !== ek) return wk(), Jk(kk, ek), Pk
-      }), [kk, ek, Jk, Pk]);
-      const yk = (null === Vk || void 0 === Vk ? void 0 : Vk.target) === ek && Vk.userContext === kk ? Vk : null,
-        Uk = (0, Xk.useMemo)((() => null !== yk && void 0 !== yk && yk.privacy ? {
-          ...yk.privacy,
-          ...ck
-        } : null), [yk, ck]);
-      let Rk = "waiting";
-      return yk ? Rk = "answered" : (null === dk || void 0 === dk ? void 0 : dk.target) === ek && dk.userContext === kk && (Rk = "failed"), {
-        feed: null !== (Ck = null === yk || void 0 === yk ? void 0 : yk.feed) && void 0 !== Ck ? Ck : null,
-        privacy: Uk,
-        answer: Rk,
-        setPrivacy: Ak,
-        refetch: xk
+          picks: Kh,
+          setPick: mh
+        } = (0, kh.b)(hh, bh, Zh, Xh, "Failed to set friends feed privacy");
+      (0, xh.useEffect)((() => {
+        if (null !== bh) return Oh(), th(hh, bh), fh
+      }), [hh, bh, th, fh]);
+      const wh = (null === Rh || void 0 === Rh ? void 0 : Rh.target) === bh && Rh.userContext === hh ? Rh : null,
+        lh = (0, xh.useMemo)((() => null !== wh && void 0 !== wh && wh.privacy ? {
+          ...wh.privacy,
+          ...Kh
+        } : null), [wh, Kh]);
+      let Ch = "waiting";
+      return wh ? Ch = "answered" : (null === oh || void 0 === oh ? void 0 : oh.target) === bh && oh.userContext === hh && (Ch = "failed"), {
+        feed: null !== (Bh = null === wh || void 0 === wh ? void 0 : wh.feed) && void 0 !== Bh ? Bh : null,
+        privacy: lh,
+        answer: Ch,
+        setPrivacy: mh,
+        refetch: Xh
       }
     }
   },
-  10908: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => wk
+  10637: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1874);
+    var xh = Bh(52),
+      Vh = Bh(1804);
 
-    function Tk(kk, ek, Ck) {
-      const Xk = {
-        ...kk
+    function kh(hh, bh, Bh) {
+      const xh = {
+        ...hh
       };
-      return Xk[ek] = Ck, Xk
+      return xh[bh] = Bh, xh
     }
 
-    function wk(kk, ek, Ck, wk, ik) {
-      const [Gk, Vk] = (0, Xk.useState)(null), [Yk, dk] = (0, Xk.useState)(ek);
-      Yk !== ek && (dk(ek), Vk(null));
-      const uk = (0, Xk.useRef)({}),
-        Kk = (0, Xk.useRef)(0),
-        Qk = (0, Xk.useRef)(null),
-        Jk = (0, Xk.useRef)({}),
-        Pk = (0, Xk.useRef)(!0);
-      (0, Xk.useEffect)((() => (Pk.current = !0, () => {
-        Pk.current = !1
+    function Oh(hh, bh, Bh, Oh, vh) {
+      const [Zh, Rh] = (0, xh.useState)(null), [nh, oh] = (0, xh.useState)(bh);
+      nh !== bh && (oh(bh), Rh(null));
+      const Wh = (0, xh.useRef)({}),
+        Th = (0, xh.useRef)(0),
+        Hh = (0, xh.useRef)(null),
+        th = (0, xh.useRef)({}),
+        fh = (0, xh.useRef)(!0);
+      (0, xh.useEffect)((() => (fh.current = !0, () => {
+        fh.current = !1
       })), []);
-      const xk = (0, Xk.useCallback)(((kk, ek, Ck) => {
-          Vk((Xk => {
-            const Sk = (null === Xk || void 0 === Xk ? void 0 : Xk.userContext) === kk ? Xk.bySection : {};
+      const Xh = (0, xh.useCallback)(((hh, bh, Bh) => {
+          Rh((xh => {
+            const Vh = (null === xh || void 0 === xh ? void 0 : xh.userContext) === hh ? xh.bySection : {};
             return {
-              userContext: kk,
-              bySection: Tk(Sk, ek, Ck)
+              userContext: hh,
+              bySection: kh(Vh, bh, Bh)
             }
           }))
         }), []),
-        ck = (0, Xk.useCallback)(((ek, Xk) => {
-          var Gk;
-          const Vk = ++Kk.current;
-          uk.current[ek] = Vk, xk(kk, ek, Xk);
-          const Yk = () => uk.current[ek] === Vk;
-          Jk.current[ek] = (null !== (Gk = Jk.current[ek]) && void 0 !== Gk ? Gk : Promise.resolve()).then((() => Ck(kk, ek, Xk))).then((() => {
-            var Ck;
-            const Sk = (null === (Ck = Qk.current) || void 0 === Ck ? void 0 : Ck.userContext) === kk ? Qk.current.bySection : {};
-            Qk.current = {
-              userContext: kk,
-              bySection: Tk(Sk, ek, Xk)
-            }, Yk() && wk(ek)
-          }), (Ck => {
-            if (console.error(ik, ek, Ck), Yk()) {
-              if (Pk.current) {
-                xk(kk, ek, (() => {
-                  var Ck;
-                  return (null === (Ck = Qk.current) || void 0 === Ck ? void 0 : Ck.userContext) === kk ? Qk.current.bySection[ek] : void 0
+        Kh = (0, xh.useCallback)(((bh, xh) => {
+          var Zh;
+          const Rh = ++Th.current;
+          Wh.current[bh] = Rh, Xh(hh, bh, xh);
+          const nh = () => Wh.current[bh] === Rh;
+          th.current[bh] = (null !== (Zh = th.current[bh]) && void 0 !== Zh ? Zh : Promise.resolve()).then((() => Bh(hh, bh, xh))).then((() => {
+            var Bh;
+            const Vh = (null === (Bh = Hh.current) || void 0 === Bh ? void 0 : Bh.userContext) === hh ? Hh.current.bySection : {};
+            Hh.current = {
+              userContext: hh,
+              bySection: kh(Vh, bh, xh)
+            }, nh() && Oh(bh)
+          }), (Bh => {
+            if (console.error(vh, bh, Bh), nh()) {
+              if (fh.current) {
+                Xh(hh, bh, (() => {
+                  var Bh;
+                  return (null === (Bh = Hh.current) || void 0 === Bh ? void 0 : Bh.userContext) === hh ? Hh.current.bySection[bh] : void 0
                 })());
-                const Xk = null === Ck || void 0 === Ck ? void 0 : Ck.errorMessageForUser;
-                Sk.NotificationProvider.showAlertPopup({
-                  title: null !== Xk && void 0 !== Xk ? Xk : "general:error",
+                const xh = null === Bh || void 0 === Bh ? void 0 : Bh.errorMessageForUser;
+                Vh.NotificationProvider.showAlertPopup({
+                  title: null !== xh && void 0 !== xh ? xh : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              wk(ek).then((Ck => {
-                Ck && Pk.current && Yk() && xk(kk, ek, void 0)
+              Oh(bh).then((Bh => {
+                Bh && fh.current && nh() && Xh(hh, bh, void 0)
               }))
             }
           }))
-        }), [kk, Ck, wk, ik, xk]);
+        }), [hh, Bh, Oh, vh, Xh]);
       return {
-        picks: (0, Xk.useMemo)((() => {
-          const ek = {},
-            Ck = (null === Gk || void 0 === Gk ? void 0 : Gk.userContext) === kk ? Gk.bySection : {};
-          for (const kk of Object.keys(Ck)) {
-            const Xk = Ck[kk];
-            void 0 !== Xk && (ek[kk] = Xk)
+        picks: (0, xh.useMemo)((() => {
+          const bh = {},
+            Bh = (null === Zh || void 0 === Zh ? void 0 : Zh.userContext) === hh ? Zh.bySection : {};
+          for (const hh of Object.keys(Bh)) {
+            const xh = Bh[hh];
+            void 0 !== xh && (bh[hh] = xh)
           }
-          return ek
-        }), [Gk, kk]),
-        setPick: ck
+          return bh
+        }), [Zh, hh]),
+        setPick: Kh
       }
     }
   },
-  39810: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => ik,
-      g: () => wk
+  39464: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh,
+      h: () => Oh
     });
-    var Xk = Ck(2756),
-      Sk = Ck(2058);
-    const Tk = new class {
+    var xh = Bh(2639),
+      Vh = Bh(1965);
+    const kh = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(kk, ek) {
-        kk !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = kk;
-        for (const [Xk, Sk] of ek) this.pending.set(Xk, Sk);
+      save(hh, bh) {
+        hh !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = hh;
+        for (const [xh, Vh] of bh) this.pending.set(xh, Vh);
         if (null !== this.timer) return;
-        const Ck = this.lastSentAt + 1100 - Date.now();
-        Ck <= 0 ? this.send(kk) : (this.timer = setTimeout((() => {
+        const Bh = this.lastSentAt + 1100 - Date.now();
+        Bh <= 0 ? this.send(hh) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Ck), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Bh), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(kk) {
-        const ek = Array.from(this.pending, (kk => {
-          let [ek, Ck] = kk;
+      send(hh) {
+        const bh = Array.from(this.pending, (hh => {
+          let [bh, Bh] = hh;
           return {
-            CS: ek,
-            XS: Ck
+            RV: bh,
+            nV: Bh
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Ck = ++this.sends;
+        const Bh = ++this.sends;
         for (const {
-            CS: Sk
+            RV: Vh
           }
-          of ek) this.latestSend.set(Sk, Ck);
-        const Xk = kk => {
+          of bh) this.latestSend.set(Vh, Bh);
+        const xh = hh => {
             for (const {
-                CS: Xk
+                RV: xh
               }
-              of ek) this.latestSend.get(Xk) === Ck && (kk ? this.unsaved.delete(Xk) : this.unsaved.set(Xk, Ck))
+              of bh) this.latestSend.get(xh) === Bh && (hh ? this.unsaved.delete(xh) : this.unsaved.set(xh, Bh))
           },
-          Tk = this.heldWaiters;
+          kh = this.heldWaiters;
         this.heldWaiters = [];
-        const wk = Sk.c.updateCosmetics(kk, ek).then((() => (Xk(!0), !0)), (kk => (console.error("Failed to update cosmetics", kk), Xk(!1), !1))),
-          ik = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([ik, wk]).then((kk => {
-          let [ek, Ck] = kk;
-          return this.sendsInFlight--, ek && Ck
-        })), this.inFlight.then((kk => {
-          for (const ek of Tk) ek(kk)
+        const Oh = Vh.c.updateCosmetics(hh, bh).then((() => (xh(!0), !0)), (hh => (console.error("Failed to update cosmetics", hh), xh(!1), !1))),
+          vh = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([vh, Oh]).then((hh => {
+          let [bh, Bh] = hh;
+          return this.sendsInFlight--, bh && Bh
+        })), this.inFlight.then((hh => {
+          for (const bh of kh) bh(hh)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(kk) {
-        return [...this.unsaved.values()].some((ek => ek > kk))
+      failedSince(hh) {
+        return [...this.unsaved.values()].some((bh => bh > hh))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((kk => {
-          this.heldWaiters.push(kk)
+        return null === this.timer ? this.inFlight : new Promise((hh => {
+          this.heldWaiters.push(hh)
         }))
       }
     };
 
-    function wk() {
-      const kk = Tk.sendCount;
+    function Oh() {
+      const hh = kh.sendCount;
       return {
         whenSaved: async () => {
-          const ek = await Tk.whenSaved();
-          return Tk.failedSince(kk) ? "failed" : ek ? "saved" : "unsaved"
+          const bh = await kh.whenSaved();
+          return kh.failedSince(hh) ? "failed" : bh ? "saved" : "unsaved"
         }
       }
     }
 
-    function ik(kk, ek) {
-      for (const [Ck, Xk] of ek) kk.setPlayerCosmetics(Ck, Xk);
-      if (null === Xk.gameBridge.latest("connectedGame").websocketUrl) Tk.save(kk, ek);
+    function vh(hh, bh) {
+      for (const [Bh, xh] of bh) hh.setPlayerCosmetics(Bh, xh);
+      if (null === xh.gameBridge.latest("connectedGame").websocketUrl) kh.save(hh, bh);
       else
-        for (const [Ck, Sk] of ek) Xk.gameBridge.send("updateMyCosmetic", {
-          CS: Ck,
-          XS: Sk
+        for (const [Bh, Vh] of bh) xh.gameBridge.send("updateMyCosmetic", {
+          RV: Bh,
+          nV: Vh
         })
     }
   },
-  39801: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ck,
-      d: () => Vk,
-      g: () => Jk,
-      j: () => Qk
+  39456: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Kh,
+      d: () => Rh,
+      e: () => th,
+      h: () => Hh
     });
-    var Xk = Ck(417),
-      Sk = Ck(1573),
-      Tk = Ck(1522),
-      wk = Ck(1420),
-      ik = Ck(2495);
-    const Gk = {
+    var xh = Bh(395),
+      Vh = Bh(1535),
+      kh = Bh(1473),
+      Oh = Bh(1391),
+      vh = Bh(2372);
+    const Zh = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function Vk(kk) {
-      return Gk[kk]
+    function Rh(hh) {
+      return Zh[hh]
     }
 
-    function Yk(kk) {
-      return (0, ik.d)(kk) ? "outdated" : kk instanceof Xk.b ? 429 === kk.httpCode ? "busy" : "server" : "offline"
+    function nh(hh) {
+      return (0, vh.b)(hh) ? "outdated" : hh instanceof xh.d ? 429 === hh.httpCode ? "busy" : "server" : "offline"
     }
 
-    function dk(kk, ek, Ck) {
-      return (0, wk.postJsonWithMetricsCookiesAndJsonResponse)(`${Tk.clientSideServerUrls.indexUrl}${ek}`, Ck, {
+    function oh(hh, bh, Bh) {
+      return (0, Oh.postJsonWithMetricsCookiesAndJsonResponse)(`${kh.clientSideServerUrls.indexUrl}${bh}`, Bh, {
         retries: 3
-      }, kk.getMetricsCookies()).catch((kk => (console.error("Bad response from the server when trying to change name:", ek, kk), {
+      }, hh.getMetricsCookies()).catch((hh => (console.error("Bad response from the server when trying to change name:", bh, hh), {
         outcome: "failed",
-        failure: Yk(kk)
+        failure: nh(hh)
       })))
     }
 
-    function uk(kk) {
-      return "outcome" in kk && "failed" === kk.outcome
+    function Wh(hh) {
+      return "outcome" in hh && "failed" === hh.outcome
     }
 
-    function Kk(kk) {
-      return console.error("Error when trying to get with new name from DB", kk), {
+    function Th(hh) {
+      return console.error("Error when trying to get with new name from DB", hh), {
         outcome: "refused",
-        message: kk
+        message: hh
       }
     }
-    async function Qk(kk) {
-      const ek = await dk(kk, "/index/name/random", {});
-      return uk(ek) ? ek : "err" in ek ? Kk(ek.err) : (kk.setPlayerName(ek.name), {
+    async function Hh(hh) {
+      const bh = await oh(hh, "/index/name/random", {});
+      return Wh(bh) ? bh : "err" in bh ? Th(bh.err) : (hh.setPlayerName(bh.name), {
         outcome: "changed",
-        name: ek.name
+        name: bh.name
       })
     }
-    async function Jk(kk, ek) {
-      const Ck = await dk(kk, "/index/name/update", {
-        name: ek
+    async function th(hh, bh) {
+      const Bh = await oh(hh, "/index/name/update", {
+        name: bh
       });
-      return uk(Ck) ? Ck : "err" in Ck ? Kk(Ck.err) : Ck.nameExists ? {
+      return Wh(Bh) ? Bh : "err" in Bh ? Th(Bh.err) : Bh.nameExists ? {
         outcome: "taken"
-      } : (kk.setPlayerName(ek), {
+      } : (hh.setPlayerName(bh), {
         outcome: "changed",
-        name: ek
+        name: bh
       })
     }
 
-    function Pk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Xk = 1 === ek ? 1 : 10 ** (ek - 1),
-        Tk = String(Xk + Math.floor(Ck() * (10 ** ek - Xk)));
-      return `${kk.slice(0,Sk.g-ek)}${Tk}`
+    function fh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const xh = 1 === bh ? 1 : 10 ** (bh - 1),
+        kh = String(xh + Math.floor(Bh() * (10 ** bh - xh)));
+      return `${hh.slice(0,Vh.h-bh)}${kh}`
     }
-    const xk = [1, 2, 3, 4];
-    async function ck(kk, ek) {
-      const Ck = await Jk(kk, ek);
-      if ("taken" !== Ck.outcome) return Ck;
-      for (const Xk of xk) {
-        const Ck = Pk(ek, Xk),
-          Sk = await Jk(kk, Ck);
-        if ("taken" !== Sk.outcome) return Sk
+    const Xh = [1, 2, 3, 4];
+    async function Kh(hh, bh) {
+      const Bh = await th(hh, bh);
+      if ("taken" !== Bh.outcome) return Bh;
+      for (const xh of Xh) {
+        const Bh = fh(bh, xh),
+          Vh = await th(hh, Bh);
+        if ("taken" !== Vh.outcome) return Vh
       }
       return {
         outcome: "taken"
       }
     }
   },
-  10900: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Xk,
-      f: () => Sk,
-      j: () => Tk
+  10622: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => xh,
+      f: () => Vh,
+      j: () => kh
     });
-    const Xk = 50,
-      Sk = ["gameAndTime", "gameOnly", "hidden"],
-      Tk = ["shown", "hidden"]
+    const xh = 50,
+      Vh = ["gameAndTime", "gameOnly", "hidden"],
+      kh = ["shown", "hidden"]
   },
-  10784: () => {}
+  10514: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

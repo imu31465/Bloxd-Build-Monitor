@@ -1,216 +1,216 @@
 export const id = 88;
 export const ids = [88];
 export const modules = {
-  8856: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Xk.k,
-      c: () => Sk,
-      e: () => Xk.p
+  8612: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh.g,
+      i: () => Vh,
+      k: () => xh.n
     });
-    var Xk = Ck(8863);
-    const Sk = [!1, !0].flatMap((kk => ["terrain", "liquid", "model", "sky"].map((ek => ({
-      strict: kk,
-      program: ek
+    var xh = Bh(8616);
+    const Vh = [!1, !0].flatMap((hh => ["terrain", "liquid", "model", "sky"].map((bh => ({
+      strict: hh,
+      program: bh
     })))))
   },
-  42948: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      evaluateInGameUi: () => Sk
+  42733: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      evaluateInGameUi: () => Vh
     });
-    const Xk = [() => Ck(42957)];
-    async function Sk(kk) {
-      for (const Ck of Xk) await kk(), Ck();
-      await kk();
-      const ek = Ck(42963).c;
-      return await kk(), {
-        InGameUi: ek,
-        LobbyLeaderboard: Ck(43402).e,
-        JoinWaitPrewarm: Ck(43417).e
+    const xh = [() => Bh(42740)];
+    async function Vh(hh) {
+      for (const Bh of xh) await hh(), Bh();
+      await hh();
+      const bh = Bh(42744).b;
+      return await hh(), {
+        InGameUi: bh,
+        LobbyLeaderboard: Bh(43144).e,
+        JoinWaitPrewarm: Bh(43159).b
       }
     }
   },
-  8863: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      D: () => uk,
-      d: () => ik,
-      h: () => wk,
-      k: () => Xk,
-      m: () => Jk,
-      o: () => dk,
-      p: () => Sk,
-      t: () => Tk,
-      w: () => Vk,
-      z: () => Yk
+  8616: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => vh,
+      d: () => Oh,
+      g: () => xh,
+      h: () => th,
+      k: () => oh,
+      n: () => Vh,
+      o: () => kh,
+      s: () => Rh,
+      t: () => nh,
+      x: () => Wh
     });
-    const Xk = 5;
+    const xh = 5;
 
-    function Sk(kk) {
-      return kk === Xk
+    function Vh(hh) {
+      return hh === xh
     }
 
-    function Tk(kk) {
-      return [...kk.features]
+    function kh(hh) {
+      return [...hh.features]
     }
-    const wk = 262144,
-      ik = 256,
-      Gk = 256;
+    const Oh = 262144,
+      vh = 256,
+      Zh = 256;
 
-    function Vk(kk) {
-      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
-      const ek = [];
-      for (const [Ck, Xk] of Object.entries(kk)) {
-        if ("string" !== typeof Xk) return `${Ck} isn't text.`;
-        ek.push({
-          path: Ck,
-          source: Xk
+    function Rh(hh) {
+      if ("object" !== typeof hh || null === hh || Array.isArray(hh)) return "The pack has no files.";
+      const bh = [];
+      for (const [Bh, xh] of Object.entries(hh)) {
+        if ("string" !== typeof xh) return `${Bh} isn't text.`;
+        bh.push({
+          path: Bh,
+          source: xh
         })
       }
-      return ek.sort(((kk, ek) => dk(kk.path, ek.path))),
-        function(kk) {
-          if (0 === kk.length) return "The pack has no .wgsl files.";
-          if (kk.length > ik) return `The pack has more than ${ik} .wgsl files.`;
-          const ek = new Set;
+      return bh.sort(((hh, bh) => oh(hh.path, bh.path))),
+        function(hh) {
+          if (0 === hh.length) return "The pack has no .wgsl files.";
+          if (hh.length > vh) return `The pack has more than ${vh} .wgsl files.`;
+          const bh = new Set;
           for (const {
-              path: Ck
+              path: Bh
             }
-            of kk) {
-            const kk = Kk(Ck);
-            if (null !== kk) return kk;
-            if (ek.has(Ck)) return `The pack has two files at ${Ck}.`;
-            ek.add(Ck)
+            of hh) {
+            const hh = Th(Bh);
+            if (null !== hh) return hh;
+            if (bh.has(Bh)) return `The pack has two files at ${Bh}.`;
+            bh.add(Bh)
           }
-          return uk(kk) > wk ? `The pack's .wgsl files are over ${wk/1024} KB in total.` : null
-        }(ek) ?? ek
+          return Wh(hh) > Oh ? `The pack's .wgsl files are over ${Oh/1024} KB in total.` : null
+        }(bh) ?? bh
     }
 
-    function Yk(kk) {
-      const ek = {};
-      for (const Ck of kk) ek[Ck.path] = Ck.source;
-      return ek
+    function nh(hh) {
+      const bh = {};
+      for (const Bh of hh) bh[Bh.path] = Bh.source;
+      return bh
     }
 
-    function dk(kk, ek) {
-      return kk < ek ? -1 : kk > ek ? 1 : 0
+    function oh(hh, bh) {
+      return hh < bh ? -1 : hh > bh ? 1 : 0
     }
 
-    function uk(kk) {
-      const ek = new TextEncoder;
-      let Ck = 0;
+    function Wh(hh) {
+      const bh = new TextEncoder;
+      let Bh = 0;
       for (const {
-          source: Xk
+          source: xh
         }
-        of kk) Ck += ek.encode(Xk).byteLength;
-      return Ck
+        of hh) Bh += bh.encode(xh).byteLength;
+      return Bh
     }
 
-    function Kk(kk) {
-      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
-      if (kk.length > Gk) return `A file path is over ${Gk} characters.`;
-      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
-      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
+    function Th(hh) {
+      if (!hh.toLowerCase().endsWith(".wgsl")) return `${hh} isn't a .wgsl file.`;
+      if (hh.length > Zh) return `A file path is over ${Zh} characters.`;
+      if (hh.includes("\\") || /[\u0000-\u001f]/.test(hh)) return `${hh} isn't a valid file path.`;
+      return hh.split("/").some((hh => "" === hh || "." === hh || ".." === hh)) ? `${hh} isn't a valid file path.` : null
     }
-    const Qk = /^(.*)\[rot\[([1-4])$/;
+    const Hh = /^(.*)\[rot\[([1-4])$/;
 
-    function Jk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const Xk = new Map;
-      ek.forEach(((kk, ek) => {
+    function th(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const xh = new Map;
+      bh.forEach(((hh, bh) => {
         let {
-          numAnimStates: Ck,
-          animStartIdx: Sk
-        } = kk;
-        for (let Tk = 1; Tk < Ck; Tk++) Xk.set(Sk + Tk - 1, ek)
+          numAnimStates: Bh,
+          animStartIdx: Vh
+        } = hh;
+        for (let kh = 1; kh < Bh; kh++) xh.set(Vh + kh - 1, bh)
       }));
-      const Sk = Object.entries(kk),
-        Tk = new Map;
-      for (const [Jk, Pk] of Sk) {
-        const kk = Qk.exec(Jk);
-        "1" === kk?.[2] && Tk.set(kk[1], Pk + 1)
+      const Vh = Object.entries(hh),
+        kh = new Map;
+      for (const [th, fh] of Vh) {
+        const hh = Hh.exec(th);
+        "1" === hh?.[2] && kh.set(hh[1], fh + 1)
       }
-      const wk = kk => {
-          const ek = Qk.exec(kk);
-          return ek && Tk.has(ek[1]) ? {
-            root: ek[1],
-            rotation: Number(ek[2]) - 1
+      const Oh = hh => {
+          const bh = Hh.exec(hh);
+          return bh && kh.has(bh[1]) ? {
+            root: bh[1],
+            rotation: Number(bh[2]) - 1
           } : null
         },
-        ik = new Set(Sk.map((kk => {
-          let [ek] = kk;
-          return wk(ek)?.root ?? ek
+        vh = new Set(Vh.map((hh => {
+          let [bh] = hh;
+          return Oh(bh)?.root ?? bh
         }))),
-        Gk = (kk, Ck) => {
-          const Xk = kk.replace(/_?0$/, "");
-          return (ek[Ck]?.numAnimStates ?? 0) > 1 && !ik.has(Xk) ? Xk : kk
+        Zh = (hh, Bh) => {
+          const xh = hh.replace(/_?0$/, "");
+          return (bh[Bh]?.numAnimStates ?? 0) > 1 && !vh.has(xh) ? xh : hh
         },
-        Vk = new Map;
-      for (const [Qk, Jk] of Sk) Vk.set(Jk, Gk(wk(Qk)?.root ?? Qk, Jk));
-      const Yk = Sk.reduce(((kk, ek) => {
-          let [, Ck] = ek;
-          return Math.max(kk, Ck + 1)
+        Rh = new Map;
+      for (const [Hh, th] of Vh) Rh.set(th, Zh(Oh(Hh)?.root ?? Hh, th));
+      const nh = Vh.reduce(((hh, bh) => {
+          let [, Bh] = bh;
+          return Math.max(hh, Bh + 1)
         }), 0),
-        dk = Array.from({
-          length: Yk
-        }, ((kk, ek) => ({
-          id: ek + 1,
+        oh = Array.from({
+          length: nh
+        }, ((hh, bh) => ({
+          id: bh + 1,
           rotation: 0
         }))),
-        uk = new Map,
-        Kk = new Map;
-      for (const [Qk, Jk] of Sk) {
-        const kk = wk(Qk),
-          ek = Xk.get(Jk);
-        if (void 0 !== ek) {
-          const Ck = Vk.get(ek);
-          Kk.set(Qk, {
-            name: Qk,
-            texture: Ck,
+        Wh = new Map,
+        Th = new Map;
+      for (const [Hh, th] of Vh) {
+        const hh = Oh(Hh),
+          bh = xh.get(th);
+        if (void 0 !== bh) {
+          const Bh = Rh.get(bh);
+          Th.set(Hh, {
+            name: Hh,
+            texture: Bh,
             kind: "frame"
-          }), kk && !Kk.has(kk.root) && Kk.set(kk.root, {
-            name: kk.root,
-            texture: Ck,
+          }), hh && !Th.has(hh.root) && Th.set(hh.root, {
+            name: hh.root,
+            texture: Bh,
             kind: "frame"
           });
           continue
         }
-        const Ck = Vk.get(Jk),
-          Sk = kk?.root ?? Qk;
-        if (Ck !== Sk && Kk.set(Sk, {
-            name: Sk,
-            texture: Ck,
+        const Bh = Rh.get(th),
+          Vh = hh?.root ?? Hh;
+        if (Bh !== Vh && Th.set(Vh, {
+            name: Vh,
+            texture: Bh,
             kind: "frame"
-          }), kk) {
-          const ek = Tk.get(kk.root);
-          dk[Jk] = {
-            id: ek,
-            rotation: kk.rotation
-          }, uk.set(Ck, ek), Kk.set(Qk, {
-            name: Qk,
-            texture: Ck,
+          }), hh) {
+          const bh = kh.get(hh.root);
+          oh[th] = {
+            id: bh,
+            rotation: hh.rotation
+          }, Wh.set(Bh, bh), Th.set(Hh, {
+            name: Hh,
+            texture: Bh,
             kind: "rotation"
           })
-        } else uk.set(Ck, Jk + 1)
+        } else Wh.set(Bh, th + 1)
       }
-      for (const Qk of uk.keys()) Kk.delete(Qk);
-      for (const [Qk, Jk] of Ck) {
-        const kk = uk.get(Jk);
-        void 0 === kk || uk.has(Qk) || (uk.set(Qk, kk), Kk.delete(Qk))
+      for (const Hh of Wh.keys()) Th.delete(Hh);
+      for (const [Hh, th] of Bh) {
+        const hh = Wh.get(th);
+        void 0 === hh || Wh.has(Hh) || (Wh.set(Hh, hh), Th.delete(Hh))
       }
       return {
-        named: [...uk].sort(((kk, ek) => {
-          let [Ck] = kk, [Xk] = ek;
-          return Ck < Xk ? -1 : Ck > Xk ? 1 : 0
-        })).map((kk => {
-          let [ek, Ck] = kk;
+        named: [...Wh].sort(((hh, bh) => {
+          let [Bh] = hh, [xh] = bh;
+          return Bh < xh ? -1 : Bh > xh ? 1 : 0
+        })).map((hh => {
+          let [bh, Bh] = hh;
           return {
-            name: ek,
-            id: Ck
+            name: bh,
+            id: Bh
           }
         })),
-        aliases: [...Kk.values()],
-        layers: dk
+        aliases: [...Th.values()],
+        layers: oh
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

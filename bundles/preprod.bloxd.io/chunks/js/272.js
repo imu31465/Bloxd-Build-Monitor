@@ -1,44 +1,26 @@
 export const id = 272;
-export const ids = [272, 273];
+export const ids = [272];
 export const modules = {
-  39759: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      logProfilePictureLayerFailure: () => Tk
+  39425: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      deviceLogFields: () => Oh
     });
-    var Xk = Ck(1644),
-      Sk = Ck(39768);
+    var xh = Bh(3166),
+      Vh = Bh(933);
 
-    function Tk(kk, ek, Ck, Tk) {
-      (0, Xk.logClientLineFromEveryPage)("profile picture layer failed to load", {
-        site: "profilePicture",
-        layer: kk,
-        src: ek,
-        outcome: Ck,
-        failures: String(Tk),
-        ...(0, Sk.deviceLogFields)()
-      })
-    }
-  },
-  39768: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      deviceLogFields: () => wk
-    });
-    var Xk = Ck(3288),
-      Sk = Ck(946);
-
-    function Tk(kk) {
-      return "number" === typeof kk && Number.isFinite(kk) && kk > 0 ? String(kk) : "unknown"
+    function kh(hh) {
+      return "number" === typeof hh && Number.isFinite(hh) && hh > 0 ? String(hh) : "unknown"
     }
 
-    function wk() {
-      var kk;
+    function Oh() {
+      var hh;
       return {
-        gpu: null !== (kk = (0, Sk.D)()) && void 0 !== kk ? kk : "unknown",
-        deviceMemory: Tk((0, Xk.v)()),
-        cores: Tk(navigator.hardwareConcurrency)
+        gpu: null !== (hh = (0, Vh.y)()) && void 0 !== hh ? hh : "unknown",
+        deviceMemory: kh((0, xh.u)()),
+        cores: kh(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

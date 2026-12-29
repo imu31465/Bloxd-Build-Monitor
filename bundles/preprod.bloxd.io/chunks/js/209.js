@@ -1,174 +1,174 @@
 export const id = 209;
 export const ids = [209];
 export const modules = {
-  55278: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      compilePagePack: () => Yk,
-      prefetchCompiler: () => Gk,
-      reconcileHint: () => Vk
+  55163: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      compilePagePack: () => nh,
+      prefetchCompiler: () => Zh,
+      reconcileHint: () => Rh
     });
-    var Xk = Ck(11167),
-      Sk = Ck(11200),
-      Tk = Ck(11176),
-      wk = Ck(11187),
-      ik = Ck(11193);
+    var xh = Bh(10883),
+      Vh = Bh(10913),
+      kh = Bh(10894),
+      Oh = Bh(10905),
+      vh = Bh(10911);
 
-    function Gk() {
-      (0, Xk.loadPageShaderPackCompiler)()
+    function Zh() {
+      (0, xh.loadPageShaderPackCompiler)()
     }
-    async function Vk() {
-      const kk = await (0, Xk.loadPageShaderPackCompiler)();
-      await (kk ? (0, Sk.reconcileStoredShaderPackHint)(kk) : (0, Sk.forgetShaderPackActiveHint)())
+    async function Rh() {
+      const hh = await (0, xh.loadPageShaderPackCompiler)();
+      await (hh ? (0, Vh.reconcileStoredShaderPackHint)(hh) : (0, Vh.forgetShaderPackActiveHint)())
     }
-    async function Yk(kk) {
-      var ek;
-      const Ck = await (0, Xk.loadPageShaderPackCompiler)();
-      if (!Ck) return {
+    async function nh(hh) {
+      var bh;
+      const Bh = await (0, xh.loadPageShaderPackCompiler)();
+      if (!Bh) return {
         status: "none"
       };
-      const Gk = await (0, ik.withCurrentPreset)(kk, Ck);
-      let Vk = null;
-      const Yk = () => Vk ??= Ck.Wm((0, Sk.storedShaderPackFiles)(Gk), (0, Tk.shaderPackTextures)()),
-        dk = await (0, wk.f)(Gk, Ck, Yk),
-        uk = (0, Sk.storedPackOutcome)(dk, Ck);
-      if ("none" === uk.kind || void 0 !== (null === (ek = kk.validation) || void 0 === ek ? void 0 : ek.failedInGame)) return {
+      const Zh = await (0, vh.withCurrentPreset)(hh, Bh);
+      let Rh = null;
+      const nh = () => Rh ??= Bh.rG((0, Vh.storedShaderPackFiles)(Zh), (0, kh.shaderPackTextures)()),
+        oh = await (0, Oh.h)(Zh, Bh, nh),
+        Wh = (0, Vh.storedPackOutcome)(oh, Bh);
+      if ("none" === Wh.kind || void 0 !== (null === (bh = hh.validation) || void 0 === bh ? void 0 : bh.failedInGame)) return {
         status: "none"
       };
-      const Kk = Yk();
-      if ("blocked" === uk.kind) return {
+      const Th = nh();
+      if ("blocked" === Wh.kind) return {
         status: "blocked",
-        messageKey: uk.messageKey,
-        variants: 0 === Kk.errors.length ? Kk.variants : null
+        messageKey: Wh.messageKey,
+        variants: 0 === Th.errors.length ? Th.variants : null
       };
-      if (Kk.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Kk.errors), {
+      if (Th.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Th.errors), {
         status: "none"
       };
       const {
-        name: Qk,
-        keepCircleShadows: Jk
-      } = dk.manifest, Pk = (0, ik.shippedPresetOf)(dk);
+        name: Hh,
+        keepCircleShadows: th
+      } = oh.manifest, fh = (0, vh.shippedPresetOf)(oh);
       return {
         status: "active",
         pack: {
-          name: Qk,
-          variants: Kk.variants,
-          keepCircleShadows: !0 === Jk,
-          ...Pk && {
-            preset: Pk,
-            presetCopy: dk
+          name: Hh,
+          variants: Th.variants,
+          keepCircleShadows: !0 === th,
+          ...fh && {
+            preset: fh,
+            presetCopy: oh
           }
         }
       }
     }
   },
-  11187: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Yk,
-      f: () => Kk,
-      j: () => dk
+  10905: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => nh,
+      h: () => Th,
+      i: () => oh
     });
-    var Xk = Ck(6471),
-      Sk = Ck(11193),
-      Tk = Ck(11200),
-      wk = Ck(11176),
-      ik = Ck(775);
-    const Gk = 100,
-      Vk = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var xh = Bh(6306),
+      Vh = Bh(10911),
+      kh = Bh(10913),
+      Oh = Bh(10894),
+      vh = Bh(765);
+    const Zh = 100,
+      Rh = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Yk(kk) {
-      var ek;
-      const Ck = null !== (ek = kk.warnings) && void 0 !== ek ? ek : [],
-        Xk = kk.errors.length > 0 && 0 === kk.moreErrors && kk.errors.every((kk => null !== kk.file && Vk.some((ek => kk.message.includes(ek))) && Ck.some((ek => ek.file === kk.file && ek.line === kk.line))));
-      return Xk ? {
-        forWarnings: Xk,
-        errors: Ck,
+    function nh(hh) {
+      var bh;
+      const Bh = null !== (bh = hh.warnings) && void 0 !== bh ? bh : [],
+        xh = hh.errors.length > 0 && 0 === hh.moreErrors && hh.errors.every((hh => null !== hh.file && Rh.some((bh => hh.message.includes(bh))) && Bh.some((bh => bh.file === hh.file && bh.line === hh.line))));
+      return xh ? {
+        forWarnings: xh,
+        errors: Bh,
         warnings: []
       } : {
-        forWarnings: Xk,
-        errors: kk.errors,
-        warnings: Ck
+        forWarnings: xh,
+        errors: hh.errors,
+        warnings: Bh
       }
     }
 
-    function dk(kk, ek, Ck) {
-      let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ik.z)();
-      return uk(kk, kk.Wm(ek, (0, wk.shaderPackTextures)()), Ck, Xk)
+    function oh(hh, bh, Bh) {
+      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, vh.E)();
+      return Wh(hh, hh.rG(bh, (0, Oh.shaderPackTextures)()), Bh, xh)
     }
-    async function uk(kk, ek, Ck, Sk) {
-      if (ek.errors.length > 0) return Qk(kk, ek.errors, ek);
-      const Tk = await
-      function(kk) {
-        return (0, ik.e)(kk, "validate the shader pack")
-      }(Sk);
-      if (!Tk) return null;
-      if (void 0 !== Ck && (0, Xk.v)(Ck)) return Qk(kk, [], ek);
-      const wk = await async function(kk) {
+    async function Wh(hh, bh, Bh, Vh) {
+      if (bh.errors.length > 0) return Hh(hh, bh.errors, bh);
+      const kh = await
+      function(hh) {
+        return (0, vh.e)(hh, "validate the shader pack")
+      }(Vh);
+      if (!kh) return null;
+      if (void 0 !== Bh && (0, xh.u)(Bh)) return Hh(hh, [], bh);
+      const Oh = await async function(hh) {
         try {
-          return await kk.requestDevice()
-        } catch (ek) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", ek), null
+          return await hh.requestDevice()
+        } catch (bh) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", bh), null
         }
-      }(Tk);
-      if (!wk) return null;
-      let Gk = !1;
-      wk.lost.then((() => {
-        Gk = !0
+      }(kh);
+      if (!Oh) return null;
+      let Zh = !1;
+      Oh.lost.then((() => {
+        Zh = !0
       }));
       try {
-        const Ck = await Promise.all(ek.validationModules.map((ek => async function(kk, ek, Ck) {
-          ek.pushErrorScope("validation");
-          const Xk = ek.createShaderModule({
-              code: Ck.code
+        const Bh = await Promise.all(bh.validationModules.map((bh => async function(hh, bh, Bh) {
+          bh.pushErrorScope("validation");
+          const xh = bh.createShaderModule({
+              code: Bh.code
             }),
-            Sk = ek.popErrorScope(),
+            Vh = bh.popErrorScope(),
             {
-              messages: Tk
-            } = await Xk.getCompilationInfo(),
-            wk = Tk.filter((kk => "error" === kk.type)).map((ek => kk.mapValidationMessage(Ck, ek))),
-            ik = await Sk;
-          ik && 0 === wk.length && wk.push({
+              messages: kh
+            } = await xh.getCompilationInfo(),
+            Oh = kh.filter((hh => "error" === hh.type)).map((bh => hh.mapValidationMessage(Bh, bh))),
+            vh = await Vh;
+          vh && 0 === Oh.length && Oh.push({
             file: null,
             line: 0,
-            message: ik.message,
-            variants: [Ck.key]
+            message: vh.message,
+            variants: [Bh.key]
           });
-          return wk
-        }(kk, wk, ek))));
-        return Gk ? null : Qk(kk, kk.kN(Ck.flat()), ek)
-      } catch (Vk) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Vk), null
+          return Oh
+        }(hh, Oh, bh))));
+        return Zh ? null : Hh(hh, hh.uG(Bh.flat()), bh)
+      } catch (Rh) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Rh), null
       } finally {
-        wk.destroy()
+        Oh.destroy()
       }
     }
-    async function Kk(kk, ek) {
-      var Ck, Xk;
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => ek.Wm((0, Tk.storedShaderPackFiles)(kk), (0, wk.shaderPackTextures)());
-      if (!(0, Tk.shaderPackNeedsCheck)(kk, ek) || (0, Tk.isOtherApiVersion)(kk) || null !== (Ck = kk.validation) && void 0 !== Ck && Ck.failedInGame) return kk;
-      const Vk = await uk(ek, Gk(), (0, Sk.shippedPresetOf)(kk), (0, ik.z)());
-      if (!Vk) return kk;
-      const Yk = !1 === (null === (Xk = kk.validation) || void 0 === Xk ? void 0 : Xk.ok) && !kk.validation.fromRecheck,
-        dk = {
-          ...kk,
-          validation: Yk ? Vk : {
-            ...Vk,
+    async function Th(hh, bh) {
+      var Bh, xh;
+      let Zh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => bh.rG((0, kh.storedShaderPackFiles)(hh), (0, Oh.shaderPackTextures)());
+      if (!(0, kh.shaderPackNeedsCheck)(hh, bh) || (0, kh.isOtherApiVersion)(hh) || null !== (Bh = hh.validation) && void 0 !== Bh && Bh.failedInGame) return hh;
+      const Rh = await Wh(bh, Zh(), (0, Vh.shippedPresetOf)(hh), (0, vh.E)());
+      if (!Rh) return hh;
+      const nh = !1 === (null === (xh = hh.validation) || void 0 === xh ? void 0 : xh.ok) && !hh.validation.fromRecheck,
+        oh = {
+          ...hh,
+          validation: nh ? Rh : {
+            ...Rh,
             fromRecheck: !0
           }
         };
-      return await (0, Tk.replaceShaderPack)(kk, dk, ek) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), dk
+      return await (0, kh.replaceShaderPack)(hh, oh, bh) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), oh
     }
 
-    function Qk(kk, ek, Ck) {
+    function Hh(hh, bh, Bh) {
       return {
-        headerVersion: (0, Tk.pageShaderPackValidationVersion)(kk),
-        ok: 0 === ek.length,
-        errors: ek.slice(0, Gk),
-        moreErrors: Math.max(0, ek.length - Gk),
-        offInStrict: Ck.offInStrict,
-        warnings: Ck.warnings
+        headerVersion: (0, kh.pageShaderPackValidationVersion)(hh),
+        ok: 0 === bh.length,
+        errors: bh.slice(0, Zh),
+        moreErrors: Math.max(0, bh.length - Zh),
+        offInStrict: Bh.offInStrict,
+        warnings: Bh.warnings
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

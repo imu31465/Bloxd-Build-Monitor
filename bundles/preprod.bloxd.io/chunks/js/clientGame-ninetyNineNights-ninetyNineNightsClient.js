@@ -1,23 +1,23 @@
 export const id = 26;
 export const ids = [26];
 export const modules = {
-  66730: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => Sk
+  66537: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => Vh
     });
-    var Xk = Ck(1369);
-    const Sk = function(kk, ek, Ck) {
-      let Sk;
+    var xh = Bh(1334);
+    const Vh = function(hh, bh, Bh) {
+      let Vh;
       return {
-        onCreate: kk => {
-          Sk = kk
+        onCreate: hh => {
+          Vh = hh
         },
-        onPlayerClick: (kk, ek, Ck, Tk, wk, ik) => {
-          ek || "Workbench" !== Sk.getMetaInfo(ik).rootName || Xk.g.toggleDialog("inventory", "Workbench")
+        onPlayerClick: (hh, bh, Bh, kh, Oh, vh) => {
+          bh || "Workbench" !== Vh.getMetaInfo(vh).rootName || xh.f.toggleDialog("inventory", "Workbench")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

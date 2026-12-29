@@ -1,45 +1,45 @@
 export const id = 154;
 export const ids = [154];
 export const modules = {
-  10492: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => dC
+  10222: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => oB
     });
-    Ck(8701);
-    var Xk = Ck(62),
-      Sk = Ck(2092),
-      Tk = Ck(1510),
-      wk = Ck(1917),
-      ik = Ck(2019),
-      Gk = Ck(2007),
-      Vk = Ck(1411),
-      Yk = Ck(1414),
-      dk = Ck(1168),
-      uk = Ck(10500),
-      Kk = Ck(10505),
-      Qk = Ck(8040),
-      Jk = Ck(10522),
-      Pk = Ck(10454),
-      xk = Ck(10462),
-      ck = (Ck(10460), Ck(447)),
-      Ak = Ck(1573),
-      yk = Ck(745),
-      Uk = Ck(2058),
-      Rk = Ck(7741),
-      lk = Ck(2079),
-      pk = Ck(8708),
-      nk = Ck(1579),
-      fk = Ck(2391),
-      Zk = Ck(6373),
-      ak = Ck(3168),
-      qk = Ck(1402);
-    const bk = 8,
-      rk = "q";
-    async function Mk(kk, ek) {
-      const Ck = await Uk.c.getPublishedGamePreviews(kk, {
-        searchQuery: ek,
+    Bh(8482);
+    var xh = Bh(52),
+      Vh = Bh(1986),
+      kh = Bh(1467),
+      Oh = Bh(1835),
+      vh = Bh(1937),
+      Zh = Bh(1924),
+      Rh = Bh(1384),
+      nh = Bh(1388),
+      oh = Bh(1114),
+      Wh = Bh(10226),
+      Th = Bh(10229),
+      Hh = Bh(7804),
+      th = Bh(10240),
+      fh = Bh(10183),
+      Xh = Bh(10199),
+      Kh = (Bh(10190), Bh(429)),
+      mh = Bh(1535),
+      wh = Bh(734),
+      lh = Bh(1965),
+      Ch = Bh(7534),
+      ih = Bh(1974),
+      Yh = Bh(8484),
+      Qh = Bh(1546),
+      Lh = Bh(2240),
+      ph = Bh(6202),
+      dh = Bh(3026),
+      Ih = Bh(1364);
+    const Jh = 8,
+      Sh = "q";
+    async function ah(hh, bh) {
+      const Bh = await lh.c.getPublishedGamePreviews(hh, {
+        searchQuery: bh,
         pageNumber: 1,
-        pageSize: bk,
+        pageSize: Jh,
         onlyFavouriteGames: !1,
         onlyOwnedGames: !1,
         onlyApprovedGames: !1,
@@ -47,647 +47,647 @@ export const modules = {
         gameCategories: [],
         upAndComing: !1
       });
-      return (0, ck.tb)(Ck.results)
+      return (0, Kh.xb)(Bh.results)
     }
 
-    function jk(kk) {
-      var ek, Ck;
+    function Nh(hh) {
+      var bh, Bh;
       let {
-        game: Xk,
-        opening: Sk,
-        dimmed: Gk,
-        failed: Vk,
-        onOpen: Yk
-      } = kk;
+        game: xh,
+        opening: Vh,
+        dimmed: Zh,
+        failed: Rh,
+        onOpen: nh
+      } = hh;
       const {
-        t: dk
-      } = (0, Tk.D)();
-      return (0, qk.jsxs)("li", {
-        children: [(0, qk.jsxs)("button", {
+        t: oh
+      } = (0, kh.D)();
+      return (0, Ih.jsxs)("li", {
+        children: [(0, Ih.jsxs)("button", {
           type: "button",
           className: "StudioMonetiseGame",
-          "aria-disabled": Sk || Gk,
-          "aria-busy": Sk,
-          onClick: Yk,
-          children: [(0, qk.jsx)("span", {
+          "aria-disabled": Vh || Zh,
+          "aria-busy": Vh,
+          onClick: nh,
+          children: [(0, Ih.jsx)("span", {
             className: "StudioMonetiseFoundThumbnail",
-            children: (0, qk.jsx)(pk.e, {
-              game: Xk
+            children: (0, Ih.jsx)(Yh.c, {
+              game: xh
             })
-          }), (0, qk.jsxs)("span", {
+          }), (0, Ih.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, qk.jsx)("span", {
+            children: [(0, Ih.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: Xk.name
-            }), (0, qk.jsxs)("span", {
+              children: xh.name
+            }), (0, Ih.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [(0, qk.jsx)("span", {
-                children: dk("studio:liveCcu", {
-                  players: (0, yk.K)(null !== (ek = Xk.ccu) && void 0 !== ek ? ek : 0)
+              children: [(0, Ih.jsx)("span", {
+                children: oh("studio:liveCcu", {
+                  players: (0, wh.B)(null !== (bh = xh.ccu) && void 0 !== bh ? bh : 0)
                 })
-              }), (0, qk.jsxs)("span", {
-                title: dk("general:favourites"),
-                children: [(0, qk.jsx)(wk.c, {
+              }), (0, Ih.jsxs)("span", {
+                title: oh("general:favourites"),
+                children: [(0, Ih.jsx)(Oh.b, {
                   name: "heart"
-                }), " ", (0, yk.K)(null !== (Ck = Xk.favourites) && void 0 !== Ck ? Ck : 0)]
+                }), " ", (0, wh.B)(null !== (Bh = xh.favourites) && void 0 !== Bh ? Bh : 0)]
               })]
             })]
-          }), Sk ? (0, qk.jsx)(ik.b, {
+          }), Vh ? (0, Ih.jsx)(vh.c, {
             loaderType: "Secondary"
-          }) : (0, qk.jsx)(wk.c, {
+          }) : (0, Ih.jsx)(Oh.b, {
             name: "arrow-right"
           })]
-        }), (0, qk.jsx)("div", {
+        }), (0, Ih.jsx)("div", {
           className: "StudioMonetiseFoundFailed",
           role: "status",
-          children: Vk && dk("creatorMonetise:findOpenFailed")
+          children: Rh && oh("creatorMonetise:findOpenFailed")
         })]
       })
     }
 
-    function Lk(kk) {
+    function gh(hh) {
       let {
-        games: ek
-      } = kk;
+        games: bh
+      } = hh;
       const {
-        userContext: Ck
-      } = (0, Yk.b)(), Sk = (0, lk.useNavigatePreserveSearch)(), [Tk, wk] = (0, Xk.useState)(null), [ik, Gk] = (0, Xk.useState)(null), Vk = (0, ak.b)();
-      return (0, qk.jsx)(qk.Fragment, {
-        children: ek.map((kk => (0, qk.jsx)(jk, {
-          game: kk,
-          opening: Tk === kk.schematicId,
-          dimmed: null !== Tk && Tk !== kk.schematicId,
-          failed: ik === kk.schematicId,
+        userContext: Bh
+      } = (0, nh.e)(), Vh = (0, ih.useNavigatePreserveSearch)(), [kh, Oh] = (0, xh.useState)(null), [vh, Zh] = (0, xh.useState)(null), Rh = (0, dh.b)();
+      return (0, Ih.jsx)(Ih.Fragment, {
+        children: bh.map((hh => (0, Ih.jsx)(Nh, {
+          game: hh,
+          opening: kh === hh.schematicId,
+          dimmed: null !== kh && kh !== hh.schematicId,
+          failed: vh === hh.schematicId,
           onOpen: () => {
-            (async kk => {
-              if (null === Tk) {
-                wk(kk), Gk(null);
+            (async hh => {
+              if (null === kh) {
+                Oh(hh), Zh(null);
                 try {
                   const {
-                    ownerDbId: ek
-                  } = await (0, Jk.g)(Ck, kk);
-                  Vk.current && Sk((0, xk.e)(ek, !0))
-                } catch (ek) {
-                  console.error("Failed to open a game's creator", ek), Vk.current && (wk(null), Gk(kk))
+                    ownerDbId: bh
+                  } = await (0, th.e)(Bh, hh);
+                  Rh.current && Vh((0, Xh.c)(bh, !0))
+                } catch (bh) {
+                  console.error("Failed to open a game's creator", bh), Rh.current && (Oh(null), Zh(hh))
                 }
               }
-            })(kk.schematicId)
+            })(hh.schematicId)
           }
-        }, kk.schematicId)))
+        }, hh.schematicId)))
       })
     }
-    const zk = (0, Xk.memo)((function(kk) {
-      var ek;
+    const Fh = (0, xh.memo)((function(hh) {
+      var bh;
       let {
-        player: Ck,
-        games: Xk
-      } = kk;
+        player: Bh,
+        games: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Tk.D)(), ik = "fulfilled" === Ck.status ? Ck.value : null, Gk = "fulfilled" === Xk.status ? Xk.value : [], Vk = null === ik && 0 === Gk.length, Yk = "rejected" === Ck.status && "rejected" === Xk.status, dk = [Vk && !Yk ? (uk = "rejected" === Ck.status, Kk = "rejected" === Xk.status, uk ? "creatorMonetise:findNoGames" : Kk ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === Ck.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === Xk.status ? "creatorMonetise:findGamesFailed" : null];
-      var uk, Kk;
-      return (0, qk.jsxs)(qk.Fragment, {
-        children: [!Vk && (0, qk.jsxs)("ul", {
+        t: Vh
+      } = (0, kh.D)(), vh = "fulfilled" === Bh.status ? Bh.value : null, Zh = "fulfilled" === xh.status ? xh.value : [], Rh = null === vh && 0 === Zh.length, nh = "rejected" === Bh.status && "rejected" === xh.status, oh = [Rh && !nh ? (Wh = "rejected" === Bh.status, Th = "rejected" === xh.status, Wh ? "creatorMonetise:findNoGames" : Th ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === Bh.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === xh.status ? "creatorMonetise:findGamesFailed" : null];
+      var Wh, Th;
+      return (0, Ih.jsxs)(Ih.Fragment, {
+        children: [!Rh && (0, Ih.jsxs)("ul", {
           className: "StudioMonetiseGames",
-          children: [null !== ik && (0, qk.jsx)("li", {
-            children: (0, qk.jsxs)(lk.LinkPreserveSearch, {
+          children: [null !== vh && (0, Ih.jsx)("li", {
+            children: (0, Ih.jsxs)(ih.LinkPreserveSearch, {
               className: "StudioMonetiseGame",
-              to: (0, xk.e)(ik.dbId, !0),
-              children: [(0, qk.jsxs)("span", {
+              to: (0, Xh.c)(vh.dbId, !0),
+              children: [(0, Ih.jsxs)("span", {
                 className: "StudioMonetiseGameText",
-                children: [(0, qk.jsx)("span", {
+                children: [(0, Ih.jsx)("span", {
                   className: "StudioMonetiseGameTitle",
-                  children: null !== (ek = ik.name) && void 0 !== ek ? ek : ik.dbId
-                }), (0, qk.jsx)("span", {
+                  children: null !== (bh = vh.name) && void 0 !== bh ? bh : vh.dbId
+                }), (0, Ih.jsx)("span", {
                   className: "StudioMonetiseGameCounts",
-                  children: Sk("creatorMonetise:findPlayer")
+                  children: Vh("creatorMonetise:findPlayer")
                 })]
-              }), (0, qk.jsx)(wk.c, {
+              }), (0, Ih.jsx)(Oh.b, {
                 name: "arrow-right"
               })]
             })
-          }), (0, qk.jsx)(Lk, {
-            games: Gk
+          }), (0, Ih.jsx)(gh, {
+            games: Zh
           })]
-        }), dk.map((kk => null !== kk && (0, qk.jsx)("div", {
+        }), oh.map((hh => null !== hh && (0, Ih.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Sk(kk)
-        }, kk)))]
+          children: Vh(hh)
+        }, hh)))]
       })
     }));
 
-    function hk() {
-      var kk, ek;
+    function sh() {
+      var hh, bh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), {
-        userContext: Sk
-      } = (0, Yk.b)(), [ik, Vk] = (0, Rk.o)(), dk = null !== (kk = null === (ek = ik.get(rk)) || void 0 === ek ? void 0 : ek.trim()) && void 0 !== kk ? kk : "", [uk, Kk] = (0, Xk.useState)(dk), [Jk, Pk] = (0, Xk.useState)(!1), [xk, ck] = (0, Xk.useState)(null), yk = (0, Xk.useRef)(0), Uk = (0, Xk.useRef)(null), lk = (0, Xk.useRef)(null), pk = kk => {
-        const ek = ++yk.current;
-        Pk(!0), async function(kk, ek) {
-          const [Ck, Xk] = await Promise.allSettled([ek.length > Ak.g ? null : (0, Qk.l)(kk, ek), Mk(kk, ek)]);
-          for (const Sk of [Ck, Xk]) "rejected" === Sk.status && console.error("Failed to search for a creator", Sk.reason);
+        t: Bh
+      } = (0, kh.D)(), {
+        userContext: Vh
+      } = (0, nh.e)(), [vh, Rh] = (0, Ch.l)(), oh = null !== (hh = null === (bh = vh.get(Sh)) || void 0 === bh ? void 0 : bh.trim()) && void 0 !== hh ? hh : "", [Wh, Th] = (0, xh.useState)(oh), [th, fh] = (0, xh.useState)(!1), [Xh, Kh] = (0, xh.useState)(null), wh = (0, xh.useRef)(0), lh = (0, xh.useRef)(null), ih = (0, xh.useRef)(null), Yh = hh => {
+        const bh = ++wh.current;
+        fh(!0), async function(hh, bh) {
+          const [Bh, xh] = await Promise.allSettled([bh.length > mh.h ? null : (0, Hh.n)(hh, bh), ah(hh, bh)]);
+          for (const Vh of [Bh, xh]) "rejected" === Vh.status && console.error("Failed to search for a creator", Vh.reason);
           return {
-            player: Ck,
-            games: Xk
+            player: Bh,
+            games: xh
           }
-        }(Sk, kk).then((kk => {
-          ek === yk.current && (ck({
-            ...kk,
-            search: ek
-          }), Pk(!1))
+        }(Vh, hh).then((hh => {
+          bh === wh.current && (Kh({
+            ...hh,
+            search: bh
+          }), fh(!1))
         }))
-      }, ak = () => {
-        const kk = uk.trim();
-        kk !== dk ? Vk((ek => {
-          (0, Rk.g)(ek, rk, "" === kk ? null : kk)
-        })) : "" === kk || Jk || pk(kk)
+      }, dh = () => {
+        const hh = Wh.trim();
+        hh !== oh ? Rh((bh => {
+          (0, Ch.j)(bh, Sh, "" === hh ? null : hh)
+        })) : "" === hh || th || Yh(hh)
       };
-      return (0, Xk.useEffect)((() => {
-        Kk(dk), null !== Uk.current && (Uk.current.value = dk), "" === dk ? (yk.current++, ck(null), Pk(!1)) : pk(dk)
-      }), [dk]), (0, Zk.d)(lk, Jk), (0, qk.jsxs)(nk.e, {
+      return (0, xh.useEffect)((() => {
+        Th(oh), null !== lh.current && (lh.current.value = oh), "" === oh ? (wh.current++, Kh(null), fh(!1)) : Yh(oh)
+      }), [oh]), (0, ph.b)(ih, th), (0, Ih.jsxs)(Qh.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseCreatorFinder",
-        children: [(0, qk.jsxs)("h2", {
+        children: [(0, Ih.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, qk.jsx)(wk.c, {
+          children: [(0, Ih.jsx)(Oh.b, {
             name: "magnifying-glass"
-          }), Ck("creatorMonetise:findTitle")]
-        }), (0, qk.jsxs)("div", {
+          }), Bh("creatorMonetise:findTitle")]
+        }), (0, Ih.jsxs)("div", {
           className: "StudioMonetiseCreatorFinderSearch",
-          children: [(0, qk.jsx)(fk.c, {
-            domRef: Uk,
-            defaultValue: dk,
-            placeholderText: Ck("creatorMonetise:findPlaceholder"),
-            ariaLabel: Ck("creatorMonetise:findPlaceholder"),
-            onValueChange: Kk,
-            onEnter: ak,
+          children: [(0, Ih.jsx)(Lh.b, {
+            domRef: lh,
+            defaultValue: oh,
+            placeholderText: Bh("creatorMonetise:findPlaceholder"),
+            ariaLabel: Bh("creatorMonetise:findPlaceholder"),
+            onValueChange: Th,
+            onEnter: dh,
             enterKeyHint: "search"
-          }), (0, qk.jsx)(Gk.d, {
-            disabled: "" === uk.trim() && "" === dk,
-            loading: Jk,
-            onClick: ak,
-            children: Ck("general:search")
+          }), (0, Ih.jsx)(Zh.c, {
+            disabled: "" === Wh.trim() && "" === oh,
+            loading: th,
+            onClick: dh,
+            children: Bh("general:search")
           })]
-        }), null !== xk && (0, qk.jsx)("div", {
-          ref: lk,
+        }), null !== Xh && (0, Ih.jsx)("div", {
+          ref: ih,
           className: "StudioMonetiseFound",
-          children: (0, qk.jsx)(zk, {
-            player: xk.player,
-            games: xk.games
-          }, `${xk.search}|${Jk}`)
+          children: (0, Ih.jsx)(Fh, {
+            player: Xh.player,
+            games: Xh.games
+          }, `${Xh.search}|${th}`)
         })]
       })
     }
-    var Dk = Ck(10532),
-      Ek = Ck(2102),
-      sk = Ck(10534),
-      Ik = Ck(10525),
-      tk = Ck(10724);
-    const Wk = Dk.p - 5;
+    var qh = Bh(10251),
+      zh = Bh(2007),
+      ch = Bh(10256),
+      Dh = Bh(10245),
+      jh = Bh(10453);
+    const eh = qh.r - 5;
 
-    function Hk(kk) {
+    function Gh(hh) {
       let {
-        canEdit: ek
-      } = kk;
+        canEdit: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), Xk = (0, Pk.l)(), Sk = (0, qk.jsxs)(qk.Fragment, {
-        children: [Ck("creatorMonetise:noGamesLink"), (0, qk.jsx)(wk.c, {
+        t: Bh
+      } = (0, kh.D)(), xh = (0, fh.l)(), Vh = (0, Ih.jsxs)(Ih.Fragment, {
+        children: [Bh("creatorMonetise:noGamesLink"), (0, Ih.jsx)(Oh.b, {
           name: "arrow-right"
         })]
       });
-      return (0, qk.jsxs)(nk.e, {
+      return (0, Ih.jsxs)(Qh.c, {
         level: 2,
         surface: "panel",
         className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, qk.jsx)(wk.c, {
+        children: [(0, Ih.jsx)(Oh.b, {
           name: "gamepad"
-        }), (0, qk.jsx)("p", {
-          children: Ck(ek ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), ek && Xk && (0, qk.jsx)("span", {
+        }), (0, Ih.jsx)("p", {
+          children: Bh(bh ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), bh && xh && (0, Ih.jsx)("span", {
           className: "StudioMonetiseLink StudioMonetiseLinkOff StudioMonetiseNoGamesLink",
-          children: Sk
-        }), ek && !Xk && (0, qk.jsx)(lk.LinkPreserveSearch, {
+          children: Vh
+        }), bh && !xh && (0, Ih.jsx)(ih.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: Ek.x.myGames,
-          children: Sk
+          to: zh.p.myGames,
+          children: Vh
         })]
       })
     }
 
-    function vk(kk) {
+    function yh(hh) {
       let {
-        game: ek
-      } = kk;
+        game: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), Xk = (0, Pk.l)(), Sk = ek.products.filter((kk => "membership" === kk.kind)).length, ik = ek.products.filter(Dk.j).length, Gk = ek.products.filter(tk.u).length;
-      return (0, qk.jsx)("li", {
-        children: (0, qk.jsxs)(lk.LinkPreserveSearch, {
+        t: Bh
+      } = (0, kh.D)(), xh = (0, fh.l)(), Vh = bh.products.filter((hh => "membership" === hh.kind)).length, vh = bh.products.filter(qh.m).length, Zh = bh.products.filter(jh.s).length;
+      return (0, Ih.jsx)("li", {
+        children: (0, Ih.jsxs)(ih.LinkPreserveSearch, {
           className: "StudioMonetiseGame",
-          to: (0, xk.i)(ek.schematicId, Xk),
-          children: [(0, qk.jsxs)("span", {
+          to: (0, Xh.g)(bh.schematicId, xh),
+          children: [(0, Ih.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, qk.jsx)("span", {
+            children: [(0, Ih.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: ek.published ? ek.name : Ck("creatorMonetise:gameDraft", {
-                name: ek.name
+              children: bh.published ? bh.name : Bh("creatorMonetise:gameDraft", {
+                name: bh.name
               })
-            }), (0, qk.jsxs)("span", {
+            }), (0, Ih.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [Ck("creatorMonetise:gameCounts", {
-                products: ek.products.length - Sk,
-                memberships: Sk
-              }), Gk > 0 && (0, qk.jsx)("span", {
+              children: [Bh("creatorMonetise:gameCounts", {
+                products: bh.products.length - Vh,
+                memberships: Vh
+              }), Zh > 0 && (0, Ih.jsx)("span", {
                 className: "StudioMonetiseGameRejected",
-                children: Ck("creatorMonetise:gameRejected", {
-                  count: Gk
+                children: Bh("creatorMonetise:gameRejected", {
+                  count: Zh
                 })
-              }), ik > 0 && (0, qk.jsx)("span", {
+              }), vh > 0 && (0, Ih.jsx)("span", {
                 className: "StudioMonetiseGameInReview",
-                children: Ck("creatorMonetise:gameInReview", {
-                  count: ik
+                children: Bh("creatorMonetise:gameInReview", {
+                  count: vh
                 })
               })]
             })]
-          }), (0, qk.jsx)(wk.c, {
+          }), (0, Ih.jsx)(Oh.b, {
             name: "arrow-right"
           })]
         })
       })
     }
 
-    function mk(kk) {
+    function Ph(hh) {
       let {
-        owner: ek,
-        justAccepted: Ck,
-        state: Xk
-      } = kk;
+        owner: bh,
+        justAccepted: Bh,
+        state: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Tk.D)(), Gk = null === ek, Vk = "loaded" === Xk.status ? Xk.data : null, Yk = null === Vk ? 0 : (0, Ik.e)(Vk);
-      return (0, qk.jsxs)(qk.Fragment, {
-        children: [Ck && (0, qk.jsxs)("div", {
+        t: Vh
+      } = (0, kh.D)(), Zh = null === bh, Rh = "loaded" === xh.status ? xh.data : null, nh = null === Rh ? 0 : (0, Dh.c)(Rh);
+      return (0, Ih.jsxs)(Ih.Fragment, {
+        children: [Bh && (0, Ih.jsxs)("div", {
           className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, qk.jsx)(wk.c, {
+          children: [(0, Ih.jsx)(Oh.b, {
             name: "circle-check"
-          }), Sk("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === ek || void 0 === ek ? void 0 : ek.tab) && (0, qk.jsxs)("div", {
+          }), Vh("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === bh || void 0 === bh ? void 0 : bh.tab) && (0, Ih.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, qk.jsx)(wk.c, {
+          children: [(0, Ih.jsx)(Oh.b, {
             name: "ban"
-          }), Sk("creatorMonetise:offForCreator")]
-        }), "loading" === Xk.status && (0, qk.jsx)("div", {
+          }), Vh("creatorMonetise:offForCreator")]
+        }), "loading" === xh.status && (0, Ih.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, qk.jsx)(ik.b, {})
-        }), "error" === Xk.status && (0, qk.jsx)("div", {
+          children: (0, Ih.jsx)(vh.c, {})
+        }), "error" === xh.status && (0, Ih.jsx)("div", {
           className: "StudioPageMessage",
-          children: Sk("creatorMonetise:productsFailed")
-        }), null !== Vk && 0 === Vk.length && (0, qk.jsx)(Hk, {
-          canEdit: Gk
-        }), null !== Vk && Vk.length > 0 && (0, qk.jsxs)(nk.e, {
+          children: Vh("creatorMonetise:productsFailed")
+        }), null !== Rh && 0 === Rh.length && (0, Ih.jsx)(Gh, {
+          canEdit: Zh
+        }), null !== Rh && Rh.length > 0 && (0, Ih.jsxs)(Qh.c, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseSection",
-          children: [(0, qk.jsxs)("h2", {
+          children: [(0, Ih.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, qk.jsx)(wk.c, {
+            children: [(0, Ih.jsx)(Oh.b, {
               name: "gamepad"
-            }), Sk(Gk ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), Gk && Yk >= Wk && (0, qk.jsxs)("div", {
+            }), Vh(Zh ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), Zh && nh >= eh && (0, Ih.jsxs)("div", {
             className: "StudioMonetiseNotice",
-            children: [(0, qk.jsx)(wk.c, {
+            children: [(0, Ih.jsx)(Oh.b, {
               name: "hourglass"
-            }), Sk("creatorMonetise:reviewCap", {
-              ...sk.d,
-              count: Yk
+            }), Vh("creatorMonetise:reviewCap", {
+              ...ch.i,
+              count: nh
             })]
-          }), (0, qk.jsx)("ul", {
+          }), (0, Ih.jsx)("ul", {
             className: "StudioMonetiseGames",
-            children: Vk.map((kk => (0, qk.jsx)(vk, {
-              game: kk
-            }, kk.schematicId)))
+            children: Rh.map((hh => (0, Ih.jsx)(yh, {
+              game: hh
+            }, hh.schematicId)))
           })]
         })]
       })
     }
-    var Ok = Ck(8626),
-      gk = Ck(10286),
-      Nk = Ck(10730);
+    var rh = Bh(8411),
+      Uh = Bh(10051),
+      Ah = Bh(10456);
 
-    function Bk(kk, ek) {
-      const Ck = new Set(kk);
-      for (const Xk of ek) Ck.add(Xk.product.schematicId);
-      return [...Ck]
+    function Mh(hh, bh) {
+      const Bh = new Set(hh);
+      for (const xh of bh) Bh.add(xh.product.schematicId);
+      return [...Bh]
     }
 
-    function Fk(kk) {
+    function Eh(hh) {
       let {
-        items: ek,
-        games: Ck
-      } = kk;
-      return Ck.flatMap((kk => {
-        const Ck = ek.filter((ek => ek.product.schematicId === kk));
-        return 0 === Ck.length ? [] : [{
-          schematicId: kk,
-          items: Ck
+        items: bh,
+        games: Bh
+      } = hh;
+      return Bh.flatMap((hh => {
+        const Bh = bh.filter((bh => bh.product.schematicId === hh));
+        return 0 === Bh.length ? [] : [{
+          schematicId: hh,
+          items: Bh
         }]
       }))
     }
 
-    function ke(kk) {
-      var ek;
+    function uh(hh) {
+      var bh;
       let {
-        schematicId: Ck,
-        items: Xk
-      } = kk;
-      return null !== (ek = Xk[0].gameName) && void 0 !== ek ? ek : Ck
+        schematicId: Bh,
+        items: xh
+      } = hh;
+      return null !== (bh = xh[0].gameName) && void 0 !== bh ? bh : Bh
     }
 
-    function ee(kk) {
+    function hb(hh) {
       let {
-        items: ek,
-        gamesWithMore: Ck,
-        cursor: Xk
-      } = kk;
+        items: bh,
+        gamesWithMore: Bh,
+        cursor: xh
+      } = hh;
       return {
-        games: Fk({
-          items: ek,
-          games: Bk([], ek)
-        }).map((kk => ({
-          ...kk,
-          more: Ck.includes(kk.schematicId) ? {
+        games: Eh({
+          items: bh,
+          games: Mh([], bh)
+        }).map((hh => ({
+          ...hh,
+          more: Bh.includes(hh.schematicId) ? {
             from: null
           } : null
         }))),
-        cursor: Xk
+        cursor: xh
       }
     }
-    var Ce = Ck(10411),
-      Xe = Ck(10737),
-      Se = Ck(10766);
+    var bb = Bh(10166),
+      Bb = Bh(10460),
+      xb = Bh(10488);
 
-    function oe() {}
-    const Te = (0, Xk.memo)((function(kk) {
-      var ek, Ck;
+    function Vb() {}
+    const kb = (0, xh.memo)((function(hh) {
+      var bh, Bh;
       let {
-        game: Xk,
-        counts: Sk,
-        players: ik,
-        assets: Gk,
-        review: Vk,
-        footer: Yk
-      } = kk;
+        game: xh,
+        counts: Vh,
+        players: vh,
+        assets: Zh,
+        review: Rh,
+        footer: nh
+      } = hh;
       const {
-        t: dk
-      } = (0, Tk.D)(), {
-        schematicId: uk,
-        items: Kk
-      } = Xk, [{
-        product: Qk,
-        ownerName: Jk
-      }] = Kk, Pk = void 0 !== Vk, ck = (null !== (ek = null === Sk || void 0 === Sk ? void 0 : Sk.sold) && void 0 !== ek ? ek : 0) > 0 || Kk.some((kk => "product" === kk.product.kind && null !== kk.product.live));
-      return (0, qk.jsxs)("li", {
+        t: oh
+      } = (0, kh.D)(), {
+        schematicId: Wh,
+        items: Th
+      } = xh, [{
+        product: Hh,
+        ownerName: th
+      }] = Th, fh = void 0 !== Rh, Kh = (null !== (bh = null === Vh || void 0 === Vh ? void 0 : Vh.sold) && void 0 !== bh ? bh : 0) > 0 || Th.some((hh => "product" === hh.product.kind && null !== hh.product.live));
+      return (0, Ih.jsxs)("li", {
         className: "StudioMonetiseProductGame",
-        children: [(0, qk.jsxs)("div", {
+        children: [(0, Ih.jsxs)("div", {
           className: "StudioMonetiseProductGameHead",
-          children: [(0, qk.jsxs)(lk.LinkPreserveSearch, {
+          children: [(0, Ih.jsxs)(ih.LinkPreserveSearch, {
             className: "StudioMonetiseLink StudioMonetiseArrowLink",
-            to: (0, xk.i)(uk),
-            children: [dk("creatorMonetise:queueOpen", {
-              game: ke(Xk),
-              creator: null !== Jk && void 0 !== Jk ? Jk : Qk.ownerDbId
-            }), (0, qk.jsx)(wk.c, {
+            to: (0, Xh.g)(Wh),
+            children: [oh("creatorMonetise:queueOpen", {
+              game: uh(xh),
+              creator: null !== th && void 0 !== th ? th : Hh.ownerDbId
+            }), (0, Ih.jsx)(Oh.b, {
               name: "arrow-right"
             })]
-          }), (0, qk.jsxs)("div", {
+          }), (0, Ih.jsxs)("div", {
             className: "StudioMonetiseProductGameSide",
-            children: [null !== ik && (0, qk.jsx)(Ce.d, {
-              ccu: ik
-            }), ck && (0, qk.jsx)(Se.b, {
-              schematicId: uk,
-              name: ke(Xk),
-              count: null !== (Ck = null === Sk || void 0 === Sk ? void 0 : Sk.sold) && void 0 !== Ck ? Ck : null
+            children: [null !== vh && (0, Ih.jsx)(bb.e, {
+              ccu: vh
+            }), Kh && (0, Ih.jsx)(xb.e, {
+              schematicId: Wh,
+              name: uh(xh),
+              count: null !== (Bh = null === Vh || void 0 === Vh ? void 0 : Vh.sold) && void 0 !== Bh ? Bh : null
             })]
           })]
-        }), (0, qk.jsx)("ul", {
+        }), (0, Ih.jsx)("ul", {
           className: "CreatorProductRows",
-          children: Kk.map((kk => {
-            var ek, Ck, Xk;
-            const Tk = null === Sk || void 0 === Sk ? void 0 : Sk.bySku.find((ek => {
+          children: Th.map((hh => {
+            var bh, Bh, xh;
+            const kh = null === Vh || void 0 === Vh ? void 0 : Vh.bySku.find((bh => {
               let {
-                sku: Ck
-              } = ek;
-              return Ck === kk.product.sku
+                sku: Bh
+              } = bh;
+              return Bh === hh.product.sku
             }));
-            return (0, qk.jsx)(Xe.b, {
-              product: kk.product,
-              count: null === Sk ? null : null !== (ek = null === Tk || void 0 === Tk ? void 0 : Tk.count) && void 0 !== ek ? ek : 0,
-              assets: Gk,
-              isDeveloper: Pk,
-              onProduct: null !== (Ck = null === Vk || void 0 === Vk ? void 0 : Vk.onProduct) && void 0 !== Ck ? Ck : oe,
-              onDeleted: null !== (Xk = null === Vk || void 0 === Vk ? void 0 : Vk.onDeleted) && void 0 !== Xk ? Xk : oe,
-              inReviewQueue: Pk
-            }, kk.product.sku)
+            return (0, Ih.jsx)(Bb.e, {
+              product: hh.product,
+              count: null === Vh ? null : null !== (bh = null === kh || void 0 === kh ? void 0 : kh.count) && void 0 !== bh ? bh : 0,
+              assets: Zh,
+              isDeveloper: fh,
+              onProduct: null !== (Bh = null === Rh || void 0 === Rh ? void 0 : Rh.onProduct) && void 0 !== Bh ? Bh : Vb,
+              onDeleted: null !== (xh = null === Rh || void 0 === Rh ? void 0 : Rh.onDeleted) && void 0 !== xh ? xh : Vb,
+              inReviewQueue: fh
+            }, hh.product.sku)
           }))
-        }), Yk]
+        }), nh]
       })
     }));
 
-    function we(kk) {
+    function Ob(hh) {
       let {
-        icon: ek,
-        title: Ck,
-        failed: Xk,
-        empty: Sk,
-        more: Tk,
-        status: Vk,
-        hasGames: Yk,
-        loadingMore: dk,
-        onMore: uk,
-        children: Kk
-      } = kk;
-      return (0, qk.jsxs)(nk.e, {
+        icon: bh,
+        title: Bh,
+        failed: xh,
+        empty: Vh,
+        more: kh,
+        status: Rh,
+        hasGames: nh,
+        loadingMore: oh,
+        onMore: Wh,
+        children: Th
+      } = hh;
+      return (0, Ih.jsxs)(Qh.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseProductsByGame",
-        children: [(0, qk.jsxs)("h2", {
+        children: [(0, Ih.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, qk.jsx)(wk.c, {
-            name: ek
-          }), Ck]
-        }), "loading" === Vk && (0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)(Oh.b, {
+            name: bh
+          }), Bh]
+        }), "loading" === Rh && (0, Ih.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, qk.jsx)(ik.b, {})
-        }), "error" === Vk && (0, qk.jsx)("div", {
+          children: (0, Ih.jsx)(vh.c, {})
+        }), "error" === Rh && (0, Ih.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Xk
-        }), "loaded" === Vk && !Yk && null === uk && (0, qk.jsx)("div", {
+          children: xh
+        }), "loaded" === Rh && !nh && null === Wh && (0, Ih.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Sk
-        }), Yk && (0, qk.jsx)("ul", {
+          children: Vh
+        }), nh && (0, Ih.jsx)("ul", {
           className: "StudioMonetiseProductGames",
-          children: Kk
-        }), null !== uk && (0, qk.jsx)(Gk.d, {
+          children: Th
+        }), null !== Wh && (0, Ih.jsx)(Zh.c, {
           className: "StudioMonetiseProductsMore",
-          loading: dk,
-          onClick: uk,
-          children: Tk
+          loading: oh,
+          onClick: Wh,
+          children: kh
         })]
       })
     }
-    var ie = Ck(1874);
+    var vb = Bh(1804);
 
-    function Ge(kk) {
-      const [ek, Ck] = (0, Xk.useState)(!1);
-      return [ek, (0, Xk.useCallback)((ek => {
-        Ck(!0), ek.catch((ek => {
-          console.error(`Failed to load more: ${kk}`, ek), ie.NotificationProvider.showAlertPopup({
-            title: kk
+    function Zb(hh) {
+      const [bh, Bh] = (0, xh.useState)(!1);
+      return [bh, (0, xh.useCallback)((bh => {
+        Bh(!0), bh.catch((bh => {
+          console.error(`Failed to load more: ${hh}`, bh), vb.NotificationProvider.showAlertPopup({
+            title: hh
           })
         })).finally((() => {
-          Ck(!1)
+          Bh(!1)
         }))
-      }), [kk])]
+      }), [hh])]
     }
-    const Ve = 1500;
+    const Rb = 1500;
 
-    function Ye(kk) {
+    function nb(hh) {
       const {
-        userContext: ek,
-        isUserContextUpdating: Ck
-      } = (0, Yk.b)(), [Sk, Tk] = (0, Xk.useState)(0), [wk, ik] = (0, Xk.useState)(0);
-      (0, Xk.useEffect)((() => {
-        const kk = setTimeout((() => {
-          ik(Sk)
-        }), Ve);
+        userContext: bh,
+        isUserContextUpdating: Bh
+      } = (0, nh.e)(), [Vh, kh] = (0, xh.useState)(0), [Oh, vh] = (0, xh.useState)(0);
+      (0, xh.useEffect)((() => {
+        const hh = setTimeout((() => {
+          vh(Vh)
+        }), Rb);
         return () => {
-          clearTimeout(kk)
+          clearTimeout(hh)
         }
-      }), [Sk]);
-      const [Gk, Vk] = (0, gk.i)((async () => ee(await (0, Jk.w)(ek, null))), [ek, wk], kk && !Ck, "Failed to load creator products on sale", {
+      }), [Vh]);
+      const [Zh, Rh] = (0, Uh.g)((async () => hb(await (0, th.v)(bh, null))), [bh, Oh], hh && !Bh, "Failed to load creator products on sale", {
         keepOnReload: () => !0,
         keepOnFailedReload: !0
-      }), dk = (0, Xk.useCallback)((async kk => {
-        const Ck = await (0, Jk.w)(ek, kk);
-        Vk((ek => function(kk, ek, Ck) {
-          if (kk.cursor !== ek) return kk;
+      }), oh = (0, xh.useCallback)((async hh => {
+        const Bh = await (0, th.v)(bh, hh);
+        Rh((bh => function(hh, bh, Bh) {
+          if (hh.cursor !== bh) return hh;
           const {
-            games: Xk,
-            cursor: Sk
-          } = ee(Ck);
+            games: xh,
+            cursor: Vh
+          } = hb(Bh);
           return {
-            games: [...kk.games, ...Xk],
-            cursor: Sk
+            games: [...hh.games, ...xh],
+            cursor: Vh
           }
-        }(ek, kk, Ck)))
-      }), [ek, Vk]), uk = (0, Xk.useCallback)((async (kk, Ck) => {
-        const Xk = await (0, Jk.w)(ek, Ck, kk);
-        Vk((ek => function(kk, ek, Ck, Xk) {
-          const Sk = kk.games.flatMap((kk => {
-            var Sk;
-            if (kk.schematicId !== ek || (null === (Sk = kk.more) || void 0 === Sk ? void 0 : Sk.from) !== Ck) return [kk];
-            const Tk = null === Ck ? Xk.items : [...kk.items, ...Xk.items];
-            return 0 === Tk.length ? [] : [{
-              schematicId: ek,
-              items: Tk,
-              more: null === Xk.cursor ? null : {
-                from: Xk.cursor
+        }(bh, hh, Bh)))
+      }), [bh, Rh]), Wh = (0, xh.useCallback)((async (hh, Bh) => {
+        const xh = await (0, th.v)(bh, Bh, hh);
+        Rh((bh => function(hh, bh, Bh, xh) {
+          const Vh = hh.games.flatMap((hh => {
+            var Vh;
+            if (hh.schematicId !== bh || (null === (Vh = hh.more) || void 0 === Vh ? void 0 : Vh.from) !== Bh) return [hh];
+            const kh = null === Bh ? xh.items : [...hh.items, ...xh.items];
+            return 0 === kh.length ? [] : [{
+              schematicId: bh,
+              items: kh,
+              more: null === xh.cursor ? null : {
+                from: xh.cursor
               }
             }]
           }));
           return {
-            ...kk,
-            games: Sk
+            ...hh,
+            games: Vh
           }
-        }(ek, kk, Ck, Xk)))
-      }), [ek, Vk]), Kk = (0, Xk.useCallback)((() => {
-        Tk((kk => kk + 1))
+        }(bh, hh, Bh, xh)))
+      }), [bh, Rh]), Th = (0, xh.useCallback)((() => {
+        kh((hh => hh + 1))
       }), []);
-      return (0, Xk.useMemo)((() => ({
-        state: Gk,
-        loadMoreGames: dk,
-        loadMoreOfGame: uk,
-        onReviewed: Kk
-      })), [Gk, dk, uk, Kk])
+      return (0, xh.useMemo)((() => ({
+        state: Zh,
+        loadMoreGames: oh,
+        loadMoreOfGame: Wh,
+        onReviewed: Th
+      })), [Zh, oh, Wh, Th])
     }
-    const de = (0, Xk.memo)((function(kk) {
+    const ob = (0, xh.memo)((function(hh) {
         let {
-          game: ek,
-          counts: Ck,
-          players: Xk,
-          assets: Sk,
-          loadMoreOfGame: wk
-        } = kk;
+          game: bh,
+          counts: Bh,
+          players: xh,
+          assets: Vh,
+          loadMoreOfGame: Oh
+        } = hh;
         const {
-          t: ik
-        } = (0, Tk.D)(), [Vk, Yk] = Ge("creatorMonetise:onSaleFailed"), {
-          schematicId: dk,
-          more: uk
-        } = ek;
-        return (0, qk.jsx)(Te, {
-          game: ek,
-          counts: Ck,
-          players: Xk,
-          assets: Sk,
-          footer: null !== uk && (0, qk.jsx)(Gk.d, {
+          t: vh
+        } = (0, kh.D)(), [Rh, nh] = Zb("creatorMonetise:onSaleFailed"), {
+          schematicId: oh,
+          more: Wh
+        } = bh;
+        return (0, Ih.jsx)(kb, {
+          game: bh,
+          counts: Bh,
+          players: xh,
+          assets: Vh,
+          footer: null !== Wh && (0, Ih.jsx)(Zh.c, {
             className: "StudioMonetiseProductsMore",
-            loading: Vk,
+            loading: Rh,
             onClick: () => {
-              Yk(wk(dk, uk.from))
+              nh(Oh(oh, Wh.from))
             },
-            children: ik("creatorMonetise:onSaleMoreOfGame", {
-              game: ke(ek)
+            children: vh("creatorMonetise:onSaleMoreOfGame", {
+              game: uh(bh)
             })
           })
         })
       })),
-      ue = (0, Xk.memo)((function(kk) {
+      Wb = (0, xh.memo)((function(hh) {
         let {
           load: {
-            state: ek,
-            loadMoreGames: Ck,
-            loadMoreOfGame: Xk
+            state: bh,
+            loadMoreGames: Bh,
+            loadMoreOfGame: xh
           }
-        } = kk;
+        } = hh;
         const {
-          t: Sk
-        } = (0, Tk.D)(), wk = (0, Ok.e)(), [ik, Gk] = Ge("creatorMonetise:onSaleFailed"), Vk = "loaded" === ek.status ? ek.data.games : [], Yk = "loaded" === ek.status ? ek.data.cursor : null, dk = (0, Nk.i)(Vk);
-        return (0, qk.jsx)(we, {
+          t: Vh
+        } = (0, kh.D)(), Oh = (0, rh.c)(), [vh, Zh] = Zb("creatorMonetise:onSaleFailed"), Rh = "loaded" === bh.status ? bh.data.games : [], nh = "loaded" === bh.status ? bh.data.cursor : null, oh = (0, Ah.e)(Rh);
+        return (0, Ih.jsx)(Ob, {
           icon: "store",
-          title: Sk("creatorMonetise:onSaleTitle"),
-          failed: Sk("creatorMonetise:onSaleFailed"),
-          empty: Sk("creatorMonetise:onSaleEmpty"),
-          more: Sk("creatorMonetise:onSaleMoreGames"),
-          status: ek.status,
-          hasGames: Vk.length > 0,
-          loadingMore: ik,
-          onMore: null === Yk ? null : () => {
-            Gk(Ck(Yk))
+          title: Vh("creatorMonetise:onSaleTitle"),
+          failed: Vh("creatorMonetise:onSaleFailed"),
+          empty: Vh("creatorMonetise:onSaleEmpty"),
+          more: Vh("creatorMonetise:onSaleMoreGames"),
+          status: bh.status,
+          hasGames: Rh.length > 0,
+          loadingMore: vh,
+          onMore: null === nh ? null : () => {
+            Zh(Bh(nh))
           },
-          children: Vk.map((kk => (0, qk.jsx)(de, {
-            game: kk,
-            ...dk(kk.schematicId),
-            assets: wk,
-            loadMoreOfGame: Xk
-          }, kk.schematicId)))
+          children: Rh.map((hh => (0, Ih.jsx)(ob, {
+            game: hh,
+            ...oh(hh.schematicId),
+            assets: Oh,
+            loadMoreOfGame: xh
+          }, hh.schematicId)))
         })
       }));
-    var Ke = Ck(1363),
-      Qe = Ck.n(Ke),
-      Je = Ck(1369),
-      Pe = Ck(3101),
-      xe = Ck(4702),
-      ce = Ck(3402);
-    const Ae = [{
+    var Tb = Bh(1326),
+      Hb = Bh.n(Tb),
+      tb = Bh(1334),
+      fb = Bh(2973),
+      Xb = Bh(4803),
+      Kb = Bh(3928);
+    const mb = [{
       id: "Products",
-      icon: (0, qk.jsx)("img", {
-        src: ce.b[0],
+      icon: (0, Ih.jsx)("img", {
+        src: Kb.c[0],
         alt: "",
         draggable: !1
       }),
@@ -695,173 +695,173 @@ export const modules = {
       bodyKey: "creatorMonetise:productsBody"
     }, {
       id: "Memberships",
-      icon: (0, qk.jsx)(xe.d, {}),
+      icon: (0, Ih.jsx)(Xb.f, {}),
       titleKey: "creatorMonetise:membershipsTitle",
       bodyKey: "creatorMonetise:membershipsBody"
     }];
 
-    function ye() {
+    function wb() {
       const {
-        t: kk
-      } = (0, Tk.D)(), {
-        userContext: ek
-      } = (0, Yk.b)(), Ck = (0, Pk.l)(), Xk = ek.isLoggedIn();
-      return (0, qk.jsx)(Gk._, {
+        t: hh
+      } = (0, kh.D)(), {
+        userContext: bh
+      } = (0, nh.e)(), Bh = (0, fh.l)(), xh = bh.isLoggedIn();
+      return (0, Ih.jsx)(Zh._, {
         className: "StudioMonetiseFix",
-        disabled: Ck,
-        onClick: Ck ? void 0 : () => {
-          Xk ? Je.g.openAccountSettings() : (0, Pe.f)({
+        disabled: Bh,
+        onClick: Bh ? void 0 : () => {
+          xh ? tb.f.openAccountSettings() : (0, fb.e)({
             titleKey: "creatorMonetise:logInTitle"
           })
         },
-        children: kk(Xk ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+        children: hh(xh ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
       })
     }
 
-    function Ue() {
+    function lb() {
       const {
-        t: kk
-      } = (0, Tk.D)(), ek = (0, Pk.l)();
-      return (0, qk.jsx)(Gk._, {
+        t: hh
+      } = (0, kh.D)(), bh = (0, fh.l)();
+      return (0, Ih.jsx)(Zh._, {
         className: "StudioMonetiseFix",
-        disabled: ek,
-        href: Ek.x.myGames,
+        disabled: bh,
+        href: zh.p.myGames,
         onClick: () => {
-          (0, lk.navigatePreserveSearch)(Ek.x.myGames)
+          (0, ih.navigatePreserveSearch)(zh.p.myGames)
         },
-        children: kk("studio:myGames")
+        children: hh("studio:myGames")
       })
     }
 
-    function Re(kk) {
+    function Cb(hh) {
       let {
-        status: ek,
-        isOwn: Ck
-      } = kk;
+        status: bh,
+        isOwn: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, Tk.D)();
-      return (0, qk.jsx)("ul", {
+        t: xh
+      } = (0, kh.D)();
+      return (0, Ih.jsx)("ul", {
         className: "StudioMonetiseRequirementList",
-        children: Qk.g.map((kk => {
-          const Sk = ek.requirements[kk];
-          return (0, qk.jsxs)(nk.e, {
+        children: Hh.h.map((hh => {
+          const Vh = bh.requirements[hh];
+          return (0, Ih.jsxs)(Qh.c, {
             level: 2,
             surface: "card",
             as: "li",
-            className: Qe()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: Sk
+            className: Hb()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: Vh
             }),
-            children: [(0, qk.jsx)("span", {
+            children: [(0, Ih.jsx)("span", {
               className: "StudioMonetiseRequirementIcon",
-              children: (0, qk.jsx)(wk.c, {
-                name: Sk ? "check" : "xmark"
+              children: (0, Ih.jsx)(Oh.b, {
+                name: Vh ? "check" : "xmark"
               })
-            }), (0, qk.jsxs)("div", {
+            }), (0, Ih.jsxs)("div", {
               className: "StudioMonetiseRequirementText",
-              children: [(0, qk.jsx)("div", {
+              children: [(0, Ih.jsx)("div", {
                 className: "StudioMonetiseRequirementTitle",
-                children: Xk(`creatorMonetise:${kk}`)
-              }), !Sk && (0, qk.jsx)("div", {
+                children: xh(`creatorMonetise:${hh}`)
+              }), !Vh && (0, Ih.jsx)("div", {
                 className: "StudioMonetiseRequirementHow",
-                children: Xk(`creatorMonetise:${kk}How`)
+                children: xh(`creatorMonetise:${hh}How`)
               })]
-            }), !Sk && Ck && "accountLogin" === kk && (0, qk.jsx)(ye, {}), !Sk && Ck && "creatorRank" === kk && (0, qk.jsx)(Ue, {})]
-          }, kk)
+            }), !Vh && Bh && "accountLogin" === hh && (0, Ih.jsx)(wb, {}), !Vh && Bh && "creatorRank" === hh && (0, Ih.jsx)(lb, {})]
+          }, hh)
         }))
       })
     }
 
-    function le(kk) {
+    function ib(hh) {
       let {
-        status: ek,
-        isOwn: Ck,
-        onAccepted: Sk
-      } = kk;
+        status: bh,
+        isOwn: Bh,
+        onAccepted: Vh
+      } = hh;
       const {
-        t: ik
-      } = (0, Tk.D)(), [Vk, Yk] = (0, Xk.useState)(!1), dk = null !== ek.agreement, Kk = (0, Pk.l)(), {
-        unmetCount: Jk,
-        canAccept: xk
-      } = (0, Qk.u)(ek, Ck && !Kk), ck = function(kk) {
-        return 0 === kk ? null : 1 === kk ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
-      }(Jk);
-      return (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsxs)(nk.e, {
+        t: vh
+      } = (0, kh.D)(), [Rh, nh] = (0, xh.useState)(!1), oh = null !== bh.agreement, Th = (0, fh.l)(), {
+        unmetCount: th,
+        canAccept: Xh
+      } = (0, Hh.v)(bh, Bh && !Th), Kh = function(hh) {
+        return 0 === hh ? null : 1 === hh ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(th);
+      return (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsxs)(Qh.c, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseOnboarding",
-          children: [(0, qk.jsx)(Gk.N, {}), (0, qk.jsxs)("header", {
+          children: [(0, Ih.jsx)(Zh.K, {}), (0, Ih.jsxs)("header", {
             className: "StudioMonetiseHero",
-            children: [(0, qk.jsx)("span", {
+            children: [(0, Ih.jsx)("span", {
               className: "StudioMonetiseHeroIcon",
-              children: (0, qk.jsx)(wk.c, {
+              children: (0, Ih.jsx)(Oh.b, {
                 name: "sparkle"
               })
-            }), (0, qk.jsx)("h1", {
+            }), (0, Ih.jsx)("h1", {
               className: "StudioMonetiseHeroTitle",
-              children: Ck ? ik("creatorMonetise:onboardingTitle") : (0, Qk.o)(ik, ek)
+              children: Bh ? vh("creatorMonetise:onboardingTitle") : (0, Hh.q)(vh, bh)
             })]
-          }), (0, qk.jsx)("ul", {
+          }), (0, Ih.jsx)("ul", {
             className: "StudioMonetisePerks",
-            children: Ae.map((kk => {
+            children: mb.map((hh => {
               let {
-                id: ek,
-                icon: Ck,
-                titleKey: Xk,
-                bodyKey: Sk
-              } = kk;
-              return (0, qk.jsxs)(nk.e, {
+                id: bh,
+                icon: Bh,
+                titleKey: xh,
+                bodyKey: Vh
+              } = hh;
+              return (0, Ih.jsxs)(Qh.c, {
                 level: 2,
                 surface: "card",
                 as: "li",
                 className: "StudioMonetisePerk",
-                children: [(0, qk.jsx)("span", {
+                children: [(0, Ih.jsx)("span", {
                   className: "StudioMonetisePerkIcon",
-                  children: Ck
-                }), (0, qk.jsx)("h2", {
+                  children: Bh
+                }), (0, Ih.jsx)("h2", {
                   className: "StudioMonetisePerkTitle",
-                  children: ik(Xk)
-                }), (0, qk.jsx)("p", {
+                  children: vh(xh)
+                }), (0, Ih.jsx)("p", {
                   className: "StudioMonetisePerkBody",
-                  children: ik(Sk)
+                  children: vh(Vh)
                 })]
-              }, ek)
+              }, bh)
             }))
-          }), Ck && dk && (0, qk.jsx)("p", {
+          }), Bh && oh && (0, Ih.jsx)("p", {
             className: "StudioMonetiseReaccept",
-            children: ik("creatorMonetise:reacceptLine")
-          }), !dk && (Jk > 0 || !Ck) && (0, qk.jsx)(Re, {
-            status: ek,
-            isOwn: Ck
-          }), Ck && (0, qk.jsx)("div", {
+            children: vh("creatorMonetise:reacceptLine")
+          }), !oh && (th > 0 || !Bh) && (0, Ih.jsx)(Cb, {
+            status: bh,
+            isOwn: Bh
+          }), Bh && (0, Ih.jsx)("div", {
             className: "StudioMonetiseAcceptRow",
-            children: (0, qk.jsxs)(Gk.i, {
+            children: (0, Ih.jsxs)(Zh.l, {
               className: "StudioMonetiseAccept",
-              disabled: !xk,
-              onClick: Kk ? void 0 : () => {
-                Yk(!0)
+              disabled: !Xh,
+              onClick: Th ? void 0 : () => {
+                nh(!0)
               },
-              children: [(0, qk.jsx)(wk.c, {
-                name: 0 === Jk ? Qk.r.icon : "lock"
-              }), ik(null !== ck && void 0 !== ck ? ck : Qk.r.labelKey)]
+              children: [(0, Ih.jsx)(Oh.b, {
+                name: 0 === th ? Hh.s.icon : "lock"
+              }), vh(null !== Kh && void 0 !== Kh ? Kh : Hh.s.labelKey)]
             })
           })]
-        }), Vk && (0, qk.jsx)(uk.c, {
+        }), Rh && (0, Ih.jsx)(Wh.b, {
           close: () => {
-            Yk(!1)
+            nh(!1)
           },
           mode: {
             kind: "accept",
-            onAccepted: Sk
+            onAccepted: Vh
           }
         })]
       })
     }
-    var pe = Ck(1876),
-      ne = Ck(8788);
-    const fe = [{
+    var Yb = Bh(1806),
+      Qb = Bh(8547);
+    const Lb = [{
       icon: "store",
       key: "creatorPayout:helpStores"
     }, {
@@ -875,66 +875,66 @@ export const modules = {
       key: "creatorPayout:helpTeam"
     }];
 
-    function Ze() {
+    function pb() {
       const {
-        t: kk
-      } = (0, Tk.D)(), [ek, Ck] = (0, Xk.useState)(!1), Sk = () => {
-        Ck(!1)
+        t: hh
+      } = (0, kh.D)(), [bh, Bh] = (0, xh.useState)(!1), Vh = () => {
+        Bh(!1)
       };
-      return (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsx)("button", {
+      return (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsx)("button", {
           type: "button",
           className: "CreatorPayoutHelpButton",
-          "aria-label": kk("creatorPayout:help"),
+          "aria-label": hh("creatorPayout:help"),
           onClick: () => {
-            Ck(!0)
+            Bh(!0)
           },
-          children: (0, qk.jsx)(wk.c, {
+          children: (0, Ih.jsx)(Oh.b, {
             name: "circle-question"
           })
-        }), ek && (0, qk.jsx)(pe.j, {
-          close: Sk,
+        }), bh && (0, Ih.jsx)(Yb.h, {
+          close: Vh,
           exitButton: !0,
           tone: "neutral",
           title: "creatorPayout:helpTitle",
           className: "CreatorPayoutHelpPopup",
           confirm: {
             text: "creatorPayout:gotIt",
-            onClick: Sk
+            onClick: Vh
           },
-          children: (0, qk.jsxs)(ne.c, {
+          children: (0, Ih.jsxs)(Qb.d, {
             className: "CreatorPayoutHelpBody",
-            children: [(0, qk.jsx)("p", {
-              children: kk("creatorPayout:helpIntro")
-            }), (0, qk.jsx)("ul", {
-              children: fe.map((ek => {
+            children: [(0, Ih.jsx)("p", {
+              children: hh("creatorPayout:helpIntro")
+            }), (0, Ih.jsx)("ul", {
+              children: Lb.map((bh => {
                 let {
-                  icon: Ck,
-                  key: Xk
-                } = ek;
-                return (0, qk.jsxs)("li", {
-                  children: [(0, qk.jsx)(wk.c, {
-                    name: Ck
-                  }), kk(Xk)]
-                }, Xk)
+                  icon: Bh,
+                  key: xh
+                } = bh;
+                return (0, Ih.jsxs)("li", {
+                  children: [(0, Ih.jsx)(Oh.b, {
+                    name: Bh
+                  }), hh(xh)]
+                }, xh)
               }))
-            }), (0, qk.jsx)("p", {
+            }), (0, Ih.jsx)("p", {
               className: "CreatorPayoutHelpYours",
-              children: kk("creatorPayout:helpYours")
-            }), (0, qk.jsx)("p", {
+              children: hh("creatorPayout:helpYours")
+            }), (0, Ih.jsx)("p", {
               className: "CreatorPayoutHelpSmall",
-              children: kk("creatorPayout:helpDiscounts")
+              children: hh("creatorPayout:helpDiscounts")
             })]
           })
         })]
       })
     }
-    var ae = Ck(7897);
-    const qe = 110.01100110011001,
-      be = qe / .23,
-      re = 5.99;
-    const Me = [50, 100, 150, 250, 500, 750, 1e3],
-      je = [{
+    var db = Bh(7666);
+    const Ib = 110.01100110011001,
+      Jb = Ib / .23,
+      Sb = 5.99;
+    const ab = [50, 100, 150, 250, 500, 750, 1e3],
+      Nb = [{
         fromUsd: 1e3,
         stepUsd: 250
       }, {
@@ -942,230 +942,230 @@ export const modules = {
         stepUsd: 1e3
       }];
 
-    function Le(kk) {
-      const ek = Me.find((ek => ek > kk));
-      if (void 0 !== ek) return ek;
+    function gb(hh) {
+      const bh = ab.find((bh => bh > hh));
+      if (void 0 !== bh) return bh;
       const {
-        fromUsd: Ck,
-        stepUsd: Xk
-      } = je.reduce(((ek, Ck) => Ck.fromUsd <= kk ? Ck : ek));
-      return Ck + (Math.floor((kk - Ck) / Xk) + 1) * Xk
+        fromUsd: Bh,
+        stepUsd: xh
+      } = Nb.reduce(((bh, Bh) => Bh.fromUsd <= hh ? Bh : bh));
+      return Bh + (Math.floor((hh - Bh) / xh) + 1) * xh
     }
 
-    function ze(kk) {
-      return Math.round(kk * be)
+    function Fb(hh) {
+      return Math.round(hh * Jb)
     }
 
-    function he(kk) {
-      const ek = [];
-      for (let Ck = Le(0);; Ck = Le(Ck)) {
-        const Xk = ze(Ck),
-          Sk = kk >= Xk;
-        if (ek.push({
-            payoutUsd: Ck,
-            barSuperGems: Xk,
-            reached: Sk
-          }), !Sk) return ek
+    function sb(hh) {
+      const bh = [];
+      for (let Bh = gb(0);; Bh = gb(Bh)) {
+        const xh = Fb(Bh),
+          Vh = hh >= xh;
+        if (bh.push({
+            payoutUsd: Bh,
+            barSuperGems: xh,
+            reached: Vh
+          }), !Vh) return bh
       }
     }
-    var De = Ck(2713),
-      Ee = Ck(10777);
-    const se = {
+    var qb = Bh(2598),
+      zb = Bh(10503);
+    const cb = {
       superGems: 0,
       memberCoreDays: 0,
       barPosition: 0,
       rolledOver: 0,
       periodStart: null,
-      milestones: he(0),
+      milestones: sb(0),
       transactions: []
     };
 
-    function Ie(kk, ek) {
+    function Db(hh, bh) {
       let {
-        visible: Ck,
-        fading: Xk
-      } = ek;
+        visible: Bh,
+        fading: xh
+      } = bh;
       const {
-        milestones: Sk,
-        rolledOver: Tk,
-        barPosition: wk
-      } = kk, ik = Sk.length - 1, Gk = Math.max(0, ik - (Ck - 1)), Vk = 0 === Gk ? 0 : Sk[Gk - 1].payoutUsd, Yk = 0 === Gk ? 0 : Sk[Gk - 1].barSuperGems, dk = Ck + Xk, uk = [];
-      for (let lk = Gk, pk = Vk; uk.length < dk; lk++) {
-        var Kk, Qk;
-        const kk = lk < Sk.length ? Sk[lk] : null;
-        pk = null !== (Kk = null === kk || void 0 === kk ? void 0 : kk.payoutUsd) && void 0 !== Kk ? Kk : Le(pk);
-        const ek = lk < ik ? "reached" : lk === ik ? "next" : "ahead",
-          Xk = Math.max(0, uk.length + 1 - Ck);
-        uk.push({
-          usd: pk,
-          barSuperGems: null !== (Qk = null === kk || void 0 === kk ? void 0 : kk.barSuperGems) && void 0 !== Qk ? Qk : ze(pk),
-          state: ek,
-          distance: Xk
+        milestones: Vh,
+        rolledOver: kh,
+        barPosition: Oh
+      } = hh, vh = Vh.length - 1, Zh = Math.max(0, vh - (Bh - 1)), Rh = 0 === Zh ? 0 : Vh[Zh - 1].payoutUsd, nh = 0 === Zh ? 0 : Vh[Zh - 1].barSuperGems, oh = Bh + xh, Wh = [];
+      for (let ih = Zh, Yh = Rh; Wh.length < oh; ih++) {
+        var Th, Hh;
+        const hh = ih < Vh.length ? Vh[ih] : null;
+        Yh = null !== (Th = null === hh || void 0 === hh ? void 0 : hh.payoutUsd) && void 0 !== Th ? Th : gb(Yh);
+        const bh = ih < vh ? "reached" : ih === vh ? "next" : "ahead",
+          xh = Math.max(0, Wh.length + 1 - Bh);
+        Wh.push({
+          usd: Yh,
+          barSuperGems: null !== (Hh = null === hh || void 0 === hh ? void 0 : hh.barSuperGems) && void 0 !== Hh ? Hh : Fb(Yh),
+          state: bh,
+          distance: xh
         })
       }
-      const Jk = kk => {
-          let ek = Yk;
-          for (const [Ck, Xk] of uk.entries()) {
-            if (kk < Xk.barSuperGems) return (0, De.b)((Ck + (kk - ek) / (Xk.barSuperGems - ek)) / dk, 0, 1);
-            ek = Xk.barSuperGems
+      const th = hh => {
+          let bh = nh;
+          for (const [Bh, xh] of Wh.entries()) {
+            if (hh < xh.barSuperGems) return (0, qb.b)((Bh + (hh - bh) / (xh.barSuperGems - bh)) / oh, 0, 1);
+            bh = xh.barSuperGems
           }
           return 1
         },
-        Pk = Jk(wk),
-        xk = Math.min(Pk, Jk(Tk)),
-        ck = Math.max(0, kk.superGems),
-        Ak = (yk = kk.memberCoreDays, Math.round(yk * re * qe / 7));
-      var yk;
-      const Uk = ck + Ak === 0 ? 0 : Ak / (ck + Ak),
-        Rk = Pk - xk;
+        fh = th(Oh),
+        Xh = Math.min(fh, th(kh)),
+        Kh = Math.max(0, hh.superGems),
+        mh = (wh = hh.memberCoreDays, Math.round(wh * Sb * Ib / 7));
+      var wh;
+      const lh = Kh + mh === 0 ? 0 : mh / (Kh + mh),
+        Ch = fh - Xh;
       return {
-        startUsd: Vk,
-        milestones: uk,
-        fadeFrom: Ck / dk,
-        filled: Pk,
+        startUsd: Rh,
+        milestones: Wh,
+        fadeFrom: Bh / oh,
+        filled: fh,
         fill: {
-          rolledOver: xk,
-          superGems: Rk * (1 - Uk),
-          memberCores: Rk * Uk
+          rolledOver: Xh,
+          superGems: Ch * (1 - lh),
+          memberCores: Ch * lh
         },
-        unlockedUsd: 0 === ik ? 0 : Sk[ik - 1].payoutUsd,
-        nextUsd: Sk[ik].payoutUsd
+        unlockedUsd: 0 === vh ? 0 : Vh[vh - 1].payoutUsd,
+        nextUsd: Vh[vh].payoutUsd
       }
     }
 
-    function te(kk) {
-      return kk < 1e4 ? kk.toLocaleString() : (0, Ee.e)(kk)
+    function jb(hh) {
+      return hh < 1e4 ? hh.toLocaleString() : (0, zb.d)(hh)
     }
-    var We = Ck(10768),
-      He = Ck(10749);
+    var eb = Bh(10493),
+      Gb = Bh(10470);
 
-    function ve(kk) {
+    function yb(hh) {
       let {
-        line: ek
-      } = kk;
+        line: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), Xk = function(kk) {
-        return null !== kk.priceSuperGems && kk.barSuperGems < kk.priceSuperGems ? kk.priceSuperGems : null
-      }(ek);
-      return (0, qk.jsxs)("span", {
-        className: Qe()("CreatorPayoutLineCount", {
-          CreatorPayoutLineCountLost: null !== Xk && ek.barSuperGems <= 0
+        t: Bh
+      } = (0, kh.D)(), xh = function(hh) {
+        return null !== hh.priceSuperGems && hh.barSuperGems < hh.priceSuperGems ? hh.priceSuperGems : null
+      }(bh);
+      return (0, Ih.jsxs)("span", {
+        className: Hb()("CreatorPayoutLineCount", {
+          CreatorPayoutLineCountLost: null !== xh && bh.barSuperGems <= 0
         }),
-        children: [(0, qk.jsx)(xe.f, {}), null !== Xk && (0, qk.jsx)("s", {
+        children: [(0, Ih.jsx)(Xb.n, {}), null !== xh && (0, Ih.jsx)("s", {
           className: "CreatorPayoutLineStruck",
-          children: Xk.toLocaleString()
-        }), ek.barSuperGems.toLocaleString(), null !== ek.reason && (0, qk.jsx)("span", {
+          children: xh.toLocaleString()
+        }), bh.barSuperGems.toLocaleString(), null !== bh.reason && (0, Ih.jsx)("span", {
           className: "CreatorPayoutLineReason",
-          children: Ck(`creatorPayout:reason_${ek.reason}`)
+          children: Bh(`creatorPayout:reason_${bh.reason}`)
         })]
       })
     }
 
-    function me(kk, ek) {
-      var Ck, Xk;
-      switch (ek.kind) {
+    function Pb(hh, bh) {
+      var Bh, xh;
+      switch (bh.kind) {
         case "adjustment":
-          return null !== (Ck = ek.note) && void 0 !== Ck ? Ck : kk("creatorPayout:lineAdjustment");
+          return null !== (Bh = bh.note) && void 0 !== Bh ? Bh : hh("creatorPayout:lineAdjustment");
         case "superGemSale":
-          return null !== (Xk = ek.productName) && void 0 !== Xk ? Xk : ek.sku
+          return null !== (xh = bh.productName) && void 0 !== xh ? xh : bh.sku
       }
     }
-    const Oe = (0, Xk.memo)((function(kk) {
-        var ek, Ck;
+    const rb = (0, xh.memo)((function(hh) {
+        var bh, Bh;
         let {
-          line: Xk,
-          isOwn: Sk
-        } = kk;
+          line: xh,
+          isOwn: Vh
+        } = hh;
         const {
-          t: wk,
-          selectedLanguage: ik
-        } = (0, Tk.D)(), Gk = (0, We.c)(ik.code, null !== (ek = null === (Ck = Xk.purchase) || void 0 === Ck ? void 0 : Ck.at) && void 0 !== ek ? ek : Xk.at);
-        return (0, qk.jsxs)(nk.e, {
+          t: Oh,
+          selectedLanguage: vh
+        } = (0, kh.D)(), Zh = (0, eb.b)(vh.code, null !== (bh = null === (Bh = xh.purchase) || void 0 === Bh ? void 0 : Bh.at) && void 0 !== bh ? bh : xh.at);
+        return (0, Ih.jsxs)(Qh.c, {
           level: 2,
           surface: "card",
           as: "li",
           className: "CreatorPayoutLine",
-          children: [(0, qk.jsxs)("span", {
+          children: [(0, Ih.jsxs)("span", {
             className: "CreatorPayoutLineText",
-            children: [(0, qk.jsx)("span", {
+            children: [(0, Ih.jsx)("span", {
               className: "CreatorPayoutLineTitle",
-              children: me(wk, Xk)
-            }), (0, qk.jsxs)("span", {
+              children: Pb(Oh, xh)
+            }), (0, Ih.jsxs)("span", {
               className: "CreatorPayoutLineWhere",
-              children: [(null !== Xk.gameName || null !== Xk.purchase) && (0, qk.jsxs)("span", {
+              children: [(null !== xh.gameName || null !== xh.purchase) && (0, Ih.jsxs)("span", {
                 className: "CreatorPayoutLineWho",
-                children: [null !== Xk.gameName && (0, qk.jsx)("span", {
+                children: [null !== xh.gameName && (0, Ih.jsx)("span", {
                   className: "CreatorPayoutLineGame",
-                  children: Xk.gameName
-                }), null !== Xk.purchase && (0, qk.jsx)("span", {
+                  children: xh.gameName
+                }), null !== xh.purchase && (0, Ih.jsx)("span", {
                   className: "CreatorPayoutLineBuyer",
-                  children: (0, He.b)(wk, Xk.purchase.buyerName, Xk.purchase.byCreator, Sk)
+                  children: (0, Gb.e)(Oh, xh.purchase.buyerName, xh.purchase.byCreator, Vh)
                 })]
-              }), (0, qk.jsx)("span", {
+              }), (0, Ih.jsx)("span", {
                 className: "CreatorPayoutLineWhen",
-                children: Gk
+                children: Zh
               })]
             })]
-          }), (0, qk.jsx)(ve, {
-            line: Xk
+          }), (0, Ih.jsx)(yb, {
+            line: xh
           })]
         })
       })),
-      ge = 5,
-      Ne = 10;
+      Ub = 5,
+      Ab = 10;
 
-    function Be(kk) {
+    function Mb(hh) {
       let {
-        children: ek
-      } = kk;
-      return (0, qk.jsx)(qk.Fragment, {
-        children: (0, ae.e)() && ek
+        children: bh
+      } = hh;
+      return (0, Ih.jsx)(Ih.Fragment, {
+        children: (0, db.b)() && bh
       })
     }
 
-    function Fe(kk, ek, Ck) {
-      return (0, qk.jsx)(Oe, {
-        line: kk,
-        isOwn: Ck
-      }, ek)
+    function Eb(hh, bh, Bh) {
+      return (0, Ih.jsx)(rb, {
+        line: hh,
+        isOwn: Bh
+      }, bh)
     }
 
-    function kC(kk) {
+    function ub(hh) {
       let {
-        progress: ek,
-        isOwn: Ck
-      } = kk;
+        progress: bh,
+        isOwn: Bh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Tk.D)(), [ik, Gk] = (0, Xk.useState)(!1), {
-        transactions: Vk
-      } = ek, Yk = Vk.slice(0, ik ? Ne : ge);
-      return (0, qk.jsxs)("div", {
+        t: Vh
+      } = (0, kh.D)(), [vh, Zh] = (0, xh.useState)(!1), {
+        transactions: Rh
+      } = bh, nh = Rh.slice(0, vh ? Ab : Ub);
+      return (0, Ih.jsxs)("div", {
         className: "CreatorPayoutSales",
-        children: [(0, qk.jsx)("h3", {
+        children: [(0, Ih.jsx)("h3", {
           className: "CreatorPayoutSubTitle",
-          children: Sk(null === ek.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
-        }), 0 === Vk.length && (0, qk.jsx)("p", {
+          children: Vh(null === bh.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
+        }), 0 === Rh.length && (0, Ih.jsx)("p", {
           className: "CreatorPayoutSalesNone",
-          children: Sk("creatorPayout:salesNone")
-        }), Vk.length > 0 && (0, qk.jsxs)(qk.Fragment, {
-          children: [(0, qk.jsxs)("ul", {
+          children: Vh("creatorPayout:salesNone")
+        }), Rh.length > 0 && (0, Ih.jsxs)(Ih.Fragment, {
+          children: [(0, Ih.jsxs)("ul", {
             className: "CreatorPayoutLines",
-            children: [Yk.map(((kk, ek) => Fe(kk, ek, Ck))), ik && (0, qk.jsx)(Be, {
-              children: Vk.slice(Ne).map(((kk, ek) => Fe(kk, Ne + ek, Ck)))
+            children: [nh.map(((hh, bh) => Eb(hh, bh, Bh))), vh && (0, Ih.jsx)(Mb, {
+              children: Rh.slice(Ab).map(((hh, bh) => Eb(hh, Ab + bh, Bh)))
             })]
-          }), !ik && Yk.length < Vk.length && (0, qk.jsx)("div", {
+          }), !vh && nh.length < Rh.length && (0, Ih.jsx)("div", {
             className: "CreatorPayoutSalesFoot",
-            children: (0, qk.jsxs)("button", {
+            children: (0, Ih.jsxs)("button", {
               type: "button",
               className: "StudioMonetiseLink StudioMonetiseArrowLink",
               onClick: () => {
-                Gk(!0)
+                Zh(!0)
               },
-              children: [Sk("creatorPayout:showMore", {
-                count: Vk.length - Yk.length
-              }), (0, qk.jsx)(wk.c, {
+              children: [Vh("creatorPayout:showMore", {
+                count: Rh.length - nh.length
+              }), (0, Ih.jsx)(Oh.b, {
                 name: "angle-down"
               })]
             })
@@ -1173,540 +1173,540 @@ export const modules = {
         })]
       })
     }
-    const eC = {
+    const hB = {
       rolledOver: "CreatorPayoutSwatch CreatorPayoutSwatchRolledOver",
       gems: "CreatorPayoutSwatch CreatorPayoutSwatchGems",
       cores: "CreatorPayoutSwatch CreatorPayoutSwatchCores"
     };
 
-    function CC(kk) {
+    function bB(hh) {
       let {
-        part: ek
-      } = kk;
-      return (0, qk.jsx)("span", {
-        className: eC[ek]
+        part: bh
+      } = hh;
+      return (0, Ih.jsx)("span", {
+        className: hB[bh]
       })
     }
-    var XC = Ck(2027);
-    const SC = 4,
-      oC = {
+    var BB = Bh(1941);
+    const xB = 4,
+      VB = {
         visible: 7,
         fading: 2
       },
-      TC = {
+      kB = {
         visible: 3,
         fading: 1
       };
-    const wC = (0, Xk.memo)((function(kk) {
+    const OB = (0, xh.memo)((function(hh) {
       let {
-        usd: ek,
-        barSuperGems: Ck,
-        state: Sk,
-        leftPercent: ik,
-        distance: Gk
-      } = kk;
+        usd: bh,
+        barSuperGems: Bh,
+        state: Vh,
+        leftPercent: vh,
+        distance: Zh
+      } = hh;
       const {
-        t: Vk
-      } = (0, Tk.D)(), Yk = (0, Xk.useRef)(null), dk = "next" === Sk;
-      return (0, XC.c)(Yk, dk), (0, qk.jsxs)("li", {
-        ref: Yk,
-        className: Qe()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${Sk}`, Gk > 0 && `CreatorPayoutTrackMilestone_far${Gk}`),
+        t: Rh
+      } = (0, kh.D)(), nh = (0, xh.useRef)(null), oh = "next" === Vh;
+      return (0, BB.b)(nh, oh), (0, Ih.jsxs)("li", {
+        ref: nh,
+        className: Hb()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${Vh}`, Zh > 0 && `CreatorPayoutTrackMilestone_far${Zh}`),
         style: {
-          left: `${ik}%`
+          left: `${vh}%`
         },
-        children: [dk && (0, qk.jsx)("span", {
+        children: [oh && (0, Ih.jsx)("span", {
           className: "CreatorPayoutTrackRays"
-        }), (0, qk.jsx)("span", {
+        }), (0, Ih.jsx)("span", {
           className: "CreatorPayoutTrackUsd",
-          children: Vk("creatorPayout:usd", {
-            amount: te(ek)
+          children: Rh("creatorPayout:usd", {
+            amount: jb(bh)
           })
-        }), (0, qk.jsx)("span", {
+        }), (0, Ih.jsx)("span", {
           className: "CreatorPayoutTrackMarker",
-          children: "reached" === Sk && (0, qk.jsx)(wk.c, {
+          children: "reached" === Vh && (0, Ih.jsx)(Oh.b, {
             name: "check"
           })
-        }), (0, qk.jsxs)("span", {
+        }), (0, Ih.jsxs)("span", {
           className: "CreatorPayoutTrackGems",
-          children: [(0, qk.jsx)(xe.f, {}), (0, Ee.e)(Ck)]
+          children: [(0, Ih.jsx)(Xb.n, {}), (0, zb.d)(Bh)]
         })]
       })
     }));
 
-    function iC(kk) {
+    function vB(hh) {
       let {
-        track: ek
-      } = kk;
+        track: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), {
-        milestones: Xk,
-        fill: Sk,
-        filled: ik,
-        startUsd: Gk,
-        fadeFrom: Vk,
-        nextUsd: Yk
-      } = ek, dk = Xk.length, uk = {
-        transform: `translateX(${0===ik?"-100%":`max(${100*(ik-1)}%, -100% + ${SC}px)`})`
+        t: Bh
+      } = (0, kh.D)(), {
+        milestones: xh,
+        fill: Vh,
+        filled: vh,
+        startUsd: Zh,
+        fadeFrom: Rh,
+        nextUsd: nh
+      } = bh, oh = xh.length, Wh = {
+        transform: `translateX(${0===vh?"-100%":`max(${100*(vh-1)}%, -100% + ${xB}px)`})`
       };
-      return (0, qk.jsx)("div", {
+      return (0, Ih.jsx)("div", {
         className: "CreatorPayoutTrack",
-        children: (0, qk.jsxs)("div", {
+        children: (0, Ih.jsxs)("div", {
           className: "CreatorPayoutTrackRoad",
-          children: [ik > 0 && (0, qk.jsx)("div", {
+          children: [vh > 0 && (0, Ih.jsx)("div", {
             className: "CreatorPayoutTrackGlow",
             style: {
-              width: `max(${100*ik}%, ${SC}px)`
+              width: `max(${100*vh}%, ${xB}px)`
             }
-          }), (0, qk.jsx)("div", {
+          }), (0, Ih.jsx)("div", {
             className: "CreatorPayoutTrackBar",
             role: "progressbar",
-            "aria-label": Ck("creatorPayout:title"),
+            "aria-label": Bh("creatorPayout:title"),
             "aria-valuemin": 0,
             "aria-valuemax": 100,
-            "aria-valuenow": Math.round(100 * ik),
-            "aria-valuetext": Ck("creatorPayout:progressNext", {
-              amount: Yk.toLocaleString()
+            "aria-valuenow": Math.round(100 * vh),
+            "aria-valuetext": Bh("creatorPayout:progressNext", {
+              amount: nh.toLocaleString()
             }),
-            children: (0, qk.jsxs)("div", {
+            children: (0, Ih.jsxs)("div", {
               className: "CreatorPayoutTrackFill",
-              style: uk,
-              children: [Sk.rolledOver > 0 && (0, qk.jsx)("span", {
+              style: Wh,
+              children: [Vh.rolledOver > 0 && (0, Ih.jsx)("span", {
                 className: "CreatorPayoutFillRolledOver",
                 style: {
-                  width: 100 * Sk.rolledOver + "%"
+                  width: 100 * Vh.rolledOver + "%"
                 }
-              }), Sk.memberCores > 0 && (0, qk.jsx)("span", {
+              }), Vh.memberCores > 0 && (0, Ih.jsx)("span", {
                 className: "CreatorPayoutFillCores",
                 style: {
-                  width: 100 * Sk.memberCores + "%"
+                  width: 100 * Vh.memberCores + "%"
                 }
-              }), Sk.superGems > 0 && (0, qk.jsx)("span", {
+              }), Vh.superGems > 0 && (0, Ih.jsx)("span", {
                 className: "CreatorPayoutFillGems",
                 style: {
-                  width: 100 * Sk.superGems + "%"
+                  width: 100 * Vh.superGems + "%"
                 }
               })]
             })
-          }), (0, qk.jsx)("div", {
+          }), (0, Ih.jsx)("div", {
             className: "CreatorPayoutTrackRunner",
-            style: uk,
-            children: (0, qk.jsx)("span", {
+            style: Wh,
+            children: (0, Ih.jsx)("span", {
               className: "CreatorPayoutTrackTraveller",
-              children: (0, qk.jsx)(wk.c, {
+              children: (0, Ih.jsx)(Oh.b, {
                 name: "person-running"
               })
             })
-          }), (0, qk.jsxs)("ol", {
+          }), (0, Ih.jsxs)("ol", {
             className: "CreatorPayoutTrackMilestones",
-            children: [(0, qk.jsx)("li", {
-              className: Qe()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
-                CreatorPayoutTrackMilestone_reached: Gk > 0
+            children: [(0, Ih.jsx)("li", {
+              className: Hb()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
+                CreatorPayoutTrackMilestone_reached: Zh > 0
               }),
-              children: (0, qk.jsx)("span", {
+              children: (0, Ih.jsx)("span", {
                 className: "CreatorPayoutTrackUsd",
-                children: Ck("creatorPayout:usd", {
-                  amount: te(Gk)
+                children: Bh("creatorPayout:usd", {
+                  amount: jb(Zh)
                 })
               })
-            }), Xk.map(((kk, ek) => {
+            }), xh.map(((hh, bh) => {
               let {
-                usd: Ck,
-                barSuperGems: Xk,
-                state: Sk,
-                distance: Tk
-              } = kk;
-              return (0, qk.jsx)(wC, {
-                usd: Ck,
-                barSuperGems: Xk,
-                state: Sk,
-                distance: Tk,
-                leftPercent: (ek + 1) / dk * 100
-              }, Ck)
+                usd: Bh,
+                barSuperGems: xh,
+                state: Vh,
+                distance: kh
+              } = hh;
+              return (0, Ih.jsx)(OB, {
+                usd: Bh,
+                barSuperGems: xh,
+                state: Vh,
+                distance: kh,
+                leftPercent: (bh + 1) / oh * 100
+              }, Bh)
             }))]
-          }), (0, qk.jsx)("div", {
+          }), (0, Ih.jsx)("div", {
             className: "CreatorPayoutTrackFade",
             style: {
-              left: 100 * Vk + "%"
+              left: 100 * Rh + "%"
             }
           })]
         })
       })
     }
 
-    function GC(kk) {
+    function ZB(hh) {
       let {
-        progress: ek,
-        joined: Ck
-      } = kk;
+        progress: bh,
+        joined: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, Tk.D)(), Sk = Ie(ek, (0, dk.m)(Vk.l) ? TC : oC), {
-        fill: ik,
-        unlockedUsd: Yk
-      } = Sk;
-      return (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsx)(iC, {
-          track: Sk
-        }), Ck && (0, qk.jsxs)("div", {
+        t: xh
+      } = (0, kh.D)(), Vh = Db(bh, (0, oh.k)(Rh.p) ? kB : VB), {
+        fill: vh,
+        unlockedUsd: nh
+      } = Vh;
+      return (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsx)(vB, {
+          track: Vh
+        }), Bh && (0, Ih.jsxs)("div", {
           className: "CreatorPayoutFoot",
-          children: [(0, qk.jsxs)("span", {
+          children: [(0, Ih.jsxs)("span", {
             className: "CreatorPayoutLegend",
-            children: [ik.rolledOver > 0 && (0, qk.jsxs)("span", {
+            children: [vh.rolledOver > 0 && (0, Ih.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, qk.jsx)(CC, {
+              children: [(0, Ih.jsx)(bB, {
                 part: "rolledOver"
-              }), Xk("creatorPayout:legendRolledOver")]
-            }), (0, qk.jsxs)("span", {
+              }), xh("creatorPayout:legendRolledOver")]
+            }), (0, Ih.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, qk.jsx)(CC, {
+              children: [(0, Ih.jsx)(bB, {
                 part: "gems"
-              }), Xk(1 === ek.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
-                amount: ek.superGems.toLocaleString()
+              }), xh(1 === bh.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
+                amount: bh.superGems.toLocaleString()
               })]
-            }), (0, qk.jsxs)("span", {
+            }), (0, Ih.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, qk.jsx)(CC, {
+              children: [(0, Ih.jsx)(bB, {
                 part: "cores"
-              }), Xk(1 === ek.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
-                amount: ek.memberCoreDays.toLocaleString()
+              }), xh(1 === bh.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
+                amount: bh.memberCoreDays.toLocaleString()
               })]
             })]
-          }), (0, qk.jsxs)("div", {
+          }), (0, Ih.jsxs)("div", {
             className: "CreatorPayoutWithdraw",
-            children: [(0, qk.jsxs)(Gk.i, {
+            children: [(0, Ih.jsxs)(Zh.l, {
               className: "CreatorPayoutWithdrawButton",
               disabled: !0,
-              children: [(0, qk.jsx)(wk.c, {
+              children: [(0, Ih.jsx)(Oh.b, {
                 name: "lock"
-              }), Yk > 0 ? Xk("creatorPayout:withdrawAmount", {
-                amount: Yk.toLocaleString()
-              }) : Xk("creatorPayout:withdraw")]
-            }), (0, qk.jsxs)("span", {
+              }), nh > 0 ? xh("creatorPayout:withdrawAmount", {
+                amount: nh.toLocaleString()
+              }) : xh("creatorPayout:withdraw")]
+            }), (0, Ih.jsxs)("span", {
               className: "CreatorPayoutWithdrawNote",
-              children: [(0, qk.jsx)(wk.c, {
+              children: [(0, Ih.jsx)(Oh.b, {
                 name: "calendar"
-              }), Xk("creatorPayout:withdrawNote")]
+              }), xh("creatorPayout:withdrawNote")]
             })]
           })]
         })]
       })
     }
 
-    function VC(kk) {
+    function RB(hh) {
       let {
-        isOwn: ek,
-        joined: Ck,
-        state: Xk
-      } = kk;
+        isOwn: bh,
+        joined: Bh,
+        state: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, Tk.D)();
-      let Gk = se;
-      return Ck && (Gk = "loaded" === Xk.status ? Xk.data : null), (0, qk.jsxs)(nk.e, {
+        t: Vh
+      } = (0, kh.D)();
+      let Zh = cb;
+      return Bh && (Zh = "loaded" === xh.status ? xh.data : null), (0, Ih.jsxs)(Qh.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetisePayout",
-        children: [(0, qk.jsxs)("div", {
+        children: [(0, Ih.jsxs)("div", {
           className: "CreatorPayoutTitleRow",
-          children: [(0, qk.jsxs)("h2", {
+          children: [(0, Ih.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, qk.jsx)(wk.c, {
+            children: [(0, Ih.jsx)(Oh.b, {
               name: "coins"
-            }), Sk(ek ? "creatorPayout:title" : "creatorPayout:titleDev")]
-          }), (0, qk.jsx)(Ze, {})]
-        }), (0, qk.jsx)("p", {
+            }), Vh(bh ? "creatorPayout:title" : "creatorPayout:titleDev")]
+          }), (0, Ih.jsx)(pb, {})]
+        }), (0, Ih.jsx)("p", {
           className: "StudioMonetiseSectionIntro",
-          children: Sk(Ck ? "creatorPayout:intro" : "creatorPayout:introNotYet")
-        }), Ck && "loading" === Xk.status && (0, qk.jsx)("div", {
+          children: Vh(Bh ? "creatorPayout:intro" : "creatorPayout:introNotYet")
+        }), Bh && "loading" === xh.status && (0, Ih.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, qk.jsx)(ik.b, {})
-        }), Ck && "error" === Xk.status && (0, qk.jsx)("p", {
+          children: (0, Ih.jsx)(vh.c, {})
+        }), Bh && "error" === xh.status && (0, Ih.jsx)("p", {
           className: "StudioMonetiseSectionNone",
-          children: Sk("creatorPayout:failedToLoad")
-        }), null !== Gk && (0, qk.jsxs)(qk.Fragment, {
-          children: [(0, qk.jsx)(GC, {
-            progress: Gk,
-            joined: Ck
-          }), Ck && (0, qk.jsx)(kC, {
-            progress: Gk,
-            isOwn: ek
+          children: Vh("creatorPayout:failedToLoad")
+        }), null !== Zh && (0, Ih.jsxs)(Ih.Fragment, {
+          children: [(0, Ih.jsx)(ZB, {
+            progress: Zh,
+            joined: Bh
+          }), Bh && (0, Ih.jsx)(ub, {
+            progress: Zh,
+            isOwn: bh
           })]
         })]
       })
     }
 
-    function YC(kk) {
-      var ek;
+    function nB(hh) {
+      var bh;
       let {
         load: {
-          state: Ck,
-          loadingMore: Sk,
-          loadMore: wk,
-          onProduct: ik,
-          onDeleted: Gk
+          state: Bh,
+          loadingMore: Vh,
+          loadMore: Oh,
+          onProduct: vh,
+          onDeleted: Zh
         }
-      } = kk;
+      } = hh;
       const {
-        t: Vk
-      } = (0, Tk.D)(), Yk = (0, Ok.e)(), dk = "loaded" === Ck.status ? Ck.data : null, uk = (0, Xk.useMemo)((() => null === dk ? [] : Fk(dk)), [dk]), Kk = (0, Nk.i)(uk), Qk = (0, Xk.useMemo)((() => ({
-        onProduct: ik,
-        onDeleted: Gk
-      })), [ik, Gk]), Jk = null !== (ek = null === dk || void 0 === dk ? void 0 : dk.cursor) && void 0 !== ek ? ek : null;
-      return (0, qk.jsx)(we, {
+        t: Rh
+      } = (0, kh.D)(), nh = (0, rh.c)(), oh = "loaded" === Bh.status ? Bh.data : null, Wh = (0, xh.useMemo)((() => null === oh ? [] : Eh(oh)), [oh]), Th = (0, Ah.e)(Wh), Hh = (0, xh.useMemo)((() => ({
+        onProduct: vh,
+        onDeleted: Zh
+      })), [vh, Zh]), th = null !== (bh = null === oh || void 0 === oh ? void 0 : oh.cursor) && void 0 !== bh ? bh : null;
+      return (0, Ih.jsx)(Ob, {
         icon: "shield-halved",
-        title: Vk("creatorMonetise:queueTitle"),
-        failed: Vk("creatorMonetise:queueFailed"),
-        empty: Vk("creatorMonetise:queueEmpty"),
-        more: Vk("creatorMonetise:queueMore"),
-        status: Ck.status,
-        hasGames: uk.length > 0,
-        loadingMore: Sk,
-        onMore: null === Jk ? null : () => {
-          wk(Jk)
+        title: Rh("creatorMonetise:queueTitle"),
+        failed: Rh("creatorMonetise:queueFailed"),
+        empty: Rh("creatorMonetise:queueEmpty"),
+        more: Rh("creatorMonetise:queueMore"),
+        status: Bh.status,
+        hasGames: Wh.length > 0,
+        loadingMore: Vh,
+        onMore: null === th ? null : () => {
+          Oh(th)
         },
-        children: uk.map((kk => (0, qk.jsx)(Te, {
-          game: kk,
-          ...Kk(kk.schematicId),
-          assets: Yk,
-          review: Qk
-        }, kk.schematicId)))
+        children: Wh.map((hh => (0, Ih.jsx)(kb, {
+          game: hh,
+          ...Th(hh.schematicId),
+          assets: nh,
+          review: Hh
+        }, hh.schematicId)))
       })
     }
 
-    function dC() {
+    function oB() {
       const {
-        dbId: kk
-      } = (0, Sk.F)(), ek = (0, Pk.i)() && void 0 !== kk;
-      return (0, qk.jsx)(Pk.e.Provider, {
-        value: ek,
-        children: (0, qk.jsx)(uC, {
-          dbId: kk
-        }, `${ek}|${kk}`)
+        dbId: hh
+      } = (0, Vh.t)(), bh = (0, fh.j)() && void 0 !== hh;
+      return (0, Ih.jsx)(fh.g.Provider, {
+        value: bh,
+        children: (0, Ih.jsx)(WB, {
+          dbId: hh
+        }, `${bh}|${hh}`)
       })
     }
 
-    function uC(kk) {
+    function WB(hh) {
       let {
-        dbId: ek
-      } = kk;
+        dbId: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), Sk = (0, Pk.l)(), {
-        userContext: ck
-      } = (0, Yk.b)(), Ak = (0, Qk.v)(ek, {
+        t: Bh
+      } = (0, kh.D)(), Vh = (0, fh.l)(), {
+        userContext: Kh
+      } = (0, nh.e)(), mh = (0, Hh.x)(bh, {
         refresh: !0
-      }), [yk, Uk] = (0, Xk.useState)(!1), [Rk, lk] = (0, Xk.useState)(!1), pk = (0, Xk.useRef)(null), nk = () => {
-        pk.current ??= Qk.e.prefetch(ck)
+      }), [wh, lh] = (0, xh.useState)(!1), [Ch, ih] = (0, xh.useState)(!1), Yh = (0, xh.useRef)(null), Qh = () => {
+        Yh.current ??= Hh.f.prefetch(Kh)
       };
-      (0, Xk.useEffect)((() => () => {
-        var kk;
-        null === (kk = pk.current) || void 0 === kk || kk.call(pk)
+      (0, xh.useEffect)((() => () => {
+        var hh;
+        null === (hh = Yh.current) || void 0 === hh || hh.call(Yh)
       }), []);
-      const fk = void 0 === ek,
-        Zk = fk || Sk,
-        ak = "loaded" === Ak.kind ? Ak.status.tab : null,
-        bk = "loaded" === Ak.kind && "monetiseOnboarding" === ak && null !== Ak.status.agreement,
-        rk = "monetiseManage" === ak || "monetiseRevoked" === ak || bk,
-        Mk = "monetiseManage" === ak || "monetiseRevoked" === ak && !Zk,
-        jk = (0, Jk.N)(ek, Mk),
-        Lk = (0, Jk.R)(ek, rk),
-        [zk, Ek] = (0, Xk.useState)(null);
-      null === zk && "loading" !== Lk.status && Ek("loaded" === Lk.status && Lk.data.transactions.length > 0);
-      const sk = (0, dk.m)(Vk.l),
-        Ik = sk && !1 === zk,
-        tk = sk && Mk && null === zk,
-        Wk = ck.playerHasRank("developer"),
-        Hk = fk && Wk,
-        vk = Ye(Hk),
+      const Lh = void 0 === bh,
+        ph = Lh || Vh,
+        dh = "loaded" === mh.kind ? mh.status.tab : null,
+        Jh = "loaded" === mh.kind && "monetiseOnboarding" === dh && null !== mh.status.agreement,
+        Sh = "monetiseManage" === dh || "monetiseRevoked" === dh || Jh,
+        ah = "monetiseManage" === dh || "monetiseRevoked" === dh && !ph,
+        Nh = (0, th.K)(bh, ah),
+        gh = (0, th.L)(bh, Sh),
+        [Fh, zh] = (0, xh.useState)(null);
+      null === Fh && "loading" !== gh.status && zh("loaded" === gh.status && gh.data.transactions.length > 0);
+      const ch = (0, oh.k)(Rh.p),
+        Dh = ch && !1 === Fh,
+        jh = ch && ah && null === Fh,
+        eh = Kh.playerHasRank("developer"),
+        Gh = Lh && eh,
+        yh = nb(Gh),
         {
-          onProduct: Ok
-        } = jk,
+          onProduct: rh
+        } = Nh,
         {
-          onReviewed: Nk
-        } = vk,
-        Fk = function(kk, ek) {
+          onReviewed: Ah
+        } = yh,
+        Eh = function(hh, bh) {
           const {
-            userContext: Ck,
-            isUserContextUpdating: Sk
-          } = (0, Yk.b)(), [Tk, wk] = (0, gk.i)((async () => {
-            const kk = await (0, Jk.u)(Ck, null);
+            userContext: Bh,
+            isUserContextUpdating: Vh
+          } = (0, nh.e)(), [kh, Oh] = (0, Uh.g)((async () => {
+            const hh = await (0, th.u)(Bh, null);
             return {
-              ...kk,
-              games: Bk([], kk.items)
+              ...hh,
+              games: Mh([], hh.items)
             }
-          }), [Ck], kk && !Sk, "Failed to load the creator product review queue", {
+          }), [Bh], hh && !Vh, "Failed to load the creator product review queue", {
             keepOnReload: () => !0
-          }), [ik, Gk] = Ge("creatorMonetise:queueFailed");
+          }), [vh, Zh] = Zb("creatorMonetise:queueFailed");
           return {
-            state: Tk,
-            loadingMore: ik,
-            loadMore: kk => {
-              Gk((0, Jk.u)(Ck, kk).then((kk => {
-                wk((ek => ({
-                  items: [...ek.items, ...kk.items],
-                  cursor: kk.cursor,
-                  games: Bk(ek.games, kk.items)
+            state: kh,
+            loadingMore: vh,
+            loadMore: hh => {
+              Zh((0, th.u)(Bh, hh).then((hh => {
+                Oh((bh => ({
+                  items: [...bh.items, ...hh.items],
+                  cursor: hh.cursor,
+                  games: Mh(bh.games, hh.items)
                 })))
               })))
             },
-            onProduct: (0, Xk.useCallback)((kk => {
-              wk((ek => {
-                const Ck = ek.items.flatMap((ek => ek.product.schematicId !== kk.schematicId || ek.product.sku !== kk.sku ? [ek] : (0, Dk.j)(kk) ? [{
-                  ...ek,
-                  product: kk
+            onProduct: (0, xh.useCallback)((hh => {
+              Oh((bh => {
+                const Bh = bh.items.flatMap((bh => bh.product.schematicId !== hh.schematicId || bh.product.sku !== hh.sku ? [bh] : (0, qh.m)(hh) ? [{
+                  ...bh,
+                  product: hh
                 }] : []));
                 return {
-                  ...ek,
-                  items: Ck
+                  ...bh,
+                  items: Bh
                 }
-              })), ek(kk)
-            }), [wk, ek]),
-            onDeleted: (0, Xk.useCallback)((kk => {
-              wk((ek => {
-                const Ck = ek.items.filter((ek => ek.product.schematicId !== kk.schematicId || ek.product.sku !== kk.sku));
+              })), bh(hh)
+            }), [Oh, bh]),
+            onDeleted: (0, xh.useCallback)((hh => {
+              Oh((bh => {
+                const Bh = bh.items.filter((bh => bh.product.schematicId !== hh.schematicId || bh.product.sku !== hh.sku));
                 return {
-                  ...ek,
-                  items: Ck
+                  ...bh,
+                  items: Bh
                 }
               }))
-            }), [wk])
+            }), [Oh])
           }
-        }(Hk, (0, Xk.useCallback)((kk => {
-          Ok(kk), Nk()
-        }), [Ok, Nk])),
-        [ke, ee] = (0, Xk.useState)(!1);
-      !ke && "loaded" === Fk.state.status && Fk.state.data.games.length > 0 && ee(!0);
-      const Ce = (0, qk.jsxs)(qk.Fragment, {
-        children: [Sk && void 0 !== ek && (0, qk.jsx)(Pk.c, {
-          name: "loaded" === Ak.kind ? Ak.status.name : null,
-          exitTo: (0, xk.e)(ek)
-        }), !Zk && Wk && (0, qk.jsx)(Pk.h, {
-          to: (0, xk.e)(ek, !0)
+        }(Gh, (0, xh.useCallback)((hh => {
+          rh(hh), Ah()
+        }), [rh, Ah])),
+        [uh, hb] = (0, xh.useState)(!1);
+      !uh && "loaded" === Eh.state.status && Eh.state.data.games.length > 0 && hb(!0);
+      const bb = (0, Ih.jsxs)(Ih.Fragment, {
+        children: [Vh && void 0 !== bh && (0, Ih.jsx)(fh.c, {
+          name: "loaded" === mh.kind ? mh.status.name : null,
+          exitTo: (0, Xh.c)(bh)
+        }), !ph && eh && (0, Ih.jsx)(fh.h, {
+          to: (0, Xh.c)(bh, !0)
         })]
       });
-      if ("loading" === Ak.kind || Hk && "loading" === Fk.state.status || tk) return (0, qk.jsxs)("div", {
+      if ("loading" === mh.kind || Gh && "loading" === Eh.state.status || jh) return (0, Ih.jsxs)("div", {
         className: "StudioPage",
-        children: [Ce, (0, qk.jsx)("div", {
+        children: [bb, (0, Ih.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, qk.jsx)(ik.b, {})
+          children: (0, Ih.jsx)(vh.c, {})
         })]
       });
-      if ("error" === Ak.kind) return (0, qk.jsxs)("div", {
+      if ("error" === mh.kind) return (0, Ih.jsxs)("div", {
         className: "StudioPage",
-        children: [Ce, (0, qk.jsx)("div", {
+        children: [bb, (0, Ih.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Ck("creatorMonetise:failedToLoad")
+          children: Bh("creatorMonetise:failedToLoad")
         })]
       });
       const {
-        status: Xe
-      } = Ak, Se = Zk && "monetiseManage" === Xe.tab ? Xe.agreement : null, oe = {
-        onPointerEnter: nk,
-        onPointerDown: nk,
+        status: Bb
+      } = mh, xb = ph && "monetiseManage" === Bb.tab ? Bb.agreement : null, Vb = {
+        onPointerEnter: Qh,
+        onPointerDown: Qh,
         onClick: () => {
-          nk(), pk.current = null, lk(!0)
+          Qh(), Yh.current = null, ih(!0)
         }
-      }, Te = (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsx)(wk.c, {
+      }, kb = (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsx)(Oh.b, {
           name: "file-lines"
-        }), Ck("creatorMonetise:agreementTitle")]
-      }), we = (0, qk.jsx)(YC, {
-        load: Fk
-      }), ie = Mk && (0, qk.jsx)(mk, {
-        owner: Zk ? null : Xe,
-        justAccepted: fk && yk,
-        state: jk.state
+        }), Bh("creatorMonetise:agreementTitle")]
+      }), Ob = (0, Ih.jsx)(nB, {
+        load: Eh
+      }), vb = ah && (0, Ih.jsx)(Ph, {
+        owner: ph ? null : Bb,
+        justAccepted: Lh && wh,
+        state: Nh.state
       });
-      return (0, qk.jsxs)("div", {
+      return (0, Ih.jsxs)("div", {
         className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [Ce, Mk && (0, qk.jsxs)("div", {
+        children: [bb, ah && (0, Ih.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, qk.jsx)("h1", {
+          children: [(0, Ih.jsx)("h1", {
             className: "StudioPageTitle",
-            children: Zk ? Ck("creatorMonetise:tab") : (0, Qk.o)(Ck, Xe)
-          }), Se && !Sk && (0, qk.jsx)(Gk.g, {
-            ...oe,
-            children: Te
-          }), Se && Sk && (0, qk.jsxs)("div", {
+            children: ph ? Bh("creatorMonetise:tab") : (0, Hh.q)(Bh, Bb)
+          }), xb && !Vh && (0, Ih.jsx)(Zh.f, {
+            ...Vb,
+            children: kb
+          }), xb && Vh && (0, Ih.jsxs)("div", {
             className: "CreatorViewAgreement",
-            children: [(0, qk.jsx)(Gk.g, {
+            children: [(0, Ih.jsx)(Zh.f, {
               disabled: !0,
-              children: Te
-            }), (0, qk.jsx)("span", {
+              children: kb
+            }), (0, Ih.jsx)("span", {
               className: "CreatorViewNote",
-              children: Ck("creatorMonetise:viewAgreementOff")
+              children: Bh("creatorMonetise:viewAgreementOff")
             })]
           })]
-        }), Hk && (0, qk.jsx)(hk, {}), Hk && ke && we, "monetiseOnboarding" === Xe.tab && (0, qk.jsx)(le, {
-          status: Xe,
-          isOwn: Zk,
+        }), Gh && (0, Ih.jsx)(sh, {}), Gh && uh && Ob, "monetiseOnboarding" === Bb.tab && (0, Ih.jsx)(ib, {
+          status: Bb,
+          isOwn: ph,
           onAccepted: () => {
-            Uk(!0)
+            lh(!0)
           }
-        }), "monetiseRevoked" === Xe.tab && Zk && (0, qk.jsx)(Kk.b, {
-          status: Xe
-        }), Ik && ie, (rk || "monetiseOnboarding" === Xe.tab && Zk) && (0, qk.jsx)(VC, {
-          isOwn: Zk,
-          joined: rk,
-          state: Lk
-        }), !Ik && ie, Hk && !ke && we, Hk && (0, qk.jsx)(ue, {
-          load: vk
-        }), Rk && Se && (0, qk.jsx)(uk.c, {
+        }), "monetiseRevoked" === Bb.tab && ph && (0, Ih.jsx)(Th.c, {
+          status: Bb
+        }), Dh && vb, (Sh || "monetiseOnboarding" === Bb.tab && ph) && (0, Ih.jsx)(RB, {
+          isOwn: ph,
+          joined: Sh,
+          state: gh
+        }), !Dh && vb, Gh && !uh && Ob, Gh && (0, Ih.jsx)(Wb, {
+          load: yh
+        }), Ch && xb && (0, Ih.jsx)(Wh.b, {
           close: () => {
-            lk(!1)
+            ih(!1)
           },
           mode: {
             kind: "read",
-            accepted: Se
+            accepted: xb
           }
         })]
       })
     }
   },
-  8788: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Gk
+  8547: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Zh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(2409),
-      ik = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(2260),
+      vh = Bh(1364);
 
-    function Gk(kk) {
+    function Zh(hh) {
       let {
-        children: ek,
-        className: Ck,
-        padDefaultFocus: Sk = !1,
-        onScrolledToEnd: Gk
-      } = kk;
-      const Vk = (0, Xk.useRef)(null),
+        children: bh,
+        className: Bh,
+        padDefaultFocus: Vh = !1,
+        onScrolledToEnd: Zh
+      } = hh;
+      const Rh = (0, xh.useRef)(null),
         {
-          after: Yk
-        } = (0, wk.e)(Vk, "y");
-      return (0, Xk.useEffect)((() => {
-        Yk || null === Gk || void 0 === Gk || Gk()
-      }), [Yk, Gk]), (0, ik.jsx)("div", {
-        ref: Vk,
-        className: Tk()("ScrollToEndText", Ck, {
-          ScrollToEndTextMoreBelow: Yk
+          after: nh
+        } = (0, Oh.k)(Rh, "y");
+      return (0, xh.useEffect)((() => {
+        nh || null === Zh || void 0 === Zh || Zh()
+      }), [nh, Zh]), (0, vh.jsx)("div", {
+        ref: Rh,
+        className: kh()("ScrollToEndText", Bh, {
+          ScrollToEndTextMoreBelow: nh
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
         "data-click-sound": "off",
-        "data-pad-default-focus": Sk || void 0,
-        children: ek
+        "data-pad-default-focus": Vh || void 0,
+        children: bh
       })
     }
   },
-  10777: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Sk,
-      h: () => wk
+  10503: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Vh,
+      h: () => Oh
     });
-    const Xk = [{
+    const xh = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -1888,166 +1888,166 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Sk(kk) {
-      let ek, Ck = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof kk) {
-        if (!Number.isFinite(kk)) return "0";
-        if (Math.abs(kk) < 100) {
-          const ek = kk < 0 ? "-" : "",
-            Ck = Math.abs(kk);
-          return Ck >= 10 ? `${ek}${Ck.toFixed(1).replace(/\.0$/,"")}` : `${ek}${Ck.toFixed(2).replace(/\.?0+$/,"")}`
+    function Vh(hh) {
+      let bh, Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof hh) {
+        if (!Number.isFinite(hh)) return "0";
+        if (Math.abs(hh) < 100) {
+          const bh = hh < 0 ? "-" : "",
+            Bh = Math.abs(hh);
+          return Bh >= 10 ? `${bh}${Bh.toFixed(1).replace(/\.0$/,"")}` : `${bh}${Bh.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        ek = BigInt(Math.floor(kk))
-      } else ek = kk;
-      const Sk = ek < 0n ? -ek : ek,
-        Tk = ek < 0n ? "-" : "",
-        wk = Sk.toString();
-      if (wk.length <= Ck) return `${Tk}${wk}`;
-      const ik = 3 * Math.floor((wk.length - 1) / 3);
-      if (ik < 3) return `${Tk}${wk}`;
-      if (ik > 3 * Xk.length) {
-        const kk = wk[0],
-          ek = wk.slice(1, 3).replace(/0+$/, "");
-        return `${Tk}${ek?`${kk}.${ek}`:kk}e${wk.length-1}`
+        bh = BigInt(Math.floor(hh))
+      } else bh = hh;
+      const Vh = bh < 0n ? -bh : bh,
+        kh = bh < 0n ? "-" : "",
+        Oh = Vh.toString();
+      if (Oh.length <= Bh) return `${kh}${Oh}`;
+      const vh = 3 * Math.floor((Oh.length - 1) / 3);
+      if (vh < 3) return `${kh}${Oh}`;
+      if (vh > 3 * xh.length) {
+        const hh = Oh[0],
+          bh = Oh.slice(1, 3).replace(/0+$/, "");
+        return `${kh}${bh?`${hh}.${bh}`:hh}e${Oh.length-1}`
       }
       const {
-        threshold: Gk,
-        suffix: Vk
-      } = Xk[Xk.length - ik / 3], Yk = Sk / Gk, dk = Number(1000n * (Sk % Gk) / Gk), uk = Number(Yk) + dk / 1e3;
-      let Kk;
-      return Kk = uk >= 100 ? Math.floor(uk).toString() : uk >= 10 ? uk.toFixed(1).replace(/\.0$/, "") : uk.toFixed(2).replace(/\.?0+$/, ""), `${Tk}${Kk}${Vk}`
+        threshold: Zh,
+        suffix: Rh
+      } = xh[xh.length - vh / 3], nh = Vh / Zh, oh = Number(1000n * (Vh % Zh) / Zh), Wh = Number(nh) + oh / 1e3;
+      let Th;
+      return Th = Wh >= 100 ? Math.floor(Wh).toString() : Wh >= 10 ? Wh.toFixed(1).replace(/\.0$/, "") : Wh.toFixed(2).replace(/\.?0+$/, ""), `${kh}${Th}${Rh}`
     }
-    const Tk = Xk.map((kk => {
+    const kh = xh.map((hh => {
       let {
-        threshold: ek,
-        suffix: Ck
-      } = kk;
+        threshold: bh,
+        suffix: Bh
+      } = hh;
       return {
-        threshold: Number(ek),
-        suffix: Ck
+        threshold: Number(bh),
+        suffix: Bh
       }
-    })).filter((kk => {
+    })).filter((hh => {
       let {
-        threshold: ek
-      } = kk;
-      return Number.isFinite(ek)
+        threshold: bh
+      } = hh;
+      return Number.isFinite(bh)
     }));
 
-    function wk(kk) {
-      const ek = Math.abs(kk),
-        Ck = kk < 0 ? "-" : "";
+    function Oh(hh) {
+      const bh = Math.abs(hh),
+        Bh = hh < 0 ? "-" : "";
       for (const {
-          threshold: Xk,
-          suffix: Sk
+          threshold: xh,
+          suffix: Vh
         }
-        of Tk)
-        if (ek >= Xk) {
-          const kk = ek / Xk;
-          if (kk >= 1e3) return `${Ck}${ek.toExponential(2).replace("e+","e")}`;
-          let Tk;
-          return Tk = kk >= 100 ? Math.floor(kk).toString() : kk >= 10 ? kk.toFixed(1).replace(/\.0$/, "") : kk.toFixed(2).replace(/\.?0+$/, ""), `${Ck}${Tk}${Sk}`
-        } return `${Ck}${ek}`
+        of kh)
+        if (bh >= xh) {
+          const hh = bh / xh;
+          if (hh >= 1e3) return `${Bh}${bh.toExponential(2).replace("e+","e")}`;
+          let kh;
+          return kh = hh >= 100 ? Math.floor(hh).toString() : hh >= 10 ? hh.toFixed(1).replace(/\.0$/, "") : hh.toFixed(2).replace(/\.?0+$/, ""), `${Bh}${kh}${Vh}`
+        } return `${Bh}${bh}`
     }
   },
-  10304: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      B: () => Pk,
-      C: () => Ak,
-      D: () => Uk,
-      H: () => ck,
-      L: () => dk,
-      M: () => Vk,
-      O: () => Kk,
-      b: () => Qk,
-      d: () => ik,
-      g: () => wk,
-      h: () => Jk,
-      l: () => uk,
-      o: () => Yk,
-      r: () => Tk,
-      s: () => Sk,
-      w: () => yk,
-      x: () => Rk
+  10073: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => mh,
+      D: () => lh,
+      H: () => Kh,
+      L: () => oh,
+      P: () => Rh,
+      Q: () => Th,
+      d: () => Hh,
+      e: () => vh,
+      h: () => Oh,
+      i: () => th,
+      k: () => Wh,
+      m: () => nh,
+      q: () => kh,
+      r: () => Vh,
+      t: () => wh,
+      v: () => Ch,
+      w: () => fh
     });
-    var Xk = Ck(8686);
-    const Sk = 2e3,
-      Tk = 2e4;
+    var xh = Bh(8471);
+    const Vh = 2e3,
+      kh = 2e4;
 
-    function wk(kk) {
-      return kk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    function Oh(hh) {
+      return hh.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     }
 
-    function ik(kk) {
-      return kk.replace(/\$/g, "\\$")
+    function vh(hh) {
+      return hh.replace(/\$/g, "\\$")
     }
-    const Gk = /[.!?](?=\s|\*|_|$)|\n|$/g;
+    const Zh = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function Vk(kk, ek) {
-      Gk.lastIndex = ek;
-      const Ck = Gk.exec(kk);
-      return Ck.index + Ck[0].length
-    }
-
-    function Yk(kk) {
-      return (0, Xk.q)(kk, /\s+/g, (0, Xk.l)(".!?")).flatMap((kk => kk.split("\n")))
+    function Rh(hh, bh) {
+      Zh.lastIndex = bh;
+      const Bh = Zh.exec(hh);
+      return Bh.index + Bh[0].length
     }
 
-    function dk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ek;
-      const Xk = [...kk.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((kk => kk.index)),
-        Sk = Xk.filter((kk => kk < ek)),
-        Tk = Xk.find((kk => kk >= Ck));
-      return [0 === Sk.length ? 0 : Sk.at(-1) + 1, void 0 === Tk ? kk.length : Tk + 1]
+    function nh(hh) {
+      return (0, xh.z)(hh, /\s+/g, (0, xh.s)(".!?")).flatMap((hh => hh.split("\n")))
     }
 
-    function uk(kk, ek) {
-      const Ck = kk.charCodeAt(ek - 1);
-      return kk.slice(0, ek > 0 && ek < kk.length && Ck >= 55296 && Ck <= 56319 ? ek - 1 : ek)
+    function oh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bh;
+      const xh = [...hh.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((hh => hh.index)),
+        Vh = xh.filter((hh => hh < bh)),
+        kh = xh.find((hh => hh >= Bh));
+      return [0 === Vh.length ? 0 : Vh.at(-1) + 1, void 0 === kh ? hh.length : kh + 1]
     }
 
-    function Kk(kk, ek) {
-      return `${ek}${kk.replace(/\\/g,"\\\\").split(ek).join(`\\${ek}`)}${ek}`
+    function Wh(hh, bh) {
+      const Bh = hh.charCodeAt(bh - 1);
+      return hh.slice(0, bh > 0 && bh < hh.length && Bh >= 55296 && Bh <= 56319 ? bh - 1 : bh)
     }
 
-    function Qk(kk) {
-      return kk.charAt(0).toUpperCase() + kk.slice(1)
+    function Th(hh, bh) {
+      return `${bh}${hh.replace(/\\/g,"\\\\").split(bh).join(`\\${bh}`)}${bh}`
     }
 
-    function Jk(kk) {
-      return Math.round(kk).toLocaleString("en-US")
+    function Hh(hh) {
+      return hh.charAt(0).toUpperCase() + hh.slice(1)
     }
 
-    function Pk(kk) {
-      return kk.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((kk => "" !== kk))
-    }
-    const xk = 3;
-
-    function ck(kk, ek) {
-      return Pk(kk).filter((kk => kk.length >= xk && !/\d/.test(kk))).map((kk => `${kk} ${ek}`))
+    function th(hh) {
+      return Math.round(hh).toLocaleString("en-US")
     }
 
-    function Ak(kk) {
-      return kk.split(/[\s:_]+/).filter((kk => "" !== kk)).map(wk).join("[`:_\\s]+")
+    function fh(hh) {
+      return hh.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((hh => "" !== hh))
+    }
+    const Xh = 3;
+
+    function Kh(hh, bh) {
+      return fh(hh).filter((hh => hh.length >= Xh && !/\d/.test(hh))).map((hh => `${hh} ${bh}`))
     }
 
-    function yk(kk) {
-      return Pk(kk.split(".").pop())
+    function mh(hh) {
+      return hh.split(/[\s:_]+/).filter((hh => "" !== hh)).map(Oh).join("[`:_\\s]+")
     }
 
-    function Uk(kk) {
-      return kk.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    function wh(hh) {
+      return fh(hh.split(".").pop())
     }
 
-    function Rk(kk) {
-      let ek = null;
+    function lh(hh) {
+      return hh.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    }
+
+    function Ch(hh) {
+      let bh = null;
       return () => {
-        const Ck = ek ??= kk();
-        return Ck.catch((() => {
-          ek === Ck && (ek = null)
-        })), Ck
+        const Bh = bh ??= hh();
+        return Bh.catch((() => {
+          bh === Bh && (bh = null)
+        })), Bh
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

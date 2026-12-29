@@ -1,24 +1,24 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  44871: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => wk
+  44616: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh
     });
-    var Xk = Ck(1964),
-      Sk = Ck(852);
+    var xh = Bh(1876),
+      Vh = Bh(845);
 
-    function Tk() {
+    function kh() {
       return Date.now() - performance.now()
     }
-    class wk {
+    class Oh {
       constructor() {
-        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = Tk(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, Sk.f)(), this.webView = "undefined" !== typeof navigator && (0, Xk.i)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = kk => {
-          for (const ek of kk) this.viewChanges.push([ek.time, ek.isIntersecting]);
+        this.rafs = 0, this.held = 0, this.heldAtRaf = -1, this.heldRunStartMs = 0, this.startMs = performance.now(), this.startClockOffsetMs = kh(), this.focused = !0, this.blurred = !1, this.resumed = !1, this.viewChanges = [], this.viewObserver = null, this.viewSentinel = null, this.embedded = (0, Vh.c)(), this.webView = "undefined" !== typeof navigator && (0, xh.g)(navigator.userAgent), this.timers = 0, this.lastTimerMs = this.startMs, this.longestTimerGapMs = 0, this.heartbeat = null, this.watching = !1, this.onView = hh => {
+          for (const bh of hh) this.viewChanges.push([bh.time, bh.isIntersecting]);
           this.viewChanges.length > 8 && this.viewChanges.splice(0, this.viewChanges.length - 8)
         }, this.onHeartbeat = () => {
-          const kk = performance.now();
-          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, kk - this.lastTimerMs), this.lastTimerMs = kk
+          const hh = performance.now();
+          this.timers++, this.longestTimerGapMs = Math.max(this.longestTimerGapMs, hh - this.lastTimerMs), this.lastTimerMs = hh
         }, this.onBlur = () => {
           this.focused = !1, this.blurred = !0
         }, this.onFocus = () => {
@@ -29,8 +29,8 @@ export const modules = {
       }
       watch() {
         if (!this.watching && (this.watching = !0, this.focused = document.hasFocus(), window.addEventListener("blur", this.onBlur), window.addEventListener("focus", this.onFocus), document.addEventListener("freeze", this.onLifecycle), document.addEventListener("resume", this.onLifecycle), "undefined" !== typeof IntersectionObserver)) {
-          const kk = document.createElement("div");
-          kk.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", kk.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(kk), this.viewSentinel = kk, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(kk)
+          const hh = document.createElement("div");
+          hh.style.cssText = "position:fixed;inset:0;visibility:hidden;pointer-events:none;z-index:-1", hh.setAttribute("aria-hidden", "true"), document.documentElement.appendChild(hh), this.viewSentinel = hh, this.viewObserver = new IntersectionObserver(this.onView), this.viewObserver.observe(hh)
         }
       }
       animationFrame() {
@@ -39,112 +39,112 @@ export const modules = {
       paced() {
         (0 === this.held || this.heldAtRaf < this.rafs - 1) && (this.heldRunStartMs = 1 === this.rafs ? this.startMs : performance.now()), this.held++, this.heldAtRaf = this.rafs
       }
-      words(kk, ek) {
-        let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Xk = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Sk = kk ? this.rafs - 1 : this.rafs;
-        return function(kk) {
-          let ek = 0 === kk.rafs ? "raf:none" : "raf:some";
-          return ek += kk.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", kk.held > 0 && (ek += " pace:held"), kk.heldRunMs > 1e4 && (ek += " pace:stalled"), kk.blurred && (ek += " blur"), kk.resumed && (ek += " resumed"), kk.embedded && (ek += " embedded"), kk.offscreen && (ek += " offscreen"), kk.clockGainMs > 2e3 && (ek += " clockjump"), kk.webView && (ek += " wv"), kk.linkRead && (ek += " links:read"), kk.joinEarly && (ek += " join:early"), ek
+      words(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          xh = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Vh = hh ? this.rafs - 1 : this.rafs;
+        return function(hh) {
+          let bh = 0 === hh.rafs ? "raf:none" : "raf:some";
+          return bh += hh.longestTimerGapMs > 2e3 ? " timers:stopped" : " timers:ran", hh.held > 0 && (bh += " pace:held"), hh.heldRunMs > 1e4 && (bh += " pace:stalled"), hh.blurred && (bh += " blur"), hh.resumed && (bh += " resumed"), hh.embedded && (bh += " embedded"), hh.offscreen && (bh += " offscreen"), hh.clockGainMs > 2e3 && (bh += " clockjump"), hh.webView && (bh += " wv"), hh.linkRead && (bh += " links:read"), hh.joinEarly && (bh += " join:early"), bh
         }({
-          clockGainMs: Tk() - this.startClockOffsetMs,
-          rafs: Sk,
-          longestTimerGapMs: this.seenTimers(ek).longestGapMs,
+          clockGainMs: kh() - this.startClockOffsetMs,
+          rafs: Vh,
+          longestTimerGapMs: this.seenTimers(bh).longestGapMs,
           held: this.held,
-          heldRunMs: this.held > 0 && this.heldAtRaf === Sk ? performance.now() - this.heldRunStartMs : 0,
+          heldRunMs: this.held > 0 && this.heldAtRaf === Vh ? performance.now() - this.heldRunStartMs : 0,
           blurred: this.blurred,
           resumed: this.resumed,
           embedded: this.embedded,
-          offscreen: this.offscreenIn(ek),
+          offscreen: this.offscreenIn(bh),
           webView: this.webView,
-          linkRead: Ck >= this.startMs && Ck <= ek,
-          joinEarly: Xk
+          linkRead: Bh >= this.startMs && Bh <= bh,
+          joinEarly: xh
         })
       }
-      seenTimers(kk) {
+      seenTimers(hh) {
         return {
           timers: this.timers,
-          longestGapMs: Math.max(this.longestTimerGapMs, kk - this.lastTimerMs)
+          longestGapMs: Math.max(this.longestTimerGapMs, hh - this.lastTimerMs)
         }
       }
-      seen(kk) {
+      seen(hh) {
         return {
-          spanMs: Math.max(kk - this.startMs, 0),
+          spanMs: Math.max(hh - this.startMs, 0),
           rafs: this.rafs,
-          ...this.seenTimers(kk)
+          ...this.seenTimers(hh)
         }
       }
-      restart(kk) {
-        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = kk, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = kk, this.startClockOffsetMs = Tk(), this.blurred = !this.focused, this.resumed = !1
+      restart(hh) {
+        this.watch(), this.rafs = 0, this.timers = 0, this.lastTimerMs = hh, this.longestTimerGapMs = 0, this.heartbeat ??= setInterval(this.onHeartbeat, 250), this.held = 0, this.heldAtRaf = -1, this.startMs = hh, this.startClockOffsetMs = kh(), this.blurred = !this.focused, this.resumed = !1
       }
       pause() {
         null !== this.heartbeat && (clearInterval(this.heartbeat), this.heartbeat = null)
       }
       stop() {
-        var kk, ek;
-        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (kk = this.viewObserver) || void 0 === kk || kk.disconnect(), this.viewObserver = null, null === (ek = this.viewSentinel) || void 0 === ek || ek.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
+        var hh, bh;
+        this.pause(), this.watching && (this.watching = !1, window.removeEventListener("blur", this.onBlur), window.removeEventListener("focus", this.onFocus), document.removeEventListener("freeze", this.onLifecycle), document.removeEventListener("resume", this.onLifecycle), null === (hh = this.viewObserver) || void 0 === hh || hh.disconnect(), this.viewObserver = null, null === (bh = this.viewSentinel) || void 0 === bh || bh.remove(), this.viewSentinel = null, this.viewChanges.length = 0)
       }
-      offscreenIn(kk) {
-        let ek = !0;
-        for (const [Ck, Xk] of this.viewChanges)
-          if (Ck <= this.startMs + 1e3) ek = Xk;
-          else if (Ck <= kk - 1e3 && !Xk) return !0;
-        return !ek
+      offscreenIn(hh) {
+        let bh = !0;
+        for (const [Bh, xh] of this.viewChanges)
+          if (Bh <= this.startMs + 1e3) bh = xh;
+          else if (Bh <= hh - 1e3 && !xh) return !0;
+        return !bh
       }
     }
   },
-  42797: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Yk,
-      g: () => ik,
-      j: () => Vk,
-      m: () => Gk,
-      q: () => Ak
+  42588: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => nh,
+      e: () => vh,
+      f: () => Rh,
+      g: () => Zh,
+      k: () => mh
     });
-    var Xk = Ck(438),
-      Sk = Ck(2504),
-      Tk = Ck(8612);
-    class wk {
-      constructor(kk, ek) {
-        this.width = kk, this.capacity = ek, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(kk * ek)
+    var xh = Bh(423),
+      Vh = Bh(2382),
+      kh = Bh(8393);
+    class Oh {
+      constructor(hh, bh) {
+        this.width = hh, this.capacity = bh, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(hh * bh)
       }
-      push(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Ck = this.data,
-          Xk = this.next * this.width;
-        for (let Sk = 0; Sk < this.width; Sk++) Ck[Xk + Sk] = kk[ek + Sk];
+      push(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Bh = this.data,
+          xh = this.next * this.width;
+        for (let Vh = 0; Vh < this.width; Vh++) Bh[xh + Vh] = hh[bh + Vh];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const Ck = [],
-          Xk = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Sk = 0; Sk < this.size; Sk++) {
-          const Tk = (Xk + Sk) % this.capacity * this.width;
-          this.data[Tk + kk] >= ek && Ck.push(Array.from(this.data.subarray(Tk, Tk + this.width)))
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const Bh = [],
+          xh = (this.next - this.size + this.capacity) % this.capacity;
+        for (let Vh = 0; Vh < this.size; Vh++) {
+          const kh = (xh + Vh) % this.capacity * this.width;
+          this.data[kh + hh] >= bh && Bh.push(Array.from(this.data.subarray(kh, kh + this.width)))
         }
-        return Ck
+        return Bh
       }
       lines() {
-        return this.rows().map((kk => kk.join(",")))
+        return this.rows().map((hh => hh.join(",")))
       }
     }
-    const ik = 16,
-      Gk = {
+    const vh = 16,
+      Zh = {
         idle: 0,
-        od: 1,
-        vI: 2,
-        mI: 3,
-        xK: 4
+        ZW: 1,
+        RD: 2,
+        nD: 3,
+        zH: 4
       },
-      Vk = {
+      Rh = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      Yk = {
+      nh = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -158,91 +158,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      dk = 12e3,
-      uk = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Kk = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      Qk = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      Jk = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Pk = ["nowMs", "change", "count"];
+      oh = 12e3,
+      Wh = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      Th = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      Hh = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      th = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      fh = ["nowMs", "change", "count"];
 
-    function xk(kk) {
-      return "js" === kk ? Yk.jsClient : Yk.wasmClient
+    function Xh(hh) {
+      return "js" === hh ? nh.jsClient : nh.wasmClient
     }
-    class ck {
+    class Kh {
       constructor() {
-        this.steps = new wk(ik, dk), this.events = new wk(Kk.length, dk), this.frames = new wk(Qk.length, dk), this.cameraSets = new wk(Tk.B, 256), this.changes = new wk(Pk.length, 256)
+        this.steps = new Oh(vh, oh), this.events = new Oh(Th.length, oh), this.frames = new Oh(Hh.length, oh), this.cameraSets = new Oh(kh.v, 256), this.changes = new Oh(fh.length, 256)
       }
     }
-    const Ak = new class {
+    const mh = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(Kk.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(Th.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(kk, ek) {
-        this.startedClient = kk, this.startedAtMs = performance.now(), null !== this.rings ? this.change(xk(kk)) : ek && this.allocate()
+      start(hh, bh) {
+        this.startedClient = hh, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Xh(hh)) : bh && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(Yk.lockGained)
+        this.allocate(), this.change(nh.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new ck, null !== this.startedClient && this.changeAt(this.startedAtMs, xk(this.startedClient), 1))
+        null === this.rings && (this.rings = new Kh, null !== this.startedClient && this.changeAt(this.startedAtMs, Xh(this.startedClient), 1))
       }
-      step(kk, ek) {
-        var Ck;
-        kk[ek + 6] !== Gk.xK && (null === (Ck = this.rings) || void 0 === Ck || Ck.steps.push(kk, ek))
+      step(hh, bh) {
+        var Bh;
+        hh[bh + 6] !== Zh.zH && (null === (Bh = this.rings) || void 0 === Bh || Bh.steps.push(hh, bh))
       }
-      cameraSet(kk, ek) {
-        var Ck;
-        null === (Ck = this.rings) || void 0 === Ck || Ck.cameraSets.push(kk, ek)
+      cameraSet(hh, bh) {
+        var Bh;
+        null === (Bh = this.rings) || void 0 === Bh || Bh.cameraSets.push(hh, bh)
       }
-      mouseMove(kk, ek) {
-        const Ck = this.rings;
-        if (null === Ck) return;
-        const Xk = this.sample;
-        Xk[0] = kk.timeStamp, Xk[1] = performance.now(), Xk[2] = kk.movementX, Xk[3] = kk.movementY, Xk[4] = ek ? 1 : 0, Ck.events.push(Xk)
+      mouseMove(hh, bh) {
+        const Bh = this.rings;
+        if (null === Bh) return;
+        const xh = this.sample;
+        xh[0] = hh.timeStamp, xh[1] = performance.now(), xh[2] = hh.movementX, xh[3] = hh.movementY, xh[4] = bh ? 1 : 0, Bh.events.push(xh)
       }
-      frame(kk, ek, Ck, Xk) {
-        const Sk = this.rings;
-        if (null === Sk || Xk === Vk.none) return;
-        const Tk = this.sample;
-        Tk[0] = performance.now(), Tk[1] = kk, Tk[2] = ek, Tk[3] = Ck, Tk[4] = Xk, Sk.frames.push(Tk)
+      frame(hh, bh, Bh, xh) {
+        const Vh = this.rings;
+        if (null === Vh || xh === Rh.none) return;
+        const kh = this.sample;
+        kh[0] = performance.now(), kh[1] = hh, kh[2] = bh, kh[3] = Bh, kh[4] = xh, Vh.frames.push(kh)
       }
-      change(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), kk, ek)
+      change(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), hh, bh)
       }
-      changeAt(kk, ek, Ck) {
-        const Xk = this.rings;
-        if (null === Xk) return;
-        const Sk = this.sample;
-        Sk[0] = kk, Sk[1] = ek, Sk[2] = Ck, Xk.changes.push(Sk)
+      changeAt(hh, bh, Bh) {
+        const xh = this.rings;
+        if (null === xh) return;
+        const Vh = this.sample;
+        Vh[0] = hh, Vh[1] = bh, Vh[2] = Bh, xh.changes.push(Vh)
       }
       dumpText() {
-        var kk, ek;
-        const Ck = this.rings;
-        return [`look records (${this.startedClient}): ${uk.join(",")}`, ...null !== (kk = null === Ck || void 0 === Ck ? void 0 : Ck.steps.lines()) && void 0 !== kk ? kk : [], `mousemove events: ${Kk.join(",")}`, ...null !== (ek = null === Ck || void 0 === Ck ? void 0 : Ck.events.lines()) && void 0 !== ek ? ek : []].join("\n")
+        var hh, bh;
+        const Bh = this.rings;
+        return [`look records (${this.startedClient}): ${Wh.join(",")}`, ...null !== (hh = null === Bh || void 0 === Bh ? void 0 : Bh.steps.lines()) && void 0 !== hh ? hh : [], `mousemove events: ${Th.join(",")}`, ...null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.events.lines()) && void 0 !== bh ? bh : []].join("\n")
       }
-      toJson(kk, ek) {
-        var Ck;
-        const Sk = kk - 6e4,
-          Tk = this.rings,
-          wk = function(kk, ek) {
-            var Ck;
-            let Xk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const Tk = null !== (Ck = null === kk || void 0 === kk ? void 0 : kk.rows(Xk, Sk)) && void 0 !== Ck ? Ck : [];
+      toJson(hh, bh) {
+        var Bh;
+        const Vh = hh - 6e4,
+          kh = this.rings,
+          Oh = function(hh, bh) {
+            var Bh;
+            let xh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const kh = null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.rows(xh, Vh)) && void 0 !== Bh ? Bh : [];
             return {
-              columns: ek,
-              fromMs: 0 === Tk.length ? null : Tk[0][Xk],
-              rows: Tk
+              columns: bh,
+              fromMs: 0 === kh.length ? null : kh[0][xh],
+              rows: kh
             }
           };
         return {
-          version: Xk.b,
-          client: null !== (Ck = this.startedClient) && void 0 !== Ck ? Ck : "not started",
+          version: xh.c,
+          client: null !== (Bh = this.startedClient) && void 0 !== Bh ? Bh : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: kk,
+          savedAtMs: hh,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -251,68 +251,69 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          uK: null !== document.pointerLockElement,
+          gH: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...ek,
-          outcomes: Gk,
-          frameKinds: Vk,
-          changes: Yk,
-          lookSteps: wk(null === Tk || void 0 === Tk ? void 0 : Tk.steps, uk),
-          mouseMoves: wk(null === Tk || void 0 === Tk ? void 0 : Tk.events, Kk, 1),
-          frames: wk(null === Tk || void 0 === Tk ? void 0 : Tk.frames, Qk),
-          cameraSets: wk(null === Tk || void 0 === Tk ? void 0 : Tk.cameraSets, Jk),
-          pageChanges: wk(null === Tk || void 0 === Tk ? void 0 : Tk.changes, Pk)
+          ...bh,
+          outcomes: Zh,
+          frameKinds: Rh,
+          changes: nh,
+          lookSteps: Oh(null === kh || void 0 === kh ? void 0 : kh.steps, Wh),
+          mouseMoves: Oh(null === kh || void 0 === kh ? void 0 : kh.events, Th, 1),
+          frames: Oh(null === kh || void 0 === kh ? void 0 : kh.frames, Hh),
+          cameraSets: Oh(null === kh || void 0 === kh ? void 0 : kh.cameraSets, th),
+          pageChanges: Oh(null === kh || void 0 === kh ? void 0 : kh.changes, fh)
         }
       }
-      save(kk) {
-        const ek = JSON.stringify(this.toJson(performance.now(), kk));
-        (0, Sk.c)(new Blob([ek], {
+      save(hh) {
+        const bh = JSON.stringify(this.toJson(performance.now(), hh));
+        (0, Vh.e)(new Blob([bh], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  44913: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Sk,
-      g: () => Tk
+  44654: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Vh,
+      f: () => kh
     });
-    let Xk = Number.NEGATIVE_INFINITY;
+    let xh = Number.NEGATIVE_INFINITY;
 
-    function Sk() {
-      Xk = performance.now()
+    function Vh() {
+      xh = performance.now()
     }
 
-    function Tk(kk, ek) {
-      return ek - Xk <= kk
+    function kh(hh, bh) {
+      return bh - xh <= hh
     }
   },
-  44867: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Xk
+  44612: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh
     });
-    const Xk = {
-      stop: () => Xk,
-      fade: () => Xk,
-      rate: () => Xk,
+    const xh = {
+      stop: () => xh,
+      fade: () => xh,
+      rate: () => xh,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Xk,
-      setPannerAttr: () => Xk,
-      setPosition: () => Xk,
-      setMuffle: () => Xk
+      setRelativeVolume: () => xh,
+      fadeRelativeVolume: () => xh,
+      setPannerAttr: () => xh,
+      setPosition: () => xh,
+      setMuffle: () => xh
     }
   },
-  44816: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Kk
+  44557: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Th
     });
-    var Xk = Ck(2792),
-      Sk = Ck(8602),
-      Tk = Ck(42602),
-      wk = Ck(44703),
-      ik = Ck(44638);
-    const Gk = {
+    var xh = Bh(2678),
+      Vh = Bh(8378),
+      kh = Bh(42390),
+      Oh = Bh(44440),
+      vh = Bh(44393);
+    const Zh = {
       states: {
         health: !0,
         aura: !0,
@@ -441,199 +442,199 @@ export const modules = {
       }
     };
 
-    function Vk(kk) {
-      const ek = {
-        ...wk.d[kk]
+    function Rh(hh) {
+      const bh = {
+        ...Oh.e[hh]
       };
-      for (const Ck of Object.keys(Gk[kk])) delete ek[Ck];
-      return ek
+      for (const Bh of Object.keys(Zh[hh])) delete bh[Bh];
+      return bh
     }
 
-    function Yk() {
-      var kk, ek;
-      return null === (kk = null === (ek = (0, Tk.f)()) || void 0 === ek ? void 0 : ek.localPlayerAlive()) || void 0 === kk || kk
+    function nh() {
+      var hh, bh;
+      return null === (hh = null === (bh = (0, kh.h)()) || void 0 === bh ? void 0 : bh.localPlayerAlive()) || void 0 === hh || hh
     }
 
-    function dk() {
-      var kk, ek;
-      return null !== (kk = null === (ek = (0, Tk.f)()) || void 0 === ek ? void 0 : ek.localDeaths()) && void 0 !== kk ? kk : null
+    function oh() {
+      var hh, bh;
+      return null !== (hh = null === (bh = (0, kh.h)()) || void 0 === bh ? void 0 : bh.localDeaths()) && void 0 !== hh ? hh : null
     }
-    const uk = {
-        current: Yk,
-        watch: kk => {
-          let ek = Yk(),
-            Ck = dk();
-          return (0, Sk.w)((() => {
-            const Xk = Yk(),
-              Sk = dk(),
-              Tk = null !== Sk && null !== Ck && Sk !== Ck;
-            Ck = Sk, Tk ? (ek || kk(!0), kk(!1), Xk && kk(!0), ek = Xk) : Xk !== ek && (ek = Xk, kk(Xk))
+    const Wh = {
+        current: nh,
+        watch: hh => {
+          let bh = nh(),
+            Bh = oh();
+          return (0, Vh.r)((() => {
+            const xh = nh(),
+              Vh = oh(),
+              kh = null !== Vh && null !== Bh && Vh !== Bh;
+            Bh = Vh, kh ? (bh || hh(!0), hh(!1), xh && hh(!0), bh = xh) : xh !== bh && (bh = xh, hh(xh))
           }))
         }
       },
-      Kk = {
+      Th = {
         states: {
-          ...Vk("states"),
-          localPlayerAlive: uk
+          ...Rh("states"),
+          localPlayerAlive: Wh
         },
         events: {
-          ...Vk("events"),
+          ...Rh("events"),
           localPlayerAliveSet: {
-            watch: uk.watch
+            watch: Wh.watch
           }
         },
         commands: {
-          ...Vk("commands"),
+          ...Rh("commands"),
           respawn: () => {
-            var kk;
-            null === (kk = (0, Tk.f)()) || void 0 === kk || kk.respawn()
+            var hh;
+            null === (hh = (0, kh.h)()) || void 0 === hh || hh.respawn()
           },
-          playEmote: kk => {
-            var ek;
-            null === (ek = (0, Tk.f)()) || void 0 === ek || ek.send(ik.c.PlayEmote, (0, ik.G)({
-              QG: kk
+          playEmote: hh => {
+            var bh;
+            null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.PlayEmote, (0, vh.J)({
+              EZ: hh
             }))
           },
-          applyTemporaryThirdPerson: kk => {
-            var ek;
+          applyTemporaryThirdPerson: hh => {
+            var bh;
             let {
-              durationMs: Ck
-            } = kk;
-            null === (ek = (0, Tk.f)()) || void 0 === ek || ek.thirdPersonFor(Ck)
+              durationMs: Bh
+            } = hh;
+            null === (bh = (0, kh.h)()) || void 0 === bh || bh.thirdPersonFor(Bh)
           },
-          bindCustomButtonKeys: kk => {
-            var ek;
-            null === (ek = (0, Tk.f)()) || void 0 === ek || ek.bindCustomButtonKeys(kk)
+          bindCustomButtonKeys: hh => {
+            var bh;
+            null === (bh = (0, kh.h)()) || void 0 === bh || bh.bindCustomButtonKeys(hh)
           },
-          pressCustomButton: kk => {
+          pressCustomButton: hh => {
             let {
-              id: ek,
-              down: Ck
-            } = kk;
-            const Sk = (0, Tk.f)();
-            !0 === (null === Sk || void 0 === Sk ? void 0 : Sk.pressCustomButton(ek, Ck)) && Ck && Sk.predictSpectatorSwitch(ek, Xk.c.get("_spectatorSwitch"))
+              id: bh,
+              down: Bh
+            } = hh;
+            const Vh = (0, kh.h)();
+            !0 === (null === Vh || void 0 === Vh ? void 0 : Vh.pressCustomButton(bh, Bh)) && Bh && Vh.predictSpectatorSwitch(bh, xh.c.get("_spectatorSwitch"))
           },
           setLookSensitivity: () => {},
-          wakeUp: kk => {
-            const ek = (0, ik.P)({
-                BY: kk
+          wakeUp: hh => {
+            const bh = (0, vh.T)({
+                bW: hh
               }),
-              Ck = () => {
-                const kk = (0, Tk.f)();
-                return !(null !== kk && void 0 !== kk && kk.isSessionLive) || kk.send(ik.c.StopSleeping, ek)
+              Bh = () => {
+                const hh = (0, kh.h)();
+                return !(null !== hh && void 0 !== hh && hh.isSessionLive) || hh.send(vh.c.StopSleeping, bh)
               };
-            if (!Ck()) {
-              const kk = (0, Sk.w)((() => {
-                Ck() && kk()
+            if (!Bh()) {
+              const hh = (0, Vh.r)((() => {
+                Bh() && hh()
               }))
             }
           },
-          setCameraZoom: kk => {
-            var ek;
-            null === (ek = (0, Tk.f)()) || void 0 === ek || ek.setCameraZoom(kk)
+          setCameraZoom: hh => {
+            var bh;
+            null === (bh = (0, kh.h)()) || void 0 === bh || bh.setCameraZoom(hh)
           }
         },
-        queries: Vk("queries"),
+        queries: Rh("queries"),
         lookups: {
-          ...Vk("lookups"),
+          ...Rh("lookups"),
           cameraZoom: () => {
-            var kk, ek;
-            return null !== (kk = null === (ek = (0, Tk.f)()) || void 0 === ek ? void 0 : ek.cameraZoom()) && void 0 !== kk ? kk : 0
+            var hh, bh;
+            return null !== (hh = null === (bh = (0, kh.h)()) || void 0 === bh ? void 0 : bh.cameraZoom()) && void 0 !== hh ? hh : 0
           }
         }
       }
   },
-  44917: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Yk,
-      c: () => Vk,
-      e: () => Gk
+  44657: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => nh,
+      e: () => Rh,
+      i: () => Zh
     });
-    var Xk = Ck(8612),
-      Sk = Ck(4728),
-      Tk = Ck(8398);
-    let wk = !1,
-      ik = !1;
+    var xh = Bh(8393),
+      Vh = Bh(4835),
+      kh = Bh(8185);
+    let Oh = !1,
+      vh = !1;
 
-    function Gk(kk) {
-      wk = !0;
+    function Zh(hh) {
+      Oh = !0;
       try {
-        kk()
+        hh()
       } finally {
-        wk = !1
+        Oh = !1
       }
     }
 
-    function Vk(kk, ek) {
-      if (wk) return !1;
-      switch (kk) {
-        case Xk.sb.MouseDown:
-        case Xk.sb.MouseUp:
-        case Xk.sb.TouchStart:
-        case Xk.sb.TouchEnd:
-        case Xk.sb.TouchCancel:
-        case Xk.sb.TouchButton:
+    function Rh(hh, bh) {
+      if (Oh) return !1;
+      switch (hh) {
+        case xh._.MouseDown:
+        case xh._.MouseUp:
+        case xh._.TouchStart:
+        case xh._.TouchEnd:
+        case xh._.TouchCancel:
+        case xh._.TouchButton:
           return !0;
-        case Xk.sb.KeyDown:
-        case Xk.sb.KeyUp:
-          return 0 === (ek & Sk.c.Repeat) && !(0, Tk.f)(document.activeElement);
+        case xh._.KeyDown:
+        case xh._.KeyUp:
+          return 0 === (bh & Vh.f.Repeat) && !(0, kh.c)(document.activeElement);
         default:
           return !1
       }
     }
 
-    function Yk(kk) {
-      ik || (ik = !0, queueMicrotask((() => {
-        ik = !1, kk()
+    function nh(hh) {
+      vh || (vh = !0, queueMicrotask((() => {
+        vh = !1, hh()
       })))
     }
   },
-  45052: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Xk
+  44781: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => xh
     });
-    const Xk = 2e3
+    const xh = 2e3
   },
-  45056: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => wk,
-      d: () => Tk,
-      e: () => Sk
+  44788: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Oh,
+      f: () => kh,
+      h: () => Vh
     });
-    let Xk = null;
+    let xh = null;
 
-    function Sk(kk) {
-      Xk = kk
+    function Vh(hh) {
+      xh = hh
     }
 
-    function Tk(kk) {
-      Xk === kk && (Xk = null)
+    function kh(hh) {
+      xh === hh && (xh = null)
     }
 
-    function wk() {
-      var kk;
-      null === (kk = Xk) || void 0 === kk || kk()
+    function Oh() {
+      var hh;
+      null === (hh = xh) || void 0 === hh || hh()
     }
   },
-  44880: (kk, ek, Ck) => {
-    function Xk(kk, ek) {
-      if (!Object.prototype.hasOwnProperty.call(kk, ek)) throw new TypeError("attempted to use private field on non-instance");
-      return kk
+  44623: (hh, bh, Bh) => {
+    function xh(hh, bh) {
+      if (!Object.prototype.hasOwnProperty.call(hh, bh)) throw new TypeError("attempted to use private field on non-instance");
+      return hh
     }
-    Ck.d(ek, {
-      d: () => Xk
+    Bh.d(bh, {
+      e: () => xh
     })
   },
-  44883: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Sk
+  44625: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Vh
     });
-    var Xk = 0;
+    var xh = 0;
 
-    function Sk(kk) {
-      return "__private_" + Xk++ + "_" + kk
+    function Vh(hh) {
+      return "__private_" + xh++ + "_" + hh
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

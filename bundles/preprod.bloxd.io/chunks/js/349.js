@@ -1,411 +1,411 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  44980: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Sk,
-      e: () => ck,
-      g: () => xk,
-      h: () => Pk,
-      j: () => Jk,
-      m: () => Kk
+  44712: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Vh,
+      f: () => Kh,
+      i: () => Xh,
+      k: () => fh,
+      n: () => th,
+      o: () => Th
     });
-    const Xk = 4,
-      Sk = 1e4;
-    let Tk = 0,
-      wk = 0,
-      ik = 0,
-      Gk = 0,
-      Vk = 0,
-      Yk = 0,
-      dk = !1;
-    const uk = [];
+    const xh = 4,
+      Vh = 1e4;
+    let kh = 0,
+      Oh = 0,
+      vh = 0,
+      Zh = 0,
+      Rh = 0,
+      nh = 0,
+      oh = !1;
+    const Wh = [];
 
-    function Kk(kk) {
-      uk.push(kk), Qk()
+    function Th(hh) {
+      Wh.push(hh), Hh()
     }
 
-    function Qk() {
-      if (!dk) {
-        dk = !0;
+    function Hh() {
+      if (!oh) {
+        oh = !0;
         try {
-          for (; Yk < Xk && uk.length > 0;) {
-            const kk = uk.shift();
-            Yk++;
-            let ek = !1;
-            const Ck = () => {
-                ek || (ek = !0, clearTimeout(Xk), Yk--, Qk())
+          for (; nh < xh && Wh.length > 0;) {
+            const hh = Wh.shift();
+            nh++;
+            let bh = !1;
+            const Bh = () => {
+                bh || (bh = !0, clearTimeout(xh), nh--, Hh())
               },
-              Xk = setTimeout(Ck, Sk);
-            kk(Ck)
+              xh = setTimeout(Bh, Vh);
+            hh(Bh)
           }
         } finally {
-          dk = !1
+          oh = !1
         }
       }
     }
 
-    function Jk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      Tk += Ck, wk += Ck * kk, ik += Ck * ek
+    function th(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      kh += Bh, Oh += Bh * hh, vh += Bh * bh
     }
 
-    function Pk() {
-      Gk++
+    function fh() {
+      Zh++
     }
 
-    function xk() {
-      Vk++
+    function Xh() {
+      Rh++
     }
 
-    function ck() {
+    function Kh() {
       return {
-        keptImages: Tk,
-        keptImageKiB: Math.round(wk / 1024),
-        keptDecodedKiB: Math.round(ik / 1024),
-        imageRedecodes: Gk,
-        imageRedecodeFailures: Vk
+        keptImages: kh,
+        keptImageKiB: Math.round(Oh / 1024),
+        keptDecodedKiB: Math.round(vh / 1024),
+        imageRedecodes: Zh,
+        imageRedecodeFailures: Rh
       }
     }
   },
-  44865: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Rk,
-      e: () => uk,
-      g: () => Ak,
-      i: () => Uk,
-      k: () => yk,
-      l: () => lk
+  44604: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Ch,
+      f: () => Wh,
+      j: () => mh,
+      l: () => lh,
+      p: () => wh,
+      t: () => ih
     });
-    var Xk = Ck(879),
-      Sk = Ck(21),
-      Tk = Ck(26),
-      wk = Ck(6623),
-      ik = Ck(1635),
-      Gk = Ck(40011),
-      Vk = Ck(963),
-      Yk = Ck(116),
-      dk = Ck(872);
+    var xh = Bh(872),
+      Vh = Bh(19),
+      kh = Bh(23),
+      Oh = Bh(6490),
+      vh = Bh(1594),
+      Zh = Bh(39642),
+      Rh = Bh(946),
+      nh = Bh(87),
+      oh = Bh(865);
 
-    function uk() {
-      var kk;
-      const ek = (0, wk.M)(),
-        Ck = function(kk, ek) {
+    function Wh() {
+      var hh;
+      const bh = (0, Oh.D)(),
+        Bh = function(hh, bh) {
           return {
-            sampleCount: kk.antiAliasing ? 4 : 1,
-            n: (0, wk.E)(kk.pixelScale, ek),
-            pixelated: (0, wk.C)(kk.pixelSmoothing)
+            sampleCount: hh.antiAliasing ? 4 : 1,
+            n: (0, Oh.y)(hh.pixelScale, bh),
+            pixelated: (0, Oh.v)(hh.pixelSmoothing)
           }
-        }(Sk.b.get("clientEscMenuOptions"), ek);
-      return Ck.sampleCount > 1 && (0, Gk.c)() && (Ck.sampleCount = 1), Ck.n = null !== (kk = (0, Gk.u)()) && void 0 !== kk ? kk : Ck.n, Xk.e.includes((0, Yk.getSoftwareRenderer)()) && (Ck.sampleCount = 1, Ck.n = Math.max(Ck.n, (0, wk.E)(dk.u.pixelScale, ek))), Ck
+        }(Vh.d.get("clientEscMenuOptions"), bh);
+      return Bh.sampleCount > 1 && (0, Zh.d)() && (Bh.sampleCount = 1), Bh.n = null !== (hh = (0, Zh.B)()) && void 0 !== hh ? hh : Bh.n, xh.h.includes((0, nh.getSoftwareRenderer)()) && (Bh.sampleCount = 1, Bh.n = Math.max(Bh.n, (0, Oh.y)(oh.t.pixelScale, bh))), Bh
     }
-    let Kk = null,
-      Qk = null;
-    const Jk = new Set;
-    let Pk = null;
+    let Th = null,
+      Hh = null;
+    const th = new Set;
+    let fh = null;
 
-    function xk() {
-      for (const kk of Jk) kk()
+    function Xh() {
+      for (const hh of th) hh()
     }
 
-    function ck() {
-      if (null === Kk) {
-        const kk = document.createElement("div");
-        kk.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", kk.setAttribute("aria-hidden", "true"), document.body.append(kk), Qk = kk, Kk = new wk.e(kk, xk)
+    function Kh() {
+      if (null === Th) {
+        const hh = document.createElement("div");
+        hh.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", hh.setAttribute("aria-hidden", "true"), document.body.append(hh), Hh = hh, Th = new Oh.c(hh, Xh)
       }
-      return Kk
+      return Th
     }
 
-    function Ak(kk) {
-      const ek = (0, wk.o)(),
-        [Ck, Xk] = ck().size(ek);
-      return (0, wk.l)(Ck, Xk, ek, kk.n)
+    function mh(hh) {
+      const bh = (0, Oh.j)(),
+        [Bh, xh] = Kh().size(bh);
+      return (0, Oh.h)(Bh, xh, bh, hh.n)
     }
 
-    function yk(kk) {
-      var ek, Ck, Xk, Sk;
-      const Tk = (0, wk.o)(),
-        [Gk, Vk] = ck().size(Tk);
-      if (Gk <= 0 || Vk <= 0) return null;
-      const Yk = (0, wk.l)(Gk, Vk, Tk, uk().n);
-      return (0, wk.h)(kk, Yk), kk.style.left = `${null!==(ek=null===(Ck=Pk)||void 0===Ck?void 0:Ck.rect.left)&&void 0!==ek?ek:0}px`, kk.style.top = `${null!==(Xk=null===(Sk=Pk)||void 0===Sk?void 0:Sk.rect.top)&&void 0!==Xk?Xk:0}px`, (0, ik.Db)(kk.style, Pk), Yk
+    function wh(hh) {
+      var bh, Bh, xh, Vh;
+      const kh = (0, Oh.j)(),
+        [Zh, Rh] = Kh().size(kh);
+      if (Zh <= 0 || Rh <= 0) return null;
+      const nh = (0, Oh.h)(Zh, Rh, kh, Wh().n);
+      return (0, Oh.g)(hh, nh), hh.style.left = `${null!==(bh=null===(Bh=fh)||void 0===Bh?void 0:Bh.rect.left)&&void 0!==bh?bh:0}px`, hh.style.top = `${null!==(xh=null===(Vh=fh)||void 0===Vh?void 0:Vh.rect.top)&&void 0!==xh?xh:0}px`, (0, vh.Rb)(hh.style, fh), nh
     }
 
-    function Uk(kk) {
-      Pk = kk, ck(), (0, ik.ub)(Qk.style, kk, ""), xk()
+    function lh(hh) {
+      fh = hh, Kh(), (0, vh.Lb)(Hh.style, hh, ""), Xh()
     }
 
-    function Rk(kk, ek) {
-      kk.style.imageRendering = (0, wk.Q)(ek.pixelated)
+    function Ch(hh, bh) {
+      hh.style.imageRendering = (0, Oh.F)(bh.pixelated)
     }
 
-    function lk(kk, ek) {
-      const Ck = (0, Tk.l)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Rk(kk, uk()), ek()
+    function ih(hh, bh) {
+      const Bh = (0, kh.m)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Ch(hh, Wh()), bh()
         })),
-        Xk = (0, Gk.E)(ek),
-        Sk = (0, Vk.p)(ek);
-      return ck(), Jk.add(ek), () => {
-        Ck(), Xk(), Sk(), Jk.delete(ek)
+        xh = (0, Zh.M)(bh),
+        Vh = (0, Rh.r)(bh);
+      return Kh(), th.add(bh), () => {
+        Bh(), xh(), Vh(), th.delete(bh)
       }
     }
   },
-  44948: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      B: () => Ok,
-      b: () => Ak,
-      d: () => Uk,
-      e: () => tk,
-      f: () => Rk,
-      g: () => Bk,
-      k: () => nk,
-      n: () => hk,
-      r: () => Nk,
-      t: () => gk,
-      u: () => ke,
-      y: () => ee
+  44682: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      B: () => uh,
+      D: () => hb,
+      E: () => rh,
+      d: () => mh,
+      e: () => lh,
+      i: () => jh,
+      l: () => Ch,
+      m: () => Mh,
+      q: () => Qh,
+      s: () => sh,
+      v: () => Ah,
+      x: () => Uh
     });
-    var Xk = Ck(3577),
-      Sk = Ck(1644),
-      Tk = Ck(44950),
-      wk = Ck(1244),
-      ik = Ck(814),
-      Gk = Ck(44956),
-      Vk = Ck(6506),
-      Yk = Ck(6516),
-      dk = Ck(44980),
-      uk = Ck(40024);
-    const Kk = 8388608,
-      Qk = 65536;
-    const Jk = 1e3,
-      Pk = 3e4,
-      xk = dk.c,
-      ck = 2,
-      Ak = 6e4,
-      yk = 2;
-    class Uk extends Error {
-      constructor(kk, ek, Ck) {
-        super(`${"fetch"===kk?"fetching":"decoding"} ${ek} failed`, Ck), this.stage = kk, this.source = ek, this.name = "ShellImageError"
+    var xh = Bh(4039),
+      Vh = Bh(1600),
+      kh = Bh(44691),
+      Oh = Bh(1204),
+      vh = Bh(810),
+      Zh = Bh(44694),
+      Rh = Bh(6360),
+      nh = Bh(6369),
+      oh = Bh(44712),
+      Wh = Bh(39660);
+    const Th = 8388608,
+      Hh = 65536;
+    const th = 1e3,
+      fh = 3e4,
+      Xh = oh.e,
+      Kh = 2,
+      mh = 6e4,
+      wh = 2;
+    class lh extends Error {
+      constructor(hh, bh, Bh) {
+        super(`${"fetch"===hh?"fetching":"decoding"} ${bh} failed`, Bh), this.stage = hh, this.source = bh, this.name = "ShellImageError"
       }
     }
-    async function Rk(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xk.E,
-        Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return fk(await lk(kk, ek), "string" === typeof kk ? kk : null, Ck)
+    async function Ch(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xh.I,
+        Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return Lh(await ih(hh, bh), "string" === typeof hh ? hh : null, Bh)
     }
-    async function lk(kk, ek) {
-      if ("string" !== typeof kk) return kk;
+    async function ih(hh, bh) {
+      if ("string" !== typeof hh) return hh;
       try {
-        return await ek(kk)
-      } catch (Ck) {
-        throw new Uk("fetch", kk, {
-          cause: Ck
+        return await bh(hh)
+      } catch (Bh) {
+        throw new lh("fetch", hh, {
+          cause: Bh
         })
       }
     }
-    let pk = null;
+    let Yh = null;
 
-    function nk(kk) {
-      pk = kk
+    function Qh(hh) {
+      Yh = hh
     }
-    async function fk(kk, ek, Ck) {
-      const Xk = pk,
-        Sk = null === Xk ? 0 : performance.now();
-      let Tk, wk = 0;
+    async function Lh(hh, bh, Bh) {
+      const xh = Yh,
+        Vh = null === xh ? 0 : performance.now();
+      let kh, Oh = 0;
       try {
-        const ek = new Blob([kk.slice()], {
+        const bh = new Blob([hh.slice()], {
             type: "image/png"
           }),
-          Sk = createImageBitmap(ek, {
+          Vh = createImageBitmap(bh, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: Ck
+            imageOrientation: Bh
           });
-        wk = null === Xk ? 0 : performance.now(), Tk = await Sk
-      } catch (ik) {
-        throw new Uk("decode", null !== ek && void 0 !== ek ? ek : `${kk.byteLength} bytes`, {
-          cause: ik
+        Oh = null === xh ? 0 : performance.now(), kh = await Vh
+      } catch (vh) {
+        throw new lh("decode", null !== bh && void 0 !== bh ? bh : `${hh.byteLength} bytes`, {
+          cause: vh
         })
       }
-      if (null !== Xk) try {
-        Xk({
-          url: ek,
-          bytes: kk.byteLength,
-          width: Tk.width,
-          height: Tk.height,
-          startMs: Sk,
-          returnedMs: wk,
+      if (null !== xh) try {
+        xh({
+          url: bh,
+          bytes: hh.byteLength,
+          width: kh.width,
+          height: kh.height,
+          startMs: Vh,
+          returnedMs: Oh,
           resolvedMs: performance.now()
         })
-      } catch (Gk) {
-        console.warn("an image decode listener threw", Gk)
+      } catch (Zh) {
+        console.warn("an image decode listener threw", Zh)
       }
-      return Tk
+      return kh
     }
-    async function Zk(kk, ek, Ck) {
-      const Xk = URL.createObjectURL(new Blob([kk.slice()], {
+    async function ph(hh, bh, Bh) {
+      const xh = URL.createObjectURL(new Blob([hh.slice()], {
         type: "image/png"
       }));
       try {
-        const kk = new Image;
-        return kk.src = Xk, await kk.decode(), await createImageBitmap(kk, {
+        const hh = new Image;
+        return hh.src = xh, await hh.decode(), await createImageBitmap(hh, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Ck
+          imageOrientation: Bh
         })
-      } catch (Sk) {
-        throw new Uk("decode", null !== ek && void 0 !== ek ? ek : `${kk.byteLength} bytes`, {
-          cause: Sk
+      } catch (Vh) {
+        throw new lh("decode", null !== bh && void 0 !== bh ? bh : `${hh.byteLength} bytes`, {
+          cause: Vh
         })
       } finally {
-        URL.revokeObjectURL(Xk)
+        URL.revokeObjectURL(xh)
       }
     }
-    let ak = null;
-    const qk = new Map;
-    let bk = 1;
-    const rk = new Map;
+    let dh = null;
+    const Ih = new Map;
+    let Jh = 1;
+    const Sh = new Map;
 
-    function Mk(kk) {
+    function ah(hh) {
       if ("undefined" === typeof window) return null;
-      const ek = new URLSearchParams(window.location.search).get(kk);
-      if (null !== ek) return ek;
+      const bh = new URLSearchParams(window.location.search).get(hh);
+      if (null !== bh) return bh;
       try {
-        return window.localStorage.getItem(kk)
+        return window.localStorage.getItem(hh)
       } catch {
         return null
       }
     }
 
-    function jk() {
-      var kk;
-      if (void 0 === (null === (kk = ak) || void 0 === kk ? void 0 : kk.aek) || (0, Yk.k)()) return !1;
-      const ek = Mk("labImageLevels");
-      return "on" === ek || "off" === ek ? "on" === ek : (0, uk.d)()
+    function Nh() {
+      var hh;
+      if (void 0 === (null === (hh = dh) || void 0 === hh ? void 0 : hh.mbh) || (0, nh.k)()) return !1;
+      const bh = ah("labImageLevels");
+      return "on" === bh || "off" === bh ? "on" === bh : (0, Wh.c)()
     }
-    let Lk = !1;
-    async function zk(kk, ek, Ck) {
-      if (!jk()) return null;
-      const Xk = Lk ? null : new Gk.d,
-        Vk = await (0, Tk.n)(kk, "flipY" === ek, Ck.bleed, Xk).catch((kk => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", kk), "not_sent")));
-      return "string" === typeof Vk ? (function(kk, ek) {
-        Lk || null === ek || (Lk = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${kk} (said once a page)`), (0, Sk.logClientLineFromEveryPage)("image_levels_missing", {
-          ...(0, wk.d)(),
-          why: kk,
-          site: ik.siteUsed,
-          ...ek.report((0, Tk.i)())
+    let gh = !1;
+    async function Fh(hh, bh, Bh) {
+      if (!Nh()) return null;
+      const xh = gh ? null : new Zh.d,
+        Rh = await (0, kh.m)(hh, "flipY" === bh, Bh.bleed, xh).catch((hh => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", hh), "not_sent")));
+      return "string" === typeof Rh ? (function(hh, bh) {
+        gh || null === bh || (gh = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${hh} (said once a page)`), (0, Vh.logClientLineFromEveryPage)("image_levels_missing", {
+          ...(0, Oh.d)(),
+          why: hh,
+          site: vh.siteUsed,
+          ...bh.report((0, kh.j)())
         }))
-      }(Vk, Xk), null) : (null === Xk || void 0 === Xk || Xk.end(), Dk(Vk))
+      }(Rh, xh), null) : (null === xh || void 0 === xh || xh.end(), qh(Rh))
     }
 
-    function hk(kk) {
-      return jk() ? Dk(kk()) : null
+    function sh(hh) {
+      return Nh() ? qh(hh()) : null
     }
 
-    function Dk(kk) {
-      var ek;
+    function qh(hh) {
+      var bh;
       let {
-        width: Ck,
-        height: Xk,
-        texels: Sk
-      } = kk;
-      if (void 0 === (null === (ek = ak) || void 0 === ek ? void 0 : ek.aek)) return null;
-      const Tk = bk++;
-      return ak.aek(Tk, Ck, Xk, Sk), {
-        id: Tk,
-        width: Ck,
-        height: Xk
+        width: Bh,
+        height: xh,
+        texels: Vh
+      } = hh;
+      if (void 0 === (null === (bh = dh) || void 0 === bh ? void 0 : bh.mbh)) return null;
+      const kh = Jh++;
+      return dh.mbh(kh, Bh, xh, Vh), {
+        id: kh,
+        width: Bh,
+        height: xh
       }
     }
-    const Ek = new Map,
-      sk = new Map;
-    let Ik = null;
+    const zh = new Map,
+      ch = new Map;
+    let Dh = null;
 
-    function tk(kk) {
-      var ek;
-      if (ak = kk, null !== kk) {
-        null === (ek = kk.YF) || void 0 === ek || ek.call(kk, vk), jk() && (0, Tk.q)();
-        for (const [ek, Ck] of qk) Wk(kk, ek, Ck);
-        qk.clear()
+    function jh(hh) {
+      var bh;
+      if (dh = hh, null !== hh) {
+        null === (bh = hh.TE) || void 0 === bh || bh.call(hh, yh), Nh() && (0, kh.w)();
+        for (const [bh, Bh] of Ih) eh(hh, bh, Bh);
+        Ih.clear()
       }
     }
 
-    function Wk(kk, ek, Ck) {
-      rk.has(ek) && void 0 !== kk.u4 ? kk.u4(ek, Ck) : kk.G9(ek, Ck)
+    function eh(hh, bh, Bh) {
+      Sh.has(bh) && void 0 !== hh.yE ? hh.yE(bh, Bh) : hh.XE(bh, Bh)
     }
 
-    function Hk(kk, ek) {
-      ak ? Wk(ak, kk, ek) : qk.set(kk, ek)
+    function Gh(hh, bh) {
+      dh ? eh(dh, hh, bh) : Ih.set(hh, bh)
     }
 
-    function vk(kk) {
-      const ek = rk.get(kk);
-      void 0 !== ek && (ek.wanted = !0, mk(kk, ek))
+    function yh(hh) {
+      const bh = Sh.get(hh);
+      void 0 !== bh && (bh.wanted = !0, Ph(hh, bh))
     }
 
-    function mk(kk, ek) {
-      if (ek.trying || !ek.wanted || rk.get(kk) !== ek) return;
-      const Ck = function(kk) {
-        const ek = null === kk.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          Ck = ek && kk.failures >= yk && kk.failures % 2 === 0 ? "image" : "blob";
-        if (kk.unsettled[Ck] < ck) return Ck;
-        const Xk = "image" === Ck ? "blob" : "image";
-        return ("blob" === Xk || ek) && kk.unsettled[Xk] < ck ? Xk : null
-      }(ek);
-      null !== Ck ? (ek.trying = !0, (0, dk.m)((Xk => {
-        rk.get(kk) === ek && ek.wanted ? function(kk, ek, Ck, Xk) {
-          ek.unsettled[Ck]++;
-          let Sk = !1;
-          const Tk = setTimeout((() => {
-              ik(new Error(`unsettled after ${xk} ms`))
-            }), xk),
-            wk = () => !Sk && (Sk = !0, clearTimeout(Tk), ek.trying = !1, Xk(), !0),
-            ik = Ck => {
-              wk() && rk.get(kk) === ek && ek.wanted && (ek.failures++, (0, dk.g)(), 1 === ek.failures && console.warn(`shellImages: decoding image ${kk} again failed; trying again until it decodes`, Ck), setTimeout((() => {
-                mk(kk, ek)
-              }), Math.min(Jk * 2 ** (ek.failures - 1), Pk)))
+    function Ph(hh, bh) {
+      if (bh.trying || !bh.wanted || Sh.get(hh) !== bh) return;
+      const Bh = function(hh) {
+        const bh = null === hh.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          Bh = bh && hh.failures >= wh && hh.failures % 2 === 0 ? "image" : "blob";
+        if (hh.unsettled[Bh] < Kh) return Bh;
+        const xh = "image" === Bh ? "blob" : "image";
+        return ("blob" === xh || bh) && hh.unsettled[xh] < Kh ? xh : null
+      }(bh);
+      null !== Bh ? (bh.trying = !0, (0, oh.o)((xh => {
+        Sh.get(hh) === bh && bh.wanted ? function(hh, bh, Bh, xh) {
+          bh.unsettled[Bh]++;
+          let Vh = !1;
+          const kh = setTimeout((() => {
+              vh(new Error(`unsettled after ${Xh} ms`))
+            }), Xh),
+            Oh = () => !Vh && (Vh = !0, clearTimeout(kh), bh.trying = !1, xh(), !0),
+            vh = Bh => {
+              Oh() && Sh.get(hh) === bh && bh.wanted && (bh.failures++, (0, oh.i)(), 1 === bh.failures && console.warn(`shellImages: decoding image ${hh} again failed; trying again until it decodes`, Bh), setTimeout((() => {
+                Ph(hh, bh)
+              }), Math.min(th * 2 ** (bh.failures - 1), fh)))
             };
-          let Gk = !0;
-          const Vk = () => {
-              Gk && (Gk = !1, ek.unsettled[Ck]--, ek.blocked && (ek.blocked = !1, mk(kk, ek)))
+          let Zh = !0;
+          const Rh = () => {
+              Zh && (Zh = !1, bh.unsettled[Bh]--, bh.blocked && (bh.blocked = !1, Ph(hh, bh)))
             },
-            Yk = setTimeout(Vk, Ak),
-            uk = () => {
-              clearTimeout(Yk), Vk()
+            nh = setTimeout(Rh, mh),
+            Wh = () => {
+              clearTimeout(nh), Rh()
             };
-          (async function(kk, ek) {
-            if (null !== kk.rederive) return kk.rederive();
-            return ("image" === ek ? Zk : fk)(kk.bytes, kk.url, kk.orientation)
-          })(ek, Ck).then((Ck => {
-            wk(), rk.get(kk) === ek && ek.wanted ? (ek.wanted = !1, ek.failures = 0, (0, dk.h)(), Hk(kk, Ck)) : Ck.close(), uk()
-          }), (kk => {
-            ik(kk), uk()
+          (async function(hh, bh) {
+            if (null !== hh.rederive) return hh.rederive();
+            return ("image" === bh ? ph : Lh)(hh.bytes, hh.url, hh.orientation)
+          })(bh, Bh).then((Bh => {
+            Oh(), Sh.get(hh) === bh && bh.wanted ? (bh.wanted = !1, bh.failures = 0, (0, oh.k)(), Gh(hh, Bh)) : Bh.close(), Wh()
+          }), (hh => {
+            vh(hh), Wh()
           }))
-        }(kk, ek, Ck, Xk) : (ek.trying = !1, Xk())
-      }))) : ek.blocked = !0
+        }(hh, bh, Bh, xh) : (bh.trying = !1, xh())
+      }))) : bh.blocked = !0
     }
 
-    function Ok() {
-      var kk;
-      return "function" === typeof(null === (kk = ak) || void 0 === kk ? void 0 : kk.qek)
+    function rh() {
+      var hh;
+      return "function" === typeof(null === (hh = dh) || void 0 === hh ? void 0 : hh.wbh)
     }
 
-    function gk(kk, ek, Ck) {
-      const Xk = ak;
-      if (void 0 === (null === Xk || void 0 === Xk ? void 0 : Xk.qek)) return null;
-      const Sk = bk++;
-      return Xk.qek(Sk, ek, Ck, kk), Sk
+    function Uh(hh, bh, Bh) {
+      const xh = dh;
+      if (void 0 === (null === xh || void 0 === xh ? void 0 : xh.wbh)) return null;
+      const Vh = Jh++;
+      return xh.wbh(Vh, bh, Bh, hh), Vh
     }
 
-    function Nk(kk, ek, Ck, Xk) {
-      const Sk = bk++;
-      if ((0, Yk.k)()) {
-        const Tk = kk.width * kk.height * 4;
-        rk.set(Sk, {
-          bytes: ek,
-          rederive: Ck,
-          decodedBytes: Tk,
-          url: Xk,
+    function Ah(hh, bh, Bh, xh) {
+      const Vh = Jh++;
+      if ((0, nh.k)()) {
+        const kh = hh.width * hh.height * 4;
+        Sh.set(Vh, {
+          bytes: bh,
+          rederive: Bh,
+          decodedBytes: kh,
+          url: xh,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -415,65 +415,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, dk.j)(ek.byteLength, Tk)
+        }), (0, oh.n)(bh.byteLength, kh)
       }
-      return Hk(Sk, kk), Sk
+      return Gh(Vh, hh), Vh
     }
-    async function Bk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xk.E,
-        Sk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        Tk = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        wk = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      if (Tk && "string" === typeof ek && function() {
-          if (null === Ik) {
+    async function Mh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xh.I,
+        Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        kh = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        Oh = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      if (kh && "string" === typeof bh && function() {
+          if (null === Dh) {
             if ("undefined" === typeof window) return !1;
-            Ik = "off" !== Mk("labAtlasReuse")
+            Dh = "off" !== ah("labAtlasReuse")
           }
-          return Ik
+          return Dh
         }()) {
-        const Xk = function(kk, ek, Ck, Xk) {
-          const Sk = `${Ck} ${kk}`,
-            Tk = Ek.get(Sk);
-          if (void 0 === Tk) {
-            const Tk = {
-              key: Sk,
-              holders: new Set([Xk]),
-              loaded: Fk(kk, ek, Ck, !0)
+        const xh = function(hh, bh, Bh, xh) {
+          const Vh = `${Bh} ${hh}`,
+            kh = zh.get(Vh);
+          if (void 0 === kh) {
+            const kh = {
+              key: Vh,
+              holders: new Set([xh]),
+              loaded: Eh(hh, bh, Bh, !0)
             };
-            return Ek.set(Sk, Tk), Tk.loaded.then((kk => {
-              sk.set(kk.id, Tk)
+            return zh.set(Vh, kh), kh.loaded.then((hh => {
+              ch.set(hh.id, kh)
             }), (() => {
-              Ek.get(Sk) === Tk && Ek.delete(Sk)
-            })), Tk.loaded
+              zh.get(Vh) === kh && zh.delete(Vh)
+            })), kh.loaded
           }
-          if (Tk.holders.has(Xk)) return null;
-          return Tk.holders.add(Xk), Tk.loaded.catch((() => Fk(kk, ek, Ck, !0)))
-        }(ek, Ck, Sk, kk);
-        if (null !== Xk) return Xk
+          if (kh.holders.has(xh)) return null;
+          return kh.holders.add(xh), kh.loaded.catch((() => Eh(hh, bh, Bh, !0)))
+        }(bh, Bh, Vh, hh);
+        if (null !== xh) return xh
       }
-      return Fk(ek, Ck, Sk, Tk, wk)
+      return Eh(bh, Bh, Vh, kh, Oh)
     }
-    async function Fk(kk, ek, Ck, Xk) {
-      let Sk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Tk = "string" === typeof kk ? kk : null,
-        wk = await lk(kk, ek),
-        ik = null === Sk ? null : await zk(wk, Ck, Sk);
-      if (null !== ik) return ik;
-      const Gk = await fk(wk, Tk, Ck),
+    async function Eh(hh, bh, Bh, xh) {
+      let Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const kh = "string" === typeof hh ? hh : null,
+        Oh = await ih(hh, bh),
+        vh = null === Vh ? null : await Fh(Oh, Bh, Vh);
+      if (null !== vh) return vh;
+      const Zh = await Lh(Oh, kh, Bh),
         {
-          width: uk,
-          height: Jk
-        } = Gk,
-        Pk = bk++,
-        xk = uk * Jk * 4;
-      if (Xk && xk >= ((0, Vk.e)() ? Qk : Kk) || (0, Yk.k)()) {
-        const kk = 0 === wk.byteOffset && wk.byteLength === wk.buffer.byteLength ? wk : wk.slice();
-        rk.set(Pk, {
-          bytes: kk,
+          width: Wh,
+          height: th
+        } = Zh,
+        fh = Jh++,
+        Xh = Wh * th * 4;
+      if (xh && Xh >= ((0, Rh.e)() ? Hh : Th) || (0, nh.k)()) {
+        const hh = 0 === Oh.byteOffset && Oh.byteLength === Oh.buffer.byteLength ? Oh : Oh.slice();
+        Sh.set(fh, {
+          bytes: hh,
           rederive: null,
-          decodedBytes: xk,
-          url: Tk,
-          orientation: Ck,
+          decodedBytes: Xh,
+          url: kh,
+          orientation: Bh,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -482,38 +482,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, dk.j)(kk.byteLength, xk)
+        }), (0, oh.n)(hh.byteLength, Xh)
       }
-      return Hk(Pk, Gk), {
-        id: Pk,
-        width: uk,
-        height: Jk
+      return Gh(fh, Zh), {
+        id: fh,
+        width: Wh,
+        height: th
       }
     }
 
-    function ke(kk, ek) {
-      const Ck = sk.get(ek);
-      void 0 !== Ck && (!Ck.holders.delete(kk) || Ck.holders.size > 0) || Ce(ek)
+    function uh(hh, bh) {
+      const Bh = ch.get(bh);
+      void 0 !== Bh && (!Bh.holders.delete(hh) || Bh.holders.size > 0) || bb(bh)
     }
 
-    function ee(kk) {
-      const ek = sk.get(kk);
-      void 0 !== ek && ek.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${kk} is shared: releaseHeldImage releases it once its last holder does`) : Ce(kk)
+    function hb(hh) {
+      const bh = ch.get(hh);
+      void 0 !== bh && bh.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${hh} is shared: releaseHeldImage releases it once its last holder does`) : bb(hh)
     }
 
-    function Ce(kk) {
-      var ek;
-      const Ck = sk.get(kk);
-      void 0 !== Ck && (sk.delete(kk), Ek.get(Ck.key) === Ck && Ek.delete(Ck.key)),
-        function(kk) {
-          const ek = rk.get(kk);
-          void 0 !== ek && (rk.delete(kk), (0, dk.j)(ek.bytes.byteLength, ek.decodedBytes, -1))
-        }(kk);
-      const Xk = qk.get(kk);
-      if (Xk) return Xk.close(), void qk.delete(kk);
-      null === (ek = ak) || void 0 === ek || ek.q4(kk)
+    function bb(hh) {
+      var bh;
+      const Bh = ch.get(hh);
+      void 0 !== Bh && (ch.delete(hh), zh.get(Bh.key) === Bh && zh.delete(Bh.key)),
+        function(hh) {
+          const bh = Sh.get(hh);
+          void 0 !== bh && (Sh.delete(hh), (0, oh.n)(bh.bytes.byteLength, bh.decodedBytes, -1))
+        }(hh);
+      const xh = Ih.get(hh);
+      if (xh) return xh.close(), void Ih.delete(hh);
+      null === (bh = dh) || void 0 === bh || bh.f6(hh)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

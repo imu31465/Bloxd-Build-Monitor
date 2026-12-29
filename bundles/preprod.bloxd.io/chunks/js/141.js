@@ -1,29 +1,29 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  55458: kk => {
-    function ek(kk) {
-      var ek = new Error("Cannot find module '" + kk + "'");
-      throw ek.code = "MODULE_NOT_FOUND", ek
+  55325: hh => {
+    function bh(hh) {
+      var bh = new Error("Cannot find module '" + hh + "'");
+      throw bh.code = "MODULE_NOT_FOUND", bh
     }
-    ek.keys = () => [], ek.resolve = ek, ek.id = 55458, kk.exports = ek
+    bh.keys = () => [], bh.resolve = bh, bh.id = 55325, hh.exports = bh
   },
-  55523: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Xk,
-      f: () => Sk
+  55390: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => xh,
+      d: () => Vh
     });
-    const Xk = "Sends one question to the AI",
-      Sk = {
-        title: Xk,
+    const xh = "Sends one question to the AI",
+      Vh = {
+        title: xh,
         "data-asks-ai": !0
       }
   },
-  55423: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Xk
+  55300: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => xh
     });
-    const Xk = String.raw`
+    const xh = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4453,106 +4453,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  8686: (kk, ek, Ck) => {
-    function Xk(kk) {
+  8471: (hh, bh, Bh) => {
+    function xh(hh) {
       return {
-        notAfter: kk
+        notAfter: hh
       }
     }
-    Ck.d(ek, {
-      b: () => Gk,
-      c: () => Vk,
-      d: () => ik,
-      f: () => Xk,
-      g: () => Sk,
-      k: () => Tk,
-      l: () => wk,
-      m: () => Yk,
-      q: () => dk
+    Bh.d(bh, {
+      e: () => Zh,
+      i: () => Rh,
+      k: () => vh,
+      n: () => xh,
+      o: () => Vh,
+      q: () => kh,
+      s: () => Oh,
+      v: () => nh,
+      z: () => oh
     });
-    const Sk = Xk("\\w$."),
-      Tk = Xk("\\w.,");
+    const Vh = xh("\\w$."),
+      kh = xh("\\w.,");
 
-    function wk(kk) {
-      return ek => Gk(ek, kk)
+    function Oh(hh) {
+      return bh => Zh(bh, hh)
     }
 
-    function ik(kk) {
-      return ek => !kk.test(ek.input.slice(0, ek.index))
+    function vh(hh) {
+      return bh => !hh.test(bh.input.slice(0, bh.index))
     }
 
-    function Gk(kk, ek) {
-      return kk.index > 0 && new RegExp(`[${ek}]`).test(kk.input[kk.index - 1])
+    function Zh(hh, bh) {
+      return hh.index > 0 && new RegExp(`[${bh}]`).test(hh.input[hh.index - 1])
     }
 
-    function Vk(kk, ek, Ck) {
-      return function(kk) {
-        return void 0 !== kk && "function" !== typeof kk
-      }(Ck) ? function(kk, ek, Ck) {
-        const Xk = ek.flags.replace(/[gy]/g, ""),
-          Sk = new RegExp(`[^${Ck}](?:${ek.source})`, `${Xk}g`),
-          Tk = [],
-          wk = Ck => {
-            const Xk = Ck.index + Ck[0].length;
-            return ("" === Ck[0] ? uk(kk, ek, Xk) : Xk) - 1
+    function Rh(hh, bh, Bh) {
+      return function(hh) {
+        return void 0 !== hh && "function" !== typeof hh
+      }(Bh) ? function(hh, bh, Bh) {
+        const xh = bh.flags.replace(/[gy]/g, ""),
+          Vh = new RegExp(`[^${Bh}](?:${bh.source})`, `${xh}g`),
+          kh = [],
+          Oh = Bh => {
+            const xh = Bh.index + Bh[0].length;
+            return ("" === Bh[0] ? Wh(hh, bh, xh) : xh) - 1
           },
-          ik = new RegExp(`(?:${ek.source})`, `${Xk}y`).exec(kk);
-        if (ik) {
-          if (Tk.push(ik), !ek.global) return Tk;
-          Sk.lastIndex = wk(ik)
+          vh = new RegExp(`(?:${bh.source})`, `${xh}y`).exec(hh);
+        if (vh) {
+          if (kh.push(vh), !bh.global) return kh;
+          Vh.lastIndex = Oh(vh)
         }
-        for (let Gk = Sk.exec(kk); Gk; Gk = Sk.exec(kk)) {
-          const Ck = uk(kk, ek, Gk.index) - Gk.index;
-          if (Gk[0] = Gk[0].slice(Ck), Gk.index += Ck, Tk.push(Gk), !ek.global) break;
-          Sk.lastIndex = wk(Gk)
+        for (let Zh = Vh.exec(hh); Zh; Zh = Vh.exec(hh)) {
+          const Bh = Wh(hh, bh, Zh.index) - Zh.index;
+          if (Zh[0] = Zh[0].slice(Bh), Zh.index += Bh, kh.push(Zh), !bh.global) break;
+          Vh.lastIndex = Oh(Zh)
         }
-        return Tk
-      }(kk, ek, Ck.notAfter) : function(kk, ek, Ck) {
-        const Xk = new RegExp(ek.source, `${ek.flags.replace(/[gy]/g,"")}g`),
-          Sk = [];
-        for (let Tk = Xk.exec(kk); Tk; Tk = Xk.exec(kk))
-          if (!Ck || Ck(Tk)) {
-            if (Sk.push(Tk), !ek.global) break;
-            "" === Tk[0] && (Xk.lastIndex = uk(kk, ek, Xk.lastIndex))
-          } else Xk.lastIndex = uk(kk, ek, Tk.index);
-        return Sk
-      }(kk, ek, Ck)
+        return kh
+      }(hh, bh, Bh.notAfter) : function(hh, bh, Bh) {
+        const xh = new RegExp(bh.source, `${bh.flags.replace(/[gy]/g,"")}g`),
+          Vh = [];
+        for (let kh = xh.exec(hh); kh; kh = xh.exec(hh))
+          if (!Bh || Bh(kh)) {
+            if (Vh.push(kh), !bh.global) break;
+            "" === kh[0] && (xh.lastIndex = Wh(hh, bh, xh.lastIndex))
+          } else xh.lastIndex = Wh(hh, bh, kh.index);
+        return Vh
+      }(hh, bh, Bh)
     }
 
-    function Yk(kk, ek, Ck, Xk) {
-      let Sk = "",
-        Tk = 0;
-      for (const wk of Vk(kk, ek, Ck)) Sk += kk.slice(Tk, wk.index) + Xk(wk), Tk = wk.index + wk[0].length;
-      return Sk + kk.slice(Tk)
+    function nh(hh, bh, Bh, xh) {
+      let Vh = "",
+        kh = 0;
+      for (const Oh of Rh(hh, bh, Bh)) Vh += hh.slice(kh, Oh.index) + xh(Oh), kh = Oh.index + Oh[0].length;
+      return Vh + hh.slice(kh)
     }
 
-    function dk(kk, ek, Ck) {
-      const Xk = [];
-      let Sk = 0;
-      for (const Tk of Vk(kk, ek, Ck)) Xk.push(kk.slice(Sk, Tk.index)), Sk = Tk.index + Tk[0].length;
-      return [...Xk, kk.slice(Sk)]
+    function oh(hh, bh, Bh) {
+      const xh = [];
+      let Vh = 0;
+      for (const kh of Rh(hh, bh, Bh)) xh.push(hh.slice(Vh, kh.index)), Vh = kh.index + kh[0].length;
+      return [...xh, hh.slice(Vh)]
     }
 
-    function uk(kk, ek, Ck) {
-      var Xk;
-      return Ck + (ek.unicode && (null !== (Xk = kk.codePointAt(Ck)) && void 0 !== Xk ? Xk : 0) > 65535 ? 2 : 1)
+    function Wh(hh, bh, Bh) {
+      var xh;
+      return Bh + (bh.unicode && (null !== (xh = hh.codePointAt(Bh)) && void 0 !== xh ? xh : 0) > 65535 ? 2 : 1)
     }
   },
-  55505: kk => {
-    function ek(kk) {
-      var ek = new Error("Cannot find module '" + kk + "'");
-      throw ek.code = "MODULE_NOT_FOUND", ek
+  55372: hh => {
+    function bh(hh) {
+      var bh = new Error("Cannot find module '" + hh + "'");
+      throw bh.code = "MODULE_NOT_FOUND", bh
     }
-    ek.keys = () => [], ek.resolve = ek, ek.id = 55505, kk.exports = ek
+    bh.keys = () => [], bh.resolve = bh, bh.id = 55372, hh.exports = bh
   },
-  55453: () => {},
-  55494: () => {},
-  55473: () => {},
-  55513: () => {},
-  55490: () => {},
-  55482: () => {},
-  55470: () => {},
-  55498: () => {}
+  55320: () => {},
+  55362: () => {},
+  55339: () => {},
+  55378: () => {},
+  55355: () => {},
+  55348: () => {},
+  55332: () => {},
+  55370: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

@@ -9681,6 +9681,15 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   color: #82b3f5
 }
 
+.SocialMenu .SocialMenuMessages {
+  --SocialSectionAccent: #2e80ee
+}
+
+.SocialMenu .SocialMenuMessages>.SocialSectionTitle {
+  background-color: #2e457c;
+  color: #82b3f5
+}
+
 .SocialMenu .SocialMenuInvites {
   --SocialSectionAccent: #ffb914
 }

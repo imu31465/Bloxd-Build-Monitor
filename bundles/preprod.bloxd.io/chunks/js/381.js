@@ -1,176 +1,176 @@
 export const id = 381;
 export const ids = [381];
 export const modules = {
-  55829: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      _TGATextureLoader: () => ik
+  55712: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      _TGATextureLoader: () => vh
     });
-    var Xk = Ck(44041);
+    var xh = Bh(43759);
 
-    function Sk(kk) {
-      let ek = 0;
+    function Vh(hh) {
+      let bh = 0;
       return {
-        id_length: kk[ek++],
-        colormap_type: kk[ek++],
-        image_type: kk[ek++],
-        colormap_index: kk[ek++] | kk[ek++] << 8,
-        colormap_length: kk[ek++] | kk[ek++] << 8,
-        colormap_size: kk[ek++],
-        origin: [kk[ek++] | kk[ek++] << 8, kk[ek++] | kk[ek++] << 8],
-        width: kk[ek++] | kk[ek++] << 8,
-        height: kk[ek++] | kk[ek++] << 8,
-        pixel_size: kk[ek++],
-        flags: kk[17]
+        id_length: hh[bh++],
+        colormap_type: hh[bh++],
+        image_type: hh[bh++],
+        colormap_index: hh[bh++] | hh[bh++] << 8,
+        colormap_length: hh[bh++] | hh[bh++] << 8,
+        colormap_size: hh[bh++],
+        origin: [hh[bh++] | hh[bh++] << 8, hh[bh++] | hh[bh++] << 8],
+        width: hh[bh++] | hh[bh++] << 8,
+        height: hh[bh++] | hh[bh++] << 8,
+        pixel_size: hh[bh++],
+        flags: hh[17]
       }
     }
 
-    function Tk(kk, ek) {
-      if (ek.length < 19) return void Xk.c.Error("Unable to load TGA file - Not enough data to contain header");
-      let Ck = 18;
-      const Tk = Sk(ek);
-      if (Tk.id_length + Ck > ek.length) return void Xk.c.Error("Unable to load TGA file - Not enough data");
-      Ck += Tk.id_length;
-      let ik, Gk = !1,
-        Vk = !1,
-        Yk = !1;
-      switch (Tk.image_type) {
+    function kh(hh, bh) {
+      if (bh.length < 19) return void xh.c.Error("Unable to load TGA file - Not enough data to contain header");
+      let Bh = 18;
+      const kh = Vh(bh);
+      if (kh.id_length + Bh > bh.length) return void xh.c.Error("Unable to load TGA file - Not enough data");
+      Bh += kh.id_length;
+      let vh, Zh = !1,
+        Rh = !1,
+        nh = !1;
+      switch (kh.image_type) {
         case 9:
-          Gk = !0;
+          Zh = !0;
         case 1:
-          Vk = !0;
+          Rh = !0;
           break;
         case 10:
-          Gk = !0;
+          Zh = !0;
         case 2:
           break;
         case 11:
-          Gk = !0;
+          Zh = !0;
         case 3:
-          Yk = !0
+          nh = !0
       }
-      const dk = Tk.pixel_size >> 3,
-        uk = Tk.width * Tk.height * dk;
-      let Kk, Qk, Jk, Pk, xk, ck, Ak;
-      if (Vk && (Kk = ek.subarray(Ck, Ck += Tk.colormap_length * (Tk.colormap_size >> 3))), Gk) {
-        let kk, Xk, Sk;
-        ik = new Uint8Array(uk);
-        let Tk = 0;
-        const wk = new Uint8Array(dk);
-        for (; Ck < uk && Tk < uk;)
-          if (kk = ek[Ck++], Xk = 1 + (127 & kk), 128 & kk) {
-            for (Sk = 0; Sk < dk; ++Sk) wk[Sk] = ek[Ck++];
-            for (Sk = 0; Sk < Xk; ++Sk) ik.set(wk, Tk + Sk * dk);
-            Tk += dk * Xk
+      const oh = kh.pixel_size >> 3,
+        Wh = kh.width * kh.height * oh;
+      let Th, Hh, th, fh, Xh, Kh, mh;
+      if (Rh && (Th = bh.subarray(Bh, Bh += kh.colormap_length * (kh.colormap_size >> 3))), Zh) {
+        let hh, xh, Vh;
+        vh = new Uint8Array(Wh);
+        let kh = 0;
+        const Oh = new Uint8Array(oh);
+        for (; Bh < Wh && kh < Wh;)
+          if (hh = bh[Bh++], xh = 1 + (127 & hh), 128 & hh) {
+            for (Vh = 0; Vh < oh; ++Vh) Oh[Vh] = bh[Bh++];
+            for (Vh = 0; Vh < xh; ++Vh) vh.set(Oh, kh + Vh * oh);
+            kh += oh * xh
           } else {
-            for (Xk *= dk, Sk = 0; Sk < Xk; ++Sk) ik[Tk + Sk] = ek[Ck++];
-            Tk += Xk
+            for (xh *= oh, Vh = 0; Vh < xh; ++Vh) vh[kh + Vh] = bh[Bh++];
+            kh += xh
           }
-      } else ik = ek.subarray(Ck, Ck + (Vk ? Tk.width * Tk.height : uk));
-      switch ((48 & Tk.flags) >> 4) {
+      } else vh = bh.subarray(Bh, Bh + (Rh ? kh.width * kh.height : Wh));
+      switch ((48 & kh.flags) >> 4) {
         default:
         case 2:
-          Qk = 0, Pk = 1, Ak = Tk.width, Jk = 0, xk = 1, ck = Tk.height;
+          Hh = 0, fh = 1, mh = kh.width, th = 0, Xh = 1, Kh = kh.height;
           break;
         case 0:
-          Qk = 0, Pk = 1, Ak = Tk.width, Jk = Tk.height - 1, xk = -1, ck = -1;
+          Hh = 0, fh = 1, mh = kh.width, th = kh.height - 1, Xh = -1, Kh = -1;
           break;
         case 3:
-          Qk = Tk.width - 1, Pk = -1, Ak = -1, Jk = 0, xk = 1, ck = Tk.height;
+          Hh = kh.width - 1, fh = -1, mh = -1, th = 0, Xh = 1, Kh = kh.height;
           break;
         case 1:
-          Qk = Tk.width - 1, Pk = -1, Ak = -1, Jk = Tk.height - 1, xk = -1, ck = -1
+          Hh = kh.width - 1, fh = -1, mh = -1, th = kh.height - 1, Xh = -1, Kh = -1
       }
-      const yk = "_getImageData" + (Yk ? "Grey" : "") + Tk.pixel_size + "bits",
-        Uk = wk[yk](Tk, Kk, ik, Jk, xk, ck, Qk, Pk, Ak);
-      kk.xJ()._uploadDataToTextureDirectly(kk, Uk)
+      const wh = "_getImageData" + (nh ? "Grey" : "") + kh.pixel_size + "bits",
+        lh = Oh[wh](kh, Th, vh, th, Xh, Kh, Hh, fh, mh);
+      hh.NK()._uploadDataToTextureDirectly(hh, lh)
     }
-    const wk = {
-      GetTGAHeader: Sk,
-      UploadContent: Tk,
-      _getImageData8bits: function(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-        const Vk = Ck,
-          Yk = ek,
-          dk = kk.width,
-          uk = kk.height;
-        let Kk, Qk, Jk, Pk = 0;
-        const xk = new Uint8Array(dk * uk * 4);
-        for (Jk = Xk; Jk !== Tk; Jk += Sk)
-          for (Qk = wk; Qk !== Gk; Qk += ik, Pk++) Kk = Vk[Pk], xk[4 * (Qk + dk * Jk) + 3] = 255, xk[4 * (Qk + dk * Jk) + 2] = Yk[3 * Kk + 0], xk[4 * (Qk + dk * Jk) + 1] = Yk[3 * Kk + 1], xk[4 * (Qk + dk * Jk) + 0] = Yk[3 * Kk + 2];
-        return xk
+    const Oh = {
+      GetTGAHeader: Vh,
+      UploadContent: kh,
+      _getImageData8bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = bh,
+          oh = hh.width,
+          Wh = hh.height;
+        let Th, Hh, th, fh = 0;
+        const Xh = new Uint8Array(oh * Wh * 4);
+        for (th = xh; th !== kh; th += Vh)
+          for (Hh = Oh; Hh !== Zh; Hh += vh, fh++) Th = Rh[fh], Xh[4 * (Hh + oh * th) + 3] = 255, Xh[4 * (Hh + oh * th) + 2] = nh[3 * Th + 0], Xh[4 * (Hh + oh * th) + 1] = nh[3 * Th + 1], Xh[4 * (Hh + oh * th) + 0] = nh[3 * Th + 2];
+        return Xh
       },
-      _getImageData16bits: function(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-        const Vk = Ck,
-          Yk = kk.width,
-          dk = kk.height;
-        let uk, Kk, Qk, Jk = 0;
-        const Pk = new Uint8Array(Yk * dk * 4);
-        for (Qk = Xk; Qk !== Tk; Qk += Sk)
-          for (Kk = wk; Kk !== Gk; Kk += ik, Jk += 2) {
-            uk = Vk[Jk + 0] + (Vk[Jk + 1] << 8);
-            const kk = 255 * ((31744 & uk) >> 10) / 31 | 0,
-              ek = 255 * ((992 & uk) >> 5) / 31 | 0,
-              Ck = 255 * (31 & uk) / 31 | 0;
-            Pk[4 * (Kk + Yk * Qk) + 0] = kk, Pk[4 * (Kk + Yk * Qk) + 1] = ek, Pk[4 * (Kk + Yk * Qk) + 2] = Ck, Pk[4 * (Kk + Yk * Qk) + 3] = 32768 & uk ? 0 : 255
+      _getImageData16bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh, th = 0;
+        const fh = new Uint8Array(nh * oh * 4);
+        for (Hh = xh; Hh !== kh; Hh += Vh)
+          for (Th = Oh; Th !== Zh; Th += vh, th += 2) {
+            Wh = Rh[th + 0] + (Rh[th + 1] << 8);
+            const hh = 255 * ((31744 & Wh) >> 10) / 31 | 0,
+              bh = 255 * ((992 & Wh) >> 5) / 31 | 0,
+              Bh = 255 * (31 & Wh) / 31 | 0;
+            fh[4 * (Th + nh * Hh) + 0] = hh, fh[4 * (Th + nh * Hh) + 1] = bh, fh[4 * (Th + nh * Hh) + 2] = Bh, fh[4 * (Th + nh * Hh) + 3] = 32768 & Wh ? 0 : 255
           }
-        return Pk
+        return fh
       },
-      _getImageData24bits: function(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-        const Vk = Ck,
-          Yk = kk.width,
-          dk = kk.height;
-        let uk, Kk, Qk = 0;
-        const Jk = new Uint8Array(Yk * dk * 4);
-        for (Kk = Xk; Kk !== Tk; Kk += Sk)
-          for (uk = wk; uk !== Gk; uk += ik, Qk += 3) Jk[4 * (uk + Yk * Kk) + 3] = 255, Jk[4 * (uk + Yk * Kk) + 2] = Vk[Qk + 0], Jk[4 * (uk + Yk * Kk) + 1] = Vk[Qk + 1], Jk[4 * (uk + Yk * Kk) + 0] = Vk[Qk + 2];
-        return Jk
+      _getImageData24bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh = 0;
+        const th = new Uint8Array(nh * oh * 4);
+        for (Th = xh; Th !== kh; Th += Vh)
+          for (Wh = Oh; Wh !== Zh; Wh += vh, Hh += 3) th[4 * (Wh + nh * Th) + 3] = 255, th[4 * (Wh + nh * Th) + 2] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 1] = Rh[Hh + 1], th[4 * (Wh + nh * Th) + 0] = Rh[Hh + 2];
+        return th
       },
-      _getImageData32bits: function(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-        const Vk = Ck,
-          Yk = kk.width,
-          dk = kk.height;
-        let uk, Kk, Qk = 0;
-        const Jk = new Uint8Array(Yk * dk * 4);
-        for (Kk = Xk; Kk !== Tk; Kk += Sk)
-          for (uk = wk; uk !== Gk; uk += ik, Qk += 4) Jk[4 * (uk + Yk * Kk) + 2] = Vk[Qk + 0], Jk[4 * (uk + Yk * Kk) + 1] = Vk[Qk + 1], Jk[4 * (uk + Yk * Kk) + 0] = Vk[Qk + 2], Jk[4 * (uk + Yk * Kk) + 3] = Vk[Qk + 3];
-        return Jk
+      _getImageData32bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh = 0;
+        const th = new Uint8Array(nh * oh * 4);
+        for (Th = xh; Th !== kh; Th += Vh)
+          for (Wh = Oh; Wh !== Zh; Wh += vh, Hh += 4) th[4 * (Wh + nh * Th) + 2] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 1] = Rh[Hh + 1], th[4 * (Wh + nh * Th) + 0] = Rh[Hh + 2], th[4 * (Wh + nh * Th) + 3] = Rh[Hh + 3];
+        return th
       },
-      _getImageDataGrey8bits: function(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-        const Vk = Ck,
-          Yk = kk.width,
-          dk = kk.height;
-        let uk, Kk, Qk, Jk = 0;
-        const Pk = new Uint8Array(Yk * dk * 4);
-        for (Qk = Xk; Qk !== Tk; Qk += Sk)
-          for (Kk = wk; Kk !== Gk; Kk += ik, Jk++) uk = Vk[Jk], Pk[4 * (Kk + Yk * Qk) + 0] = uk, Pk[4 * (Kk + Yk * Qk) + 1] = uk, Pk[4 * (Kk + Yk * Qk) + 2] = uk, Pk[4 * (Kk + Yk * Qk) + 3] = 255;
-        return Pk
+      _getImageDataGrey8bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh, th = 0;
+        const fh = new Uint8Array(nh * oh * 4);
+        for (Hh = xh; Hh !== kh; Hh += Vh)
+          for (Th = Oh; Th !== Zh; Th += vh, th++) Wh = Rh[th], fh[4 * (Th + nh * Hh) + 0] = Wh, fh[4 * (Th + nh * Hh) + 1] = Wh, fh[4 * (Th + nh * Hh) + 2] = Wh, fh[4 * (Th + nh * Hh) + 3] = 255;
+        return fh
       },
-      _getImageDataGrey16bits: function(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-        const Vk = Ck,
-          Yk = kk.width,
-          dk = kk.height;
-        let uk, Kk, Qk = 0;
-        const Jk = new Uint8Array(Yk * dk * 4);
-        for (Kk = Xk; Kk !== Tk; Kk += Sk)
-          for (uk = wk; uk !== Gk; uk += ik, Qk += 2) Jk[4 * (uk + Yk * Kk) + 0] = Vk[Qk + 0], Jk[4 * (uk + Yk * Kk) + 1] = Vk[Qk + 0], Jk[4 * (uk + Yk * Kk) + 2] = Vk[Qk + 0], Jk[4 * (uk + Yk * Kk) + 3] = Vk[Qk + 1];
-        return Jk
+      _getImageDataGrey16bits: function(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+        const Rh = Bh,
+          nh = hh.width,
+          oh = hh.height;
+        let Wh, Th, Hh = 0;
+        const th = new Uint8Array(nh * oh * 4);
+        for (Th = xh; Th !== kh; Th += Vh)
+          for (Wh = Oh; Wh !== Zh; Wh += vh, Hh += 2) th[4 * (Wh + nh * Th) + 0] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 1] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 2] = Rh[Hh + 0], th[4 * (Wh + nh * Th) + 3] = Rh[Hh + 1];
+        return th
       }
     };
-    class ik {
+    class vh {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".env not supported in Cube."
       }
-      loadData(kk, ek, Ck) {
-        const Xk = new Uint8Array(kk.buffer, kk.byteOffset, kk.byteLength),
-          wk = Sk(Xk);
-        Ck(wk.width, wk.height, ek.generateMipMaps, !1, (() => {
-          Tk(ek, Xk)
+      loadData(hh, bh, Bh) {
+        const xh = new Uint8Array(hh.buffer, hh.byteOffset, hh.byteLength),
+          Oh = Vh(xh);
+        Bh(Oh.width, Oh.height, bh.generateMipMaps, !1, (() => {
+          kh(bh, xh)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

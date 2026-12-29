@@ -1,690 +1,690 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  39857: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      MetaInventoryTutorial: () => Mk
+  39531: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      MetaInventoryTutorial: () => ah
     });
-    Ck(10784);
-    var Xk = Ck(62),
-      Sk = Ck(83),
-      Tk = Ck(2092),
-      wk = Ck(21),
-      ik = Ck(13623),
-      Gk = Ck(1510),
-      Vk = Ck(2007),
-      Yk = Ck(1884),
-      dk = Ck(39864),
-      uk = Ck(1414),
-      Kk = Ck(7350),
-      Qk = Ck(447),
-      Jk = Ck(1369),
-      Pk = Ck(1386),
-      xk = Ck(1874),
-      ck = Ck(5155);
+    Bh(10514);
+    var xh = Bh(52),
+      Vh = Bh(66),
+      kh = Bh(1986),
+      Oh = Bh(19),
+      vh = Bh(13460),
+      Zh = Bh(1467),
+      Rh = Bh(1924),
+      nh = Bh(1815),
+      oh = Bh(39538),
+      Wh = Bh(1388),
+      Th = Bh(7174),
+      Hh = Bh(429),
+      th = Bh(1334),
+      fh = Bh(1342),
+      Xh = Bh(1804),
+      Kh = Bh(5208);
 
-    function Ak() {
-      const kk = (0, Jk.m)();
+    function mh() {
+      const hh = (0, th.n)();
       if (function() {
-          const [kk, ek] = (0, Xk.useState)((() => xk.NotificationProvider.hasPopup()));
-          return (0, Xk.useEffect)((() => {
-            const kk = () => {
-              ek(xk.NotificationProvider.hasPopup())
+          const [hh, bh] = (0, xh.useState)((() => Xh.NotificationProvider.hasPopup()));
+          return (0, xh.useEffect)((() => {
+            const hh = () => {
+              bh(Xh.NotificationProvider.hasPopup())
             };
-            return kk(), xk.NotificationProvider.subscribePopupChanges(kk)
-          }), []), kk
+            return hh(), Xh.NotificationProvider.subscribePopupChanges(hh)
+          }), []), hh
         }()) return "other";
-      if (0 === kk.length) return null;
-      if ((0, Pk.o)(kk)) return "hub";
-      const ek = (0, Pk.A)(kk);
-      return ek === Qk.q.SETTINGS ? "settings" : ek === Qk.q.SEASON_PASS && (0, ck.F)() ? "blockPass" : "other"
+      if (0 === hh.length) return null;
+      if ((0, fh.o)(hh)) return "hub";
+      const bh = (0, fh.y)(hh);
+      return bh === Hh.o.SETTINGS ? "settings" : bh === Hh.o.SEASON_PASS && (0, Kh.v)() ? "blockPass" : "other"
     }
-    var yk = Ck(8313),
-      Uk = Ck(1402);
-    const Rk = {
+    var wh = Bh(8090),
+      lh = Bh(1364);
+    const Ch = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
         gameGold: "metaInventory:tutorialGold"
       },
-      lk = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      pk = ".PauseMenuHub .PauseMenuSettings",
-      nk = ".EverythingMenuCloseButton",
-      fk = ".AccountSettingsViewProfile",
-      Zk = '[data-menu-tab="account"]',
-      ak = ".MenuBarTabsDropdown",
-      qk = "[data-meta-inventory-row]";
-    let bk = !1;
+      ih = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      Yh = ".PauseMenuHub .PauseMenuSettings",
+      Qh = ".EverythingMenuCloseButton",
+      Lh = ".AccountSettingsViewProfile",
+      ph = '[data-menu-tab="account"]',
+      dh = ".MenuBarTabsDropdown",
+      Ih = "[data-meta-inventory-row]";
+    let Jh = !1;
 
-    function rk(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const Ck of document.querySelectorAll(kk)) {
-        const kk = Ck.getBoundingClientRect(),
-          Xk = kk.width > 0 && kk.height > 0 && (ek || kk.bottom > 0 && kk.right > 0 && kk.top < window.innerHeight && kk.left < window.innerWidth),
-          Sk = "function" !== typeof Ck.checkVisibility || Ck.checkVisibility({
+    function Sh(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const Bh of document.querySelectorAll(hh)) {
+        const hh = Bh.getBoundingClientRect(),
+          xh = hh.width > 0 && hh.height > 0 && (bh || hh.bottom > 0 && hh.right > 0 && hh.top < window.innerHeight && hh.left < window.innerWidth),
+          Vh = "function" !== typeof Bh.checkVisibility || Bh.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (Xk && Sk) return Ck
+        if (xh && Vh) return Bh
       }
       return null
     }
 
-    function Mk() {
-      var kk;
+    function ah() {
+      var hh;
       const {
-        t: ek
-      } = (0, Gk.D)(), {
-        userContext: Ck
-      } = (0, uk.b)(), Qk = (0, ck.E)(Ck), {
-        pathname: Jk
-      } = (0, Tk.x)(), {
-        gameState: Pk
-      } = (0, wk.r)(["gameState"]), xk = Ak(), [Mk, jk] = (0, Xk.useState)(null), [Lk, zk] = (0, Xk.useState)(!1), hk = (0, Xk.useRef)(null), [Dk, Ek] = (0, Xk.useState)(bk), sk = null !== (kk = null === Qk || void 0 === Qk ? void 0 : Qk.items[Qk.items.length - 1]) && void 0 !== kk ? kk : null, Ik = !Dk && null !== Qk && !Qk.tutorialSeen && null !== sk && "landingPage" === Pk && Jk !== yk.c && "other" !== xk;
-      (0, Xk.useEffect)((() => {
-        if (jk(null), zk(!1), !Ik) return;
-        let kk = 0;
-        const ek = () => {
-          const ek = function(kk) {
-            var ek;
-            if ("blockPass" === kk) {
-              const kk = rk(nk, !0);
-              return kk && {
-                element: kk,
+        t: bh
+      } = (0, Zh.D)(), {
+        userContext: Bh
+      } = (0, Wh.e)(), Hh = (0, Kh.u)(Bh), {
+        pathname: th
+      } = (0, kh.q)(), {
+        gameState: fh
+      } = (0, Oh.m)(["gameState"]), Xh = mh(), [ah, Nh] = (0, xh.useState)(null), [gh, Fh] = (0, xh.useState)(!1), sh = (0, xh.useRef)(null), [qh, zh] = (0, xh.useState)(Jh), ch = null !== (hh = null === Hh || void 0 === Hh ? void 0 : Hh.items[Hh.items.length - 1]) && void 0 !== hh ? hh : null, Dh = !qh && null !== Hh && !Hh.tutorialSeen && null !== ch && "landingPage" === fh && th !== wh.b && "other" !== Xh;
+      (0, xh.useEffect)((() => {
+        if (Nh(null), Fh(!1), !Dh) return;
+        let hh = 0;
+        const bh = () => {
+          const bh = function(hh) {
+            var bh;
+            if ("blockPass" === hh) {
+              const hh = Sh(Qh, !0);
+              return hh && {
+                element: hh,
                 step: "blockPassExit"
               }
             }
-            if ("hub" === kk) {
-              const kk = rk(pk, !0);
-              return kk && {
-                element: kk,
+            if ("hub" === hh) {
+              const hh = Sh(Yh, !0);
+              return hh && {
+                element: hh,
                 step: "hubSettings"
               }
             }
-            if ("settings" === kk) {
-              var Ck;
-              const kk = rk(fk, !0);
-              if (kk) return {
-                element: kk,
+            if ("settings" === hh) {
+              var Bh;
+              const hh = Sh(Lh, !0);
+              if (hh) return {
+                element: hh,
                 step: "viewProfile"
               };
-              const ek = null !== (Ck = rk(Zk, !0)) && void 0 !== Ck ? Ck : rk(ak, !0);
-              return ek && {
-                element: ek,
+              const bh = null !== (Bh = Sh(ph, !0)) && void 0 !== Bh ? Bh : Sh(dh, !0);
+              return bh && {
+                element: bh,
                 step: "accountTab"
               }
             }
-            const Xk = rk(qk, !0);
-            if (Xk) return {
-              element: Xk,
+            const xh = Sh(Ih, !0);
+            if (xh) return {
+              element: xh,
               step: "row"
             };
-            const Sk = rk(lk);
-            return Sk && {
-              element: null !== (ek = Sk.closest("[data-pad-reticle-box]")) && void 0 !== ek ? ek : Sk,
+            const Vh = Sh(ih);
+            return Vh && {
+              element: null !== (bh = Vh.closest("[data-pad-reticle-box]")) && void 0 !== bh ? bh : Vh,
               step: "opener"
             }
-          }(xk);
-          jk((kk => null !== kk && null !== ek && kk.element === ek.element && kk.step === ek.step ? kk : ek)), kk++, null === ek && kk >= 6 && zk(!0)
+          }(Xh);
+          Nh((hh => null !== hh && null !== bh && hh.element === bh.element && hh.step === bh.step ? hh : bh)), hh++, null === bh && hh >= 6 && Fh(!0)
         };
-        ek();
-        const Ck = setInterval(ek, 500);
+        bh();
+        const Bh = setInterval(bh, 500);
         return () => {
-          clearInterval(Ck)
+          clearInterval(Bh)
         }
-      }), [Ik, xk, Jk]);
-      const tk = Ik && null !== sk && (null !== Mk || null === Mk && Lk && null === xk),
-        Wk = null === Mk || "row" === Mk.step,
-        Hk = Wk ? () => {
-          (0, ck.h)(Ck, !0)
+      }), [Dh, Xh, th]);
+      const jh = Dh && null !== ch && (null !== ah || null === ah && gh && null === Xh),
+        eh = null === ah || "row" === ah.step,
+        Gh = eh ? () => {
+          (0, Kh.j)(Bh, !0)
         } : () => {
-          bk = !0, Ek(!0)
+          Jh = !0, zh(!0)
         },
-        vk = null !== Mk && "blockPassExit" === Mk.step;
-      if ((0, ik.m)("popup", hk, Hk, tk && !vk), !tk) return null;
-      let mk;
-      mk = null === Mk ? `${ek(Rk[sk.kind])} ${ek("metaInventory:tutorialWhere")}` : "opener" === Mk.step ? `${ek(Rk[sk.kind])} ${ek("metaInventory:tutorialOpener")}` : "blockPassExit" === Mk.step ? `${ek(Rk.xpBoost)} ${ek("metaInventory:tutorialOpener")}` : "hubSettings" === Mk.step ? ek("metaInventory:tutorialOpener") : "accountTab" === Mk.step ? ek("metaInventory:tutorialAccount") : "viewProfile" === Mk.step ? ek("metaInventory:tutorialViewProfile") : ek("metaInventory:tutorialRow");
-      const Ok = (0, Uk.jsxs)(Uk.Fragment, {
-        children: [(0, Uk.jsxs)("div", {
+        yh = null !== ah && "blockPassExit" === ah.step;
+      if ((0, vh.l)("popup", sh, Gh, jh && !yh), !jh) return null;
+      let Ph;
+      Ph = null === ah ? `${bh(Ch[ch.kind])} ${bh("metaInventory:tutorialWhere")}` : "opener" === ah.step ? `${bh(Ch[ch.kind])} ${bh("metaInventory:tutorialOpener")}` : "blockPassExit" === ah.step ? `${bh(Ch.xpBoost)} ${bh("metaInventory:tutorialOpener")}` : "hubSettings" === ah.step ? bh("metaInventory:tutorialOpener") : "accountTab" === ah.step ? bh("metaInventory:tutorialAccount") : "viewProfile" === ah.step ? bh("metaInventory:tutorialViewProfile") : bh("metaInventory:tutorialRow");
+      const rh = (0, lh.jsxs)(lh.Fragment, {
+        children: [(0, lh.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== Mk && (0, Uk.jsx)(Kk.b, {}), (0, Uk.jsx)("span", {
-            children: mk
+          children: [null !== ah && (0, lh.jsx)(Th.e, {}), (0, lh.jsx)("span", {
+            children: Ph
           })]
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, Uk.jsx)(Vk.g, {
+          children: (0, lh.jsx)(Rh.f, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: Hk,
-            children: ek(Wk ? "tutorial:done" : "metaInventory:later")
+            onClick: Gh,
+            children: bh(eh ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === Mk ? (0, Sk.createPortal)((0, Uk.jsx)("div", {
+      return null === ah ? (0, Vh.createPortal)((0, lh.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Uk.jsxs)("div", {
-          ref: hk,
+        children: (0, lh.jsxs)("div", {
+          ref: sh,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, Uk.jsx)(Kk.b, {
+          children: [(0, lh.jsx)(Th.e, {
             className: "MetaInventoryTutorialIcon"
-          }), Ok]
+          }), rh]
         })
-      }), (0, Yk.n)()) : (0, Uk.jsx)(dk.f, {
-        target: Mk.element,
-        placement: "row" === Mk.step ? "top" : "accountTab" === Mk.step ? "bottom-start" : "bottom",
-        boxRef: hk,
-        spotlight: !vk,
-        children: Ok
+      }), (0, nh.j)()) : (0, lh.jsx)(oh.e, {
+        target: ah.element,
+        placement: "row" === ah.step ? "top" : "accountTab" === ah.step ? "bottom-start" : "bottom",
+        boxRef: sh,
+        spotlight: !yh,
+        children: rh
       })
     }
   },
-  39864: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => pk,
-      f: () => Rk,
-      h: () => lk,
-      j: () => Qk
+  39538: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Yh,
+      e: () => Ch,
+      h: () => ih,
+      k: () => Hh
     });
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(62),
-      wk = Ck(83),
-      ik = Ck(1893),
-      Gk = Ck(2007),
-      Vk = Ck(1884),
-      Yk = Ck(1596),
-      dk = Ck(1510),
-      uk = Ck(39870),
-      Kk = Ck(1402);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(52),
+      Oh = Bh(66),
+      vh = Bh(1824),
+      Zh = Bh(1924),
+      Rh = Bh(1815),
+      nh = Bh(1559),
+      oh = Bh(1467),
+      Wh = Bh(39541),
+      Th = Bh(1364);
 
-    function Qk(kk) {
-      const [ek, Ck] = (0, Tk.useState)((() => (0, uk.k)(kk)));
-      return (0, Tk.useEffect)((() => (Ck((0, uk.k)(kk)), (0, uk.G)((() => {
-        Ck((0, uk.k)(kk))
-      })))), [kk]), ek
+    function Hh(hh) {
+      const [bh, Bh] = (0, kh.useState)((() => (0, Wh.p)(hh)));
+      return (0, kh.useEffect)((() => (Bh((0, Wh.p)(hh)), (0, Wh.R)((() => {
+        Bh((0, Wh.p)(hh))
+      })))), [hh]), bh
     }
 
-    function Jk(kk, ek) {
-      "function" === typeof kk ? kk(ek) : kk && (kk.current = ek)
+    function th(hh, bh) {
+      "function" === typeof hh ? hh(bh) : hh && (hh.current = bh)
     }
 
-    function Pk(kk) {
+    function fh(hh) {
       let {
-        tutorial: ek,
-        step: Ck,
-        enabled: Xk = !0
-      } = kk;
-      const Sk = Qk(ek);
-      return Xk && Sk === Ck
+        tutorial: bh,
+        step: Bh,
+        enabled: xh = !0
+      } = hh;
+      const Vh = Hh(bh);
+      return xh && Vh === Bh
     }
 
-    function xk(kk, ek) {
-      const Ck = (0, uk.l)(kk),
-        Xk = Ck.indexOf(ek);
-      return !Ck.slice(Xk + 1).some((ek => (0, uk.r)(kk, ek)))
+    function Xh(hh, bh) {
+      const Bh = (0, Wh.r)(hh),
+        xh = Bh.indexOf(bh);
+      return !Bh.slice(xh + 1).some((bh => (0, Wh.A)(hh, bh)))
     }
 
-    function ck(kk, ek, Ck, Xk) {
+    function Kh(hh, bh, Bh, xh) {
       let {
-        tutorial: Sk,
-        step: Tk,
-        waitForClick: wk = !1,
-        onPrevious: ik
-      } = kk;
-      const Gk = ek && (0, uk.q)(Sk, Tk),
-        Vk = ek && !xk(Sk, Tk),
-        dk = wk ? Xk : Ck;
-      let Kk = null;
-      Gk ? Kk = () => {
-        null === ik || void 0 === ik || ik(), (0, uk.p)(Sk, Tk)
-      } : Vk && (Kk = () => {
-        (0, uk.h)(Sk)
-      }), (0, Yk.n)("popup", null !== dk && void 0 !== dk ? dk : Ck, Kk, ek && null !== dk, null, Gk ? void 0 : "controller:menusSkipTutorial")
+        tutorial: Vh,
+        step: kh,
+        waitForClick: Oh = !1,
+        onPrevious: vh
+      } = hh;
+      const Zh = bh && (0, Wh.y)(Vh, kh),
+        Rh = bh && !Xh(Vh, kh),
+        oh = Oh ? xh : Bh;
+      let Th = null;
+      Zh ? Th = () => {
+        null === vh || void 0 === vh || vh(), (0, Wh.v)(Vh, kh)
+      } : Rh && (Th = () => {
+        (0, Wh.m)(Vh)
+      }), (0, nh.t)("popup", null !== oh && void 0 !== oh ? oh : Bh, Th, bh && null !== oh, null, Zh ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Ak(kk) {
+    function mh(hh) {
       let {
-        tutorial: ek,
-        step: Ck,
-        text: Xk,
-        waitForClick: Sk = !1,
-        onPrevious: Tk
-      } = kk;
+        tutorial: bh,
+        step: Bh,
+        text: xh,
+        waitForClick: Vh = !1,
+        onPrevious: kh
+      } = hh;
       const {
-        t: wk
-      } = (0, dk.D)(), ik = xk(ek, Ck);
-      return (0, Kk.jsxs)(Kk.Fragment, {
-        children: [(0, Kk.jsx)("div", {
+        t: Oh
+      } = (0, oh.D)(), vh = Xh(bh, Bh);
+      return (0, Th.jsxs)(Th.Fragment, {
+        children: [(0, Th.jsx)("div", {
           className: "TutorialStepText",
-          children: Xk
-        }), (0, Kk.jsxs)("div", {
+          children: xh
+        }), (0, Th.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, uk.q)(ek, Ck) && (0, Kk.jsx)(Gk.g, {
+          children: [(0, Wh.y)(bh, Bh) && (0, Th.jsx)(Zh.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Tk || void 0 === Tk || Tk(), (0, uk.p)(ek, Ck)
+              null === kh || void 0 === kh || kh(), (0, Wh.v)(bh, Bh)
             },
-            children: wk("tutorial:back")
-          }), !Sk && (0, Kk.jsx)(Gk.d, {
+            children: Oh("tutorial:back")
+          }), !Vh && (0, Th.jsx)(Zh.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, uk.f)(Ck)
+              (0, Wh.h)(Bh)
             },
             padDefaultFocus: !0,
-            children: wk(ik ? "tutorial:done" : "tutorial:next")
-          }), !ik && (0, Kk.jsx)(Gk.g, {
+            children: Oh(vh ? "tutorial:done" : "tutorial:next")
+          }), !vh && (0, Th.jsx)(Zh.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, uk.h)(ek)
+              (0, Wh.m)(bh)
             },
-            children: wk("tutorial:skip")
+            children: Oh("tutorial:skip")
           })]
         })]
       })
     }
-    const yk = 6;
+    const wh = 6;
 
-    function Uk(kk) {
+    function lh(hh) {
       let {
-        rect: ek,
-        margin: Ck
-      } = kk;
-      const Xk = Math.max(0, ek.top - Ck),
-        Sk = ek.bottom + Ck,
-        Tk = Math.max(0, ek.left - Ck),
-        wk = ek.right + Ck;
-      return (0, Kk.jsxs)(Kk.Fragment, {
-        children: [(0, Kk.jsx)("div", {
+        rect: bh,
+        margin: Bh
+      } = hh;
+      const xh = Math.max(0, bh.top - Bh),
+        Vh = bh.bottom + Bh,
+        kh = Math.max(0, bh.left - Bh),
+        Oh = bh.right + Bh;
+      return (0, Th.jsxs)(Th.Fragment, {
+        children: [(0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Xk
+            height: xh
           }
-        }), (0, Kk.jsx)("div", {
+        }), (0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Sk,
+            top: Vh,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Kk.jsx)("div", {
+        }), (0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Xk,
+            top: xh,
             left: 0,
-            width: Tk,
-            height: Sk - Xk
+            width: kh,
+            height: Vh - xh
           }
-        }), (0, Kk.jsx)("div", {
+        }), (0, Th.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Xk,
-            left: wk,
+            top: xh,
+            left: Oh,
             right: 0,
-            height: Sk - Xk
+            height: Vh - xh
           }
         })]
       })
     }
 
-    function Rk(kk) {
+    function Ch(hh) {
       let {
-        target: ek,
-        placement: Ck,
-        boxRef: Xk,
-        className: Gk,
-        spotlight: Yk = !0,
-        spotlightMargin: dk = yk,
-        children: uk
-      } = kk;
+        target: bh,
+        placement: Bh,
+        boxRef: xh,
+        className: Zh,
+        spotlight: nh = !0,
+        spotlightMargin: oh = wh,
+        children: Wh
+      } = hh;
       const {
-        getArrowProps: Qk,
-        getTooltipProps: Jk,
-        setTooltipRef: Pk,
-        setTriggerRef: xk,
-        update: ck
-      } = (0, ik.b)({
-        placement: Ck,
+        getArrowProps: Hh,
+        getTooltipProps: th,
+        setTooltipRef: fh,
+        setTriggerRef: Xh,
+        update: Kh
+      } = (0, vh.d)({
+        placement: Bh,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, dk]
+        offset: [0, oh]
       });
-      (0, Tk.useLayoutEffect)((() => {
-        xk(ek)
-      }), [ek, xk]);
-      const Ak = function(kk, ek) {
-        const [Ck, Xk] = (0, Tk.useState)(null);
-        return (0, Tk.useEffect)((() => {
-          if (!ek || !kk) return void Xk(null);
-          let Ck = 0,
-            Sk = null;
-          const Tk = () => {
-            const ek = kk.getBoundingClientRect();
-            Sk && ek.left === Sk.left && ek.top === Sk.top && ek.width === Sk.width && ek.height === Sk.height || (Sk = ek, Xk(ek)), Ck = requestAnimationFrame(Tk)
+      (0, kh.useLayoutEffect)((() => {
+        Xh(bh)
+      }), [bh, Xh]);
+      const mh = function(hh, bh) {
+        const [Bh, xh] = (0, kh.useState)(null);
+        return (0, kh.useEffect)((() => {
+          if (!bh || !hh) return void xh(null);
+          let Bh = 0,
+            Vh = null;
+          const kh = () => {
+            const bh = hh.getBoundingClientRect();
+            Vh && bh.left === Vh.left && bh.top === Vh.top && bh.width === Vh.width && bh.height === Vh.height || (Vh = bh, xh(bh)), Bh = requestAnimationFrame(kh)
           };
-          return Tk(), () => {
-            cancelAnimationFrame(Ck)
+          return kh(), () => {
+            cancelAnimationFrame(Bh)
           }
-        }), [kk, ek]), Ck
-      }(ek, Yk);
-      (0, Tk.useEffect)((() => {
-        null === ck || void 0 === ck || ck()
-      }), [Ak, ck]), (0, Tk.useEffect)((() => {
-        if (Yk || !ek || !ck) return;
-        const kk = new ResizeObserver((() => {
-          ck()
+        }), [hh, bh]), Bh
+      }(bh, nh);
+      (0, kh.useEffect)((() => {
+        null === Kh || void 0 === Kh || Kh()
+      }), [mh, Kh]), (0, kh.useEffect)((() => {
+        if (nh || !bh || !Kh) return;
+        const hh = new ResizeObserver((() => {
+          Kh()
         }));
-        return kk.observe(ek), ek.parentElement && kk.observe(ek.parentElement), () => {
-          kk.disconnect()
+        return hh.observe(bh), bh.parentElement && hh.observe(bh.parentElement), () => {
+          hh.disconnect()
         }
-      }), [ek, Yk, ck]), (0, Tk.useEffect)((() => {
-        Yk && (null === ek || void 0 === ek || ek.scrollIntoView({
+      }), [bh, nh, Kh]), (0, kh.useEffect)((() => {
+        nh && (null === bh || void 0 === bh || bh.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [ek, Yk]);
-      const Rk = (0, Tk.useCallback)((kk => {
-        Pk(kk), Xk && (Xk.current = kk)
-      }), [Pk, Xk]);
-      return (0, wk.createPortal)((0, Kk.jsxs)(Kk.Fragment, {
-        children: [Ak && (0, Kk.jsx)(Uk, {
-          rect: Ak,
-          margin: dk
-        }), (0, Kk.jsxs)("div", {
-          ref: Rk,
-          ...Jk({
-            className: Sk()("tooltip-container SmallTextLight TutorialStep", Gk)
+      }), [bh, nh]);
+      const Ch = (0, kh.useCallback)((hh => {
+        fh(hh), xh && (xh.current = hh)
+      }), [fh, xh]);
+      return (0, Oh.createPortal)((0, Th.jsxs)(Th.Fragment, {
+        children: [mh && (0, Th.jsx)(lh, {
+          rect: mh,
+          margin: oh
+        }), (0, Th.jsxs)("div", {
+          ref: Ch,
+          ...th({
+            className: Vh()("tooltip-container SmallTextLight TutorialStep", Zh)
           }),
-          children: [uk, (0, Kk.jsx)("div", {
-            ...Qk({
+          children: [Wh, (0, Th.jsx)("div", {
+            ...Hh({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, Vk.n)())
+      }), (0, Rh.j)())
     }
-    const lk = (0, Tk.forwardRef)((function(kk, ek) {
+    const ih = (0, kh.forwardRef)((function(hh, bh) {
       let {
-        placement: Ck = "right",
-        children: Xk,
-        ...Sk
-      } = kk;
-      const wk = Pk(Sk),
-        ik = (0, Tk.useRef)(null),
-        Gk = (0, Tk.useRef)(null);
-      ck(Sk, wk, ik, Gk);
-      const [Vk, Yk] = (0, Tk.useState)(null), dk = Xk.ref, uk = (0, Tk.useCallback)((kk => {
-        Gk.current = kk, Yk(kk), Jk(ek, kk), Jk(dk, kk)
-      }), [ek, dk]);
-      return (0, Kk.jsxs)(Kk.Fragment, {
-        children: [(0, Tk.cloneElement)(Xk, {
-          ref: uk
-        }), wk && (0, Kk.jsx)(Rk, {
-          target: Vk,
-          placement: Ck,
-          boxRef: ik,
-          children: (0, Kk.jsx)(Ak, {
-            ...Sk
+        placement: Bh = "right",
+        children: xh,
+        ...Vh
+      } = hh;
+      const Oh = fh(Vh),
+        vh = (0, kh.useRef)(null),
+        Zh = (0, kh.useRef)(null);
+      Kh(Vh, Oh, vh, Zh);
+      const [Rh, nh] = (0, kh.useState)(null), oh = xh.ref, Wh = (0, kh.useCallback)((hh => {
+        Zh.current = hh, nh(hh), th(bh, hh), th(oh, hh)
+      }), [bh, oh]);
+      return (0, Th.jsxs)(Th.Fragment, {
+        children: [(0, kh.cloneElement)(xh, {
+          ref: Wh
+        }), Oh && (0, Th.jsx)(Ch, {
+          target: Rh,
+          placement: Bh,
+          boxRef: vh,
+          children: (0, Th.jsx)(mh, {
+            ...Vh
           })
         })]
       })
     }));
 
-    function pk(kk) {
-      const ek = Pk(kk),
-        Ck = (0, Tk.useRef)(null);
-      return ck(kk, ek, Ck, null), ek ? (0, wk.createPortal)((0, Kk.jsx)("div", {
+    function Yh(hh) {
+      const bh = fh(hh),
+        Bh = (0, kh.useRef)(null);
+      return Kh(hh, bh, Bh, null), bh ? (0, Oh.createPortal)((0, Th.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Kk.jsx)("div", {
-          ref: Ck,
+        children: (0, Th.jsx)("div", {
+          ref: Bh,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Kk.jsx)(Ak, {
-            ...kk
+          children: (0, Th.jsx)(mh, {
+            ...hh
           })
         })
-      }), (0, Vk.n)()) : null
+      }), (0, Rh.j)()) : null
     }
   },
-  13623: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Kk,
-      f: () => uk,
-      g: () => Sk.h,
-      i: () => Sk.k,
-      j: () => Sk.m,
-      m: () => Sk.n
+  13460: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Th,
+      f: () => Wh,
+      g: () => Vh.m,
+      h: () => Vh.n,
+      j: () => Vh.r,
+      l: () => Vh.t
     });
-    var Xk = Ck(3346),
-      Sk = Ck(1596);
-    const Tk = kk => {
-        const ek = [];
-        let Ck = kk;
-        for (; Ck && Ck !== document.body;) {
-          const kk = getComputedStyle(Ck).zIndex;
-          "auto" !== kk && ek.push(Number(kk) || 0), Ck = Ck.parentElement
+    var xh = Bh(3212),
+      Vh = Bh(1559);
+    const kh = hh => {
+        const bh = [];
+        let Bh = hh;
+        for (; Bh && Bh !== document.body;) {
+          const hh = getComputedStyle(Bh).zIndex;
+          "auto" !== hh && bh.push(Number(hh) || 0), Bh = Bh.parentElement
         }
-        return ek.reverse()
+        return bh.reverse()
       },
-      wk = (kk, ek) => {
-        const Ck = ((kk, ek) => {
-          const Ck = Math.max(kk.length, ek.length);
-          for (let Tk = 0; Tk < Ck; Tk++) {
-            var Xk, Sk;
-            const Ck = (null !== (Xk = kk[Tk]) && void 0 !== Xk ? Xk : 0) - (null !== (Sk = ek[Tk]) && void 0 !== Sk ? Sk : 0);
-            if (0 !== Ck) return Ck
+      Oh = (hh, bh) => {
+        const Bh = ((hh, bh) => {
+          const Bh = Math.max(hh.length, bh.length);
+          for (let kh = 0; kh < Bh; kh++) {
+            var xh, Vh;
+            const Bh = (null !== (xh = hh[kh]) && void 0 !== xh ? xh : 0) - (null !== (Vh = bh[kh]) && void 0 !== Vh ? Vh : 0);
+            if (0 !== Bh) return Bh
           }
           return 0
-        })(Tk(kk), Tk(ek));
-        if (0 !== Ck) return Ck > 0;
-        if (kk.contains(ek)) return !1;
-        if (ek.contains(kk)) return !0;
-        const Xk = kk.compareDocumentPosition(ek);
-        return !!(Xk & Node.DOCUMENT_POSITION_PRECEDING) || !(Xk & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(kh(hh), kh(bh));
+        if (0 !== Bh) return Bh > 0;
+        if (hh.contains(bh)) return !1;
+        if (bh.contains(hh)) return !0;
+        const xh = hh.compareDocumentPosition(bh);
+        return !!(xh & Node.DOCUMENT_POSITION_PRECEDING) || !(xh & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      ik = (kk, ek) => {
-        var Ck;
-        return null !== (Ck = wk(kk.root, ek.root)) && void 0 !== Ck ? Ck : kk.order > ek.order
+      vh = (hh, bh) => {
+        var Bh;
+        return null !== (Bh = Oh(hh.root, bh.root)) && void 0 !== Bh ? Bh : hh.order > bh.order
       },
-      Gk = (kk, ek) => ek.some((ek => !ek.contains(kk) && !kk.contains(ek) && !0 === wk(ek, kk)));
-    let Vk = null,
-      Yk = null,
-      dk = -1;
-    const uk = () => {
-        var kk;
-        const ek = null === (kk = document.timeline) || void 0 === kk ? void 0 : kk.currentTime,
-          Ck = "number" === typeof ek ? ek : null;
-        if (null !== Ck && Ck === Yk && dk === (0, Sk.b)()) return Vk;
-        let Tk = null;
-        const wk = [],
-          uk = [...document.querySelectorAll("[data-pad-covers]")].filter(Xk.r);
-        for (const Vk of (0, Sk.c)()) {
-          const kk = Vk.getRoot(),
-            ek = !!kk && (0, Xk.r)(kk) && !Gk(kk, uk);
-          if (Vk.shown && !ek && wk.push(Vk), Vk.shown = ek, !kk || !ek) continue;
-          const Ck = {
-            layer: Vk,
-            root: kk,
-            order: Vk.order
+      Zh = (hh, bh) => bh.some((bh => !bh.contains(hh) && !hh.contains(bh) && !0 === Oh(bh, hh)));
+    let Rh = null,
+      nh = null,
+      oh = -1;
+    const Wh = () => {
+        var hh;
+        const bh = null === (hh = document.timeline) || void 0 === hh ? void 0 : hh.currentTime,
+          Bh = "number" === typeof bh ? bh : null;
+        if (null !== Bh && Bh === nh && oh === (0, Vh.b)()) return Rh;
+        let kh = null;
+        const Oh = [],
+          Wh = [...document.querySelectorAll("[data-pad-covers]")].filter(xh.p);
+        for (const Rh of (0, Vh.f)()) {
+          const hh = Rh.getRoot(),
+            bh = !!hh && (0, xh.p)(hh) && !Zh(hh, Wh);
+          if (Rh.shown && !bh && Oh.push(Rh), Rh.shown = bh, !hh || !bh) continue;
+          const Bh = {
+            layer: Rh,
+            root: hh,
+            order: Rh.order
           };
-          Tk && !ik(Ck, Tk) || (Tk = Ck)
+          kh && !vh(Bh, kh) || (kh = Bh)
         }
-        Vk = Tk, Yk = Ck, dk = (0, Sk.b)();
-        for (const Xk of wk)(0, Sk.e)(Xk);
-        return Vk
+        Rh = kh, nh = Bh, oh = (0, Vh.b)();
+        for (const xh of Oh)(0, Vh.i)(xh);
+        return Rh
       },
-      Kk = () => {
-        const kk = uk();
-        return !(null === kk || void 0 === kk || !kk.layer.close) && (kk.layer.close(), Yk = null, !0)
+      Th = () => {
+        const hh = Wh();
+        return !(null === hh || void 0 === hh || !hh.layer.close) && (hh.layer.close(), nh = null, !0)
       }
   },
-  39870: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      B: () => hk,
-      D: () => jk,
-      G: () => Dk,
-      b: () => Gk,
-      f: () => ak,
-      g: () => ik,
-      h: () => Mk,
-      k: () => fk,
-      l: () => Rk,
-      p: () => rk,
-      q: () => bk,
-      r: () => nk,
-      u: () => Lk,
-      y: () => zk
+  39541: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => Qh,
+      D: () => gh,
+      H: () => Fh,
+      L: () => sh,
+      N: () => Nh,
+      R: () => qh,
+      e: () => Zh,
+      h: () => dh,
+      l: () => vh,
+      m: () => ah,
+      p: () => Lh,
+      r: () => Ch,
+      v: () => Sh,
+      y: () => Jh
     });
-    var Xk = Ck(34);
-    const Sk = {
+    var xh = Bh(34);
+    const Vh = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Tk = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      wk = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      ik = Tk.filter((kk => "docsButton" !== kk)),
-      Gk = wk.filter((kk => "aiHelperButton" !== kk)),
-      Vk = "codeEditorTutorials",
-      Yk = {
+      kh = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Oh = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      vh = kh.filter((hh => "docsButton" !== hh)),
+      Zh = Oh.filter((hh => "aiHelperButton" !== hh)),
+      Rh = "codeEditorTutorials",
+      nh = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      dk = {
+      oh = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let uk = null,
-      Kk = null;
-    const Qk = new Set,
-      Jk = new Set;
-    let Pk = null;
-    const xk = new Set,
-      ck = new Set;
+    let Wh = null,
+      Th = null;
+    const Hh = new Set,
+      th = new Set;
+    let fh = null;
+    const Xh = new Set,
+      Kh = new Set;
 
-    function Ak() {
-      ck.forEach((kk => {
-        kk()
+    function mh() {
+      Kh.forEach((hh => {
+        hh()
       }))
     }
 
-    function yk() {
-      if (!uk) {
-        const kk = Xk.f.getItem(Vk);
-        uk = {
+    function wh() {
+      if (!Wh) {
+        const hh = xh.e.getItem(Rh);
+        Wh = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof kk && null !== kk ? kk : {}
+          ..."object" === typeof hh && null !== hh ? hh : {}
         }
       }
-      return uk
+      return Wh
     }
 
-    function Uk(kk) {
-      const ek = yk();
-      ek[kk] || (uk = {
-        ...ek,
-        [kk]: !0
-      }, Xk.f.setItem(Vk, uk))
+    function lh(hh) {
+      const bh = wh();
+      bh[hh] || (Wh = {
+        ...bh,
+        [hh]: !0
+      }, xh.e.setItem(Rh, Wh))
     }
 
-    function Rk(kk) {
-      return "docsOverview" === kk ? Tk : "aiHelperOverview" === kk ? wk : Kk ? Sk[Kk] : []
+    function Ch(hh) {
+      return "docsOverview" === hh ? kh : "aiHelperOverview" === hh ? Oh : Th ? Vh[Th] : []
     }
 
-    function lk(kk) {
-      return ("worldCodeButton" !== kk || !yk().worldCodeIntroShown) && !xk.has(kk)
+    function ih(hh) {
+      return ("worldCodeButton" !== hh || !wh().worldCodeIntroShown) && !Xh.has(hh)
     }
 
-    function pk(kk) {
-      var ek;
-      return (null === (ek = Pk) || void 0 === ek ? void 0 : ek.name) === kk ? Pk.stepsDone : Qk
+    function Yh(hh) {
+      var bh;
+      return (null === (bh = fh) || void 0 === bh ? void 0 : bh.name) === hh ? fh.stepsDone : Hh
     }
 
-    function nk(kk, ek) {
-      if (! function(kk) {
-          return Pk ? Pk.name === kk : "welcome" === kk
-        }(kk) || !lk(ek) || pk(kk).has(ek)) return !1;
-      if (Pk) return !0;
-      const Ck = Yk[ek];
-      return Ck ? !yk()[Ck] || Jk.has(ek) : !yk()[dk[kk]]
+    function Qh(hh, bh) {
+      if (! function(hh) {
+          return fh ? fh.name === hh : "welcome" === hh
+        }(hh) || !ih(bh) || Yh(hh).has(bh)) return !1;
+      if (fh) return !0;
+      const Bh = nh[bh];
+      return Bh ? !wh()[Bh] || th.has(bh) : !wh()[oh[hh]]
     }
 
-    function fk(kk) {
-      var ek;
-      return null !== (ek = Rk(kk).find((ek => nk(kk, ek)))) && void 0 !== ek ? ek : null
+    function Lh(hh) {
+      var bh;
+      return null !== (bh = Ch(hh).find((bh => Qh(hh, bh)))) && void 0 !== bh ? bh : null
     }
 
-    function Zk(kk) {
-      var ek;
-      Uk(dk[kk]), (null === (ek = Pk) || void 0 === ek ? void 0 : ek.name) === kk && (Pk = null)
+    function ph(hh) {
+      var bh;
+      lh(oh[hh]), (null === (bh = fh) || void 0 === bh ? void 0 : bh.name) === hh && (fh = null)
     }
 
-    function ak(kk) {
-      const ek = (Pk ? [Pk.name] : ["welcome", "docsOverview"]).find((ek => fk(ek) === kk));
-      if (!ek) return;
-      pk(ek).add(kk);
-      const Ck = Yk[kk];
-      Ck && (Uk(Ck), Pk || Jk.add(kk)), null === fk(ek) && Zk(ek), Ak()
+    function dh(hh) {
+      const bh = (fh ? [fh.name] : ["welcome", "docsOverview"]).find((bh => Lh(bh) === hh));
+      if (!bh) return;
+      Yh(bh).add(hh);
+      const Bh = nh[hh];
+      Bh && (lh(Bh), fh || th.add(hh)), null === Lh(bh) && ph(bh), mh()
     }
 
-    function qk(kk, ek) {
-      const Ck = Rk(kk),
-        Xk = pk(kk);
-      for (let Sk = Ck.indexOf(ek) - 1; Sk >= 0; Sk--)
-        if (Xk.has(Ck[Sk]) && lk(Ck[Sk])) return Ck[Sk];
+    function Ih(hh, bh) {
+      const Bh = Ch(hh),
+        xh = Yh(hh);
+      for (let Vh = Bh.indexOf(bh) - 1; Vh >= 0; Vh--)
+        if (xh.has(Bh[Vh]) && ih(Bh[Vh])) return Bh[Vh];
       return null
     }
 
-    function bk(kk, ek) {
-      return null !== qk(kk, ek)
+    function Jh(hh, bh) {
+      return null !== Ih(hh, bh)
     }
 
-    function rk(kk, ek) {
-      const Ck = qk(kk, ek);
-      Ck && (pk(kk).delete(Ck), Ak())
+    function Sh(hh, bh) {
+      const Bh = Ih(hh, bh);
+      Bh && (Yh(hh).delete(Bh), mh())
     }
 
-    function Mk(kk) {
-      Zk(kk), "welcome" === kk && Rk("welcome").forEach((kk => {
-        const ek = Yk[kk];
-        ek && Uk(ek)
-      })), Ak()
+    function ah(hh) {
+      ph(hh), "welcome" === hh && Ch("welcome").forEach((hh => {
+        const bh = nh[hh];
+        bh && lh(bh)
+      })), mh()
     }
 
-    function jk(kk) {
-      Pk = {
-        name: kk,
+    function Nh(hh) {
+      fh = {
+        name: hh,
         stepsDone: new Set
-      }, Ak()
+      }, mh()
     }
 
-    function Lk() {
-      (Pk || 0 !== Qk.size || 0 !== Jk.size) && (Pk = null, Qk.clear(), Jk.clear(), Ak())
+    function gh() {
+      (fh || 0 !== Hh.size || 0 !== th.size) && (fh = null, Hh.clear(), th.clear(), mh())
     }
 
-    function zk(kk, ek) {
-      const Ck = ek ? kk : Kk === kk ? null : Kk;
-      Ck !== Kk && (Kk = Ck, Ak())
+    function Fh(hh, bh) {
+      const Bh = bh ? hh : Th === hh ? null : Th;
+      Bh !== Th && (Th = Bh, mh())
     }
 
-    function hk(kk, ek) {
-      xk.has(kk) === ek && (ek ? xk.delete(kk) : xk.add(kk), Ak())
+    function sh(hh, bh) {
+      Xh.has(hh) === bh && (bh ? Xh.delete(hh) : Xh.add(hh), mh())
     }
 
-    function Dk(kk) {
-      return ck.add(kk), () => {
-        ck.delete(kk)
+    function qh(hh) {
+      return Kh.add(hh), () => {
+        Kh.delete(hh)
       }
     }
   },
-  10784: () => {}
+  10514: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

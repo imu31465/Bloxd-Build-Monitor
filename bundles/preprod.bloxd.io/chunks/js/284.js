@@ -1,788 +1,788 @@
 export const id = 284;
 export const ids = [282, 284];
 export const modules = {
-  42847: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      openTeamRace: () => Ze,
-      showTeamRaceResult: () => ae
+  42632: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      openTeamRace: () => pb,
+      showTeamRaceResult: () => db
     });
-    Ck(5295), Ck(40309), Ck(40316);
-    var Xk = Ck(1363),
-      Sk = Ck.n(Xk),
-      Tk = Ck(62),
-      wk = Ck(1510),
-      ik = Ck(1874),
-      Gk = Ck(5771),
-      Vk = Ck(39836),
-      Yk = Ck(39810),
-      dk = Ck(5171),
-      uk = Ck(4600),
-      Kk = Ck(1917),
-      Qk = Ck(3398),
-      Jk = Ck(2007),
-      Pk = Ck(1618),
-      xk = Ck(1414),
-      ck = Ck(5091),
-      Ak = Ck(5093),
-      yk = Ck(5236),
-      Uk = Ck(1402);
+    Bh(5341), Bh(39968), Bh(39971);
+    var xh = Bh(1326),
+      Vh = Bh.n(xh),
+      kh = Bh(52),
+      Oh = Bh(1467),
+      vh = Bh(1804),
+      Zh = Bh(5760),
+      Rh = Bh(39489),
+      nh = Bh(39464),
+      oh = Bh(5219),
+      Wh = Bh(4732),
+      Th = Bh(1835),
+      Hh = Bh(3920),
+      th = Bh(1924),
+      fh = Bh(1569),
+      Xh = Bh(1388),
+      Kh = Bh(5157),
+      mh = Bh(5160),
+      wh = Bh(5287),
+      lh = Bh(1364);
 
-    function Rk(kk) {
-      return (0, ck.B)() >= kk.endsAtMs
+    function Ch(hh) {
+      return (0, Kh.C)() >= hh.endsAtMs
     }
 
-    function lk(kk) {
+    function ih(hh) {
       let {
-        race: ek
-      } = kk;
+        race: bh
+      } = hh;
       const {
-        t: Ck,
-        selectedLanguage: Xk
-      } = (0, wk.D)();
-      if ((0, Ak.l)(!0), Rk(ek)) {
-        const kk = (0, wk.g)(Xk.code, "teamRace:raceOver", ek.fixAtMs, {
+        t: Bh,
+        selectedLanguage: xh
+      } = (0, Oh.D)();
+      if ((0, mh.i)(!0), Ch(bh)) {
+        const hh = (0, Oh.g)(xh.code, "teamRace:raceOver", bh.fixAtMs, {
           day: "numeric",
           month: "short"
         });
-        return (0, Uk.jsx)("span", {
+        return (0, lh.jsx)("span", {
           className: "TeamRaceOver SmallTextBold",
-          children: Ck("teamRace:raceOver", {
-            date: kk
+          children: Bh("teamRace:raceOver", {
+            date: hh
           })
         })
       }
-      return (0, Uk.jsxs)("span", {
+      return (0, lh.jsxs)("span", {
         className: "TeamRaceClock",
-        children: [(0, Uk.jsx)(Kk.c, {
+        children: [(0, lh.jsx)(Th.b, {
           name: "hourglass"
-        }), (0, Uk.jsx)(yk.h, {
-          toTime: ek.endsAtMs,
+        }), (0, lh.jsx)(wh.c, {
+          toTime: bh.endsAtMs,
           short: !0,
-          now: ck.B
+          now: Kh.C
         })]
       })
     }
-    Ck(5841);
-    var pk = Ck(2856),
-      nk = Ck(4208),
-      fk = Ck(5508),
-      Zk = Ck(3129),
-      ak = Ck(2116),
-      qk = Ck(4723),
-      bk = Ck(5607),
-      rk = Ck(4702),
-      Mk = Ck(4274),
-      jk = Ck(40288),
-      Lk = Ck(3402),
-      zk = Ck(2027),
-      hk = Ck(7841);
+    Bh(5814);
+    var Yh = Bh(2748),
+      Qh = Bh(4659),
+      Lh = Bh(5537),
+      ph = Bh(2989),
+      dh = Bh(2022),
+      Ih = Bh(4830),
+      Jh = Bh(5596),
+      Sh = Bh(4803),
+      ah = Bh(4715),
+      Nh = Bh(39940),
+      gh = Bh(3928),
+      Fh = Bh(1941),
+      sh = Bh(7621);
 
-    function Dk(kk, ek) {
-      return kk(`teamRace:team_${ek}`)
+    function qh(hh, bh) {
+      return hh(`teamRace:team_${bh}`)
     }
 
-    function Ek(kk) {
-      return `TeamRaceTeam-${kk}`
+    function zh(hh) {
+      return `TeamRaceTeam-${hh}`
     }
 
-    function sk(kk) {
+    function ch(hh) {
       let {
-        team: ek
-      } = kk;
+        team: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, wk.D)();
-      return (0, Uk.jsxs)("span", {
-        className: Sk()("TeamRaceTeamName", Ek(ek)),
-        children: [(0, Uk.jsx)(hk.d, {
-          team: ek
-        }), " ", Dk(Ck, ek)]
+        t: Bh
+      } = (0, Oh.D)();
+      return (0, lh.jsxs)("span", {
+        className: Vh()("TeamRaceTeamName", zh(bh)),
+        children: [(0, lh.jsx)(sh.b, {
+          team: bh
+        }), " ", qh(Bh, bh)]
       })
     }
 
-    function Ik(kk) {
-      const [ek, Ck] = kk.teams, Xk = ek.superGems + Ck.superGems;
-      if (Xk <= 0 || ek.superGems === Ck.superGems) return [50, 50];
-      const Sk = ek.superGems > Ck.superGems,
-        [Tk, wk] = Sk ? [ek.superGems, Ck.superGems] : [Ck.superGems, ek.superGems],
-        ik = wk > 0 ? Math.min(Math.ceil(100 * Tk / Xk), 99) : 100;
-      return Sk ? [ik, 100 - ik] : [100 - ik, ik]
+    function Dh(hh) {
+      const [bh, Bh] = hh.teams, xh = bh.superGems + Bh.superGems;
+      if (xh <= 0 || bh.superGems === Bh.superGems) return [50, 50];
+      const Vh = bh.superGems > Bh.superGems,
+        [kh, Oh] = Vh ? [bh.superGems, Bh.superGems] : [Bh.superGems, bh.superGems],
+        vh = Oh > 0 ? Math.min(Math.ceil(100 * kh / xh), 99) : 100;
+      return Vh ? [vh, 100 - vh] : [100 - vh, vh]
     }
 
-    function tk(kk) {
+    function jh(hh) {
       let {
-        race: ek
-      } = kk;
+        race: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, wk.D)(), [Xk, ik] = ek.teams, Gk = Ik(ek), Vk = Gk[0], [Yk, dk] = (0, Tk.useState)(50);
-      return (0, Tk.useEffect)((() => {
-        const kk = requestAnimationFrame((() => {
-          dk(Vk)
+        t: Bh
+      } = (0, Oh.D)(), [xh, vh] = bh.teams, Zh = Dh(bh), Rh = Zh[0], [nh, oh] = (0, kh.useState)(50);
+      return (0, kh.useEffect)((() => {
+        const hh = requestAnimationFrame((() => {
+          oh(Rh)
         }));
         return () => {
-          cancelAnimationFrame(kk)
+          cancelAnimationFrame(hh)
         }
-      }), [Vk]), (0, Uk.jsxs)("div", {
+      }), [Rh]), (0, lh.jsxs)("div", {
         className: "TeamRaceVersus",
-        children: [(0, Uk.jsx)("div", {
+        children: [(0, lh.jsx)("div", {
           className: "TeamRaceVersusTeams",
-          children: ek.teams.map(((kk, Xk) => {
+          children: bh.teams.map(((hh, xh) => {
             let {
-              team: wk
-            } = kk;
-            return (0, Uk.jsxs)(Tk.Fragment, {
-              children: [1 === Xk && (0, Uk.jsx)("div", {
+              team: Oh
+            } = hh;
+            return (0, lh.jsxs)(kh.Fragment, {
+              children: [1 === xh && (0, lh.jsx)("div", {
                 className: "TeamRaceVs",
-                children: Ck("teamRace:vs")
-              }), (0, Uk.jsxs)("div", {
-                className: Sk()("TeamRaceCrest", Ek(wk), {
-                  TeamRaceCrestOwn: wk === ek.own.team
+                children: Bh("teamRace:vs")
+              }), (0, lh.jsxs)("div", {
+                className: Vh()("TeamRaceCrest", zh(Oh), {
+                  TeamRaceCrestOwn: Oh === bh.own.team
                 }),
-                children: [(0, Uk.jsx)("div", {
+                children: [(0, lh.jsx)("div", {
                   className: "TeamRaceCrestEmblem",
-                  children: (0, Uk.jsx)(hk.d, {
-                    team: wk,
+                  children: (0, lh.jsx)(sh.b, {
+                    team: Oh,
                     large: !0
                   })
-                }), (0, Uk.jsxs)("div", {
+                }), (0, lh.jsxs)("div", {
                   className: "TeamRaceCrestText",
-                  children: [(0, Uk.jsx)("span", {
+                  children: [(0, lh.jsx)("span", {
                     className: "TeamRaceTeamName",
-                    children: Dk(Ck, wk)
-                  }), (0, Uk.jsx)("span", {
+                    children: qh(Bh, Oh)
+                  }), (0, lh.jsx)("span", {
                     className: "TeamRaceShare",
-                    children: Ck("teamRace:share", {
-                      share: Gk[Xk]
+                    children: Bh("teamRace:share", {
+                      share: Zh[xh]
                     })
                   })]
                 })]
               })]
-            }, wk)
+            }, Oh)
           }))
-        }), (0, Uk.jsxs)("div", {
-          className: Sk()("TeamRaceTugBar", Ek(ik.team)),
+        }), (0, lh.jsxs)("div", {
+          className: Vh()("TeamRaceTugBar", zh(vh.team)),
           role: "img",
-          "aria-label": Ck("teamRace:sharesA11y", {
-            first: Dk(Ck, Xk.team),
-            firstShare: Gk[0],
-            second: Dk(Ck, ik.team),
-            secondShare: Gk[1]
+          "aria-label": Bh("teamRace:sharesA11y", {
+            first: qh(Bh, xh.team),
+            firstShare: Zh[0],
+            second: qh(Bh, vh.team),
+            secondShare: Zh[1]
           }),
-          children: [(0, Uk.jsx)("div", {
-            className: Sk()("TeamRaceTugFill", Ek(Xk.team)),
+          children: [(0, lh.jsx)("div", {
+            className: Vh()("TeamRaceTugFill", zh(xh.team)),
             style: {
-              transform: `scaleX(${Yk/100})`
+              transform: `scaleX(${nh/100})`
             }
-          }), (0, Uk.jsx)("div", {
+          }), (0, lh.jsx)("div", {
             className: "TeamRaceTugEdge",
             style: {
-              transform: `translateX(${Yk}%)`
+              transform: `translateX(${nh}%)`
             }
           })]
         })]
       })
     }
-    const Wk = "nova",
-      Hk = "hands_0";
+    const eh = "nova",
+      Gh = "hands_0";
 
-    function vk(kk) {
-      var ek;
-      return null !== (ek = kk.hyperPack) && void 0 !== ek ? ek : null
+    function yh(hh) {
+      var bh;
+      return null !== (bh = hh.hyperPack) && void 0 !== bh ? bh : null
     }
 
-    function mk(kk, ek) {
-      return "gloves" === ek ? {
-        pack: vk(kk),
+    function Ph(hh, bh) {
+      return "gloves" === bh ? {
+        pack: yh(hh),
         cut: !1
-      } : "boots" === ek && null !== kk.restPack ? {
-        pack: kk.restPack,
+      } : "boots" === bh && null !== hh.restPack ? {
+        pack: hh.restPack,
         cut: !1
       } : {
-        pack: kk.topPack,
-        cut: "boots" === ek
+        pack: hh.topPack,
+        cut: "boots" === bh
       }
     }
 
-    function Ok(kk, ek) {
-      return null === mk(kk, ek).pack
+    function rh(hh, bh) {
+      return null === Ph(hh, bh).pack
     }
 
-    function gk(kk, ek) {
-      var Ck, Xk;
-      if ("gloves" === ek) {
-        var Sk, Tk;
-        const ek = vk(kk);
-        return null !== (Sk = null === ek ? null : null === (Tk = (0, Gk.h)(ek)) || void 0 === Tk ? void 0 : Tk.cosmetics) && void 0 !== Sk ? Sk : {
-          hands: Hk
+    function Uh(hh, bh) {
+      var Bh, xh;
+      if ("gloves" === bh) {
+        var Vh, kh;
+        const bh = yh(hh);
+        return null !== (Vh = null === bh ? null : null === (kh = (0, Zh.i)(bh)) || void 0 === kh ? void 0 : kh.cosmetics) && void 0 !== Vh ? Vh : {
+          hands: Gh
         }
       }
       const {
-        pack: wk,
-        cut: ik
-      } = mk(kk, ek), Vk = null !== (Ck = null === wk ? null : null === (Xk = (0, Gk.h)(wk)) || void 0 === Xk ? void 0 : Xk.cosmetics) && void 0 !== Ck ? Ck : ak.b[Wk].cosmetics;
-      return ik ? {
-        shoes: Vk.shoes
-      } : Vk
+        pack: Oh,
+        cut: vh
+      } = Ph(hh, bh), Rh = null !== (Bh = null === Oh ? null : null === (xh = (0, Zh.i)(Oh)) || void 0 === xh ? void 0 : xh.cosmetics) && void 0 !== Bh ? Bh : dh.d[eh].cosmetics;
+      return vh ? {
+        shoes: Rh.shoes
+      } : Rh
     }
 
-    function Nk(kk) {
-      var ek;
+    function Ah(hh) {
+      var bh;
       let {
-        prizes: Ck,
-        piece: Xk,
-        className: Tk,
-        onOpen: ik
-      } = kk;
+        prizes: Bh,
+        piece: xh,
+        className: kh,
+        onOpen: vh
+      } = hh;
       const {
-        t: Gk
-      } = (0, wk.D)(), {
-        pack: Vk,
-        cut: Yk
-      } = mk(Ck, Xk), dk = "gloves" === Xk ? function(kk) {
-        var ek, Ck;
-        const Xk = vk(kk);
-        return null !== (ek = null !== (Ck = null === Xk ? null : (0, bk.d)(Xk)) && void 0 !== Ck ? Ck : (0, bk.h)("hands", Hk)) && void 0 !== ek ? ek : (0, Lk.h)(Wk)
-      }(Ck) : null !== (ek = null === Vk ? null : (0, bk.d)(Vk)) && void 0 !== ek ? ek : (0, Lk.h)(Wk), uk = Sk()("TeamRaceArt", Tk, {
-        TeamRaceArtFeet: Yk
-      }), Qk = (0, Uk.jsx)("img", {
-        src: dk,
+        t: Zh
+      } = (0, Oh.D)(), {
+        pack: Rh,
+        cut: nh
+      } = Ph(Bh, xh), oh = "gloves" === xh ? function(hh) {
+        var bh, Bh;
+        const xh = yh(hh);
+        return null !== (bh = null !== (Bh = null === xh ? null : (0, Jh.c)(xh)) && void 0 !== Bh ? Bh : (0, Jh.d)("hands", Gh)) && void 0 !== bh ? bh : (0, gh.h)(eh)
+      }(Bh) : null !== (bh = null === Rh ? null : (0, Jh.c)(Rh)) && void 0 !== bh ? bh : (0, gh.h)(eh), Wh = Vh()("TeamRaceArt", kh, {
+        TeamRaceArtFeet: nh
+      }), Hh = (0, lh.jsx)("img", {
+        src: oh,
         alt: "",
         draggable: !1
       });
-      return void 0 === ik ? (0, Uk.jsx)("div", {
-        className: uk,
-        children: Qk
-      }) : (0, Uk.jsxs)("button", {
+      return void 0 === vh ? (0, lh.jsx)("div", {
+        className: Wh,
+        children: Hh
+      }) : (0, lh.jsxs)("button", {
         type: "button",
-        className: Sk()(uk, "TeamRaceArtButton"),
-        "aria-label": Gk("teamRace:seePrize"),
-        onClick: ik,
-        children: [Qk, (0, Uk.jsx)(Kk.c, {
+        className: Vh()(Wh, "TeamRaceArtButton"),
+        "aria-label": Zh("teamRace:seePrize"),
+        onClick: vh,
+        children: [Hh, (0, lh.jsx)(Th.b, {
           className: "TeamRaceArtZoom",
           name: "magnifying-glass-plus"
         })]
       })
     }
 
-    function Bk(kk, ek) {
+    function Mh(hh, bh) {
       const {
-        topPack: Ck,
-        restPack: Xk
-      } = kk, Sk = vk(kk);
-      return (0, Tk.useMemo)((() => ({
-        cosmetics: gk({
-          topPack: Ck,
-          restPack: Xk,
-          hyperPack: Sk
-        }, ek),
+        topPack: Bh,
+        restPack: xh
+      } = hh, Vh = yh(hh);
+      return (0, kh.useMemo)((() => ({
+        cosmetics: Uh({
+          topPack: Bh,
+          restPack: xh,
+          hyperPack: Vh
+        }, bh),
         emote: null
-      })), [Ck, Xk, Sk, ek])
+      })), [Bh, xh, Vh, bh])
     }
 
-    function Fk(kk) {
+    function Eh(hh) {
       let {
-        prizes: ek,
-        piece: Ck,
-        name: Xk
-      } = kk;
-      const Sk = Bk(ek, Ck);
-      return (0, Uk.jsx)("div", {
+        prizes: bh,
+        piece: Bh,
+        name: xh
+      } = hh;
+      const Vh = Mh(bh, Bh);
+      return (0, lh.jsx)("div", {
         className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
         role: "img",
-        "aria-label": Xk,
-        children: (0, Uk.jsx)(jk.d, {
-          outfit: Sk,
-          fallback: (0, Uk.jsx)(Nk, {
-            prizes: ek,
-            piece: Ck,
+        "aria-label": xh,
+        children: (0, lh.jsx)(Nh.b, {
+          outfit: Vh,
+          fallback: (0, lh.jsx)(Ah, {
+            prizes: bh,
+            piece: Bh,
             className: "TeamRaceHeroWornFallback"
           })
         })
       })
     }
 
-    function ke(kk, ek) {
-      return "gloves" === ek || "boots" === ek && (null !== kk.restPack || null === kk.topPack)
+    function uh(hh, bh) {
+      return "gloves" === bh || "boots" === bh && (null !== hh.restPack || null === hh.topPack)
     }
 
-    function ee(kk) {
+    function hb(hh) {
       let {
-        prizes: ek,
-        piece: Ck,
-        reveal: Xk = !1,
-        onOpen: ik,
-        name: Gk = "",
-        children: Vk
-      } = kk;
+        prizes: bh,
+        piece: Bh,
+        reveal: xh = !1,
+        onOpen: vh,
+        name: Zh = "",
+        children: Rh
+      } = hh;
       const {
-        t: Yk
-      } = (0, wk.D)(), dk = (0, Tk.useRef)(null);
-      return (0, zk.c)(dk), (0, Uk.jsxs)("div", {
-        className: Sk()("TeamRaceHero", {
-          TeamRaceHeroReveal: Xk
+        t: nh
+      } = (0, Oh.D)(), oh = (0, kh.useRef)(null);
+      return (0, Fh.b)(oh), (0, lh.jsxs)("div", {
+        className: Vh()("TeamRaceHero", {
+          TeamRaceHeroReveal: xh
         }),
-        children: [(0, Uk.jsx)("div", {
-          ref: dk,
+        children: [(0, lh.jsx)("div", {
+          ref: oh,
           className: "TeamRaceRays",
           "aria-hidden": !0
-        }), Xk && (0, Uk.jsx)(Ce, {}), Xk && ke(ek, Ck) ? (0, Uk.jsx)(Fk, {
-          prizes: ek,
-          piece: Ck,
-          name: Gk
-        }) : (0, Uk.jsx)(Nk, {
-          prizes: ek,
-          piece: Ck,
+        }), xh && (0, lh.jsx)(bb, {}), xh && uh(bh, Bh) ? (0, lh.jsx)(Eh, {
+          prizes: bh,
+          piece: Bh,
+          name: Zh
+        }) : (0, lh.jsx)(Ah, {
+          prizes: bh,
+          piece: Bh,
           className: "TeamRaceHeroArt",
-          onOpen: ik
-        }), Ok(ek, Ck) && (0, Uk.jsx)("div", {
+          onOpen: vh
+        }), rh(bh, Bh) && (0, lh.jsx)("div", {
           className: "TeamRaceArtComing SmallTextBold",
-          children: Yk("teamRace:artComingSoon")
-        }), void 0 !== Vk && (0, Uk.jsx)("div", {
+          children: nh("teamRace:artComingSoon")
+        }), void 0 !== Rh && (0, lh.jsx)("div", {
           className: "TeamRaceHeroText",
-          children: Vk
+          children: Rh
         })]
       })
     }
 
-    function Ce() {
-      return (0, Uk.jsx)("div", {
+    function bb() {
+      return (0, lh.jsx)("div", {
         className: "TeamRaceBurst",
         "aria-hidden": !0,
         children: Array.from({
           length: 8
-        }, ((kk, ek) => (0, Uk.jsx)("span", {
+        }, ((hh, bh) => (0, lh.jsx)("span", {
           style: {
-            transform: `rotate(${45*ek}deg)`
+            transform: `rotate(${45*bh}deg)`
           }
-        }, ek)))
+        }, bh)))
       })
     }
 
-    function Xe(kk) {
+    function Bb(hh) {
       let {
-        team: ek
-      } = kk;
+        team: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, wk.D)();
-      return (0, Uk.jsxs)("span", {
-        className: Sk()("TeamRaceBadge", Ek(ek)),
-        children: [(0, Uk.jsx)(Kk.c, {
+        t: Bh
+      } = (0, Oh.D)();
+      return (0, lh.jsxs)("span", {
+        className: Vh()("TeamRaceBadge", zh(bh)),
+        children: [(0, lh.jsx)(Th.b, {
           name: "award"
-        }), Ck("teamRace:profileBadge")]
+        }), Bh("teamRace:profileBadge")]
       })
     }
 
-    function Se(kk, ek) {
-      return "rest" !== kk && (0, qk.j)(ek) ? "skin" : "boots"
+    function xb(hh, bh) {
+      return "rest" !== hh && (0, Ih.g)(bh) ? "skin" : "boots"
     }
 
-    function oe(kk, ek, Ck) {
-      return "gloves" === Ck ? function(kk, ek) {
-        return null === ek ? kk("teamRace:skinGloves") : (0, Mk.j)(ek)
-      }(kk, vk(ek)) : "boots" === Ck ? function(kk, ek) {
-        return null === ek ? kk("teamRace:skinBoots") : (0, Mk.j)(ek)
-      }(kk, ek.restPack) : function(kk, ek) {
-        return null === ek ? kk("teamRace:fullSkin") : (0, Mk.j)(ek)
-      }(kk, ek.topPack)
+    function Vb(hh, bh, Bh) {
+      return "gloves" === Bh ? function(hh, bh) {
+        return null === bh ? hh("teamRace:skinGloves") : (0, ah.f)(bh)
+      }(hh, yh(bh)) : "boots" === Bh ? function(hh, bh) {
+        return null === bh ? hh("teamRace:skinBoots") : (0, ah.f)(bh)
+      }(hh, bh.restPack) : function(hh, bh) {
+        return null === bh ? hh("teamRace:fullSkin") : (0, ah.f)(bh)
+      }(hh, bh.topPack)
     }
-    const Te = "\0";
+    const kb = "\0";
 
-    function we(kk) {
+    function Ob(hh) {
       let {
-        labelKey: ek,
-        gems: Ck,
-        options: Xk
-      } = kk;
+        labelKey: bh,
+        gems: Bh,
+        options: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, wk.D)(), [Tk, ik = ""] = Sk(ek, {
-        ...Xk,
-        gems: Te
-      }).split(Te).map((kk => kk.replace(/^ | $/g, "\xa0")));
-      return (0, Uk.jsxs)(Uk.Fragment, {
-        children: [Tk, void 0 === Ck ? (0, Uk.jsx)(rk.f, {}) : (0, Uk.jsx)(rk.e, {
-          amount: Ck
-        }), ik]
+        t: Vh
+      } = (0, Oh.D)(), [kh, vh = ""] = Vh(bh, {
+        ...xh,
+        gems: kb
+      }).split(kb).map((hh => hh.replace(/^ | $/g, "\xa0")));
+      return (0, lh.jsxs)(lh.Fragment, {
+        children: [kh, void 0 === Bh ? (0, lh.jsx)(Sh.n, {}) : (0, lh.jsx)(Sh.j, {
+          amount: Bh
+        }), vh]
       })
     }
 
-    function ie(kk, ek) {
-      return null !== ek && ek <= kk.topPlaces ? "top" : null !== ek && ek <= kk.prizePlaces ? "skin" : "rest"
+    function vb(hh, bh) {
+      return null !== bh && bh <= hh.topPlaces ? "top" : null !== bh && bh <= hh.prizePlaces ? "skin" : "rest"
     }
 
-    function Ge(kk) {
-      var ek, Ck;
+    function Zb(hh) {
+      var bh, Bh;
       let {
-        race: Xk,
-        team: Sk,
-        openPrize: Tk
-      } = kk;
+        race: xh,
+        team: Vh,
+        openPrize: kh
+      } = hh;
       const {
-        t: ik
-      } = (0, wk.D)(), Gk = Xk.prizes[Sk], Vk = Dk(ik, Sk), Yk = null === Xk.result && Xk.own.team === Sk && Xk.own.superGems > 0 ? Se(ie(Xk, Xk.own.place), Gk) : null, dk = (0, qk.j)(Gk), uk = dk ? [{
+        t: vh
+      } = (0, Oh.D)(), Zh = xh.prizes[Vh], Rh = qh(vh, Vh), nh = null === xh.result && xh.own.team === Vh && xh.own.superGems > 0 ? xb(vb(xh, xh.own.place), Zh) : null, oh = (0, Ih.g)(Zh), Wh = oh ? [{
         piece: "skin",
-        title: ik("teamRace:topPlayers", {
-          places: Xk.prizePlaces
+        title: vh("teamRace:topPlayers", {
+          places: xh.prizePlaces
         })
       }, {
         piece: "boots",
-        title: ik("teamRace:everyoneElse", {
-          places: Xk.prizePlaces
+        title: vh("teamRace:everyoneElse", {
+          places: xh.prizePlaces
         })
       }] : [{
         piece: "boots",
-        title: ik("teamRace:everyoneOnTeam", {
-          places: Xk.prizePlaces
+        title: vh("teamRace:everyoneOnTeam", {
+          places: xh.prizePlaces
         })
       }];
-      return null !== (null !== (ek = Xk.hyperBonus) && void 0 !== ek ? ek : null) && null !== (null !== (Ck = Gk.hyperPack) && void 0 !== Ck ? Ck : null) && uk.push({
+      return null !== (null !== (bh = xh.hyperBonus) && void 0 !== bh ? bh : null) && null !== (null !== (Bh = Zh.hyperPack) && void 0 !== Bh ? Bh : null) && Wh.push({
         piece: "gloves",
-        title: dk ? ik("teamRace:hyperRest") : ik("teamRace:hyperRestNoSkin", {
-          places: Xk.prizePlaces
+        title: oh ? vh("teamRace:hyperRest") : vh("teamRace:hyperRestNoSkin", {
+          places: xh.prizePlaces
         })
-      }), (0, Uk.jsxs)("div", {
+      }), (0, lh.jsxs)("div", {
         className: "TeamRacePrizeShow",
-        children: [(0, Uk.jsx)(ee, {
-          prizes: Gk,
-          piece: dk ? "skin" : "boots",
+        children: [(0, lh.jsx)(hb, {
+          prizes: Zh,
+          piece: oh ? "skin" : "boots",
           onOpen: () => {
-            Tk(dk ? "skin" : "boots")
+            kh(oh ? "skin" : "boots")
           },
-          children: (0, Uk.jsxs)("div", {
+          children: (0, lh.jsxs)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, Uk.jsx)(hk.d, {
-              team: Sk
-            }), " ", ik("teamRace:ifTeamWins", {
-              team: Vk
+            children: [(0, lh.jsx)(sh.b, {
+              team: Vh
+            }), " ", vh("teamRace:ifTeamWins", {
+              team: Rh
             })]
           })
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)("div", {
           className: "TeamRaceTiers",
-          children: uk.map((kk => {
+          children: Wh.map((hh => {
             let {
-              piece: ek,
-              title: Ck
-            } = kk;
-            return (0, Uk.jsx)(Ve, {
-              prizes: Gk,
-              piece: ek,
-              title: Ck,
-              own: Yk === ek,
-              onOpen: Tk
-            }, ek)
+              piece: bh,
+              title: Bh
+            } = hh;
+            return (0, lh.jsx)(Rb, {
+              prizes: Zh,
+              piece: bh,
+              title: Bh,
+              own: nh === bh,
+              onOpen: kh
+            }, bh)
           }))
         })]
       })
     }
 
-    function Ve(kk) {
+    function Rb(hh) {
       let {
-        prizes: ek,
-        piece: Ck,
-        title: Xk,
-        own: Tk = !1,
-        className: ik,
-        onOpen: Gk
-      } = kk;
+        prizes: bh,
+        piece: Bh,
+        title: xh,
+        own: kh = !1,
+        className: vh,
+        onOpen: Zh
+      } = hh;
       const {
-        t: Vk
-      } = (0, wk.D)(), Yk = oe(Vk, ek, Ck);
-      return (0, Uk.jsxs)("button", {
+        t: Rh
+      } = (0, Oh.D)(), nh = Vb(Rh, bh, Bh);
+      return (0, lh.jsxs)("button", {
         type: "button",
-        className: Sk()("TeamRaceTier", `TeamRaceTier-${Ck}`, ik, {
-          TeamRaceTierOwn: Tk
+        className: Vh()("TeamRaceTier", `TeamRaceTier-${Bh}`, vh, {
+          TeamRaceTierOwn: kh
         }),
-        "aria-label": `${Xk}: ${Yk}. ${Vk("teamRace:seePrize")}`,
+        "aria-label": `${xh}: ${nh}. ${Rh("teamRace:seePrize")}`,
         onClick: () => {
-          Gk(Ck)
+          Zh(Bh)
         },
-        children: [(0, Uk.jsx)(Nk, {
-          prizes: ek,
-          piece: Ck
-        }), (0, Uk.jsxs)("div", {
+        children: [(0, lh.jsx)(Ah, {
+          prizes: bh,
+          piece: Bh
+        }), (0, lh.jsxs)("div", {
           className: "TeamRaceTierText",
-          children: [(0, Uk.jsx)("span", {
+          children: [(0, lh.jsx)("span", {
             className: "TeamRaceTierRank SmallTextBold",
-            children: Xk
-          }), (0, Uk.jsx)("span", {
+            children: xh
+          }), (0, lh.jsx)("span", {
             className: "TeamRaceTierPrize",
-            children: Yk
+            children: nh
           })]
-        }), (0, Uk.jsx)(Kk.c, {
+        }), (0, lh.jsx)(Th.b, {
           className: "TeamRaceTierZoom",
           name: "magnifying-glass-plus"
-        }), Tk && (0, Uk.jsx)("span", {
+        }), kh && (0, lh.jsx)("span", {
           className: "TeamRaceTierYou SmallTextBold",
-          children: Vk("teamRace:you")
+          children: Rh("teamRace:you")
         })]
       })
     }
 
-    function Ye(kk) {
-      var ek;
+    function nb(hh) {
+      var bh;
       let {
-        race: Ck,
-        close: Xk
-      } = kk;
-      (0, pk.usePurchasesAllowed)(), (0, fk.g)();
-      const Sk = null !== (ek = Ck.hyperBonus) && void 0 !== ek ? ek : null;
-      return null === Sk || Rk(Ck) ? null : Sk.subscribed ? (0, Uk.jsx)("div", {
+        race: Bh,
+        close: xh
+      } = hh;
+      (0, Yh.usePurchasesAllowed)(), (0, Lh.h)();
+      const Vh = null !== (bh = Bh.hyperBonus) && void 0 !== bh ? bh : null;
+      return null === Vh || Ch(Bh) ? null : Vh.subscribed ? (0, lh.jsx)("div", {
         className: "TeamRaceHyperLine",
-        children: (0, Uk.jsx)(we, {
+        children: (0, lh.jsx)(Ob, {
           labelKey: "teamRace:hyperYours",
-          gems: Sk.dailySuperGems
+          gems: Vh.dailySuperGems
         })
-      }) : (0, nk.h)() && (0, pk.subscriptionsSold)() ? (0, Uk.jsx)(Zk.d, {
+      }) : (0, Qh.j)() && (0, Yh.subscriptionsSold)() ? (0, lh.jsx)(ph.b, {
         className: "HyperRankOneOff TeamRaceHyperLine",
         analyticsClick: {
           id: "team_race.hyper_rank_subscribe"
         },
         onClick: () => {
-          Xk(), (0, nk.n)(void 0, "teamRaceHyperRank")
+          xh(), (0, Qh.r)(void 0, "teamRaceHyperRank")
         },
-        children: (0, Uk.jsx)(we, {
+        children: (0, lh.jsx)(Ob, {
           labelKey: "teamRace:hyperAdds",
-          gems: Sk.dailySuperGems
+          gems: Vh.dailySuperGems
         })
       }) : null
     }
 
-    function de(kk) {
+    function ob(hh) {
       let {
-        prizes: ek,
-        openPrize: Ck
-      } = kk;
+        prizes: bh,
+        openPrize: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, wk.D)();
-      return (0, Uk.jsx)(Ve, {
-        prizes: ek,
+        t: xh
+      } = (0, Oh.D)();
+      return (0, lh.jsx)(Rb, {
+        prizes: bh,
         piece: "gloves",
-        title: Xk("teamRace:hyperPiece"),
+        title: xh("teamRace:hyperPiece"),
         className: "TeamRaceHyperPiece",
-        onOpen: Ck
+        onOpen: Bh
       })
     }
-    var ue = Ck(2019),
-      Ke = Ck(5535),
-      Qe = Ck(5670);
+    var Wb = Bh(1937),
+      Tb = Bh(3306),
+      Hb = Bh(5662);
 
-    function Je(kk) {
+    function tb(hh) {
       let {
-        race: ek,
-        team: Ck,
-        piece: Xk,
-        back: Tk
-      } = kk;
+        race: bh,
+        team: Bh,
+        piece: xh,
+        back: kh
+      } = hh;
       const {
-        t: ik
-      } = (0, wk.D)(), Gk = ek.prizes[Ck], Vk = Dk(ik, Ck), Yk = Bk(Gk, Xk), dk = (0, qk.j)(Gk), uk = Xk === (dk ? "skin" : "boots");
-      return (0, Uk.jsxs)("div", {
+        t: vh
+      } = (0, Oh.D)(), Zh = bh.prizes[Bh], Rh = qh(vh, Bh), nh = Mh(Zh, xh), oh = (0, Ih.g)(Zh), Wh = xh === (oh ? "skin" : "boots");
+      return (0, lh.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, Uk.jsx)(Pk.c, {
-          children: oe(ik, Gk, Xk)
-        }), (0, Uk.jsxs)("div", {
+        children: [(0, lh.jsx)(fh.e, {
+          children: Vb(vh, Zh, xh)
+        }), (0, lh.jsxs)("div", {
           className: "TeamRacePrizeDetailStage",
-          children: [(0, Uk.jsx)(jk.d, {
-            outfit: Yk
-          }), Ok(Gk, Xk) && (0, Uk.jsx)("div", {
+          children: [(0, lh.jsx)(Nh.b, {
+            outfit: nh
+          }), rh(Zh, xh) && (0, lh.jsx)("div", {
             className: "TeamRaceArtComing SmallTextBold",
-            children: ik("teamRace:artComingSoon")
+            children: vh("teamRace:artComingSoon")
           })]
-        }), null === ek.result && (0, Uk.jsxs)("div", {
+        }), null === bh.result && (0, lh.jsxs)("div", {
           className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === Xk && ik(dk ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
-            team: Vk
-          }), "boots" === Xk && (0, Uk.jsx)("span", {
-            children: ik("teamRace:bootsLosingTop", {
-              team: Vk,
-              places: ek.prizePlaces
+          children: ["boots" === xh && vh(oh ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
+            team: Rh
+          }), "boots" === xh && (0, lh.jsx)("span", {
+            children: vh("teamRace:bootsLosingTop", {
+              team: Rh,
+              places: bh.prizePlaces
             })
-          }), "skin" === Xk && ik("teamRace:skinGoesTo", {
-            team: Vk,
-            places: ek.prizePlaces
-          }), "gloves" === Xk && ik("teamRace:glovesGoTo", {
-            team: Vk,
-            places: ek.prizePlaces
-          }), uk && (0, Uk.jsxs)("span", {
-            className: Sk()("TeamRacePrizeDetailBadge", Ek(Ck)),
-            children: [(0, Uk.jsx)(Kk.c, {
+          }), "skin" === xh && vh("teamRace:skinGoesTo", {
+            team: Rh,
+            places: bh.prizePlaces
+          }), "gloves" === xh && vh("teamRace:glovesGoTo", {
+            team: Rh,
+            places: bh.prizePlaces
+          }), Wh && (0, lh.jsxs)("span", {
+            className: Vh()("TeamRacePrizeDetailBadge", zh(Bh)),
+            children: [(0, lh.jsx)(Th.b, {
               className: "TeamRacePrizeDetailBadgeIcon",
               name: "award"
-            }), (0, Uk.jsxs)("span", {
+            }), (0, lh.jsxs)("span", {
               className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, Uk.jsx)("span", {
+              children: [(0, lh.jsx)("span", {
                 className: "TeamRacePrizeDetailBadgeName",
-                children: ik("teamRace:profileBadge")
-              }), ik("teamRace:badgeGoesTo", {
-                team: Vk,
-                places: ek.topPlaces
+                children: vh("teamRace:profileBadge")
+              }), vh("teamRace:badgeGoesTo", {
+                team: Rh,
+                places: bh.topPlaces
               })]
             })]
           })]
-        }), (0, Uk.jsx)(Jk._, {
+        }), (0, lh.jsx)(th._, {
           className: "TeamRaceAction",
-          onClick: Tk,
-          children: ik("teamRace:back")
+          onClick: kh,
+          children: vh("teamRace:back")
         })]
       })
     }
 
-    function Pe(kk, ek) {
-      const [Ck, Xk] = (0, Tk.useState)(null);
-      return [null === Ck ? null : (0, Uk.jsx)(Je, {
-        race: kk,
-        team: Ck.team,
-        piece: Ck.piece,
+    function fb(hh, bh) {
+      const [Bh, xh] = (0, kh.useState)(null);
+      return [null === Bh ? null : (0, lh.jsx)(tb, {
+        race: hh,
+        team: Bh.team,
+        piece: Bh.piece,
         back: () => {
-          Xk(null)
+          xh(null)
         }
-      }), function(kk) {
-        Xk({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ek,
-          piece: kk
+      }), function(hh) {
+        xh({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bh,
+          piece: hh
         })
       }]
     }
 
-    function xe(kk) {
+    function Xb(hh) {
       let {
-        race: ek
-      } = kk;
+        race: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, wk.D)(), {
-        team: Xk,
-        place: Sk,
-        prizeCutoff: Tk,
-        superGems: ik
-      } = ek.own, Gk = Dk(Ck, Xk);
-      if (null !== ek.result) return null;
-      if (ik > 0 && "rest" !== ie(ek, Sk) || null === Tk) return null;
-      const Vk = Math.max(Tk - ik + 1, 1);
-      return (0, Uk.jsx)("span", {
+        t: Bh
+      } = (0, Oh.D)(), {
+        team: xh,
+        place: Vh,
+        prizeCutoff: kh,
+        superGems: vh
+      } = bh.own, Zh = qh(Bh, xh);
+      if (null !== bh.result) return null;
+      if (vh > 0 && "rest" !== vb(bh, Vh) || null === kh) return null;
+      const Rh = Math.max(kh - vh + 1, 1);
+      return (0, lh.jsx)("span", {
         className: "TeamRaceStanding",
-        children: (0, Uk.jsx)(we, {
+        children: (0, lh.jsx)(Ob, {
           labelKey: "teamRace:gemsToTopPlayers",
-          gems: Vk,
+          gems: Rh,
           options: {
-            team: Gk,
-            places: ek.prizePlaces
+            team: Zh,
+            places: bh.prizePlaces
           }
         })
       })
     }
-    const ce = -1,
-      Ae = ["gold", "silver", "bronze"];
+    const Kb = -1,
+      mb = ["gold", "silver", "bronze"];
 
-    function ye(kk) {
+    function wb(hh) {
       let {
-        race: ek,
-        team: Ck,
-        row: Xk,
-        rowKey: Tk,
-        open: ik,
-        toggle: Gk,
-        openPrize: Vk,
-        rowRef: Yk
-      } = kk;
+        race: bh,
+        team: Bh,
+        row: xh,
+        rowKey: kh,
+        open: vh,
+        toggle: Zh,
+        openPrize: Rh,
+        rowRef: nh
+      } = hh;
       const {
-        t: dk
-      } = (0, wk.D)(), {
-        place: uk,
-        superGems: Qk,
-        isOwn: Jk,
-        player: Pk
-      } = Xk, xk = ie(ek, uk), ck = null !== uk && uk <= Ae.length ? Ae[uk - 1] : null, Ak = null === ek.result, yk = ek.prizes[Ck], Rk = Se(xk, yk), lk = Dk(dk, Ck), pk = Sk()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: Jk,
-        SeasonGiftingOwnRow: null === Pk
-      }), nk = (0, Uk.jsxs)(Uk.Fragment, {
-        children: [(0, Uk.jsx)("span", {
-          className: Sk()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== ck
-          }, null !== ck && `TeamRaceMedal-${ck}`),
-          children: null === uk ? "-" : uk.toLocaleString()
-        }), null === Pk ? (0, Uk.jsx)("span", {
+        t: oh
+      } = (0, Oh.D)(), {
+        place: Wh,
+        superGems: Hh,
+        isOwn: th,
+        player: fh
+      } = xh, Xh = vb(bh, Wh), Kh = null !== Wh && Wh <= mb.length ? mb[Wh - 1] : null, mh = null === bh.result, wh = bh.prizes[Bh], Ch = xb(Xh, wh), ih = qh(oh, Bh), Yh = Vh()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: th,
+        SeasonGiftingOwnRow: null === fh
+      }), Qh = (0, lh.jsxs)(lh.Fragment, {
+        children: [(0, lh.jsx)("span", {
+          className: Vh()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== Kh
+          }, null !== Kh && `TeamRaceMedal-${Kh}`),
+          children: null === Wh ? "-" : Wh.toLocaleString()
+        }), null === fh ? (0, lh.jsx)("span", {
           className: "SeasonGiftingPlayer",
-          children: dk("teamRace:you")
-        }) : (0, Uk.jsx)("div", {
+          children: oh("teamRace:you")
+        }) : (0, lh.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, Uk.jsx)(Ke.g, {
+          children: (0, lh.jsx)(Tb.f, {
             playerSocialPreview: {
-              ...Pk,
+              ...fh,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1,
-            opensProfileCard: !Ak
+            opensProfileCard: !mh
           })
-        }), (0, Uk.jsx)(rk.e, {
+        }), (0, lh.jsx)(Sh.j, {
           className: "SeasonGiftingRowGems SmallTextBold",
-          amount: Qk
+          amount: Hh
         })]
       });
-      return (0, Uk.jsxs)("li", {
-        ref: Yk,
-        className: Sk()("TeamRaceRow", {
-          TeamRaceRowOpen: ik,
-          TeamRaceRowBadgePlace: "top" === xk,
-          TeamRaceRowLastBadgePlace: uk === ek.topPlaces
+      return (0, lh.jsxs)("li", {
+        ref: nh,
+        className: Vh()("TeamRaceRow", {
+          TeamRaceRowOpen: vh,
+          TeamRaceRowBadgePlace: "top" === Xh,
+          TeamRaceRowLastBadgePlace: Wh === bh.topPlaces
         }),
-        children: [Ak ? (0, Uk.jsx)("button", {
+        children: [mh ? (0, lh.jsx)("button", {
           type: "button",
-          className: Sk()(pk, "TeamRaceRowButton"),
-          "aria-expanded": ik,
+          className: Vh()(Yh, "TeamRaceRowButton"),
+          "aria-expanded": vh,
           onClick: () => {
-            Gk(Tk)
+            Zh(kh)
           },
-          children: nk
-        }) : (0, Uk.jsx)("div", {
-          className: pk,
-          children: nk
-        }), Ak && ik && (0, Uk.jsxs)("div", {
+          children: Qh
+        }) : (0, lh.jsx)("div", {
+          className: Yh,
+          children: Qh
+        }), mh && vh && (0, lh.jsxs)("div", {
           className: "TeamRaceRowPrize",
-          children: [(0, Uk.jsx)(Nk, {
-            prizes: yk,
-            piece: Rk,
+          children: [(0, lh.jsx)(Ah, {
+            prizes: wh,
+            piece: Ch,
             onOpen: () => {
-              Vk(Rk, Ck)
+              Rh(Ch, Bh)
             }
-          }), (0, Uk.jsxs)("div", {
+          }), (0, lh.jsxs)("div", {
             className: "TeamRaceRowPrizeText",
-            children: [(0, Uk.jsx)("span", {
+            children: [(0, lh.jsx)("span", {
               className: "TeamRaceRowPrizeName SmallTextBold",
-              children: oe(dk, yk, Rk)
-            }), "top" === xk && (0, Uk.jsxs)("span", {
+              children: Vb(oh, wh, Ch)
+            }), "top" === Xh && (0, lh.jsxs)("span", {
               className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, Uk.jsx)(Kk.c, {
+              children: [(0, lh.jsx)(Th.b, {
                 name: "award"
-              }), " ", dk("teamRace:profileBadge")]
-            }), (0, Uk.jsxs)("span", {
+              }), " ", oh("teamRace:profileBadge")]
+            }), (0, lh.jsxs)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: ["rest" === xk && dk("teamRace:bootsGoTo", {
-                team: lk
-              }), "rest" !== xk && "skin" === Rk && dk("teamRace:skinGoesTo", {
-                team: lk,
-                places: ek.prizePlaces
-              }), "rest" !== xk && "boots" === Rk && dk("teamRace:bootsEitherWay", {
-                team: lk,
-                places: ek.prizePlaces
+              children: ["rest" === Xh && oh("teamRace:bootsGoTo", {
+                team: ih
+              }), "rest" !== Xh && "skin" === Ch && oh("teamRace:skinGoesTo", {
+                team: ih,
+                places: bh.prizePlaces
+              }), "rest" !== Xh && "boots" === Ch && oh("teamRace:bootsEitherWay", {
+                team: ih,
+                places: bh.prizePlaces
               })]
-            }), "rest" !== xk && "skin" === Rk && (0, Uk.jsx)("span", {
+            }), "rest" !== Xh && "skin" === Ch && (0, lh.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: dk("teamRace:bootsInsteadIfLoses", {
-                team: lk,
-                places: ek.prizePlaces,
-                prize: oe(dk, yk, "boots")
+              children: oh("teamRace:bootsInsteadIfLoses", {
+                team: ih,
+                places: bh.prizePlaces,
+                prize: Vb(oh, wh, "boots")
               })
-            }), "top" === xk && (0, Uk.jsx)("span", {
+            }), "top" === Xh && (0, lh.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: dk("teamRace:badgeEitherWay", {
-                team: lk,
-                places: ek.topPlaces
+              children: oh("teamRace:badgeEitherWay", {
+                team: ih,
+                places: bh.topPlaces
               })
             })]
           })]
@@ -790,620 +790,620 @@ export const modules = {
       })
     }
 
-    function Ue(kk) {
+    function lb(hh) {
       let {
-        race: ek,
-        teamState: Ck,
-        share: Xk,
-        lists: ik,
-        shown: Gk,
-        openPrize: Vk,
-        openKey: Yk,
-        setOpenKey: dk,
-        scrollMemory: uk
-      } = kk;
+        race: bh,
+        teamState: Bh,
+        share: xh,
+        lists: vh,
+        shown: Zh,
+        openPrize: Rh,
+        openKey: nh,
+        setOpenKey: oh,
+        scrollMemory: Wh
+      } = hh;
       const {
-        t: Kk
-      } = (0, wk.D)(), {
-        team: Qk,
-        top: Jk
-      } = Ck, Pk = kk => {
-        dk(Qk, Yk === kk ? null : kk)
-      }, xk = "loaded" === ik, ck = xk && Jk.some((kk => kk.isOwn)), Ak = xk && ek.own.team === Qk && !ck && ek.own.superGems > 0, yk = (0, Tk.useRef)(null), Rk = (0, Tk.useRef)(null), lk = (0, Tk.useRef)(!1);
-      return (0, Tk.useEffect)((() => {
-        const kk = yk.current,
-          ek = Rk.current;
-        if (lk.current || null === kk || 0 === kk.clientHeight) return;
-        const Ck = uk[Qk];
-        null !== Ck ? (kk.scrollTop = Ck, lk.current = !0) : null !== ek && (kk.scrollTop = ek.offsetTop - kk.offsetTop - kk.clientHeight / 2, lk.current = !0)
-      }), [ck, Gk, xk, uk, Qk]), (0, Uk.jsxs)("section", {
-        className: Sk()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", Ek(Qk)),
-        children: [(0, Uk.jsxs)("h2", {
+        t: Th
+      } = (0, Oh.D)(), {
+        team: Hh,
+        top: th
+      } = Bh, fh = hh => {
+        oh(Hh, nh === hh ? null : hh)
+      }, Xh = "loaded" === vh, Kh = Xh && th.some((hh => hh.isOwn)), mh = Xh && bh.own.team === Hh && !Kh && bh.own.superGems > 0, wh = (0, kh.useRef)(null), Ch = (0, kh.useRef)(null), ih = (0, kh.useRef)(!1);
+      return (0, kh.useEffect)((() => {
+        const hh = wh.current,
+          bh = Ch.current;
+        if (ih.current || null === hh || 0 === hh.clientHeight) return;
+        const Bh = Wh[Hh];
+        null !== Bh ? (hh.scrollTop = Bh, ih.current = !0) : null !== bh && (hh.scrollTop = bh.offsetTop - hh.offsetTop - hh.clientHeight / 2, ih.current = !0)
+      }), [Kh, Zh, Xh, Wh, Hh]), (0, lh.jsxs)("section", {
+        className: Vh()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", zh(Hh)),
+        children: [(0, lh.jsxs)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: [(0, Uk.jsx)(sk, {
-            team: Qk
-          }), (0, Uk.jsx)("span", {
+          children: [(0, lh.jsx)(ch, {
+            team: Hh
+          }), (0, lh.jsx)("span", {
             className: "TeamRaceListShare",
-            children: Kk("teamRace:share", {
-              share: Xk
+            children: Th("teamRace:share", {
+              share: xh
             })
           })]
-        }), !xk && (0, Uk.jsx)("div", {
+        }), !Xh && (0, lh.jsx)("div", {
           className: "SeasonGiftingStatus",
-          children: "error" === ik ? Kk("teamRace:leaderboardError") : (0, Uk.jsx)(ue.b, {})
-        }), xk && 0 === Jk.length && !Ak && (0, Uk.jsx)("p", {
+          children: "error" === vh ? Th("teamRace:leaderboardError") : (0, lh.jsx)(Wb.c, {})
+        }), Xh && 0 === th.length && !mh && (0, lh.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: Kk("teamRace:noScoreYet")
-        }), xk && Jk.length > 0 && (0, Uk.jsx)("ol", {
-          ref: yk,
+          children: Th("teamRace:noScoreYet")
+        }), Xh && th.length > 0 && (0, lh.jsx)("ol", {
+          ref: wh,
           className: "SeasonGiftingRows",
-          onScroll: kk => {
-            uk[Qk] = kk.currentTarget.scrollTop
+          onScroll: hh => {
+            Wh[Hh] = hh.currentTarget.scrollTop
           },
-          children: Jk.map((kk => (0, Uk.jsx)(ye, {
-            race: ek,
-            team: Qk,
+          children: th.map((hh => (0, lh.jsx)(wb, {
+            race: bh,
+            team: Hh,
             row: {
-              place: kk.place,
-              superGems: kk.superGems,
-              isOwn: kk.isOwn,
-              player: kk.player
+              place: hh.place,
+              superGems: hh.superGems,
+              isOwn: hh.isOwn,
+              player: hh.player
             },
-            rowKey: kk.place,
-            open: Yk === kk.place,
-            toggle: Pk,
-            openPrize: Vk,
-            rowRef: kk.isOwn ? Rk : void 0
-          }, kk.place)))
-        }), Ak && (0, Uk.jsxs)("div", {
+            rowKey: hh.place,
+            open: nh === hh.place,
+            toggle: fh,
+            openPrize: Rh,
+            rowRef: hh.isOwn ? Ch : void 0
+          }, hh.place)))
+        }), mh && (0, lh.jsxs)("div", {
           className: "TeamRaceOwnStanding",
-          children: [(0, Uk.jsx)("ol", {
+          children: [(0, lh.jsx)("ol", {
             className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, Uk.jsx)(ye, {
-              race: ek,
-              team: Qk,
+            children: (0, lh.jsx)(wb, {
+              race: bh,
+              team: Hh,
               row: {
-                place: ek.own.place,
-                superGems: ek.own.superGems,
+                place: bh.own.place,
+                superGems: bh.own.superGems,
                 isOwn: !0,
                 player: null
               },
-              rowKey: ce,
-              open: Yk === ce,
-              toggle: Pk,
-              openPrize: Vk
+              rowKey: Kb,
+              open: nh === Kb,
+              toggle: fh,
+              openPrize: Rh
             })
-          }), (0, Uk.jsx)(xe, {
-            race: ek
+          }), (0, lh.jsx)(Xb, {
+            race: bh
           })]
         })]
       })
     }
 
-    function Re(kk) {
+    function Cb(hh) {
       let {
-        race: ek,
-        lists: Ck
-      } = kk;
+        race: bh,
+        lists: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, wk.D)(), [ik, Gk] = (0, Tk.useState)(ek.own.team), [Vk, Yk] = Pe(ek, ek.own.team), [dk, uk] = (0, Tk.useState)({
+        t: xh
+      } = (0, Oh.D)(), [vh, Zh] = (0, kh.useState)(bh.own.team), [Rh, nh] = fb(bh, bh.own.team), [oh, Wh] = (0, kh.useState)({
         sun: null,
         moon: null
-      }), Kk = (kk, ek) => {
-        uk((Ck => ({
-          ...Ck,
-          [kk]: ek
+      }), Th = (hh, bh) => {
+        Wh((Bh => ({
+          ...Bh,
+          [hh]: bh
         })))
-      }, Qk = (0, Tk.useRef)({
+      }, Hh = (0, kh.useRef)({
         sun: null,
         moon: null
-      }), Jk = Ik(ek);
-      return null !== Vk ? Vk : (0, Uk.jsxs)("div", {
+      }), th = Dh(bh);
+      return null !== Rh ? Rh : (0, lh.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, Uk.jsxs)(Pk.c, {
+        children: [(0, lh.jsxs)(fh.e, {
           className: "TeamRaceHead",
-          children: [(0, Uk.jsx)("span", {
-            children: Xk("teamRace:leaderboard")
-          }), null === ek.result && (0, Uk.jsx)(lk, {
-            race: ek
+          children: [(0, lh.jsx)("span", {
+            children: xh("teamRace:leaderboard")
+          }), null === bh.result && (0, lh.jsx)(ih, {
+            race: bh
           })]
-        }), (0, Uk.jsx)(Qe.e, {
+        }), (0, lh.jsx)(Hb.d, {
           className: "TeamRaceTabs",
-          ariaLabel: Xk("teamRace:teamTabs"),
-          value: ik,
-          onChange: Gk,
-          options: ek.teams.map(((kk, ek) => {
+          ariaLabel: xh("teamRace:teamTabs"),
+          value: vh,
+          onChange: Zh,
+          options: bh.teams.map(((hh, bh) => {
             let {
-              team: Ck
-            } = kk;
+              team: Bh
+            } = hh;
             return {
-              value: Ck,
-              label: (0, Uk.jsxs)(Uk.Fragment, {
-                children: [(0, Uk.jsx)(sk, {
-                  team: Ck
-                }), " ", Xk("teamRace:share", {
-                  share: Jk[ek]
+              value: Bh,
+              label: (0, lh.jsxs)(lh.Fragment, {
+                children: [(0, lh.jsx)(ch, {
+                  team: Bh
+                }), " ", xh("teamRace:share", {
+                  share: th[bh]
                 })]
               })
             }
           }))
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)("div", {
           className: "SeasonGifting TeamRaceLists",
-          children: ek.teams.map(((kk, Xk) => (0, Uk.jsx)("div", {
-            className: Sk()("TeamRaceListSlot", {
-              TeamRaceListShown: kk.team === ik
+          children: bh.teams.map(((hh, xh) => (0, lh.jsx)("div", {
+            className: Vh()("TeamRaceListSlot", {
+              TeamRaceListShown: hh.team === vh
             }),
-            children: (0, Uk.jsx)(Ue, {
-              race: ek,
-              teamState: kk,
-              share: Jk[Xk],
-              lists: Ck,
-              shown: kk.team === ik,
-              openPrize: Yk,
-              openKey: dk[kk.team],
-              setOpenKey: Kk,
-              scrollMemory: Qk.current
+            children: (0, lh.jsx)(lb, {
+              race: bh,
+              teamState: hh,
+              share: th[xh],
+              lists: Bh,
+              shown: hh.team === vh,
+              openPrize: nh,
+              openKey: oh[hh.team],
+              setOpenKey: Th,
+              scrollMemory: Hh.current
             })
-          }, kk.team)))
+          }, hh.team)))
         })]
       })
     }
-    var le = Ck(7846),
-      pe = Ck(7852);
+    var ib = Bh(7623),
+      Yb = Bh(7627);
 
-    function ne(kk) {
-      (0, Tk.useEffect)((() => {
-        kk && Vk.soundManager.play("exp_levelup", .6)
-      }), [kk])
+    function Qb(hh) {
+      (0, kh.useEffect)((() => {
+        hh && Rh.soundManager.play("exp_levelup", .6)
+      }), [hh])
     }
 
-    function fe(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      ik.NotificationProvider.showCustomPopup({
-        body: kk,
-        middleScreenPopupClassName: Sk()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: ek
+    function Lb(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      vh.NotificationProvider.showCustomPopup({
+        body: hh,
+        middleScreenPopupClassName: Vh()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: bh
         }),
         unlockPointerKey: "teamRace"
       })
     }
 
-    function Ze(kk, ek) {
-      null !== kk.result ? ((0, le.f)("result", kk.raceId, ek), ae(kk, kk.result, !0)) : (0, le.c)("intro", kk.raceId, ek) ? qe(kk) : ((0, le.f)("intro", kk.raceId, ek), fe((ek => (0, Uk.jsx)(re, {
-        race: kk,
-        close: ek
+    function pb(hh, bh) {
+      null !== hh.result ? ((0, ib.f)("result", hh.raceId, bh), db(hh, hh.result, !0)) : (0, ib.e)("intro", hh.raceId, bh) ? Ib(hh) : ((0, ib.f)("intro", hh.raceId, bh), Lb((bh => (0, lh.jsx)(Sb, {
+        race: hh,
+        close: bh
       }))))
     }
 
-    function ae(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      fe((Xk => (0, Uk.jsx)(he, {
-        race: kk,
-        result: ek,
-        close: Xk,
-        sting: Ck
+    function db(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      Lb((xh => (0, lh.jsx)(sb, {
+        race: hh,
+        result: bh,
+        close: xh,
+        sting: Bh
       })))
     }
 
-    function qe(kk) {
-      fe((ek => (0, Uk.jsx)(Le, {
-        opened: kk,
-        close: ek
+    function Ib(hh) {
+      Lb((bh => (0, lh.jsx)(gb, {
+        opened: hh,
+        close: bh
       })))
     }
 
-    function be(kk) {
+    function Jb(hh) {
       let {
-        opened: ek
-      } = kk;
-      const Ck = (0, pe.c)(!0, !0),
-        Xk = "loaded" === Ck.status && Ck.race.raceId === ek.raceId;
-      return (0, Uk.jsx)(Re, {
-        race: Xk ? Ck.race : ek,
-        lists: Xk ? "loaded" : "loading" === Ck.status ? "loading" : "error"
+        opened: bh
+      } = hh;
+      const Bh = (0, Yb.c)(!0, !0),
+        xh = "loaded" === Bh.status && Bh.race.raceId === bh.raceId;
+      return (0, lh.jsx)(Cb, {
+        race: xh ? Bh.race : bh,
+        lists: xh ? "loaded" : "loading" === Bh.status ? "loading" : "error"
       })
     }
 
-    function re(kk) {
+    function Sb(hh) {
       let {
-        race: ek,
-        close: Ck
-      } = kk;
+        race: bh,
+        close: Bh
+      } = hh;
       const {
-        t: Xk,
-        selectedLanguage: Tk
-      } = (0, wk.D)(), ik = ek.own.team, Gk = Dk(Xk, ik), [Vk, Yk] = Pe(ek, ik);
-      if (ne(!0), null !== Vk) return Vk;
-      const dk = kk => (0, wk.g)(Tk.code, "teamRace:dates", kk, {
+        t: xh,
+        selectedLanguage: kh
+      } = (0, Oh.D)(), vh = bh.own.team, Zh = qh(xh, vh), [Rh, nh] = fb(bh, vh);
+      if (Qb(!0), null !== Rh) return Rh;
+      const oh = hh => (0, Oh.g)(kh.code, "teamRace:dates", hh, {
         day: "numeric",
         month: "short"
       });
-      return (0, Uk.jsxs)("div", {
+      return (0, lh.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, Uk.jsxs)(Pk.c, {
-          children: [(0, Uk.jsx)("div", {
+        children: [(0, lh.jsxs)(fh.e, {
+          children: [(0, lh.jsx)("div", {
             className: "TeamRaceKicker",
-            children: Xk("teamRace:dates", {
-              from: dk(ek.startsAtMs),
-              to: dk(ek.endsAtMs)
+            children: xh("teamRace:dates", {
+              from: oh(bh.startsAtMs),
+              to: oh(bh.endsAtMs)
             })
-          }), (0, Uk.jsxs)("div", {
-            className: Sk()("TeamRaceReveal", Ek(ik)),
-            children: [(0, Uk.jsxs)("div", {
+          }), (0, lh.jsxs)("div", {
+            className: Vh()("TeamRaceReveal", zh(vh)),
+            children: [(0, lh.jsxs)("div", {
               className: "TeamRaceRevealEmblem",
-              children: [(0, Uk.jsx)(Ce, {}), (0, Uk.jsx)(hk.d, {
-                team: ik,
+              children: [(0, lh.jsx)(bb, {}), (0, lh.jsx)(sh.b, {
+                team: vh,
                 large: !0
               })]
-            }), (0, Uk.jsx)("div", {
+            }), (0, lh.jsx)("div", {
               className: "TeamRaceRevealTitle TeamRaceOwnTeam",
-              children: Xk("teamRace:yourTeam", {
-                team: Gk
+              children: xh("teamRace:yourTeam", {
+                team: Zh
               })
             })]
           })]
-        }), (0, Uk.jsx)(tk, {
-          race: ek
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)(jh, {
+          race: bh
+        }), (0, lh.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, Uk.jsx)(we, {
+          children: (0, lh.jsx)(Ob, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)("div", {
           className: "TeamRaceLine",
-          children: Xk("teamRace:howItScores", {
-            team: Gk
+          children: xh("teamRace:howItScores", {
+            team: Zh
           })
-        }), (0, Uk.jsx)(Ge, {
-          race: ek,
-          team: ik,
-          openPrize: Yk
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)(Zb, {
+          race: bh,
+          team: vh,
+          openPrize: nh
+        }), (0, lh.jsx)("div", {
           className: "TeamRaceActions",
-          children: (0, Uk.jsx)(Jk.i, {
+          children: (0, lh.jsx)(th.l, {
             className: "TeamRaceAction",
             onClick: () => {
-              Ck(), qe(ek)
+              Bh(), Ib(bh)
             },
-            children: Xk("teamRace:letsGo")
+            children: xh("teamRace:letsGo")
           })
         })]
       })
     }
 
-    function Me(kk) {
+    function ab(hh) {
       let {
-        race: ek,
-        close: Ck,
-        from: Xk
-      } = kk;
+        race: bh,
+        close: Bh,
+        from: xh
+      } = hh;
       const {
-        t: Sk
-      } = (0, wk.D)();
-      return (0, Uk.jsxs)(Jk._, {
+        t: Vh
+      } = (0, Oh.D)();
+      return (0, lh.jsxs)(th._, {
         className: "TeamRaceLeaderboardLink",
         analyticsClick: {
           id: "team_race.leaderboard",
-          value: Xk
+          value: xh
         },
         onClick: () => {
-          Ck(),
-            function(kk) {
-              fe((() => (0, Uk.jsx)(be, {
-                opened: kk
+          Bh(),
+            function(hh) {
+              Lb((() => (0, lh.jsx)(Jb, {
+                opened: hh
               })), !0)
-            }(ek)
+            }(bh)
         },
-        children: [(0, Uk.jsx)(Kk.c, {
+        children: [(0, lh.jsx)(Th.b, {
           name: "ranking-star"
-        }), " ", Sk("teamRace:leaderboard")]
+        }), " ", Vh("teamRace:leaderboard")]
       })
     }
 
-    function je(kk) {
+    function Nb(hh) {
       let {
-        race: ek,
-        close: Ck
-      } = kk;
+        race: bh,
+        close: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, wk.D)(), {
-        team: Tk,
-        superGems: ik,
-        place: Gk
-      } = ek.own, Vk = Dk(Xk, Tk);
-      return (0, Uk.jsxs)("div", {
-        className: Sk()("TeamRaceYou SmallTextBold", Ek(Tk)),
-        children: [(0, Uk.jsxs)("span", {
+        t: xh
+      } = (0, Oh.D)(), {
+        team: kh,
+        superGems: vh,
+        place: Zh
+      } = bh.own, Rh = qh(xh, kh);
+      return (0, lh.jsxs)("div", {
+        className: Vh()("TeamRaceYou SmallTextBold", zh(kh)),
+        children: [(0, lh.jsxs)("span", {
           className: "TeamRaceYouScore",
-          children: [(0, Uk.jsx)(hk.d, {
-            team: Tk
-          }), 0 === ik && Xk("teamRace:yourTeam", {
-            team: Vk
-          }), ik > 0 && (0, Uk.jsxs)(Uk.Fragment, {
-            children: [(0, Uk.jsx)(we, {
+          children: [(0, lh.jsx)(sh.b, {
+            team: kh
+          }), 0 === vh && xh("teamRace:yourTeam", {
+            team: Rh
+          }), vh > 0 && (0, lh.jsxs)(lh.Fragment, {
+            children: [(0, lh.jsx)(Ob, {
               labelKey: "teamRace:yourScore",
-              gems: ik
-            }), null !== Gk && (0, Uk.jsx)("span", {
+              gems: vh
+            }), null !== Zh && (0, lh.jsx)("span", {
               className: "TeamRacePlace",
-              children: Xk("teamRace:placeOnTeam", {
-                place: Gk.toLocaleString(),
-                team: Vk
+              children: xh("teamRace:placeOnTeam", {
+                place: Zh.toLocaleString(),
+                team: Rh
               })
             })]
           })]
-        }), (0, Uk.jsx)(Me, {
-          race: ek,
-          close: Ck,
+        }), (0, lh.jsx)(ab, {
+          race: bh,
+          close: Bh,
           from: "panel"
-        }), (0, Uk.jsx)(xe, {
-          race: ek
+        }), (0, lh.jsx)(Xb, {
+          race: bh
         })]
       })
     }
 
-    function Le(kk) {
+    function gb(hh) {
       let {
-        opened: ek,
-        close: Ck
-      } = kk;
+        opened: bh,
+        close: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, wk.D)(), Sk = function(kk) {
-        const ek = (0, pe.c)(!0);
-        return "loaded" === ek.status && ek.race.raceId === kk.raceId ? ek.race : kk
-      }(ek), [Tk, ik] = Pe(Sk, Sk.own.team);
-      return null !== Tk ? Tk : (0, Uk.jsxs)("div", {
+        t: xh
+      } = (0, Oh.D)(), Vh = function(hh) {
+        const bh = (0, Yb.c)(!0);
+        return "loaded" === bh.status && bh.race.raceId === hh.raceId ? bh.race : hh
+      }(bh), [kh, vh] = fb(Vh, Vh.own.team);
+      return null !== kh ? kh : (0, lh.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, Uk.jsxs)(Pk.c, {
+        children: [(0, lh.jsxs)(fh.e, {
           className: "TeamRaceHead",
-          children: [(0, Uk.jsx)("span", {
-            children: Xk("teamRace:title")
-          }), (0, Uk.jsx)(lk, {
-            race: Sk
+          children: [(0, lh.jsx)("span", {
+            children: xh("teamRace:title")
+          }), (0, lh.jsx)(ih, {
+            race: Vh
           })]
-        }), (0, Uk.jsx)(tk, {
-          race: Sk
-        }), (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)(jh, {
+          race: Vh
+        }), (0, lh.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, Uk.jsx)(we, {
+          children: (0, lh.jsx)(Ob, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, Uk.jsx)(je, {
-          race: Sk,
-          close: Ck
-        }), (0, Uk.jsx)(Ge, {
-          race: Sk,
-          team: Sk.own.team,
-          openPrize: ik
-        }), !Rk(Sk) && (0, Uk.jsx)("div", {
+        }), (0, lh.jsx)(Nb, {
+          race: Vh,
+          close: Bh
+        }), (0, lh.jsx)(Zb, {
+          race: Vh,
+          team: Vh.own.team,
+          openPrize: vh
+        }), !Ch(Vh) && (0, lh.jsx)("div", {
           className: "TeamRaceActions",
-          children: (0, Uk.jsx)(Jk.i, {
+          children: (0, lh.jsx)(th.l, {
             className: "TeamRaceAction",
             analyticsClick: {
               id: "team_race.open_store"
             },
             onClick: () => {
-              Ck(), (0, Qk.t)({
+              Bh(), (0, Hh.s)({
                 mode: "self",
                 source: "teamRace"
               })
             },
-            children: Xk("teamRace:openStore")
+            children: xh("teamRace:openStore")
           })
-        }), (0, Uk.jsx)(Ye, {
-          race: Sk,
-          close: Ck
+        }), (0, lh.jsx)(nb, {
+          race: Vh,
+          close: Bh
         })]
       })
     }
 
-    function ze(kk) {
+    function Fb(hh) {
       let {
-        race: ek,
-        result: Ck,
-        className: Xk
-      } = kk;
+        race: bh,
+        result: Bh,
+        className: xh
+      } = hh;
       const {
-        t: Tk
-      } = (0, wk.D)(), {
-        team: ik,
-        superGems: Gk,
-        place: Vk
-      } = ek.own, Yk = !(Ck.winningTeam === ik ? "top" === Ck.ownPrize || "skin" === Ck.ownPrize : "rest" === Ck.ownPrize) && null !== Vk && Vk <= ek.prizePlaces, dk = null !== Vk && !Yk;
-      return (0, Uk.jsxs)("span", {
-        className: Sk()("TeamRaceFinalScore", Xk, Ek(ik)),
-        children: [(0, Uk.jsx)(we, {
+        t: kh
+      } = (0, Oh.D)(), {
+        team: vh,
+        superGems: Zh,
+        place: Rh
+      } = bh.own, nh = !(Bh.winningTeam === vh ? "top" === Bh.ownPrize || "skin" === Bh.ownPrize : "rest" === Bh.ownPrize) && null !== Rh && Rh <= bh.prizePlaces, oh = null !== Rh && !nh;
+      return (0, lh.jsxs)("span", {
+        className: Vh()("TeamRaceFinalScore", xh, zh(vh)),
+        children: [(0, lh.jsx)(Ob, {
           labelKey: "teamRace:yourScore",
-          gems: Gk
-        }), dk && (0, Uk.jsx)("span", {
+          gems: Zh
+        }), oh && (0, lh.jsx)("span", {
           className: "TeamRacePlace",
-          children: Tk("teamRace:placeOnTeam", {
-            place: Vk.toLocaleString(),
-            team: Dk(Tk, ik)
+          children: kh("teamRace:placeOnTeam", {
+            place: Rh.toLocaleString(),
+            team: qh(kh, vh)
           })
         })]
       })
     }
 
-    function he(kk) {
+    function sb(hh) {
       let {
-        race: ek,
-        result: Ck,
-        close: Xk,
-        sting: Tk
-      } = kk;
+        race: bh,
+        result: Bh,
+        close: xh,
+        sting: kh
+      } = hh;
       const {
-        t: ik
-      } = (0, wk.D)(), {
-        winningTeam: Vk,
-        ownPrize: Qk,
-        restPrizeTo: ck
-      } = Ck, {
-        team: Ak,
-        superGems: yk
-      } = ek.own, Rk = Vk === Ak, lk = ek.prizes[Ak], pk = Dk(ik, Ak), nk = Se(null !== Qk && void 0 !== Qk ? Qk : "skin", lk), fk = oe(ik, lk, nk), Zk = null === Qk ? null : "boots" === nk ? lk.restPack : lk.topPack, ak = Rk && "rest" === Qk && !0 === Ck.ownHyperPiece, {
-        userContext: qk
-      } = (0, xk.b)(), [bk, rk] = Pe(ek, Ak);
-      return ne(Tk && null !== Qk), null !== bk ? bk : (0, Uk.jsxs)("div", {
-        className: Sk()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !Rk
+        t: vh
+      } = (0, Oh.D)(), {
+        winningTeam: Rh,
+        ownPrize: Hh,
+        restPrizeTo: Kh
+      } = Bh, {
+        team: mh,
+        superGems: wh
+      } = bh.own, Ch = Rh === mh, ih = bh.prizes[mh], Yh = qh(vh, mh), Qh = xb(null !== Hh && void 0 !== Hh ? Hh : "skin", ih), Lh = Vb(vh, ih, Qh), ph = null === Hh ? null : "boots" === Qh ? ih.restPack : ih.topPack, dh = Ch && "rest" === Hh && !0 === Bh.ownHyperPiece, {
+        userContext: Ih
+      } = (0, Xh.e)(), [Jh, Sh] = fb(bh, mh);
+      return Qb(kh && null !== Hh), null !== Jh ? Jh : (0, lh.jsxs)("div", {
+        className: Vh()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !Ch
         }),
-        children: [(0, Uk.jsx)(Pk.c, {
-          children: (0, Uk.jsxs)("div", {
-            className: Sk()("TeamRaceOwnTeam TeamRaceResultTitle", Ek(Vk)),
-            children: [Rk && (0, Uk.jsxs)(Uk.Fragment, {
-              children: [(0, Uk.jsx)(Kk.c, {
+        children: [(0, lh.jsx)(fh.e, {
+          children: (0, lh.jsxs)("div", {
+            className: Vh()("TeamRaceOwnTeam TeamRaceResultTitle", zh(Rh)),
+            children: [Ch && (0, lh.jsxs)(lh.Fragment, {
+              children: [(0, lh.jsx)(Th.b, {
                 name: "trophy"
-              }), " ", ik("teamRace:won", {
-                team: pk
+              }), " ", vh("teamRace:won", {
+                team: Yh
               })]
-            }), !Rk && (0, Uk.jsxs)(Uk.Fragment, {
-              children: [(0, Uk.jsx)(hk.d, {
-                team: Vk
-              }), " ", ik("teamRace:otherTeamWon", {
-                team: Dk(ik, Vk)
+            }), !Ch && (0, lh.jsxs)(lh.Fragment, {
+              children: [(0, lh.jsx)(sh.b, {
+                team: Rh
+              }), " ", vh("teamRace:otherTeamWon", {
+                team: qh(vh, Rh)
               })]
             })]
           })
-        }), null !== Qk && (0, Uk.jsxs)(ee, {
-          prizes: lk,
-          piece: nk,
+        }), null !== Hh && (0, lh.jsxs)(hb, {
+          prizes: ih,
+          piece: Qh,
           reveal: !0,
-          name: fk,
+          name: Lh,
           onOpen: () => {
-            rk(nk)
+            Sh(Qh)
           },
-          children: [(0, Uk.jsx)("div", {
+          children: [(0, lh.jsx)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: ik("teamRace:youGot")
-          }), (0, Uk.jsx)("div", {
+            children: vh("teamRace:youGot")
+          }), (0, lh.jsx)("div", {
             className: "TeamRaceHeroName",
-            children: fk
-          }), "top" === Qk && (0, Uk.jsx)(Xe, {
-            team: Ak
-          }), yk > 0 && (0, Uk.jsx)(ze, {
+            children: Lh
+          }), "top" === Hh && (0, lh.jsx)(Bb, {
+            team: mh
+          }), wh > 0 && (0, lh.jsx)(Fb, {
             className: "TeamRaceHeroScore",
-            race: ek,
-            result: Ck
+            race: bh,
+            result: Bh
           })]
-        }), ak && (0, Uk.jsx)(de, {
-          prizes: lk,
-          openPrize: rk
-        }), (0, Uk.jsx)(tk, {
-          race: ek
-        }), Rk && null === Qk && (0, Uk.jsx)("div", {
+        }), dh && (0, lh.jsx)(ob, {
+          prizes: ih,
+          openPrize: Sh
+        }), (0, lh.jsx)(jh, {
+          race: bh
+        }), Ch && null === Hh && (0, lh.jsx)("div", {
           className: "TeamRaceLine",
-          children: ik("spentDuringRace" === ck ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: pk
+          children: vh("spentDuringRace" === Kh ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: Yh
           })
-        }), !Rk && (0, Uk.jsx)("div", {
+        }), !Ch && (0, lh.jsx)("div", {
           className: "TeamRaceLine",
-          children: ik("teamRace:lostThanks", {
-            team: pk
+          children: vh("teamRace:lostThanks", {
+            team: Yh
           })
-        }), !Rk && null === Qk && yk > 0 && (0, Uk.jsx)(ze, {
+        }), !Ch && null === Hh && wh > 0 && (0, lh.jsx)(Fb, {
           className: "TeamRaceLine",
-          race: ek,
-          result: Ck
-        }), !Rk && null === Qk && (0, Uk.jsx)("div", {
+          race: bh,
+          result: Bh
+        }), !Ch && null === Hh && (0, lh.jsx)("div", {
           className: "TeamRaceLine TeamRaceMuted",
-          children: ik("teamRace:lostNoPrize")
-        }), !Rk && Ck.ownBadge && (0, Uk.jsxs)("div", {
+          children: vh("teamRace:lostNoPrize")
+        }), !Ch && Bh.ownBadge && (0, lh.jsxs)("div", {
           className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, Uk.jsx)(Xe, {
-            team: Ak
-          }), ik("teamRace:lostBadge", {
-            team: pk,
-            places: ek.topPlaces
+          children: [(0, lh.jsx)(Bb, {
+            team: mh
+          }), vh("teamRace:lostBadge", {
+            team: Yh,
+            places: bh.topPlaces
           })]
-        }), (0, Uk.jsxs)("div", {
+        }), (0, lh.jsxs)("div", {
           className: "TeamRaceActions",
-          children: [(0, Uk.jsx)(Me, {
-            race: ek,
-            close: Xk,
+          children: [(0, lh.jsx)(ab, {
+            race: bh,
+            close: xh,
             from: "result"
-          }), (0, Uk.jsx)(Jk.i, {
+          }), (0, lh.jsx)(th.l, {
             className: "TeamRaceAction",
-            analyticsClick: null !== Zk ? {
+            analyticsClick: null !== ph ? {
               id: "team_race.wear_it",
-              value: null !== Qk && void 0 !== Qk ? Qk : void 0
+              value: null !== Hh && void 0 !== Hh ? Hh : void 0
             } : void 0,
             onClick: () => {
-              var kk;
-              (Xk(), null !== Zk) && (! function(kk, ek) {
-                for (const Tk of ek) null !== Tk && kk.addOwnedCosmeticPack(Tk);
-                const Ck = kk.getOwnedCosmeticPacks(),
-                  Xk = Object.assign({}, ...ek.map((kk => {
-                    var ek, Ck;
-                    return null !== (ek = null === kk ? null : null === (Ck = (0, Gk.h)(kk)) || void 0 === Ck ? void 0 : Ck.cosmetics) && void 0 !== ek ? ek : {}
+              var hh;
+              (xh(), null !== ph) && (! function(hh, bh) {
+                for (const kh of bh) null !== kh && hh.addOwnedCosmeticPack(kh);
+                const Bh = hh.getOwnedCosmeticPacks(),
+                  xh = Object.assign({}, ...bh.map((hh => {
+                    var bh, Bh;
+                    return null !== (bh = null === hh ? null : null === (Bh = (0, Zh.i)(hh)) || void 0 === Bh ? void 0 : Bh.cosmetics) && void 0 !== bh ? bh : {}
                   }))),
-                  Sk = (0, dk.A)(kk, Xk, Ck);
-                Sk.length > 0 && (0, Yk.c)(kk, Sk)
-              }(qk, [Zk, ak && null !== (kk = lk.hyperPack) && void 0 !== kk ? kk : null]), (0, uk.b)("packGranted"))
+                  Vh = (0, oh.v)(hh, xh, Bh);
+                Vh.length > 0 && (0, nh.d)(hh, Vh)
+              }(Ih, [ph, dh && null !== (hh = ih.hyperPack) && void 0 !== hh ? hh : null]), (0, Wh.d)("packGranted"))
             },
-            children: ik(null !== Zk ? "teamRace:wearIt" : "general:ok")
+            children: vh(null !== ph ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  39836: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      soundManager: () => xk,
-      soundVolumes: () => Jk
+  39489: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      soundManager: () => Xh,
+      soundVolumes: () => th
     });
-    var Xk = Ck(14288),
-      Sk = Ck(8679),
-      Tk = Ck(14273),
-      wk = Ck(39839),
-      ik = Ck(39850),
-      Gk = Ck(26),
-      Vk = Ck(21),
-      Yk = Ck(39841),
-      dk = Ck(14296),
-      uk = Ck(14299),
-      Kk = Ck(14282),
-      Qk = Ck(39844);
-    const Jk = {
+    var xh = Bh(14148),
+      Vh = Bh(8465),
+      kh = Bh(14134),
+      Oh = Bh(39497),
+      vh = Bh(39514),
+      Zh = Bh(23),
+      Rh = Bh(19),
+      nh = Bh(39501),
+      oh = Bh(14156),
+      Wh = Bh(14162),
+      Th = Bh(14142),
+      Hh = Bh(39509);
+    const th = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class Pk {
-      constructor(kk, ek) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new ik.h, this._volumeMultiplier.setMultiplierType("globalVolume", ek), this._howl = (0, wk.countDecodesAs)(new Sk.Howl({
-          src: [...(0, Xk.q)(kk).src],
+    class fh {
+      constructor(hh, bh) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new vh.i, this._volumeMultiplier.setMultiplierType("globalVolume", bh), this._howl = (0, Oh.countDecodesAs)(new Vh.Howl({
+          src: [...(0, xh.r)(hh).src],
           pool: 15
         }), "sound")
       }
       play() {
-        const kk = this._howl.play(Tk.b);
-        (0, Tk.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), kk);
-        const ek = {
+        const hh = this._howl.play(kh.c);
+        (0, kh.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), hh);
+        const bh = {
           stop: () => {
-            var Ck;
-            return null === (Ck = this.liveHowl()) || void 0 === Ck || Ck.stop(kk), ek
+            var Bh;
+            return null === (Bh = this.liveHowl()) || void 0 === Bh || Bh.stop(hh), bh
           },
-          fade: (Ck, Xk, Sk) => {
-            var Tk;
-            return null === (Tk = this.liveHowl()) || void 0 === Tk || Tk.fade(Ck, Xk, Sk, kk), ek
+          fade: (Bh, xh, Vh) => {
+            var kh;
+            return null === (kh = this.liveHowl()) || void 0 === kh || kh.fade(Bh, xh, Vh, hh), bh
           },
-          rate: Ck => {
-            var Xk;
-            return null === (Xk = this.liveHowl()) || void 0 === Xk || Xk.rate(Ck, kk), ek
+          rate: Bh => {
+            var xh;
+            return null === (xh = this.liveHowl()) || void 0 === xh || xh.rate(Bh, hh), bh
           },
-          setRelativeVolume: Ck => {
-            if (Ck > 1) throw new Error("Volume should be <= 1");
-            const Xk = Vk.b.get("soundOnFromAd") ? Ck : 0,
-              Sk = this.liveHowl();
-            return Sk && (0, Tk.f)(Sk, Math.min(1, Xk * this._volumeMultiplier.getTotalMultipliedVal()), kk), ek
+          setRelativeVolume: Bh => {
+            if (Bh > 1) throw new Error("Volume should be <= 1");
+            const xh = Rh.d.get("soundOnFromAd") ? Bh : 0,
+              Vh = this.liveHowl();
+            return Vh && (0, kh.f)(Vh, Math.min(1, xh * this._volumeMultiplier.getTotalMultipliedVal()), hh), bh
           }
         };
-        return ek
+        return bh
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1412,70 +1412,70 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Tk.i)(this._howl, (() => {
+        (0, kh.g)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(kk) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", kk), this._howl.volume(kk)
+      setGlobalVolume(hh) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", hh), this._howl.volume(hh)
       }
     }
-    const xk = new class {
+    const Xh = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Gk.k.subscribe("appManagerUpdated|soundVolume", (kk => {
-          for (const ek of Object.values(this.stereoSounds)) ek.setGlobalVolume(kk)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Zh.i.subscribe("appManagerUpdated|soundVolume", (hh => {
+          for (const bh of Object.values(this.stereoSounds)) bh.setGlobalVolume(hh)
         }))
       }
-      play(kk, ek) {
-        const Ck = this.loadSound(this.stereoSounds, kk).play();
-        return Ck.setRelativeVolume(ek), Ck
+      play(hh, bh) {
+        const Bh = this.loadSound(this.stereoSounds, hh).play();
+        return Bh.setRelativeVolume(bh), Bh
       }
-      preload(kk) {
-        const ek = (0, Xk.m)(kk) ? [kk] : (0, Xk.r)(kk);
-        if (0 === ek.length) throw new Error(`Invalid sound name ${kk} (no sound has it or starts with it)`);
-        for (const Ck of ek) this.loadSound(this.stereoSounds, Ck)
+      preload(hh) {
+        const bh = (0, xh.p)(hh) ? [hh] : (0, xh.u)(hh);
+        if (0 === bh.length) throw new Error(`Invalid sound name ${hh} (no sound has it or starts with it)`);
+        for (const Bh of bh) this.loadSound(this.stereoSounds, Bh)
       }
-      preloadAtIdle(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uk.h;
-        const Ck = kk.filter((kk => !this.idlePreloads.has(kk)));
-        for (const Sk of Ck) this.idlePreloads.add(Sk);
-        const Xk = this.idlePreloadGeneration;
-        (0, dk.c)(Ck, {
-          ...ek,
-          ik: () => Xk !== this.idlePreloadGeneration,
-          fetchFile: kk => {
-            this.idlePreloads.delete(kk);
+      preloadAtIdle(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Wh.c;
+        const Bh = hh.filter((hh => !this.idlePreloads.has(hh)));
+        for (const Vh of Bh) this.idlePreloads.add(Vh);
+        const xh = this.idlePreloadGeneration;
+        (0, oh.e)(Bh, {
+          ...bh,
+          Zh: () => xh !== this.idlePreloadGeneration,
+          fetchFile: hh => {
+            this.idlePreloads.delete(hh);
             try {
-              return this.preload(kk), Promise.resolve()
-            } catch (ek) {
-              return Promise.reject(ek)
+              return this.preload(hh), Promise.resolve()
+            } catch (bh) {
+              return Promise.reject(bh)
             }
           }
         })
       }
-      loadSound(kk, ek) {
-        const Ck = kk[ek];
-        if (Ck) return Ck;
-        const Sk = this.makeSound(kk, ek);
-        for (const wk of null !== (Tk = (0, Xk.n)(ek)) && void 0 !== Tk ? Tk : []) {
-          var Tk;
-          kk[wk] || this.makeSound(kk, wk)
+      loadSound(hh, bh) {
+        const Bh = hh[bh];
+        if (Bh) return Bh;
+        const Vh = this.makeSound(hh, bh);
+        for (const Oh of null !== (kh = (0, xh.q)(bh)) && void 0 !== kh ? kh : []) {
+          var kh;
+          hh[Oh] || this.makeSound(hh, Oh)
         }
-        return Sk
+        return Vh
       }
-      makeSound(kk, ek) {
-        (0, Kk.h)(ek);
-        const Ck = new Pk(ek, Vk.b.get("soundVolume"));
-        return kk[ek] = Ck, Ck
+      makeSound(hh, bh) {
+        (0, Th.e)(bh);
+        const Bh = new fh(bh, Rh.d.get("soundVolume"));
+        return hh[bh] = Bh, Bh
       }
       freeSoundsAfterGame() {
-        (0, Qk.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, Hh.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [kk, ek] of Object.entries(this.stereoSounds)) !Yk.c.has((0, Xk.g)(kk)) && ek.loaded() && (ek.unloadOnceIdle(), delete this.stereoSounds[kk])
+        for (const [hh, bh] of Object.entries(this.stereoSounds)) !nh.c.has((0, xh.h)(hh)) && bh.loaded() && (bh.unloadOnceIdle(), delete this.stereoSounds[hh])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

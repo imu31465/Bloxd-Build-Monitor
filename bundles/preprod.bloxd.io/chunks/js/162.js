@@ -1,66 +1,66 @@
 export const id = 162;
 export const ids = [162, 167, 206];
 export const modules = {
-  8867: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Yk,
-      f: () => Vk
+  8624: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => nh,
+      f: () => Rh
     });
-    var Xk = Ck(62),
-      Sk = Ck(2007),
-      Tk = Ck(1510),
-      wk = Ck(116),
-      ik = Ck(6703),
-      Gk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1924),
+      kh = Bh(1467),
+      Oh = Bh(87),
+      vh = Bh(6586),
+      Zh = Bh(1364);
 
-    function Vk() {
-      return !(0, wk.isMobile)()
+    function Rh() {
+      return !(0, Oh.isMobile)()
     }
 
-    function Yk(kk) {
+    function nh(hh) {
       let {
-        disabled: ek,
-        openFolderPicker: Ck,
-        onFiles: wk
-      } = kk;
+        disabled: bh,
+        openFolderPicker: Bh,
+        onFiles: Oh
+      } = hh;
       const {
-        t: Yk
-      } = (0, Tk.D)(), dk = (0, Xk.useRef)(null);
-      return (0, Gk.jsxs)("div", {
+        t: nh
+      } = (0, kh.D)(), oh = (0, xh.useRef)(null);
+      return (0, Zh.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Gk.jsx)("input", {
-          ref: dk,
+        children: [(0, Zh.jsx)("input", {
+          ref: oh,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(kk) {
-            const ek = Array.from(kk.target.files);
-            kk.target.value = "", wk(ek)
+          onChange: function(hh) {
+            const bh = Array.from(hh.target.files);
+            hh.target.value = "", Oh(bh)
           }
-        }), Vk() && (0, Gk.jsx)(Sk.d, {
-          disabled: ek,
-          onClick: Ck,
-          children: Yk("general:chooseFolder")
-        }), (0, Gk.jsx)(Sk.d, {
-          disabled: ek,
+        }), Rh() && (0, Zh.jsx)(Vh.c, {
+          disabled: bh,
+          onClick: Bh,
+          children: nh("general:chooseFolder")
+        }), (0, Zh.jsx)(Vh.c, {
+          disabled: bh,
           onClick: () => {
-            (0, ik.g)(dk.current)
+            (0, vh.g)(oh.current)
           },
-          children: Yk("general:chooseZip")
+          children: nh("general:chooseZip")
         })]
       })
     }
   },
-  11154: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ik,
-      d: () => Gk
+  10869: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => vh,
+      g: () => Zh
     });
-    var Xk = Ck(1917),
-      Sk = Ck(8853),
-      Tk = Ck(1402);
-    const wk = {
+    var xh = Bh(1835),
+      Vh = Bh(8606),
+      kh = Bh(1364);
+    const Oh = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -69,816 +69,816 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        diagnostics: ek,
-        more: Ck = 0,
-        t: Xk
-      } = kk;
-      return (0, Tk.jsxs)("ul", {
+        diagnostics: bh,
+        more: Bh = 0,
+        t: xh
+      } = hh;
+      return (0, kh.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [ek.map(((kk, ek) => {
-          const Ck = (0, Sk.f)(kk),
-            ik = function(kk, ek) {
-              const Ck = (0, Sk.b)(null !== kk && void 0 !== kk ? kk : []);
-              if (0 === Ck.length) return null;
-              return Ck.map((kk => kk.map((kk => ek(wk[kk]))).join(", "))).join("; ")
-            }(kk.variants, Xk);
-          return (0, Tk.jsxs)("li", {
-            children: [Ck && (0, Tk.jsx)("span", {
+        children: [bh.map(((hh, bh) => {
+          const Bh = (0, Vh.c)(hh),
+            vh = function(hh, bh) {
+              const Bh = (0, Vh.b)(null !== hh && void 0 !== hh ? hh : []);
+              if (0 === Bh.length) return null;
+              return Bh.map((hh => hh.map((hh => bh(Oh[hh]))).join(", "))).join("; ")
+            }(hh.variants, xh);
+          return (0, kh.jsxs)("li", {
+            children: [Bh && (0, kh.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: Ck
-            }), kk.message, ik && (0, Tk.jsx)("span", {
+              children: Bh
+            }), hh.message, vh && (0, kh.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: Xk("shaderPack:onlyIn", {
-                variants: ik
+              children: xh("shaderPack:onlyIn", {
+                variants: vh
               })
             })]
-          }, ek)
-        })), Ck > 0 && (0, Tk.jsx)("li", {
-          children: Xk("shaderPack:moreErrors", {
-            count: String(Ck)
+          }, bh)
+        })), Bh > 0 && (0, kh.jsx)("li", {
+          children: xh("shaderPack:moreErrors", {
+            count: String(Bh)
           })
         })]
       })
     }
 
-    function Gk(kk) {
+    function Zh(hh) {
       let {
-        className: ek,
-        label: Ck,
-        diagnostics: Sk,
-        t: wk
-      } = kk;
-      return 0 === Sk.length ? null : (0, Tk.jsxs)(Tk.Fragment, {
-        children: [(0, Tk.jsxs)("div", {
-          className: ek,
-          children: [(0, Tk.jsx)(Xk.c, {
+        className: bh,
+        label: Bh,
+        diagnostics: Vh,
+        t: Oh
+      } = hh;
+      return 0 === Vh.length ? null : (0, kh.jsxs)(kh.Fragment, {
+        children: [(0, kh.jsxs)("div", {
+          className: bh,
+          children: [(0, kh.jsx)(xh.b, {
             name: "triangle-exclamation"
-          }), " ", wk(Ck)]
-        }), (0, Tk.jsx)(ik, {
-          diagnostics: Sk,
-          t: wk
+          }), " ", Oh(Bh)]
+        }), (0, kh.jsx)(vh, {
+          diagnostics: Vh,
+          t: Oh
         })]
       })
     }
   },
-  11156: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Jk,
-      d: () => Pk
+  10871: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => th,
+      d: () => fh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(8803),
-      ik = Ck(2019),
-      Gk = Ck(1917),
-      Vk = Ck(1510),
-      Yk = Ck(11162),
-      dk = Ck(6782),
-      uk = Ck(8853),
-      Kk = Ck(8867),
-      Qk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(8563),
+      vh = Bh(1937),
+      Zh = Bh(1835),
+      Rh = Bh(1467),
+      nh = Bh(10877),
+      oh = Bh(6666),
+      Wh = Bh(8606),
+      Th = Bh(8624),
+      Hh = Bh(1364);
 
-    function Jk(kk) {
+    function th(hh) {
       let {
-        busy: ek,
-        disabled: Ck,
-        onFiles: Xk,
-        footer: Sk
-      } = kk;
+        busy: bh,
+        disabled: Bh,
+        onFiles: xh,
+        footer: Vh
+      } = hh;
       const {
-        t: Yk
-      } = (0, Vk.D)(), {
-        getRootProps: dk,
-        getInputProps: uk,
-        isDragActive: Jk,
-        open: Pk
-      } = (0, wk.c)({
-        onDrop: Xk,
+        t: nh
+      } = (0, Rh.D)(), {
+        getRootProps: oh,
+        getInputProps: Wh,
+        isDragActive: th,
+        open: fh
+      } = (0, Oh.b)({
+        onDrop: xh,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Ck
+        disabled: Bh
       });
-      return (0, Qk.jsxs)("div", {
-        ...dk({
-          className: Tk()("ShaderPackDropZone", {
-            ActiveDrag: Jk,
-            Disabled: Ck
+      return (0, Hh.jsxs)("div", {
+        ...oh({
+          className: kh()("ShaderPackDropZone", {
+            ActiveDrag: th,
+            Disabled: Bh
           })
         }),
-        children: [(0, Qk.jsx)("input", {
-          ...uk({
+        children: [(0, Hh.jsx)("input", {
+          ...Wh({
             webkitdirectory: "true"
           })
-        }), (0, Qk.jsxs)("div", {
+        }), (0, Hh.jsxs)("div", {
           className: "ShaderPackDropZoneBody",
-          children: [ek && (0, Qk.jsx)(ik.b, {}), !ek && (0, Qk.jsxs)(Qk.Fragment, {
-            children: [(0, Qk.jsx)("div", {
+          children: [bh && (0, Hh.jsx)(vh.c, {}), !bh && (0, Hh.jsxs)(Hh.Fragment, {
+            children: [(0, Hh.jsx)("div", {
               className: "ShaderPackDropZoneIcon",
-              children: (0, Qk.jsx)(Gk.c, {
+              children: (0, Hh.jsx)(Zh.b, {
                 name: "up-from-bracket"
               })
-            }), (0, Qk.jsx)("div", {
+            }), (0, Hh.jsx)("div", {
               className: "ShaderPackDropZoneInstructions",
-              children: Yk((0, Kk.f)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, Qk.jsx)(Kk.e, {
-              disabled: Ck,
-              openFolderPicker: Pk,
-              onFiles: Xk
+              children: nh((0, Th.f)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, Hh.jsx)(Th.d, {
+              disabled: Bh,
+              openFolderPicker: fh,
+              onFiles: xh
             })]
           })]
-        }), Sk && (0, Qk.jsx)("div", {
+        }), Vh && (0, Hh.jsx)("div", {
           className: "ShaderPackDropZoneFooter",
-          onDrop: kk => {
-            kk.preventDefault()
+          onDrop: hh => {
+            hh.preventDefault()
           },
-          children: Sk
+          children: Vh
         })]
       })
     }
 
-    function Pk(kk) {
+    function fh(hh) {
       const {
-        t: ek
-      } = (0, Vk.D)(), [Ck, Sk] = (0, Xk.useState)(!1), [Tk, wk] = (0, Xk.useState)(null), ik = (0, Xk.useRef)(!1);
+        t: bh
+      } = (0, Rh.D)(), [Bh, Vh] = (0, xh.useState)(!1), [kh, Oh] = (0, xh.useState)(null), vh = (0, xh.useRef)(!1);
       return {
-        loading: Ck,
-        error: Tk,
-        setError: wk,
-        onFiles: async function(Ck) {
-          if (!ik.current) {
-            ik.current = !0, Sk(!0), wk(null);
+        loading: Bh,
+        error: kh,
+        setError: Oh,
+        onFiles: async function(Bh) {
+          if (!vh.current) {
+            vh.current = !0, Vh(!0), Oh(null);
             try {
-              await kk(await (0, Yk.b)(Ck))
-            } catch (Xk) {
-              Xk instanceof dk.c ? wk((0, uk.i)(ek, Xk.translationKey, Xk.params)) : (console.error("Failed to load the shader pack", Xk), wk(ek("shaderPack:unexpectedError")))
+              await hh(await (0, nh.b)(Bh))
+            } catch (xh) {
+              xh instanceof oh.e ? Oh((0, Wh.e)(bh, xh.translationKey, xh.params)) : (console.error("Failed to load the shader pack", xh), Oh(bh("shaderPack:unexpectedError")))
             } finally {
-              ik.current = !1, Sk(!1)
+              vh.current = !1, Vh(!1)
             }
           }
         }
       }
     }
   },
-  8853: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ik,
-      f: () => wk,
-      i: () => Tk
+  8606: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => vh,
+      c: () => Oh,
+      e: () => kh
     });
-    var Xk = Ck(8856);
-    const Sk = [kk => kk.strict ? "strict" : "nonStrict", kk => kk.program];
+    var xh = Bh(8612);
+    const Vh = [hh => hh.strict ? "strict" : "nonStrict", hh => hh.program];
 
-    function Tk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Xk = {};
-      for (const Sk in Ck) Xk[Sk] = `\0${Sk}\0`;
-      return kk(ek, Xk).replace(/\0(\w+)\0/g, ((kk, ek) => Ck[ek]))
+    function kh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const xh = {};
+      for (const Vh in Bh) xh[Vh] = `\0${Vh}\0`;
+      return hh(bh, xh).replace(/\0(\w+)\0/g, ((hh, bh) => Bh[bh]))
     }
 
-    function wk(kk) {
-      return null === kk.file ? null : kk.line > 0 ? `${kk.file}:${kk.line}` : kk.file
+    function Oh(hh) {
+      return null === hh.file ? null : hh.line > 0 ? `${hh.file}:${hh.line}` : hh.file
     }
 
-    function ik(kk) {
-      const ek = new Map(kk.map((kk => [Gk(kk).join("."), kk])));
-      if (0 === ek.size) return [];
-      const Ck = Yk([...ek.values()]);
-      return 0 === Ck[0].length ? [] : Ck
+    function vh(hh) {
+      const bh = new Map(hh.map((hh => [Zh(hh).join("."), hh])));
+      if (0 === bh.size) return [];
+      const Bh = nh([...bh.values()]);
+      return 0 === Bh[0].length ? [] : Bh
     }
 
-    function Gk(kk) {
-      return Sk.map((ek => ek(kk)))
+    function Zh(hh) {
+      return Vh.map((bh => bh(hh)))
     }
-    const Vk = Sk.map((kk => new Set(Xk.c.map(kk)).size));
+    const Rh = Vh.map((hh => new Set(xh.i.map(hh)).size));
 
-    function Yk(kk) {
-      const ek = Sk.map((ek => new Set(kk.map(ek)))),
-        Ck = ek.reduce(((kk, ek) => kk * ek.size), 1),
-        Xk = ek.every(((kk, ek) => 1 === kk.size || kk.size === Vk[ek]));
-      if (Ck === kk.length && Xk) return [Sk.filter(((kk, Ck) => 1 === ek[Ck].size)).map((ek => ek(kk[0])))];
-      let Tk = null;
-      for (let wk = 0; wk < Sk.length; wk++) {
-        if (1 === ek[wk].size) continue;
-        const Ck = dk(kk, Sk[wk]).flatMap(Yk);
-        (null === Tk || Ck.length < Tk.length) && (Tk = Ck)
+    function nh(hh) {
+      const bh = Vh.map((bh => new Set(hh.map(bh)))),
+        Bh = bh.reduce(((hh, bh) => hh * bh.size), 1),
+        xh = bh.every(((hh, bh) => 1 === hh.size || hh.size === Rh[bh]));
+      if (Bh === hh.length && xh) return [Vh.filter(((hh, Bh) => 1 === bh[Bh].size)).map((bh => bh(hh[0])))];
+      let kh = null;
+      for (let Oh = 0; Oh < Vh.length; Oh++) {
+        if (1 === bh[Oh].size) continue;
+        const Bh = oh(hh, Vh[Oh]).flatMap(nh);
+        (null === kh || Bh.length < kh.length) && (kh = Bh)
       }
-      return Tk
+      return kh
     }
 
-    function dk(kk, ek) {
-      const Ck = new Map;
-      for (const Sk of kk) {
-        var Xk;
-        const kk = ek(Sk);
-        Ck.set(kk, [...null !== (Xk = Ck.get(kk)) && void 0 !== Xk ? Xk : [], Sk])
+    function oh(hh, bh) {
+      const Bh = new Map;
+      for (const Vh of hh) {
+        var xh;
+        const hh = bh(Vh);
+        Bh.set(hh, [...null !== (xh = Bh.get(hh)) && void 0 !== xh ? xh : [], Vh])
       }
-      return [...Ck.values()]
+      return [...Bh.values()]
     }
   },
-  11211: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => uk
+  10928: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Wh
     });
-    var Xk = Ck(62),
-      Sk = Ck(11114),
-      Tk = Ck(1510),
-      wk = Ck(11109),
-      ik = Ck(1402);
-    const Gk = "\ue000",
-      Vk = "\ue001",
-      Yk = new RegExp(`([${Gk}${Vk}])`);
+    var xh = Bh(52),
+      Vh = Bh(10820),
+      kh = Bh(1467),
+      Oh = Bh(10815),
+      vh = Bh(1364);
+    const Zh = "\ue000",
+      Rh = "\ue001",
+      nh = new RegExp(`([${Zh}${Rh}])`);
 
-    function dk(kk) {
+    function oh(hh) {
       let {
-        href: ek,
-        text: Ck
-      } = kk;
-      return (0, ik.jsx)("a", {
+        href: bh,
+        text: Bh
+      } = hh;
+      return (0, vh.jsx)("a", {
         className: "ShaderPackHelpLink",
-        href: ek,
+        href: bh,
         target: "_blank",
         rel: "noopener noreferrer",
-        children: Ck
+        children: Bh
       })
     }
 
-    function uk(kk) {
+    function Wh(hh) {
       let {
-        className: ek
-      } = kk;
+        className: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, Tk.D)(), uk = Ck("shaderPackListing:bloxdhubHelp", {
-        site: Gk,
-        docs: Vk
-      }).split(Yk);
-      return (0, ik.jsx)("p", {
-        className: ek,
-        children: uk.map(((kk, ek) => kk === Gk ? (0, ik.jsx)(dk, {
-          href: Sk.i,
-          text: Sk.e
-        }, ek) : kk === Vk ? (0, ik.jsx)(dk, {
-          href: wk.b,
-          text: Ck("shaderPackListing:docsLinkText")
-        }, ek) : (0, ik.jsx)(Xk.Fragment, {
-          children: kk
-        }, ek)))
+        t: Bh
+      } = (0, kh.D)(), Wh = Bh("shaderPackListing:bloxdhubHelp", {
+        site: Zh,
+        docs: Rh
+      }).split(nh);
+      return (0, vh.jsx)("p", {
+        className: bh,
+        children: Wh.map(((hh, bh) => hh === Zh ? (0, vh.jsx)(oh, {
+          href: Vh.f,
+          text: Vh.d
+        }, bh) : hh === Rh ? (0, vh.jsx)(oh, {
+          href: Oh.c,
+          text: Bh("shaderPackListing:docsLinkText")
+        }, bh) : (0, vh.jsx)(xh.Fragment, {
+          children: hh
+        }, bh)))
       })
     }
   },
-  11152: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      ShaderPackPublishForm: () => yk
+  10860: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      ShaderPackPublishForm: () => wh
     });
-    var Xk = Ck(62),
-      Sk = Ck(11114),
-      Tk = Ck(733),
-      wk = Ck(8863),
-      ik = Ck(1917),
-      Gk = Ck(2007),
-      Vk = Ck(2391),
-      Yk = Ck(1414),
-      dk = Ck(11154),
-      uk = Ck(11156),
-      Kk = Ck(2058),
-      Qk = Ck(1510),
-      Jk = Ck(11167),
-      Pk = Ck(11187),
-      xk = Ck(11109),
-      ck = Ck(11211),
-      Ak = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(10820),
+      kh = Bh(712),
+      Oh = Bh(8616),
+      vh = Bh(1835),
+      Zh = Bh(1924),
+      Rh = Bh(2240),
+      nh = Bh(1388),
+      oh = Bh(10869),
+      Wh = Bh(10871),
+      Th = Bh(1965),
+      Hh = Bh(1467),
+      th = Bh(10883),
+      fh = Bh(10905),
+      Xh = Bh(10815),
+      Kh = Bh(10928),
+      mh = Bh(1364);
 
-    function yk(kk) {
-      var ek, Ck, dk;
+    function wh(hh) {
+      var bh, Bh, oh;
       let {
-        existing: yk,
-        onPublished: Rk
-      } = kk;
+        existing: wh,
+        onPublished: Ch
+      } = hh;
       const {
-        t: lk
-      } = (0, Qk.D)(), {
-        userContext: pk,
-        isUserContextUpdating: nk
-      } = (0, Yk.b)(), [fk, Zk] = (0, Xk.useState)(null), [ak, qk] = (0, Xk.useState)(0), [bk, rk] = (0, Xk.useState)(null !== (ek = null === yk || void 0 === yk ? void 0 : yk.name) && void 0 !== ek ? ek : ""), Mk = (0, Xk.useRef)(bk), jk = (0, Xk.useRef)(""), Lk = kk => {
-        Mk.current = kk, rk(kk)
-      }, [zk, hk] = (0, Xk.useState)(null !== (Ck = null === yk || void 0 === yk ? void 0 : yk.description) && void 0 !== Ck ? Ck : ""), Dk = (0, Xk.useRef)(zk), Ek = (0, Xk.useRef)(""), sk = kk => {
-        Dk.current = kk, hk(kk)
-      }, [Ik, tk] = (0, Xk.useState)(!1), {
-        loading: Wk,
-        error: Hk,
-        setError: vk,
-        onFiles: mk
-      } = (0, uk.d)((async kk => {
-        const ek = await (0, Jk.loadPageShaderPackCompiler)();
-        if (!ek) return void vk(lk("shaderPack:compilerUnavailable"));
-        const Ck = await (0, Pk.j)(ek, kk.files);
-        if (Zk({
-            pack: kk,
-            validation: Ck,
-            sourceBytes: (0, wk.D)(kk.files)
-          }), !yk) {
-          var Xk;
-          if ("" !== Mk.current.trim() && Mk.current !== jk.current || (jk.current = (0, Sk.bb)(kk.manifest.name.trim(), Sk.O), Lk(jk.current)), "" === Dk.current.trim() || Dk.current === Ek.current) Ek.current = (0, Sk.bb)((null !== (Xk = kk.manifest.description) && void 0 !== Xk ? Xk : "").trim(), Sk.C), sk(Ek.current);
-          qk((kk => kk + 1))
+        t: ih
+      } = (0, Hh.D)(), {
+        userContext: Yh,
+        isUserContextUpdating: Qh
+      } = (0, nh.e)(), [Lh, ph] = (0, xh.useState)(null), [dh, Ih] = (0, xh.useState)(0), [Jh, Sh] = (0, xh.useState)(null !== (bh = null === wh || void 0 === wh ? void 0 : wh.name) && void 0 !== bh ? bh : ""), ah = (0, xh.useRef)(Jh), Nh = (0, xh.useRef)(""), gh = hh => {
+        ah.current = hh, Sh(hh)
+      }, [Fh, sh] = (0, xh.useState)(null !== (Bh = null === wh || void 0 === wh ? void 0 : wh.description) && void 0 !== Bh ? Bh : ""), qh = (0, xh.useRef)(Fh), zh = (0, xh.useRef)(""), ch = hh => {
+        qh.current = hh, sh(hh)
+      }, [Dh, jh] = (0, xh.useState)(!1), {
+        loading: eh,
+        error: Gh,
+        setError: yh,
+        onFiles: Ph
+      } = (0, Wh.d)((async hh => {
+        const bh = await (0, th.loadPageShaderPackCompiler)();
+        if (!bh) return void yh(ih("shaderPack:compilerUnavailable"));
+        const Bh = await (0, fh.i)(bh, hh.files);
+        if (ph({
+            pack: hh,
+            validation: Bh,
+            sourceBytes: (0, Oh.x)(hh.files)
+          }), !wh) {
+          var xh;
+          if ("" !== ah.current.trim() && ah.current !== Nh.current || (Nh.current = (0, Vh.L)(hh.manifest.name.trim(), Vh.v), gh(Nh.current)), "" === qh.current.trim() || qh.current === zh.current) zh.current = (0, Vh.L)((null !== (xh = hh.manifest.description) && void 0 !== xh ? xh : "").trim(), Vh.n), ch(zh.current);
+          Ih((hh => hh + 1))
         }
-      })), Ok = !nk && !pk.isLoggedIn() && !Tk.c.offlineMode, gk = bk.trim(), Nk = gk.length < Sk.R, Bk = null !== fk && !1 !== (null === (dk = fk.validation) || void 0 === dk ? void 0 : dk.ok) && !Wk && !Nk && !Ok && !nk;
-      return (0, Ak.jsxs)("div", {
+      })), rh = !Qh && !Yh.isLoggedIn() && !kh.b.offlineMode, Uh = Jh.trim(), Ah = Uh.length < Vh.x, Mh = null !== Lh && !1 !== (null === (oh = Lh.validation) || void 0 === oh ? void 0 : oh.ok) && !eh && !Ah && !rh && !Qh;
+      return (0, mh.jsxs)("div", {
         className: "ShaderPackPublishForm",
-        children: [(0, Ak.jsx)("p", {
+        children: [(0, mh.jsx)("p", {
           className: "ShaderPackPublishIntro",
-          children: yk ? lk("shaderPackListing:uploadIntro", {
-            minutes: String(Sk.V / 6e4)
-          }) : lk("shaderPackListing:publishIntro")
-        }), (0, Ak.jsx)(ck.d, {
+          children: wh ? ih("shaderPackListing:uploadIntro", {
+            minutes: String(Vh.C / 6e4)
+          }) : ih("shaderPackListing:publishIntro")
+        }), (0, mh.jsx)(Kh.e, {
           className: "ShaderPackPublishIntro"
-        }), Ok && (0, Ak.jsx)("div", {
+        }), rh && (0, mh.jsx)("div", {
           className: "ShaderPackPublishNote Warning",
-          children: lk("shaderPackListing:publishNeedsLogin")
-        }), (0, Ak.jsx)(uk.b, {
-          busy: Wk,
-          disabled: Wk || Ik,
-          onFiles: kk => {
-            Zk(null), mk(kk)
+          children: ih("shaderPackListing:publishNeedsLogin")
+        }), (0, mh.jsx)(Wh.b, {
+          busy: eh,
+          disabled: eh || Dh,
+          onFiles: hh => {
+            ph(null), Ph(hh)
           }
-        }), fk && (0, Ak.jsxs)("div", {
+        }), Lh && (0, mh.jsxs)("div", {
           className: "ShaderPackPublishSummary",
-          children: [(0, Ak.jsx)("div", {
+          children: [(0, mh.jsx)("div", {
             className: "ShaderPackPublishPackName",
-            children: fk.pack.manifest.name
-          }), (0, Ak.jsxs)("div", {
+            children: Lh.pack.manifest.name
+          }), (0, mh.jsxs)("div", {
             className: "ShaderPackPublishPackSize",
-            children: [lk("shaderPackListing:sizeValue", {
-              kilobytes: String((0, xk.I)(fk.sourceBytes))
-            }), " \xb7", " ", lk("shaderPackListing:filesValue", {
-              files: String(fk.pack.files.length)
+            children: [ih("shaderPackListing:sizeValue", {
+              kilobytes: String((0, Xh.O)(Lh.sourceBytes))
+            }), " \xb7", " ", ih("shaderPackListing:filesValue", {
+              files: String(Lh.pack.files.length)
             })]
-          }), (0, Ak.jsx)(Uk, {
-            picked: fk
+          }), (0, mh.jsx)(lh, {
+            picked: Lh
           })]
-        }), !yk && (0, Ak.jsxs)(Ak.Fragment, {
-          children: [(0, Ak.jsxs)("label", {
+        }), !wh && (0, mh.jsxs)(mh.Fragment, {
+          children: [(0, mh.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, Ak.jsx)("span", {
-              children: lk("general:name")
-            }), (0, Ak.jsx)(Vk.c, {
+            children: [(0, mh.jsx)("span", {
+              children: ih("general:name")
+            }), (0, mh.jsx)(Rh.b, {
               className: "ShaderPackPublishInput",
-              defaultValue: bk,
-              maxLength: Sk.O,
-              onValueChange: Lk
-            }, ak), fk && Nk && (0, Ak.jsx)("span", {
+              defaultValue: Jh,
+              maxLength: Vh.v,
+              onValueChange: gh
+            }, dh), Lh && Ah && (0, mh.jsx)("span", {
               className: "ShaderPackPublishHint",
-              children: lk("shaderPackListing:nameTooShort", {
-                min: String(Sk.R)
+              children: ih("shaderPackListing:nameTooShort", {
+                min: String(Vh.x)
               })
             })]
-          }), (0, Ak.jsxs)("label", {
+          }), (0, mh.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, Ak.jsx)("span", {
-              children: lk("general:description")
-            }), (0, Ak.jsx)(Vk.c, {
+            children: [(0, mh.jsx)("span", {
+              children: ih("general:description")
+            }), (0, mh.jsx)(Rh.b, {
               className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: zk,
-              maxLength: Sk.C,
-              onValueChange: sk,
+              defaultValue: Fh,
+              maxLength: Vh.n,
+              onValueChange: ch,
               useTextarea: !0
-            }, ak)]
+            }, dh)]
           })]
-        }), Hk && (0, Ak.jsx)("div", {
+        }), Gh && (0, mh.jsx)("div", {
           className: "ShaderPackPublishNote Error",
-          children: Hk
-        }), (0, Ak.jsxs)(Gk.i, {
+          children: Gh
+        }), (0, mh.jsxs)(Zh.l, {
           className: "ShaderPackPublishButton",
-          disabled: !Bk,
-          loading: Ik,
+          disabled: !Mh,
+          loading: Dh,
           onClick: () => {
             !async function() {
-              var kk;
-              if (!fk) return;
+              var hh;
+              if (!Lh) return;
               const {
-                name: ek,
-                description: Ck
-              } = null !== yk && void 0 !== yk ? yk : {
-                name: gk,
-                description: zk.trim()
-              }, Xk = {
-                packId: null !== (kk = null === yk || void 0 === yk ? void 0 : yk.packId) && void 0 !== kk ? kk : null,
-                name: ek,
-                description: Ck,
-                apiVersion: fk.pack.manifest.apiVersion,
-                files: (0, wk.z)(fk.pack.files),
-                keepCircleShadows: !0 === fk.pack.manifest.keepCircleShadows
+                name: bh,
+                description: Bh
+              } = null !== wh && void 0 !== wh ? wh : {
+                name: Uh,
+                description: Fh.trim()
+              }, xh = {
+                packId: null !== (hh = null === wh || void 0 === wh ? void 0 : wh.packId) && void 0 !== hh ? hh : null,
+                name: bh,
+                description: Bh,
+                apiVersion: Lh.pack.manifest.apiVersion,
+                files: (0, Oh.t)(Lh.pack.files),
+                keepCircleShadows: !0 === Lh.pack.manifest.keepCircleShadows
               };
-              if ((new TextEncoder).encode(JSON.stringify(Xk)).byteLength > 1024 * Sk._) vk(lk("shaderPackListing:publishTooBig", {
-                kilobytes: String(Sk._)
+              if ((new TextEncoder).encode(JSON.stringify(xh)).byteLength > 1024 * Vh.I) yh(ih("shaderPackListing:publishTooBig", {
+                kilobytes: String(Vh.I)
               }));
               else {
-                tk(!0), vk(null);
+                jh(!0), yh(null);
                 try {
-                  Rk(await Kk.c.publishShaderPack(pk, Xk))
-                } catch (Tk) {
-                  console.error("Failed to publish the shader pack", Tk), vk((0, xk.t)(Tk, lk, "shaderPackListing:publishFailed"))
+                  Ch(await Th.c.publishShaderPack(Yh, xh))
+                } catch (kh) {
+                  console.error("Failed to publish the shader pack", kh), yh((0, Xh.w)(kh, ih, "shaderPackListing:publishFailed"))
                 } finally {
-                  tk(!1)
+                  jh(!1)
                 }
               }
             }()
           },
-          children: [(0, Ak.jsx)(ik.c, {
+          children: [(0, mh.jsx)(vh.b, {
             name: "upload"
-          }), " ", lk(yk ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+          }), " ", ih(wh ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
         })]
       })
     }
 
-    function Uk(kk) {
-      var ek;
+    function lh(hh) {
+      var bh;
       let {
-        picked: Ck
-      } = kk;
+        picked: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, Qk.D)(), {
-        validation: Sk
-      } = Ck;
-      if (null === Sk) return (0, Ak.jsx)("div", {
+        t: xh
+      } = (0, Hh.D)(), {
+        validation: Vh
+      } = Bh;
+      if (null === Vh) return (0, mh.jsx)("div", {
         className: "ShaderPackPublishNote",
-        children: Xk("shaderPackListing:publishUnchecked")
+        children: xh("shaderPackListing:publishUnchecked")
       });
-      if (!Sk.ok) {
+      if (!Vh.ok) {
         const {
-          forWarnings: kk,
-          errors: ek,
-          warnings: Ck
-        } = (0, Pk.c)(Sk);
-        return (0, Ak.jsxs)(Ak.Fragment, {
-          children: [(0, Ak.jsxs)("div", {
+          forWarnings: hh,
+          errors: bh,
+          warnings: Bh
+        } = (0, fh.d)(Vh);
+        return (0, mh.jsxs)(mh.Fragment, {
+          children: [(0, mh.jsxs)("div", {
             className: "ShaderPackPublishNote Error",
-            children: [(0, Ak.jsx)(ik.c, {
+            children: [(0, mh.jsx)(vh.b, {
               name: "triangle-exclamation"
-            }), " ", Xk(kk ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
-          }), (0, Ak.jsx)(dk.b, {
-            diagnostics: ek,
-            more: Sk.moreErrors,
-            t: Xk
-          }), (0, Ak.jsx)(dk.d, {
+            }), " ", xh(hh ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
+          }), (0, mh.jsx)(oh.c, {
+            diagnostics: bh,
+            more: Vh.moreErrors,
+            t: xh
+          }), (0, mh.jsx)(oh.g, {
             className: "ShaderPackPublishNote Warning",
             label: "shaderPack:notEveryBrowser",
-            diagnostics: Ck,
-            t: Xk
+            diagnostics: Bh,
+            t: xh
           })]
         })
       }
-      return (0, Ak.jsxs)(Ak.Fragment, {
-        children: [(0, Ak.jsxs)("div", {
+      return (0, mh.jsxs)(mh.Fragment, {
+        children: [(0, mh.jsxs)("div", {
           className: "ShaderPackPublishNote Ready",
-          children: [(0, Ak.jsx)(ik.c, {
+          children: [(0, mh.jsx)(vh.b, {
             name: "circle-check"
-          }), " ", Xk("shaderPackListing:publishReady")]
-        }), (0, Ak.jsx)(dk.d, {
+          }), " ", xh("shaderPackListing:publishReady")]
+        }), (0, mh.jsx)(oh.g, {
           className: "ShaderPackPublishNote Warning",
           label: "shaderPack:offInStrict",
-          diagnostics: Sk.offInStrict,
-          t: Xk
-        }), (0, Ak.jsx)(dk.d, {
+          diagnostics: Vh.offInStrict,
+          t: xh
+        }), (0, mh.jsx)(oh.g, {
           className: "ShaderPackPublishNote Warning",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: null !== (ek = Sk.warnings) && void 0 !== ek ? ek : [],
-          t: Xk
+          diagnostics: null !== (bh = Vh.warnings) && void 0 !== bh ? bh : [],
+          t: xh
         })]
       })
     }
   },
-  8856: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Xk.k,
-      c: () => Sk,
-      e: () => Xk.p
+  8612: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => xh.g,
+      i: () => Vh,
+      k: () => xh.n
     });
-    var Xk = Ck(8863);
-    const Sk = [!1, !0].flatMap((kk => ["terrain", "liquid", "model", "sky"].map((ek => ({
-      strict: kk,
-      program: ek
+    var xh = Bh(8616);
+    const Vh = [!1, !0].flatMap((hh => ["terrain", "liquid", "model", "sky"].map((bh => ({
+      strict: hh,
+      program: bh
     })))))
   },
-  11176: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => wk,
-      shaderPackTextures: () => ik
+  10894: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      shaderPackTextures: () => vh
     });
-    var Xk = Ck(8863);
-    let Sk = null,
-      Tk = null;
+    var xh = Bh(8616);
+    let Vh = null,
+      kh = null;
 
-    function wk() {
-      return Tk ??= Promise.all([Ck.e(102), Ck.e(178)]).then((() => Ck(44566))).then((kk => {
+    function Oh() {
+      return kh ??= Promise.all([Bh.e(102), Bh.e(178)]).then((() => Bh(44317))).then((hh => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ek,
-          textureNameToIndex: Ck,
-          textureAnimationData: Tk
-        } = kk;
-        return Sk ??= (0, Xk.m)(Ck, Tk, ek), Sk
-      })), Tk
+          FORMER_BLOCK_IMAGE_NAMES: bh,
+          textureNameToIndex: Bh,
+          textureAnimationData: kh
+        } = hh;
+        return Vh ??= (0, xh.h)(Bh, kh, bh), Vh
+      })), kh
     }
 
-    function ik() {
-      if (null === Sk) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Sk
+    function vh() {
+      if (null === Vh) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Vh
     }
   },
-  11187: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Yk,
-      f: () => Kk,
-      j: () => dk
+  10905: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => nh,
+      h: () => Th,
+      i: () => oh
     });
-    var Xk = Ck(6471),
-      Sk = Ck(11193),
-      Tk = Ck(11200),
-      wk = Ck(11176),
-      ik = Ck(775);
-    const Gk = 100,
-      Vk = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var xh = Bh(6306),
+      Vh = Bh(10911),
+      kh = Bh(10913),
+      Oh = Bh(10894),
+      vh = Bh(765);
+    const Zh = 100,
+      Rh = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Yk(kk) {
-      var ek;
-      const Ck = null !== (ek = kk.warnings) && void 0 !== ek ? ek : [],
-        Xk = kk.errors.length > 0 && 0 === kk.moreErrors && kk.errors.every((kk => null !== kk.file && Vk.some((ek => kk.message.includes(ek))) && Ck.some((ek => ek.file === kk.file && ek.line === kk.line))));
-      return Xk ? {
-        forWarnings: Xk,
-        errors: Ck,
+    function nh(hh) {
+      var bh;
+      const Bh = null !== (bh = hh.warnings) && void 0 !== bh ? bh : [],
+        xh = hh.errors.length > 0 && 0 === hh.moreErrors && hh.errors.every((hh => null !== hh.file && Rh.some((bh => hh.message.includes(bh))) && Bh.some((bh => bh.file === hh.file && bh.line === hh.line))));
+      return xh ? {
+        forWarnings: xh,
+        errors: Bh,
         warnings: []
       } : {
-        forWarnings: Xk,
-        errors: kk.errors,
-        warnings: Ck
+        forWarnings: xh,
+        errors: hh.errors,
+        warnings: Bh
       }
     }
 
-    function dk(kk, ek, Ck) {
-      let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ik.z)();
-      return uk(kk, kk.Wm(ek, (0, wk.shaderPackTextures)()), Ck, Xk)
+    function oh(hh, bh, Bh) {
+      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, vh.E)();
+      return Wh(hh, hh.rG(bh, (0, Oh.shaderPackTextures)()), Bh, xh)
     }
-    async function uk(kk, ek, Ck, Sk) {
-      if (ek.errors.length > 0) return Qk(kk, ek.errors, ek);
-      const Tk = await
-      function(kk) {
-        return (0, ik.e)(kk, "validate the shader pack")
-      }(Sk);
-      if (!Tk) return null;
-      if (void 0 !== Ck && (0, Xk.v)(Ck)) return Qk(kk, [], ek);
-      const wk = await async function(kk) {
+    async function Wh(hh, bh, Bh, Vh) {
+      if (bh.errors.length > 0) return Hh(hh, bh.errors, bh);
+      const kh = await
+      function(hh) {
+        return (0, vh.e)(hh, "validate the shader pack")
+      }(Vh);
+      if (!kh) return null;
+      if (void 0 !== Bh && (0, xh.u)(Bh)) return Hh(hh, [], bh);
+      const Oh = await async function(hh) {
         try {
-          return await kk.requestDevice()
-        } catch (ek) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", ek), null
+          return await hh.requestDevice()
+        } catch (bh) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", bh), null
         }
-      }(Tk);
-      if (!wk) return null;
-      let Gk = !1;
-      wk.lost.then((() => {
-        Gk = !0
+      }(kh);
+      if (!Oh) return null;
+      let Zh = !1;
+      Oh.lost.then((() => {
+        Zh = !0
       }));
       try {
-        const Ck = await Promise.all(ek.validationModules.map((ek => async function(kk, ek, Ck) {
-          ek.pushErrorScope("validation");
-          const Xk = ek.createShaderModule({
-              code: Ck.code
+        const Bh = await Promise.all(bh.validationModules.map((bh => async function(hh, bh, Bh) {
+          bh.pushErrorScope("validation");
+          const xh = bh.createShaderModule({
+              code: Bh.code
             }),
-            Sk = ek.popErrorScope(),
+            Vh = bh.popErrorScope(),
             {
-              messages: Tk
-            } = await Xk.getCompilationInfo(),
-            wk = Tk.filter((kk => "error" === kk.type)).map((ek => kk.mapValidationMessage(Ck, ek))),
-            ik = await Sk;
-          ik && 0 === wk.length && wk.push({
+              messages: kh
+            } = await xh.getCompilationInfo(),
+            Oh = kh.filter((hh => "error" === hh.type)).map((bh => hh.mapValidationMessage(Bh, bh))),
+            vh = await Vh;
+          vh && 0 === Oh.length && Oh.push({
             file: null,
             line: 0,
-            message: ik.message,
-            variants: [Ck.key]
+            message: vh.message,
+            variants: [Bh.key]
           });
-          return wk
-        }(kk, wk, ek))));
-        return Gk ? null : Qk(kk, kk.kN(Ck.flat()), ek)
-      } catch (Vk) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Vk), null
+          return Oh
+        }(hh, Oh, bh))));
+        return Zh ? null : Hh(hh, hh.uG(Bh.flat()), bh)
+      } catch (Rh) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Rh), null
       } finally {
-        wk.destroy()
+        Oh.destroy()
       }
     }
-    async function Kk(kk, ek) {
-      var Ck, Xk;
-      let Gk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => ek.Wm((0, Tk.storedShaderPackFiles)(kk), (0, wk.shaderPackTextures)());
-      if (!(0, Tk.shaderPackNeedsCheck)(kk, ek) || (0, Tk.isOtherApiVersion)(kk) || null !== (Ck = kk.validation) && void 0 !== Ck && Ck.failedInGame) return kk;
-      const Vk = await uk(ek, Gk(), (0, Sk.shippedPresetOf)(kk), (0, ik.z)());
-      if (!Vk) return kk;
-      const Yk = !1 === (null === (Xk = kk.validation) || void 0 === Xk ? void 0 : Xk.ok) && !kk.validation.fromRecheck,
-        dk = {
-          ...kk,
-          validation: Yk ? Vk : {
-            ...Vk,
+    async function Th(hh, bh) {
+      var Bh, xh;
+      let Zh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => bh.rG((0, kh.storedShaderPackFiles)(hh), (0, Oh.shaderPackTextures)());
+      if (!(0, kh.shaderPackNeedsCheck)(hh, bh) || (0, kh.isOtherApiVersion)(hh) || null !== (Bh = hh.validation) && void 0 !== Bh && Bh.failedInGame) return hh;
+      const Rh = await Wh(bh, Zh(), (0, Vh.shippedPresetOf)(hh), (0, vh.E)());
+      if (!Rh) return hh;
+      const nh = !1 === (null === (xh = hh.validation) || void 0 === xh ? void 0 : xh.ok) && !hh.validation.fromRecheck,
+        oh = {
+          ...hh,
+          validation: nh ? Rh : {
+            ...Rh,
             fromRecheck: !0
           }
         };
-      return await (0, Tk.replaceShaderPack)(kk, dk, ek) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), dk
+      return await (0, kh.replaceShaderPack)(hh, oh, bh) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), oh
     }
 
-    function Qk(kk, ek, Ck) {
+    function Hh(hh, bh, Bh) {
       return {
-        headerVersion: (0, Tk.pageShaderPackValidationVersion)(kk),
-        ok: 0 === ek.length,
-        errors: ek.slice(0, Gk),
-        moreErrors: Math.max(0, ek.length - Gk),
-        offInStrict: Ck.offInStrict,
-        warnings: Ck.warnings
+        headerVersion: (0, kh.pageShaderPackValidationVersion)(hh),
+        ok: 0 === bh.length,
+        errors: bh.slice(0, Zh),
+        moreErrors: Math.max(0, bh.length - Zh),
+        offInStrict: Bh.offInStrict,
+        warnings: Bh.warnings
       }
     }
   },
-  8863: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      D: () => uk,
-      d: () => ik,
-      h: () => wk,
-      k: () => Xk,
-      m: () => Jk,
-      o: () => dk,
-      p: () => Sk,
-      t: () => Tk,
-      w: () => Vk,
-      z: () => Yk
+  8616: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => vh,
+      d: () => Oh,
+      g: () => xh,
+      h: () => th,
+      k: () => oh,
+      n: () => Vh,
+      o: () => kh,
+      s: () => Rh,
+      t: () => nh,
+      x: () => Wh
     });
-    const Xk = 5;
+    const xh = 5;
 
-    function Sk(kk) {
-      return kk === Xk
+    function Vh(hh) {
+      return hh === xh
     }
 
-    function Tk(kk) {
-      return [...kk.features]
+    function kh(hh) {
+      return [...hh.features]
     }
-    const wk = 262144,
-      ik = 256,
-      Gk = 256;
+    const Oh = 262144,
+      vh = 256,
+      Zh = 256;
 
-    function Vk(kk) {
-      if ("object" !== typeof kk || null === kk || Array.isArray(kk)) return "The pack has no files.";
-      const ek = [];
-      for (const [Ck, Xk] of Object.entries(kk)) {
-        if ("string" !== typeof Xk) return `${Ck} isn't text.`;
-        ek.push({
-          path: Ck,
-          source: Xk
+    function Rh(hh) {
+      if ("object" !== typeof hh || null === hh || Array.isArray(hh)) return "The pack has no files.";
+      const bh = [];
+      for (const [Bh, xh] of Object.entries(hh)) {
+        if ("string" !== typeof xh) return `${Bh} isn't text.`;
+        bh.push({
+          path: Bh,
+          source: xh
         })
       }
-      return ek.sort(((kk, ek) => dk(kk.path, ek.path))),
-        function(kk) {
-          if (0 === kk.length) return "The pack has no .wgsl files.";
-          if (kk.length > ik) return `The pack has more than ${ik} .wgsl files.`;
-          const ek = new Set;
+      return bh.sort(((hh, bh) => oh(hh.path, bh.path))),
+        function(hh) {
+          if (0 === hh.length) return "The pack has no .wgsl files.";
+          if (hh.length > vh) return `The pack has more than ${vh} .wgsl files.`;
+          const bh = new Set;
           for (const {
-              path: Ck
+              path: Bh
             }
-            of kk) {
-            const kk = Kk(Ck);
-            if (null !== kk) return kk;
-            if (ek.has(Ck)) return `The pack has two files at ${Ck}.`;
-            ek.add(Ck)
+            of hh) {
+            const hh = Th(Bh);
+            if (null !== hh) return hh;
+            if (bh.has(Bh)) return `The pack has two files at ${Bh}.`;
+            bh.add(Bh)
           }
-          return uk(kk) > wk ? `The pack's .wgsl files are over ${wk/1024} KB in total.` : null
-        }(ek) ?? ek
+          return Wh(hh) > Oh ? `The pack's .wgsl files are over ${Oh/1024} KB in total.` : null
+        }(bh) ?? bh
     }
 
-    function Yk(kk) {
-      const ek = {};
-      for (const Ck of kk) ek[Ck.path] = Ck.source;
-      return ek
+    function nh(hh) {
+      const bh = {};
+      for (const Bh of hh) bh[Bh.path] = Bh.source;
+      return bh
     }
 
-    function dk(kk, ek) {
-      return kk < ek ? -1 : kk > ek ? 1 : 0
+    function oh(hh, bh) {
+      return hh < bh ? -1 : hh > bh ? 1 : 0
     }
 
-    function uk(kk) {
-      const ek = new TextEncoder;
-      let Ck = 0;
+    function Wh(hh) {
+      const bh = new TextEncoder;
+      let Bh = 0;
       for (const {
-          source: Xk
+          source: xh
         }
-        of kk) Ck += ek.encode(Xk).byteLength;
-      return Ck
+        of hh) Bh += bh.encode(xh).byteLength;
+      return Bh
     }
 
-    function Kk(kk) {
-      if (!kk.toLowerCase().endsWith(".wgsl")) return `${kk} isn't a .wgsl file.`;
-      if (kk.length > Gk) return `A file path is over ${Gk} characters.`;
-      if (kk.includes("\\") || /[\u0000-\u001f]/.test(kk)) return `${kk} isn't a valid file path.`;
-      return kk.split("/").some((kk => "" === kk || "." === kk || ".." === kk)) ? `${kk} isn't a valid file path.` : null
+    function Th(hh) {
+      if (!hh.toLowerCase().endsWith(".wgsl")) return `${hh} isn't a .wgsl file.`;
+      if (hh.length > Zh) return `A file path is over ${Zh} characters.`;
+      if (hh.includes("\\") || /[\u0000-\u001f]/.test(hh)) return `${hh} isn't a valid file path.`;
+      return hh.split("/").some((hh => "" === hh || "." === hh || ".." === hh)) ? `${hh} isn't a valid file path.` : null
     }
-    const Qk = /^(.*)\[rot\[([1-4])$/;
+    const Hh = /^(.*)\[rot\[([1-4])$/;
 
-    function Jk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const Xk = new Map;
-      ek.forEach(((kk, ek) => {
+    function th(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const xh = new Map;
+      bh.forEach(((hh, bh) => {
         let {
-          numAnimStates: Ck,
-          animStartIdx: Sk
-        } = kk;
-        for (let Tk = 1; Tk < Ck; Tk++) Xk.set(Sk + Tk - 1, ek)
+          numAnimStates: Bh,
+          animStartIdx: Vh
+        } = hh;
+        for (let kh = 1; kh < Bh; kh++) xh.set(Vh + kh - 1, bh)
       }));
-      const Sk = Object.entries(kk),
-        Tk = new Map;
-      for (const [Jk, Pk] of Sk) {
-        const kk = Qk.exec(Jk);
-        "1" === kk?.[2] && Tk.set(kk[1], Pk + 1)
+      const Vh = Object.entries(hh),
+        kh = new Map;
+      for (const [th, fh] of Vh) {
+        const hh = Hh.exec(th);
+        "1" === hh?.[2] && kh.set(hh[1], fh + 1)
       }
-      const wk = kk => {
-          const ek = Qk.exec(kk);
-          return ek && Tk.has(ek[1]) ? {
-            root: ek[1],
-            rotation: Number(ek[2]) - 1
+      const Oh = hh => {
+          const bh = Hh.exec(hh);
+          return bh && kh.has(bh[1]) ? {
+            root: bh[1],
+            rotation: Number(bh[2]) - 1
           } : null
         },
-        ik = new Set(Sk.map((kk => {
-          let [ek] = kk;
-          return wk(ek)?.root ?? ek
+        vh = new Set(Vh.map((hh => {
+          let [bh] = hh;
+          return Oh(bh)?.root ?? bh
         }))),
-        Gk = (kk, Ck) => {
-          const Xk = kk.replace(/_?0$/, "");
-          return (ek[Ck]?.numAnimStates ?? 0) > 1 && !ik.has(Xk) ? Xk : kk
+        Zh = (hh, Bh) => {
+          const xh = hh.replace(/_?0$/, "");
+          return (bh[Bh]?.numAnimStates ?? 0) > 1 && !vh.has(xh) ? xh : hh
         },
-        Vk = new Map;
-      for (const [Qk, Jk] of Sk) Vk.set(Jk, Gk(wk(Qk)?.root ?? Qk, Jk));
-      const Yk = Sk.reduce(((kk, ek) => {
-          let [, Ck] = ek;
-          return Math.max(kk, Ck + 1)
+        Rh = new Map;
+      for (const [Hh, th] of Vh) Rh.set(th, Zh(Oh(Hh)?.root ?? Hh, th));
+      const nh = Vh.reduce(((hh, bh) => {
+          let [, Bh] = bh;
+          return Math.max(hh, Bh + 1)
         }), 0),
-        dk = Array.from({
-          length: Yk
-        }, ((kk, ek) => ({
-          id: ek + 1,
+        oh = Array.from({
+          length: nh
+        }, ((hh, bh) => ({
+          id: bh + 1,
           rotation: 0
         }))),
-        uk = new Map,
-        Kk = new Map;
-      for (const [Qk, Jk] of Sk) {
-        const kk = wk(Qk),
-          ek = Xk.get(Jk);
-        if (void 0 !== ek) {
-          const Ck = Vk.get(ek);
-          Kk.set(Qk, {
-            name: Qk,
-            texture: Ck,
+        Wh = new Map,
+        Th = new Map;
+      for (const [Hh, th] of Vh) {
+        const hh = Oh(Hh),
+          bh = xh.get(th);
+        if (void 0 !== bh) {
+          const Bh = Rh.get(bh);
+          Th.set(Hh, {
+            name: Hh,
+            texture: Bh,
             kind: "frame"
-          }), kk && !Kk.has(kk.root) && Kk.set(kk.root, {
-            name: kk.root,
-            texture: Ck,
+          }), hh && !Th.has(hh.root) && Th.set(hh.root, {
+            name: hh.root,
+            texture: Bh,
             kind: "frame"
           });
           continue
         }
-        const Ck = Vk.get(Jk),
-          Sk = kk?.root ?? Qk;
-        if (Ck !== Sk && Kk.set(Sk, {
-            name: Sk,
-            texture: Ck,
+        const Bh = Rh.get(th),
+          Vh = hh?.root ?? Hh;
+        if (Bh !== Vh && Th.set(Vh, {
+            name: Vh,
+            texture: Bh,
             kind: "frame"
-          }), kk) {
-          const ek = Tk.get(kk.root);
-          dk[Jk] = {
-            id: ek,
-            rotation: kk.rotation
-          }, uk.set(Ck, ek), Kk.set(Qk, {
-            name: Qk,
-            texture: Ck,
+          }), hh) {
+          const bh = kh.get(hh.root);
+          oh[th] = {
+            id: bh,
+            rotation: hh.rotation
+          }, Wh.set(Bh, bh), Th.set(Hh, {
+            name: Hh,
+            texture: Bh,
             kind: "rotation"
           })
-        } else uk.set(Ck, Jk + 1)
+        } else Wh.set(Bh, th + 1)
       }
-      for (const Qk of uk.keys()) Kk.delete(Qk);
-      for (const [Qk, Jk] of Ck) {
-        const kk = uk.get(Jk);
-        void 0 === kk || uk.has(Qk) || (uk.set(Qk, kk), Kk.delete(Qk))
+      for (const Hh of Wh.keys()) Th.delete(Hh);
+      for (const [Hh, th] of Bh) {
+        const hh = Wh.get(th);
+        void 0 === hh || Wh.has(Hh) || (Wh.set(Hh, hh), Th.delete(Hh))
       }
       return {
-        named: [...uk].sort(((kk, ek) => {
-          let [Ck] = kk, [Xk] = ek;
-          return Ck < Xk ? -1 : Ck > Xk ? 1 : 0
-        })).map((kk => {
-          let [ek, Ck] = kk;
+        named: [...Wh].sort(((hh, bh) => {
+          let [Bh] = hh, [xh] = bh;
+          return Bh < xh ? -1 : Bh > xh ? 1 : 0
+        })).map((hh => {
+          let [bh, Bh] = hh;
           return {
-            name: ek,
-            id: Ck
+            name: bh,
+            id: Bh
           }
         })),
-        aliases: [...Kk.values()],
-        layers: dk
+        aliases: [...Th.values()],
+        layers: oh
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

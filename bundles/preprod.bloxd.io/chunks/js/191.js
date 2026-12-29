@@ -1,747 +1,747 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  11015: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Sk
+  10719: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh
     });
-    var Xk = Ck(11019);
+    var xh = Bh(10722);
 
-    function Sk() {
-      return (0, Xk.f)("Leave current game and play recording?")
+    function Vh() {
+      return (0, xh.d)("Leave current game and play recording?")
     }
   },
-  11010: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      C: () => Gk,
-      F: () => Pk,
-      G: () => dk,
-      H: () => ik,
-      d: () => Sk,
-      h: () => Xk,
-      i: () => Tk,
-      k: () => wk,
-      o: () => Vk,
-      s: () => Yk,
-      t: () => uk,
-      u: () => Qk,
-      v: () => Jk,
-      z: () => Kk
+  10715: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      C: () => oh,
+      F: () => vh,
+      d: () => Vh,
+      e: () => xh,
+      f: () => kh,
+      g: () => Oh,
+      i: () => Rh,
+      l: () => nh,
+      m: () => Wh,
+      q: () => Hh,
+      u: () => th,
+      w: () => Th,
+      x: () => Zh,
+      y: () => fh
     });
-    const Xk = [1, 2, 4, 8, 16, 32, 64],
-      Sk = 5;
+    const xh = [1, 2, 4, 8, 16, 32, 64],
+      Vh = 5;
 
-    function Tk(kk, ek) {
-      return Math.max(0, Math.min(kk, ek))
+    function kh(hh, bh) {
+      return Math.max(0, Math.min(hh, bh))
     }
 
-    function wk(kk) {
-      const ek = kk.maxTick + 1,
-        Ck = Math.max(1, Math.ceil(ek / kk.zoomLevel)),
-        Xk = Math.floor(Ck / 2);
-      let Sk = kk.centerTick - Xk;
-      Sk = Math.max(0, Math.min(Sk, kk.maxTick - Ck + 1));
+    function Oh(hh) {
+      const bh = hh.maxTick + 1,
+        Bh = Math.max(1, Math.ceil(bh / hh.zoomLevel)),
+        xh = Math.floor(Bh / 2);
+      let Vh = hh.centerTick - xh;
+      Vh = Math.max(0, Math.min(Vh, hh.maxTick - Bh + 1));
       return {
-        viewStart: Sk,
-        viewEnd: Math.min(kk.maxTick, Sk + Ck - 1)
+        viewStart: Vh,
+        viewEnd: Math.min(hh.maxTick, Vh + Bh - 1)
       }
     }
 
-    function ik(kk, ek, Ck) {
-      return Ck <= ek ? 0 : (kk - ek) / (Ck - ek) * 100
+    function vh(hh, bh, Bh) {
+      return Bh <= bh ? 0 : (hh - bh) / (Bh - bh) * 100
     }
 
-    function Gk(kk, ek, Ck) {
-      const Xk = Ck - ek;
-      return Math.round(ek + kk / 100 * Xk)
+    function Zh(hh, bh, Bh) {
+      const xh = Bh - bh;
+      return Math.round(bh + hh / 100 * xh)
     }
 
-    function Vk(kk, ek) {
-      const Ck = Math.floor(kk / ek / 60),
-        Xk = Math.floor(kk / ek % 60),
-        Sk = kk % ek;
-      return `${Ck.toString().padStart(2,"0")}:${Xk.toString().padStart(2,"0")}:${Sk.toString().padStart(2,"0")}`
+    function Rh(hh, bh) {
+      const Bh = Math.floor(hh / bh / 60),
+        xh = Math.floor(hh / bh % 60),
+        Vh = hh % bh;
+      return `${Bh.toString().padStart(2,"0")}:${xh.toString().padStart(2,"0")}:${Vh.toString().padStart(2,"0")}`
     }
 
-    function Yk(kk) {
-      return Number.isInteger(kk) || Xk.includes(kk) ? `${Math.round(kk)}\xd7` : `${kk.toFixed(1)}\xd7`
+    function nh(hh) {
+      return Number.isInteger(hh) || xh.includes(hh) ? `${Math.round(hh)}\xd7` : `${hh.toFixed(1)}\xd7`
     }
 
-    function dk(kk, ek) {
-      const Ck = Xk.indexOf(kk);
-      if (-1 !== Ck) return "in" === ek ? Xk[Math.min(Ck + 1, Xk.length - 1)] : Xk[Math.max(Ck - 1, 0)];
-      if ("in" === ek) {
-        for (const ek of Xk)
-          if (ek >= kk) return ek;
-        return kk
+    function oh(hh, bh) {
+      const Bh = xh.indexOf(hh);
+      if (-1 !== Bh) return "in" === bh ? xh[Math.min(Bh + 1, xh.length - 1)] : xh[Math.max(Bh - 1, 0)];
+      if ("in" === bh) {
+        for (const bh of xh)
+          if (bh >= hh) return bh;
+        return hh
       }
-      for (let Sk = Xk.length - 1; Sk >= 0; Sk--)
-        if (Xk[Sk] <= kk) return Xk[Sk];
-      return Xk[0]
+      for (let Vh = xh.length - 1; Vh >= 0; Vh--)
+        if (xh[Vh] <= hh) return xh[Vh];
+      return xh[0]
     }
 
-    function uk(kk, ek) {
-      const Ck = ek.getBoundingClientRect();
-      if (Ck.width <= 0) return 0;
-      const Xk = (kk - Ck.left) / Ck.width * 100;
-      return Math.max(0, Math.min(100, Xk))
+    function Wh(hh, bh) {
+      const Bh = bh.getBoundingClientRect();
+      if (Bh.width <= 0) return 0;
+      const xh = (hh - Bh.left) / Bh.width * 100;
+      return Math.max(0, Math.min(100, xh))
     }
 
-    function Kk(kk, ek) {
-      return ek <= 0 ? 0 : kk / ek * 100
+    function Th(hh, bh) {
+      return bh <= 0 ? 0 : hh / bh * 100
     }
 
-    function Qk(kk, ek, Ck) {
-      const Xk = [];
-      let Sk = Math.ceil(kk / Ck) * Ck;
-      for (; Sk <= ek;) Xk.push(Sk), Sk += Ck;
-      return Xk
+    function Hh(hh, bh, Bh) {
+      const xh = [];
+      let Vh = Math.ceil(hh / Bh) * Bh;
+      for (; Vh <= bh;) xh.push(Vh), Vh += Bh;
+      return xh
     }
 
-    function Jk(kk, ek) {
-      return null !== kk && null !== ek && kk.inTick === ek.inTick && kk.outTick === ek.outTick
+    function th(hh, bh) {
+      return null !== hh && null !== bh && hh.inTick === bh.inTick && hh.outTick === bh.outTick
     }
 
-    function Pk(kk, ek, Ck, Xk) {
-      const Sk = null !== Ck && (kk < Ck.inTick || kk > Ck.outTick),
-        Tk = Jk(Ck, Xk);
+    function fh(hh, bh, Bh, xh) {
+      const Vh = null !== Bh && (hh < Bh.inTick || hh > Bh.outTick),
+        kh = th(Bh, xh);
       return {
-        pd: Math.max(0, kk - 3 * ek),
-        clearMark: Sk && Tk,
-        pastMark: Sk && !Tk
+        pW: Math.max(0, hh - 3 * bh),
+        clearMark: Vh && kh,
+        pastMark: Vh && !kh
       }
     }
   },
-  10986: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Qk,
-      e: () => Pk,
-      f: () => Jk,
-      g: () => xk
+  10698: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Hh,
+      g: () => fh,
+      h: () => th,
+      l: () => Xh
     });
-    var Xk = Ck(62),
-      Sk = Ck(2756),
-      Tk = Ck(10993),
-      wk = Ck(11002),
-      ik = Ck(156);
-    const Gk = "Someone";
-    class Vk {
-      constructor(kk, ek) {
-        this.found = kk, this.scope = ek, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = kk.me, this.myTeam = null === kk.me ? void 0 : kk.teams.get(kk.me), this.subject = kk.ownRecording || "me" === ek ? kk.me : null
+    var xh = Bh(52),
+      Vh = Bh(2639),
+      kh = Bh(10701),
+      Oh = Bh(10706),
+      vh = Bh(133);
+    const Zh = "Someone";
+    class Rh {
+      constructor(hh, bh) {
+        this.found = hh, this.scope = bh, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = hh.me, this.myTeam = null === hh.me ? void 0 : hh.teams.get(hh.me), this.subject = hh.ownRecording || "me" === bh ? hh.me : null
       }
-      shows(kk) {
+      shows(hh) {
         const {
-          me: ek,
-          myTeam: Ck
-        } = this, Xk = "me" === this.scope;
-        switch (kk.kind) {
+          me: bh,
+          myTeam: Bh
+        } = this, xh = "me" === this.scope;
+        switch (hh.kind) {
           case "kill":
-            return !Xk || kk.killer === ek || kk.victim === ek;
+            return !xh || hh.killer === bh || hh.victim === bh;
           case "death":
-            return !Xk || kk.victim === ek;
+            return !xh || hh.victim === bh;
           case "bed":
-            return !Xk || kk.breaker === ek || kk.team === Ck;
+            return !xh || hh.breaker === bh || hh.team === Bh;
           case "feed":
-            return !Xk || kk.actor === ek || kk.targetId === ek;
+            return !xh || hh.actor === bh || hh.targetId === bh;
           case "armour":
-            return !Xk && !this.found.ownRecording || kk.player === ek;
+            return !xh && !this.found.ownRecording || hh.player === bh;
           case "upgrade":
-            return !Xk && !this.found.ownRecording || kk.team === Ck
+            return !xh && !this.found.ownRecording || hh.team === Bh
         }
       }
-      marker(kk) {
+      marker(hh) {
         const {
-          subject: ek
-        } = this, Ck = null === ek ? void 0 : this.myTeam;
-        switch (kk.kind) {
+          subject: bh
+        } = this, Bh = null === bh ? void 0 : this.myTeam;
+        switch (hh.kind) {
           case "kill": {
-            const Ck = kk.streak > 0 ? ` \xb7 ${kk.streak} kill streak` : "",
-              Xk = `${kk.finalKill?"Final kill: ":""}${this.name(kk.killer)} eliminated ${this.name(kk.victim,"you")}${Ck}`;
-            if (kk.victim === ek) return {
-              pd: kk.pd,
+            const Bh = hh.streak > 0 ? ` \xb7 ${hh.streak} kill streak` : "",
+              xh = `${hh.finalKill?"Final kill: ":""}${this.name(hh.killer)} eliminated ${this.name(hh.victim,"you")}${Bh}`;
+            if (hh.victim === bh) return {
+              pW: hh.pW,
               icon: "skull",
               tone: "bad",
-              label: Xk
+              label: xh
             };
-            const Sk = kk.finalKill ? "star" : kk.streak > 0 ? "fire" : "swords";
+            const Vh = hh.finalKill ? "star" : hh.streak > 0 ? "fire" : "swords";
             return {
-              pd: kk.pd,
-              icon: Sk,
-              tone: kk.killer === ek ? "good" : "neutral",
-              label: Xk
+              pW: hh.pW,
+              icon: Vh,
+              tone: hh.killer === bh ? "good" : "neutral",
+              label: xh
             }
           }
           case "death":
             return {
-              pd: kk.pd, icon: "skull", tone: kk.victim === ek ? "bad" : "neutral", label: `${this.name(kk.victim)} died`
+              pW: hh.pW, icon: "skull", tone: hh.victim === bh ? "bad" : "neutral", label: `${this.name(hh.victim)} died`
             };
           case "bed": {
-            var Xk;
-            const Sk = null === kk.breaker ? null !== (Xk = kk.breakerName) && void 0 !== Xk ? Xk : "Something" : this.name(kk.breaker),
-              Tk = kk.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,ik.B)(kk.team)} bed`,
-              wk = kk.team === Ck ? "bad" : kk.breaker === ek && null !== ek ? "good" : "neutral";
+            var xh;
+            const Vh = null === hh.breaker ? null !== (xh = hh.breakerName) && void 0 !== xh ? xh : "Something" : this.name(hh.breaker),
+              kh = hh.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,vh.w)(hh.team)} bed`,
+              Oh = hh.team === Bh ? "bad" : hh.breaker === bh && null !== bh ? "good" : "neutral";
             return {
-              pd: kk.pd,
+              pW: hh.pW,
               icon: "hammer",
-              tone: wk,
-              label: `${Sk} broke ${Tk}`
+              tone: Oh,
+              label: `${Vh} broke ${kh}`
             }
           }
           case "feed": {
-            const ek = null === kk.targetId ? kk.targetName : this.name(kk.targetId, "you"),
-              Ck = null === ek ? "" : ` \u2192 ${ek}`,
-              Xk = "" === kk.withItem ? "" : ` (${kk.withItem})`;
+            const bh = null === hh.targetId ? hh.targetName : this.name(hh.targetId, "you"),
+              Bh = null === bh ? "" : ` \u2192 ${bh}`,
+              xh = "" === hh.withItem ? "" : ` (${hh.withItem})`;
             return {
-              pd: kk.pd,
+              pW: hh.pW,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(kk.actor)}${Ck}${Xk}`
+              label: `${this.name(hh.actor)}${Bh}${xh}`
             }
           }
           case "armour":
             return {
-              pd: kk.pd, icon: "shield", tone: kk.player === ek ? "good" : "neutral", label: `${this.name(kk.player)} got ${kk.material} armour`
+              pW: hh.pW, icon: "shield", tone: hh.player === bh ? "good" : "neutral", label: `${this.name(hh.player)} got ${hh.material} armour`
             };
           case "upgrade": {
-            const ek = kk.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,ik.B)(kk.team)} team`;
+            const bh = hh.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,vh.w)(hh.team)} team`;
             return {
-              pd: kk.pd,
+              pW: hh.pW,
               icon: "angles-up",
-              tone: kk.team === Ck ? "good" : "neutral",
-              label: `${ek} upgraded armour to ${kk.tier}`
+              tone: hh.team === Bh ? "good" : "neutral",
+              label: `${bh} upgraded armour to ${hh.tier}`
             }
           }
         }
       }
-      name(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return kk === this.me && this.found.ownRecording ? ek : this.found.names.get(kk) || Gk
+      name(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return hh === this.me && this.found.ownRecording ? bh : this.found.names.get(hh) || Zh
       }
     }
-    var Yk = Ck(1631);
-    var dk = Ck(11010);
-    const uk = new class {
-      constructor(kk, ek, Ck) {
-        this.scan = kk, this.replayId = ek, this.playbackMark = Ck, this.listeners = new Yk.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var nh = Bh(1587);
+    var oh = Bh(10715);
+    const Wh = new class {
+      constructor(hh, bh, Bh) {
+        this.scan = hh, this.replayId = bh, this.playbackMark = Bh, this.listeners = new nh.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(kk, ek) {
-        var Ck, Xk;
-        let Sk = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const Tk = ++this.opens;
-        this.opening.add(Tk), this.crop = null;
-        const wk = this.startScan(kk, Tk, Sk);
+      async open(hh, bh) {
+        var Bh, xh;
+        let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const kh = ++this.opens;
+        this.opening.add(kh), this.crop = null;
+        const Oh = this.startScan(hh, kh, Vh);
         try {
-          await ek()
-        } catch (Yk) {
-          var ik;
-          throw this.opening.delete(Tk), null === (ik = this.scanning.get(Tk)) || void 0 === ik || ik.abort(), this.showSettled(), Yk
+          await bh()
+        } catch (nh) {
+          var vh;
+          throw this.opening.delete(kh), null === (vh = this.scanning.get(kh)) || void 0 === vh || vh.abort(), this.showSettled(), nh
         }
-        this.opening.delete(Tk);
-        const Gk = this.replayId(),
-          Vk = this.playbackMark();
-        null !== Gk && Tk > (null !== (Ck = null === (Xk = this.settled) || void 0 === Xk ? void 0 : Xk.open) && void 0 !== Ck ? Ck : this.shownOpen) && (this.settled = {
-          open: Tk,
-          replayId: Gk,
-          scan: wk,
-          openedMark: Vk
+        this.opening.delete(kh);
+        const Zh = this.replayId(),
+          Rh = this.playbackMark();
+        null !== Zh && kh > (null !== (Bh = null === (xh = this.settled) || void 0 === xh ? void 0 : xh.open) && void 0 !== Bh ? Bh : this.shownOpen) && (this.settled = {
+          open: kh,
+          replayId: Zh,
+          scan: Oh,
+          openedMark: Rh
         }), this.showSettled()
       }
-      noteCrop(kk, ek, Ck) {
-        var Xk;
-        const Sk = (null === (Xk = this.shown) || void 0 === Xk ? void 0 : Xk.replayId) === kk ? this.shown : null;
-        this.crop = Sk && {
-          fromId: kk,
-          scan: Sk.scan,
-          crops: [...Sk.crops, {
-            start: ek,
-            end: Ck
+      noteCrop(hh, bh, Bh) {
+        var xh;
+        const Vh = (null === (xh = this.shown) || void 0 === xh ? void 0 : xh.replayId) === hh ? this.shown : null;
+        this.crop = Vh && {
+          fromId: hh,
+          scan: Vh.scan,
+          crops: [...Vh.crops, {
+            start: bh,
+            end: Bh
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(kk) {
+      noteReplayId(hh) {
         const {
-          crop: ek
+          crop: bh
         } = this;
-        null !== ek && null !== kk && kk !== ek.fromId && (this.crop = null, this.show(kk, ek.scan, ek.crops, null))
+        null !== bh && null !== hh && hh !== bh.fromId && (this.crop = null, this.show(hh, bh.scan, bh.crops, null))
       }
-      momentsFor(kk) {
-        return null !== this.shown && this.shown.replayId === kk ? this.shown.moments : null
+      momentsFor(hh) {
+        return null !== this.shown && this.shown.replayId === hh ? this.shown.moments : null
       }
-      scopeFor(kk) {
-        return null !== this.shown && this.shown.replayId === kk ? this.shown.scan.scope : null
+      scopeFor(hh) {
+        return null !== this.shown && this.shown.replayId === hh ? this.shown.scan.scope : null
       }
-      openedMarkFor(kk) {
-        return null !== this.shown && this.shown.replayId === kk ? this.shown.openedMark : null
+      openedMarkFor(hh) {
+        return null !== this.shown && this.shown.replayId === hh ? this.shown.openedMark : null
       }
-      followedFor(kk) {
-        var ek;
-        if (null === this.shown || this.shown.replayId !== kk) return null;
+      followedFor(hh) {
+        var bh;
+        if (null === this.shown || this.shown.replayId !== hh) return null;
         const {
-          crops: Ck,
-          scan: Xk
+          crops: Bh,
+          scan: xh
         } = this.shown;
-        return 0 === Ck.length || !0 === (null === (ek = Xk.followed) || void 0 === ek ? void 0 : ek.whole) ? Xk.followed : null
+        return 0 === Bh.length || !0 === (null === (bh = xh.followed) || void 0 === bh ? void 0 : bh.whole) ? xh.followed : null
       }
-      chooseScope(kk, ek) {
-        var Ck;
-        (null === (Ck = this.shown) || void 0 === Ck ? void 0 : Ck.replayId) === kk && (this.shown.scan.scope = ek, this.changed())
+      chooseScope(hh, bh) {
+        var Bh;
+        (null === (Bh = this.shown) || void 0 === Bh ? void 0 : Bh.replayId) === hh && (this.shown.scan.scope = bh, this.changed())
       }
-      subscribe(kk) {
-        return this.listeners.add(kk)
+      subscribe(hh) {
+        return this.listeners.add(hh)
       }
-      startScan(kk, ek, Ck) {
-        const Xk = {
+      startScan(hh, bh, Bh) {
+        const xh = {
             found: null,
             scope: null,
-            followed: Ck
+            followed: Bh
           },
-          Sk = new AbortController;
-        return this.scanning.set(ek, Sk), this.scan(kk, Sk.signal).then((kk => {
-          var ek;
-          Xk.found = kk, (null === (ek = this.shown) || void 0 === ek ? void 0 : ek.scan) === Xk && this.show(this.shown.replayId, Xk, this.shown.crops, this.shown.openedMark)
-        }), (kk => {
-          console.error(kk)
+          Vh = new AbortController;
+        return this.scanning.set(bh, Vh), this.scan(hh, Vh.signal).then((hh => {
+          var bh;
+          xh.found = hh, (null === (bh = this.shown) || void 0 === bh ? void 0 : bh.scan) === xh && this.show(this.shown.replayId, xh, this.shown.crops, this.shown.openedMark)
+        }), (hh => {
+          console.error(hh)
         })).finally((() => {
-          this.scanning.delete(ek)
-        })), Xk
+          this.scanning.delete(bh)
+        })), xh
       }
       showSettled() {
         const {
-          settled: kk
+          settled: hh
         } = this;
-        if (null !== kk && ![...this.opening].some((ek => ek > kk.open)) && (this.settled = null, this.replayId() === kk.replayId)) {
-          for (const [ek, Ck] of this.scanning) ek < kk.open && Ck.abort();
-          this.shownOpen = kk.open, this.show(kk.replayId, kk.scan, [], kk.openedMark)
+        if (null !== hh && ![...this.opening].some((bh => bh > hh.open)) && (this.settled = null, this.replayId() === hh.replayId)) {
+          for (const [bh, Bh] of this.scanning) bh < hh.open && Bh.abort();
+          this.shownOpen = hh.open, this.show(hh.replayId, hh.scan, [], hh.openedMark)
         }
       }
-      show(kk, ek, Ck, Xk) {
-        const Sk = ek.found && Ck.reduce(((kk, ek) => function(kk, ek, Ck) {
-          const Xk = kk.moments.filter((kk => kk.pd >= ek && kk.pd <= Ck)).map((kk => ({
-            ...kk,
-            pd: kk.pd - ek
+      show(hh, bh, Bh, xh) {
+        const Vh = bh.found && Bh.reduce(((hh, bh) => function(hh, bh, Bh) {
+          const xh = hh.moments.filter((hh => hh.pW >= bh && hh.pW <= Bh)).map((hh => ({
+            ...hh,
+            pW: hh.pW - bh
           })));
           return {
-            ...kk,
-            moments: Xk
+            ...hh,
+            moments: xh
           }
-        }(kk, ek.start, ek.end)), ek.found);
+        }(hh, bh.start, bh.end)), bh.found);
         this.shown = {
-          replayId: kk,
-          scan: ek,
-          crops: Ck,
-          moments: Sk,
-          openedMark: Xk
+          replayId: hh,
+          scan: bh,
+          crops: Bh,
+          moments: Vh,
+          openedMark: xh
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((kk => {
-          kk()
+        this.listeners.forEach((hh => {
+          hh()
         }))
       }
-    }((async function(kk, ek) {
-      var Xk;
-      if (kk.byteLength > (null !== (Xk = (0, Tk.e)().maxBytes) && void 0 !== Xk ? Xk : 1 / 0)) return null;
-      const Sk = kk.slice(),
-        wk = await Ck.e(303).then((() => Ck(44557)));
-      if (ek.aborted) return null;
-      const ik = new wk.default;
-      return new Promise(((kk, Ck) => {
-        ek.addEventListener("abort", (() => {
-          ik.terminate(), kk(null)
-        })), ik.onmessage = ek => {
-          ik.terminate(), kk(ek.data)
-        }, ik.onerror = kk => {
-          ik.terminate(), Ck(new Error(`Reading the replay's moments failed: ${kk.message}`))
-        }, ik.postMessage(Sk, [Sk.buffer])
+    }((async function(hh, bh) {
+      var xh;
+      if (hh.byteLength > (null !== (xh = (0, kh.d)().maxBytes) && void 0 !== xh ? xh : 1 / 0)) return null;
+      const Vh = hh.slice(),
+        Oh = await Bh.e(303).then((() => Bh(44315)));
+      if (bh.aborted) return null;
+      const vh = new Oh.default;
+      return new Promise(((hh, Bh) => {
+        bh.addEventListener("abort", (() => {
+          vh.terminate(), hh(null)
+        })), vh.onmessage = bh => {
+          vh.terminate(), hh(bh.data)
+        }, vh.onerror = hh => {
+          vh.terminate(), Bh(new Error(`Reading the replay's moments failed: ${hh.message}`))
+        }, vh.postMessage(Vh, [Vh.buffer])
       }))
     }), (() => {
-      var kk, ek;
-      return null !== (kk = null === (ek = Sk.gameBridge.latest("replay")) || void 0 === ek ? void 0 : ek.id) && void 0 !== kk ? kk : null
+      var hh, bh;
+      return null !== (hh = null === (bh = Vh.gameBridge.latest("replay")) || void 0 === bh ? void 0 : bh.id) && void 0 !== hh ? hh : null
     }), (() => {
-      var kk, ek;
-      return null !== (kk = null === (ek = Sk.gameBridge.latest("replayEdits")) || void 0 === ek ? void 0 : ek.playbackMark) && void 0 !== kk ? kk : null
+      var hh, bh;
+      return null !== (hh = null === (bh = Vh.gameBridge.latest("replayEdits")) || void 0 === bh ? void 0 : bh.playbackMark) && void 0 !== hh ? hh : null
     }));
-    let Kk = !1;
+    let Th = !1;
 
-    function Qk() {
-      return Kk
+    function Hh() {
+      return Th
     }
-    async function Jk(kk, ek) {
-      const Ck = Kk;
-      Kk = void 0 !== ek.matchKey;
+    async function th(hh, bh) {
+      const Bh = Th;
+      Th = void 0 !== bh.matchKey;
       try {
-        await uk.open(kk, (() => (0, Tk.e)().open(kk, ek)), (0, wk.c)(kk, ek))
-      } catch (Xk) {
-        throw Kk = Ck, Xk
+        await Wh.open(hh, (() => (0, kh.d)().open(hh, bh)), (0, Oh.c)(hh, bh))
+      } catch (xh) {
+        throw Th = Bh, xh
       }
     }
 
-    function Pk(kk, ek, Ck) {
-      uk.noteCrop(kk, ek, Ck)
+    function fh(hh, bh, Bh) {
+      Wh.noteCrop(hh, bh, Bh)
     }
 
-    function xk(kk, ek) {
-      const [, Ck] = (0, Xk.useReducer)((kk => kk + 1), 0);
-      (0, Xk.useEffect)((() => (Ck(), uk.subscribe(Ck))), []), (0, Xk.useEffect)((() => {
-        uk.noteReplayId(kk)
-      }), [kk]);
-      const Sk = uk.momentsFor(kk),
-        Tk = uk.openedMarkFor(kk),
-        wk = uk.followedFor(kk),
-        ik = (0, Xk.useMemo)((() => null === Sk ? null : function(kk, ek, Ck, Xk) {
-          return null !== ek && kk.names.has(ek.nX) && (ek.whole || null === Xk || (0, dk.v)(Ck, Xk)) ? {
-            ...kk,
-            me: ek.nX
-          } : kk
-        }(Sk, wk, ek, Tk)), [Sk, wk, ek, Tk]),
-        Yk = uk.scopeFor(kk),
-        Kk = null === ik || null === ik.me ? "all" : null !== Yk && void 0 !== Yk ? Yk : ik.ownRecording ? "me" : "all",
-        Qk = (0, Xk.useMemo)((() => null === ik ? [] : function(kk, ek) {
-          const Ck = new Vk(kk, null === kk.me ? "all" : ek);
-          return kk.moments.filter((kk => Ck.shows(kk))).map((kk => Ck.marker(kk)))
-        }(ik, Kk)), [ik, Kk]),
-        Jk = (0, Xk.useCallback)((ek => {
-          null !== kk && uk.chooseScope(kk, ek)
-        }), [kk]);
-      return (0, Xk.useMemo)((() => {
-        if (null === ik || 0 === ik.moments.length) return null;
-        const kk = null === ik.me ? null : ik.ownRecording ? "Me" : ik.names.get(ik.me) || Gk,
-          ek = ik.ownRecording ? null : Tk;
+    function Xh(hh, bh) {
+      const [, Bh] = (0, xh.useReducer)((hh => hh + 1), 0);
+      (0, xh.useEffect)((() => (Bh(), Wh.subscribe(Bh))), []), (0, xh.useEffect)((() => {
+        Wh.noteReplayId(hh)
+      }), [hh]);
+      const Vh = Wh.momentsFor(hh),
+        kh = Wh.openedMarkFor(hh),
+        Oh = Wh.followedFor(hh),
+        vh = (0, xh.useMemo)((() => null === Vh ? null : function(hh, bh, Bh, xh) {
+          return null !== bh && hh.names.has(bh.Lx) && (bh.whole || null === xh || (0, oh.u)(Bh, xh)) ? {
+            ...hh,
+            me: bh.Lx
+          } : hh
+        }(Vh, Oh, bh, kh)), [Vh, Oh, bh, kh]),
+        nh = Wh.scopeFor(hh),
+        Th = null === vh || null === vh.me ? "all" : null !== nh && void 0 !== nh ? nh : vh.ownRecording ? "me" : "all",
+        Hh = (0, xh.useMemo)((() => null === vh ? [] : function(hh, bh) {
+          const Bh = new Rh(hh, null === hh.me ? "all" : bh);
+          return hh.moments.filter((hh => Bh.shows(hh))).map((hh => Bh.marker(hh)))
+        }(vh, Th)), [vh, Th]),
+        th = (0, xh.useCallback)((bh => {
+          null !== hh && Wh.chooseScope(hh, bh)
+        }), [hh]);
+      return (0, xh.useMemo)((() => {
+        if (null === vh || 0 === vh.moments.length) return null;
+        const hh = null === vh.me ? null : vh.ownRecording ? "Me" : vh.names.get(vh.me) || Zh,
+          bh = vh.ownRecording ? null : kh;
         return {
-          markers: Qk,
-          followed: kk,
-          scope: Kk,
-          onScopeChange: Jk,
-          gameMark: ek
+          markers: Hh,
+          followed: hh,
+          scope: Th,
+          onScopeChange: th,
+          gameMark: bh
         }
-      }), [ik, Qk, Jk, Tk, Kk])
+      }), [vh, Hh, th, kh, Th])
     }
   },
-  10958: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => yk,
-      h: () => Qk,
-      i: () => Jk,
-      l: () => Pk
+  10680: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => wh,
+      e: () => Hh,
+      h: () => th,
+      j: () => fh
     });
-    var Xk = Ck(2756),
-      Sk = Ck(2792),
-      Tk = Ck(10965),
-      wk = Ck(10969),
-      ik = Ck(7246),
-      Gk = Ck(10986),
-      Vk = Ck(11015),
-      Yk = Ck(11027),
-      dk = Ck(2251);
-    let uk = !1;
-    const Kk = new Set;
+    var xh = Bh(2639),
+      Vh = Bh(2678),
+      kh = Bh(10686),
+      Oh = Bh(10688),
+      vh = Bh(7089),
+      Zh = Bh(10698),
+      Rh = Bh(10719),
+      nh = Bh(10731),
+      oh = Bh(2129);
+    let Wh = !1;
+    const Th = new Set;
 
-    function Qk(kk) {
-      return Kk.has(kk)
+    function Hh(hh) {
+      return Th.has(hh)
     }
-    async function Jk(kk, ek) {
-      const Ck = await (0, Tk.b)(kk).catch((ek => {
-          throw ek instanceof Error && ek.message === wk.d.matchNotKept.text && Kk.add(kk), ek
+    async function th(hh, bh) {
+      const Bh = await (0, kh.c)(hh).catch((bh => {
+          throw bh instanceof Error && bh.message === Oh.d.matchNotKept.text && Th.add(hh), bh
         })),
         {
-          followEntityId: Xk
-        } = ek;
-      await Ak(null === Xk ? Ck : {
-        bytes: Ck.bytes,
+          followEntityId: xh
+        } = bh;
+      await mh(null === xh ? Bh : {
+        bytes: Bh.bytes,
         source: {
-          ...Ck.source,
-          followEntityId: Xk
+          ...Bh.source,
+          followEntityId: xh
         }
       }, {
-        fromStart: "start" === ek.from
+        fromStart: "start" === bh.from
       })
     }
-    async function Pk(kk, ek) {
-      if (!uk && xk(kk)) {
-        uk = !0;
+    async function fh(hh, bh) {
+      if (!Wh && Xh(hh)) {
+        Wh = !0;
         try {
-          if (!await (0, Vk.d)() || !xk(kk)) return;
-          const Xk = await (0, Tk.b)(kk).catch((ek => {
-            var Ck;
-            ek instanceof Error && ek.message === wk.d.matchNotKept.text && (Kk.add(kk), (null === (Ck = Sk.c.values.matchReplay) || void 0 === Ck ? void 0 : Ck.key) === kk && Sk.c.apply({
+          if (!await (0, Rh.c)() || !Xh(hh)) return;
+          const xh = await (0, kh.c)(hh).catch((bh => {
+            var Bh;
+            bh instanceof Error && bh.message === Oh.d.matchNotKept.text && (Th.add(hh), (null === (Bh = Vh.c.values.matchReplay) || void 0 === Bh ? void 0 : Bh.key) === hh && Vh.c.apply({
               matchReplay: null
             }));
-            throw ek
+            throw bh
           }));
-          if (!xk(kk)) return;
-          (0, dk.i)();
+          if (!Xh(hh)) return;
+          (0, oh.k)();
           const {
-            pathname: ik,
-            search: Gk
+            pathname: vh,
+            search: Zh
           } = window.location;
-          ik.startsWith("/play/") && (0, Yk.k)(ik + Gk);
+          vh.startsWith("/play/") && (0, nh.k)(vh + Zh);
           try {
-            await Ak({
-              bytes: Xk.bytes,
+            await mh({
+              bytes: xh.bytes,
               source: {
-                ...Xk.source,
-                followEntityId: ek
+                ...xh.source,
+                followEntityId: bh
               }
             }, {
               fromStart: !1
             })
-          } catch (Ck) {
-            throw ck() && (0, Yk.k)("/"), Ck
+          } catch (Bh) {
+            throw Kh() && (0, nh.k)("/"), Bh
           }
         } finally {
-          uk = !1
+          Wh = !1
         }
       }
     }
 
-    function xk(kk) {
-      var ek;
-      return (null === (ek = Sk.c.values.matchReplay) || void 0 === ek ? void 0 : ek.key) === kk && ck() && !(0, ik.i)()
+    function Xh(hh) {
+      var bh;
+      return (null === (bh = Vh.c.values.matchReplay) || void 0 === bh ? void 0 : bh.key) === hh && Kh() && !(0, vh.d)()
     }
 
-    function ck() {
+    function Kh() {
       const {
-        websocketUrl: kk,
-        replay: ek
-      } = Xk.gameBridge.latest("connectedGame");
-      return null !== kk && !ek
+        websocketUrl: hh,
+        replay: bh
+      } = xh.gameBridge.latest("connectedGame");
+      return null !== hh && !bh
     }
-    async function Ak(kk, ek) {
+    async function mh(hh, bh) {
       let {
-        fromStart: Ck
-      } = ek;
-      await Uk({
-        bytes: kk.bytes,
-        source: Ck ? {
-          ...kk.source,
-          fromStart: Ck
-        } : kk.source
-      }), Xk.gameBridge.send("setReplayPlaying", !0)
+        fromStart: Bh
+      } = bh;
+      await lh({
+        bytes: hh.bytes,
+        source: Bh ? {
+          ...hh.source,
+          fromStart: Bh
+        } : hh.source
+      }), xh.gameBridge.send("setReplayPlaying", !0)
     }
-    async function yk(kk) {
-      await Uk(kk);
+    async function wh(hh) {
+      await lh(hh);
       const {
-        fromStart: ek,
-        followEntityId: Ck,
-        matchKey: Sk
-      } = kk.source;
-      !0 !== ek && null === (null !== Ck && void 0 !== Ck ? Ck : null) && void 0 === Sk || Xk.gameBridge.send("setReplayPlaying", !0)
+        fromStart: bh,
+        followEntityId: Bh,
+        matchKey: Vh
+      } = hh.source;
+      !0 !== bh && null === (null !== Bh && void 0 !== Bh ? Bh : null) && void 0 === Vh || xh.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Uk(kk) {
+    async function lh(hh) {
       let {
-        bytes: ek,
-        source: Ck
-      } = kk;
-      (0, ik.k)(!0), await (0, Gk.f)(ek, Ck), !0 === Ck.fromStart && Xk.gameBridge.send("playReplayFromStart", null)
+        bytes: bh,
+        source: Bh
+      } = hh;
+      (0, vh.g)(!0), await (0, Zh.h)(bh, Bh), !0 === Bh.fromStart && xh.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10965: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Jk,
-      e: () => Qk,
-      g: () => Kk,
-      k: () => dk,
-      o: () => uk
+  10686: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => th,
+      e: () => Hh,
+      h: () => Th,
+      l: () => oh,
+      o: () => Wh
     });
-    var Xk = Ck(10978),
-      Sk = Ck(417),
-      Tk = Ck(2058),
-      wk = Ck(129),
-      ik = Ck(1420),
-      Gk = Ck(10969);
-    const Vk = "~potg",
-      Yk = "~start";
+    var xh = Bh(10690),
+      Vh = Bh(395),
+      kh = Bh(1965),
+      Oh = Bh(93),
+      vh = Bh(1391),
+      Zh = Bh(10688);
+    const Rh = "~potg",
+      nh = "~start";
 
-    function dk(kk, ek) {
+    function oh(hh, bh) {
       const {
-        from: Ck,
-        followEntityId: Sk
-      } = ek, Tk = null !== Sk && Xk.b.test(Sk) ? `~${Sk}` : "";
-      return "start" === Ck ? "" === Tk ? kk : `${kk}${Yk}${Tk}` : `${kk}${Vk}${Tk}`
+        from: Bh,
+        followEntityId: Vh
+      } = bh, kh = null !== Vh && xh.e.test(Vh) ? `~${Vh}` : "";
+      return "start" === Bh ? "" === kh ? hh : `${hh}${nh}${kh}` : `${hh}${Rh}${kh}`
     }
 
-    function uk() {
-      const kk = wk.currentUrl.getSearchParam(wk.MATCH_REPLAY_PARAM);
-      return null === kk ? null : (wk.currentUrl.removeSearchParam(wk.MATCH_REPLAY_PARAM), function(kk) {
-        const ek = kk.includes(Yk),
-          Ck = ek ? Yk : Vk,
-          Sk = kk.indexOf(Ck),
-          Tk = Sk < 0 ? kk : kk.slice(0, Sk);
-        if (!(0, Xk.j)(Tk)) return null;
-        if (Sk < 0) return {
-          key: Tk,
+    function Wh() {
+      const hh = Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM);
+      return null === hh ? null : (Oh.currentUrl.removeSearchParam(Oh.MATCH_REPLAY_PARAM), function(hh) {
+        const bh = hh.includes(nh),
+          Bh = bh ? nh : Rh,
+          Vh = hh.indexOf(Bh),
+          kh = Vh < 0 ? hh : hh.slice(0, Vh);
+        if (!(0, xh.k)(kh)) return null;
+        if (Vh < 0) return {
+          key: kh,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const wk = kk.slice(Sk + Ck.length);
-        return "" === wk || wk.startsWith("~") ? {
-          key: Tk,
+        const Oh = hh.slice(Vh + Bh.length);
+        return "" === Oh || Oh.startsWith("~") ? {
+          key: kh,
           start: {
-            from: ek ? "start" : "playOfTheGame",
-            followEntityId: Xk.b.test(wk.slice(1)) ? wk.slice(1) : null
+            from: bh ? "start" : "playOfTheGame",
+            followEntityId: xh.e.test(Oh.slice(1)) ? Oh.slice(1) : null
           }
         } : null
-      }(kk))
+      }(hh))
     }
 
-    function Kk() {
-      return wk.currentUrl.getSearchParam(wk.MATCH_REPLAY_PARAM)
+    function Th() {
+      return Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM)
     }
 
-    function Qk(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kk();
-      if (null === ek) return kk;
-      const Ck = new URL(kk, window.location.origin);
-      return Ck.searchParams.set(wk.MATCH_REPLAY_PARAM, ek), Ck.pathname + Ck.search + Ck.hash
+    function Hh(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Th();
+      if (null === bh) return hh;
+      const Bh = new URL(hh, window.location.origin);
+      return Bh.searchParams.set(Oh.MATCH_REPLAY_PARAM, bh), Bh.pathname + Bh.search + Bh.hash
     }
-    async function Jk(kk) {
-      (0, Gk.l)(Gk.d.matchDownloading);
+    async function th(hh) {
+      (0, Zh.j)(Zh.d.matchDownloading);
       try {
         return {
-          bytes: await Tk.c.getMatchReplay(await ik.userContextManager.getCurrentUserContext(), kk),
+          bytes: await kh.c.getMatchReplay(await vh.userContextManager.getCurrentUserContext(), hh),
           source: {
-            fileName: kk.slice(kk.lastIndexOf("/") + 1),
-            matchKey: kk
+            fileName: hh.slice(hh.lastIndexOf("/") + 1),
+            matchKey: hh
           }
         }
-      } catch (ek) {
-        const kk = ek instanceof Sk.b && 435 === ek.httpCode && (0, Xk.f)(ek.responseBody) ? Gk.d.matchNotKept : Gk.d.matchDownloadFailed;
-        throw new Error(kk.text, {
-          cause: ek
+      } catch (bh) {
+        const hh = bh instanceof Vh.d && 435 === bh.httpCode && (0, xh.j)(bh.responseBody) ? Zh.d.matchNotKept : Zh.d.matchDownloadFailed;
+        throw new Error(hh.text, {
+          cause: bh
         })
       } finally {
-        (0, Gk.h)(Gk.d.matchDownloading)
+        (0, Zh.h)(Zh.d.matchDownloading)
       }
     }
   },
-  11002: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Gk,
-      d: () => ik
+  10706: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Zh,
+      f: () => vh
     });
-    var Xk = Ck(10978);
-    const Sk = (new TextEncoder).encode("BLXFOLLO"),
-      Tk = "w",
-      wk = "m";
+    var xh = Bh(10690);
+    const Vh = (new TextEncoder).encode("BLXFOLLO"),
+      kh = "w",
+      Oh = "m";
 
-    function ik(kk, ek) {
-      if (null === ek || !Xk.b.test(ek.nX)) return kk;
-      const Ck = (new TextEncoder).encode(`${ek.whole?Tk:wk}${ek.nX}`),
-        ik = new Uint8Array(kk.length + Ck.length + 1 + Sk.length);
-      return ik.set(kk), ik.set(Ck, kk.length), ik[kk.length + Ck.length] = Ck.length, ik.set(Sk, kk.length + Ck.length + 1), ik
+    function vh(hh, bh) {
+      if (null === bh || !xh.e.test(bh.Lx)) return hh;
+      const Bh = (new TextEncoder).encode(`${bh.whole?kh:Oh}${bh.Lx}`),
+        vh = new Uint8Array(hh.length + Bh.length + 1 + Vh.length);
+      return vh.set(hh), vh.set(Bh, hh.length), vh[hh.length + Bh.length] = Bh.length, vh.set(Vh, hh.length + Bh.length + 1), vh
     }
 
-    function Gk(kk, ek) {
-      var Ck;
-      const ik = null !== (Ck = ek.followEntityId) && void 0 !== Ck ? Ck : null;
-      return null !== ik ? {
-        nX: ik,
-        whole: !0 === ek.fromStart
-      } : void 0 === ek.matchKey ? function(kk) {
-        const ek = kk.length - Sk.length - 1,
-          Ck = Sk.every(((Ck, Xk) => kk[ek + 1 + Xk] === Ck));
-        if (ek < 0 || !Ck || kk[ek] > ek) return null;
-        const ik = (new TextDecoder).decode(kk.subarray(ek - kk[ek], ek)),
-          Gk = ik.slice(1);
-        return ik[0] !== Tk && ik[0] !== wk || !Xk.b.test(Gk) ? null : {
-          nX: Gk,
-          whole: ik[0] === Tk
+    function Zh(hh, bh) {
+      var Bh;
+      const vh = null !== (Bh = bh.followEntityId) && void 0 !== Bh ? Bh : null;
+      return null !== vh ? {
+        Lx: vh,
+        whole: !0 === bh.fromStart
+      } : void 0 === bh.matchKey ? function(hh) {
+        const bh = hh.length - Vh.length - 1,
+          Bh = Vh.every(((Bh, xh) => hh[bh + 1 + xh] === Bh));
+        if (bh < 0 || !Bh || hh[bh] > bh) return null;
+        const vh = (new TextDecoder).decode(hh.subarray(bh - hh[bh], bh)),
+          Zh = vh.slice(1);
+        return vh[0] !== kh && vh[0] !== Oh || !xh.e.test(Zh) ? null : {
+          Lx: Zh,
+          whole: vh[0] === kh
         }
-      }(kk) : null
+      }(hh) : null
     }
   },
-  11027: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => ik,
-      h: () => Tk,
-      k: () => Sk
+  10731: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh,
+      h: () => kh,
+      k: () => Vh
     });
-    let Xk = "/";
+    let xh = "/";
 
-    function Sk(kk) {
-      Xk = kk
+    function Vh(hh) {
+      xh = hh
     }
 
-    function Tk() {
-      return Xk
+    function kh() {
+      return xh
     }
-    let wk = !1;
-    async function ik(kk, ek) {
-      if (!wk) {
-        wk = !0;
+    let Oh = !1;
+    async function vh(hh, bh) {
+      if (!Oh) {
+        Oh = !0;
         try {
           const [{
-            reloadBloxd: Xk
+            reloadBloxd: xh
           }, {
-            NotificationProvider: Sk
-          }] = await Promise.all([Promise.resolve().then((() => Ck(2501))), Promise.resolve().then((() => Ck(1874)))]);
-          if (!kk || !0 === await Sk.showPromptPopup({
+            NotificationProvider: Vh
+          }] = await Promise.all([Promise.resolve().then((() => Bh(2374))), Promise.resolve().then((() => Bh(1804)))]);
+          if (!hh || !0 === await Vh.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Xk(ek)
-        } catch (Xk) {
-          console.error("Leaving the replay failed", Xk)
+            }).getResult()) return void xh(bh)
+        } catch (xh) {
+          console.error("Leaving the replay failed", xh)
         }
-        wk = !1
+        Oh = !1
       }
     }
   },
-  11019: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Tk,
-      f: () => wk
+  10722: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => kh,
+      d: () => Oh
     });
-    var Xk = Ck(2756),
-      Sk = Ck(1874);
-    async function Tk(kk) {
-      return !0 === await Sk.NotificationProvider.showPromptPopup({
-        title: kk,
+    var xh = Bh(2639),
+      Vh = Bh(1804);
+    async function kh(hh) {
+      return !0 === await Vh.NotificationProvider.showPromptPopup({
+        title: hh,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function wk(kk) {
-      return null === Xk.gameBridge.latest("connectedGame").websocketUrl || Tk(kk)
+    async function Oh(hh) {
+      return null === xh.gameBridge.latest("connectedGame").websocketUrl || kh(hh)
     }
   },
-  10978: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Yk,
-      d: () => wk,
-      f: () => Sk,
-      j: () => uk
+  10690: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => nh,
+      g: () => Oh,
+      j: () => Vh,
+      k: () => Wh
     });
-    const Xk = {
+    const xh = {
       reason: "matchNotKept"
     };
 
-    function Sk(kk) {
-      return "object" === typeof kk && null !== kk && kk.reason === Xk.reason
+    function Vh(hh) {
+      return "object" === typeof hh && null !== hh && hh.reason === xh.reason
     }
-    const Tk = "replays/m/",
-      wk = 7776e6,
-      ik = "A-Za-z0-9_",
-      Gk = new RegExp(`^${Tk.replace(/\//g,"\\/")}\\d{8}\\/[${ik}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const kh = "replays/m/",
+      Oh = 7776e6,
+      vh = "A-Za-z0-9_",
+      Zh = new RegExp(`^${kh.replace(/\//g,"\\/")}\\d{8}\\/[${vh}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Vk(kk) {
-      return "string" === typeof kk && Gk.test(kk)
+    function Rh(hh) {
+      return "string" === typeof hh && Zh.test(hh)
     }
-    const Yk = /^[0-9A-Za-z_-]{1,24}$/;
-    const dk = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Gk.source})|(${dk.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const nh = /^[0-9A-Za-z_-]{1,24}$/;
+    const oh = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Zh.source})|(${oh.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function uk(kk) {
-      return Vk(kk) || function(kk) {
-        return "string" === typeof kk && dk.test(kk)
-      }(kk)
+    function Wh(hh) {
+      return Rh(hh) || function(hh) {
+        return "string" === typeof hh && oh.test(hh)
+      }(hh)
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

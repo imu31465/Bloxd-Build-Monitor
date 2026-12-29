@@ -1,503 +1,503 @@
 export const id = 106;
 export const ids = [106];
 export const modules = {
-  8340: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => JC,
-      c: () => eC,
-      e: () => Be,
-      h: () => Me,
-      k: () => QC,
-      m: () => KC,
-      o: () => se
+  8124: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => tB,
+      e: () => hB,
+      h: () => Mb,
+      i: () => ab,
+      j: () => HB,
+      m: () => TB,
+      o: () => cb
     });
-    var Xk = Ck(3568);
-    const Sk = Function.prototype.toString,
-      Tk = RegExp.prototype.exec,
-      wk = Reflect.apply,
-      ik = Function.prototype.call,
-      Gk = Function.prototype.apply,
-      Vk = Function.prototype.bind,
-      Yk = Object.defineProperty,
-      dk = Uint8Array;
-    let uk, Kk;
+    var xh = Bh(4033);
+    const Vh = Function.prototype.toString,
+      kh = RegExp.prototype.exec,
+      Oh = Reflect.apply,
+      vh = Function.prototype.call,
+      Zh = Function.prototype.apply,
+      Rh = Function.prototype.bind,
+      nh = Object.defineProperty,
+      oh = Uint8Array;
+    let Wh, Th;
     try {
-      uk = globalThis.crypto, Kk = void 0 === uk || null === uk ? void 0 : uk.getRandomValues
+      Wh = globalThis.crypto, Th = void 0 === Wh || null === Wh ? void 0 : Wh.getRandomValues
     } catch {}
-    const Qk = "bloxdBindApply";
-    let Jk;
+    const Hh = "bloxdBindApply";
+    let th;
     try {
-      const kk = ik;
-      Yk(kk, Qk, {
+      const hh = vh;
+      nh(hh, Hh, {
         __proto__: null,
-        value: Vk,
+        value: Rh,
         configurable: !0
       });
       try {
-        Jk = kk[Qk](Gk)
+        th = hh[Hh](Zh)
       } finally {
-        delete kk[Qk]
+        delete hh[Hh]
       }
     } catch {}
-    const Pk = 16,
-      xk = 256,
-      ck = 0,
-      Ak = 1,
-      yk = 2,
-      Uk = 3;
-    let Rk, lk = ck,
-      pk = wk,
-      nk = 0;
+    const fh = 16,
+      Xh = 256,
+      Kh = 0,
+      mh = 1,
+      wh = 2,
+      lh = 3;
+    let Ch, ih = Kh,
+      Yh = Oh,
+      Qh = 0;
 
-    function fk(kk, ek) {
-      return kk === `function ${ek}() { [native code] }` || kk === `function ${ek}() {\n    [native code]\n}`
+    function Lh(hh, bh) {
+      return hh === `function ${bh}() { [native code] }` || hh === `function ${bh}() {\n    [native code]\n}`
     }
-    const Zk = 0,
-      ak = 1,
-      qk = 2;
-    let bk = Zk;
+    const ph = 0,
+      dh = 1,
+      Ih = 2;
+    let Jh = ph;
 
-    function rk(kk, ek, Ck) {
-      if (bk === qk && lk === Ak && ! function() {
-          const kk = Rk;
-          return nk >= xk && (pk(Kk, uk, [kk]), nk = 0), kk[nk++] < 256 / Pk
-        }()) return function(kk, ek, Ck) {
-        return pk(kk, ek, Ck ?? 0)
+    function Sh(hh, bh, Bh) {
+      if (Jh === Ih && ih === mh && ! function() {
+          const hh = Ch;
+          return Qh >= Xh && (Yh(Th, Wh, [hh]), Qh = 0), hh[Qh++] < 256 / fh
+        }()) return function(hh, bh, Bh) {
+        return Yh(hh, bh, Bh ?? 0)
       }(...arguments);
-      if (bk === Zk || lk === yk) return wk(kk, ek, Ck);
-      let Xk;
-      bk = Zk;
+      if (Jh === ph || ih === wh) return Oh(hh, bh, Bh);
+      let xh;
+      Jh = ph;
       try {
-        lk === ck && (lk = Uk, lk = function() {
-          const kk = wk(Sk, wk, []);
-          if (fk(kk, "apply")) return yk;
-          if (null === wk(Tk, /\(\.\.\.arguments\)/, [kk]) && null === wk(Tk, /^function\s*\(\.\.\.[\w$]+\)/, [kk])) return yk;
-          if ("function" !== typeof Jk || "function" !== typeof ik || "function" !== typeof Gk || "function" !== typeof Vk || "function" !== typeof Yk || "function" !== typeof Kk || "function" !== typeof dk || !fk(wk(Sk, ik, []), "call") || !fk(wk(Sk, Gk, []), "apply") || !fk(wk(Sk, Vk, []), "bind") || !fk(wk(Sk, Yk, []), "defineProperty") || !fk(wk(Sk, Kk, []), "getRandomValues") || !fk(wk(Sk, dk, []), "Uint8Array")) return yk;
-          const ek = Jk,
-            Ck = {},
-            Xk = function(kk) {
-              return this === Ck && kk === Ck
+        ih === Kh && (ih = lh, ih = function() {
+          const hh = Oh(Vh, Oh, []);
+          if (Lh(hh, "apply")) return wh;
+          if (null === Oh(kh, /\(\.\.\.arguments\)/, [hh]) && null === Oh(kh, /^function\s*\(\.\.\.[\w$]+\)/, [hh])) return wh;
+          if ("function" !== typeof th || "function" !== typeof vh || "function" !== typeof Zh || "function" !== typeof Rh || "function" !== typeof nh || "function" !== typeof Th || "function" !== typeof oh || !Lh(Oh(Vh, vh, []), "call") || !Lh(Oh(Vh, Zh, []), "apply") || !Lh(Oh(Vh, Rh, []), "bind") || !Lh(Oh(Vh, nh, []), "defineProperty") || !Lh(Oh(Vh, Th, []), "getRandomValues") || !Lh(Oh(Vh, oh, []), "Uint8Array")) return wh;
+          const bh = th,
+            Bh = {},
+            xh = function(hh) {
+              return this === Bh && hh === Bh
             };
           try {
-            if (!0 !== ek(Xk, Ck, [Ck])) return yk;
-            const kk = new dk(xk);
-            ek(Kk, uk, [kk]), Rk = kk
+            if (!0 !== bh(xh, Bh, [Bh])) return wh;
+            const hh = new oh(Xh);
+            bh(Th, Wh, [hh]), Ch = hh
           } catch {
-            return yk
+            return wh
           }
-          return pk = ek, Ak
-        }()), Xk = wk(kk, ek, Ck)
-      } catch (Qk) {
-        throw lk = yk, Qk
+          return Yh = bh, mh
+        }()), xh = Oh(hh, bh, Bh)
+      } catch (Hh) {
+        throw ih = wh, Hh
       }
-      return bk = qk, Xk
+      return Jh = Ih, xh
     }
-    let Mk = wk;
+    let ah = Oh;
 
-    function jk() {
-      return (Mk === wk ? 0 : 3) + bk
-    }
-
-    function Lk() {
-      const kk = jk();
-      return Mk = wk, kk
+    function Nh() {
+      return (ah === Oh ? 0 : 3) + Jh
     }
 
-    function zk(kk) {
-      Mk = kk >= 3 ? rk : wk, bk = kk % 3
-    }
-    const hk = Function.prototype.toString,
-      Dk = Object.getOwnPropertyDescriptor,
-      Ek = Object.prototype.hasOwnProperty,
-      sk = RegExp.prototype.exec,
-      Ik = TextEncoder.prototype.encodeInto,
-      tk = String.prototype.startsWith,
-      Wk = Number.prototype.toString,
-      Hk = WeakMap.prototype.get,
-      vk = WeakMap.prototype.set,
-      mk = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      Ok = new TextEncoder,
-      gk = new Uint8Array(1024),
-      Nk = 9999999,
-      Bk = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      Fk = new WeakMap;
-
-    function ke(kk) {
-      if ("function" !== typeof kk) return "#a0.0";
-      const ek = Mk(Hk, Fk, [kk]);
-      if (void 0 !== ek) return ek;
-      const Ck = Mk(hk, kk, []),
-        Xk = Ck.length > Nk ? Nk : Ck.length,
-        Sk = `#${function(kk,ek){const Ck=Mk(sk,mk,[ek]);if(null===Ck)return"s";const Xk=Ck[1];if("ProxyObject"===Xk)return"p";if(""!==Xk)return Mk(tk,Xk,["bound "])?"b":"n";try{const ek=Dk(kk,"name"),Ck=void 0!==ek&&Mk(Ek,ek,["value"])?ek.value:void 0;return"string"===typeof Ck&&Mk(tk,Ck,["bound "])?"b":"p"}catch{return"p"}}(kk,Ck)}${Xk}.${function(kk){const{written:ek}=Mk(Ik,Ok,[kk,gk]);let Ck=2166136261;for(let Xk=0;Xk<ek;Xk++)Ck=(Ck^gk[Xk])>>>0,Ck=Ck+(Ck<<1)+(Ck<<4)+(Ck<<7)+(Ck<<8)+(Ck<<24)>>>0;return Mk(Wk,Ck,[36])}(Ck)}`;
-      return Mk(vk, Fk, [kk, Sk]), Sk
-    }
-    var ee = Ck(3589);
-
-    function Ce(kk, ek) {
-      return "load" === ek ? `wb:${kk}` : `wb:${kk}:${ek}`
+    function gh() {
+      const hh = Nh();
+      return ah = Oh, hh
     }
 
-    function Xe(kk) {
-      if (kk.length < 2 || "w" !== kk[0] || "b" !== kk[1]) return null;
-      if (2 === kk.length) return "load";
-      if (3 === kk.length || ":" !== kk[2]) return null;
-      let ek = 3;
-      for (; ek < kk.length && ":" !== kk[ek];) ek++;
-      return ek === kk.length ? "load" : Se(kk, ek + 1, "ahead") ? "ahead" : Se(kk, ek + 1, "reload") ? "reload" : "optional"
+    function Fh(hh) {
+      ah = hh >= 3 ? Sh : Oh, Jh = hh % 3
+    }
+    const sh = Function.prototype.toString,
+      qh = Object.getOwnPropertyDescriptor,
+      zh = Object.prototype.hasOwnProperty,
+      ch = RegExp.prototype.exec,
+      Dh = TextEncoder.prototype.encodeInto,
+      jh = String.prototype.startsWith,
+      eh = Number.prototype.toString,
+      Gh = WeakMap.prototype.get,
+      yh = WeakMap.prototype.set,
+      Ph = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      rh = new TextEncoder,
+      Uh = new Uint8Array(1024),
+      Ah = 9999999,
+      Mh = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      Eh = new WeakMap;
+
+    function uh(hh) {
+      if ("function" !== typeof hh) return "#a0.0";
+      const bh = ah(Gh, Eh, [hh]);
+      if (void 0 !== bh) return bh;
+      const Bh = ah(sh, hh, []),
+        xh = Bh.length > Ah ? Ah : Bh.length,
+        Vh = `#${function(hh,bh){const Bh=ah(ch,Ph,[bh]);if(null===Bh)return"s";const xh=Bh[1];if("ProxyObject"===xh)return"p";if(""!==xh)return ah(jh,xh,["bound "])?"b":"n";try{const bh=qh(hh,"name"),Bh=void 0!==bh&&ah(zh,bh,["value"])?bh.value:void 0;return"string"===typeof Bh&&ah(jh,Bh,["bound "])?"b":"p"}catch{return"p"}}(hh,Bh)}${xh}.${function(hh){const{written:bh}=ah(Dh,rh,[hh,Uh]);let Bh=2166136261;for(let xh=0;xh<bh;xh++)Bh=(Bh^Uh[xh])>>>0,Bh=Bh+(Bh<<1)+(Bh<<4)+(Bh<<7)+(Bh<<8)+(Bh<<24)>>>0;return ah(eh,Bh,[36])}(Bh)}`;
+      return ah(yh, Eh, [hh, Vh]), Vh
+    }
+    var hb = Bh(4049);
+
+    function bb(hh, bh) {
+      return "load" === bh ? `wb:${hh}` : `wb:${hh}:${bh}`
     }
 
-    function Se(kk, ek, Ck) {
-      if (kk.length - ek !== Ck.length) return !1;
-      for (let Xk = 0; Xk < Ck.length; Xk++)
-        if (kk[ek + Xk] !== Ck[Xk]) return !1;
+    function Bb(hh) {
+      if (hh.length < 2 || "w" !== hh[0] || "b" !== hh[1]) return null;
+      if (2 === hh.length) return "load";
+      if (3 === hh.length || ":" !== hh[2]) return null;
+      let bh = 3;
+      for (; bh < hh.length && ":" !== hh[bh];) bh++;
+      return bh === hh.length ? "load" : xb(hh, bh + 1, "ahead") ? "ahead" : xb(hh, bh + 1, "reload") ? "reload" : "optional"
+    }
+
+    function xb(hh, bh, Bh) {
+      if (hh.length - bh !== Bh.length) return !1;
+      for (let xh = 0; xh < Bh.length; xh++)
+        if (hh[bh + xh] !== Bh[xh]) return !1;
       return !0
     }
 
-    function oe(kk) {
-      return "load" === Xe(kk)
+    function Vb(hh) {
+      return "load" === Bb(hh)
     }
-    const Te = Function.prototype.toString,
-      we = Object.getOwnPropertyDescriptor,
-      ie = RegExp.prototype.exec,
-      Ge = Object.prototype.hasOwnProperty,
-      Ve = Set.prototype.has,
-      Ye = WeakMap.prototype.get,
-      de = WeakMap.prototype.set,
-      ue = Reflect.get,
-      Ke = Object.getPrototypeOf,
-      Qe = Date.now,
-      Je = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const kb = Function.prototype.toString,
+      Ob = Object.getOwnPropertyDescriptor,
+      vb = RegExp.prototype.exec,
+      Zb = Object.prototype.hasOwnProperty,
+      Rb = Set.prototype.has,
+      nb = WeakMap.prototype.get,
+      ob = WeakMap.prototype.set,
+      Wb = Reflect.get,
+      Tb = Object.getPrototypeOf,
+      Hb = Date.now,
+      tb = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
 
-    function Pe(kk, ek, Ck) {
+    function fb(hh, bh, Bh) {
       return {
-        code: kk,
-        holder: ek,
-        key: Ck,
+        code: hh,
+        holder: bh,
+        key: Bh,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${Ck}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${Bh}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function xe() {
-      return Je
+    function Xb() {
+      return tb
     }
-    const ce = Je?.Instance.prototype,
-      Ae = Je?.Memory.prototype;
+    const Kb = tb?.Instance.prototype,
+      mb = tb?.Memory.prototype;
 
-    function ye() {
-      return Ae
+    function wb() {
+      return mb
     }
-    let Ue, Re;
+    let lb, Cb;
     try {
-      const kk = globalThis.crypto,
-        ek = kk?.subtle;
-      Ue = kk ? Ke(kk) : void 0, Re = ek ? Ke(ek) : void 0
+      const hh = globalThis.crypto,
+        bh = hh?.subtle;
+      lb = hh ? Tb(hh) : void 0, Cb = bh ? Tb(bh) : void 0
     } catch {}
 
-    function le(kk, ek) {
-      for (let Ck = kk; void 0 !== Ck && null !== Ck; Ck = Ke(Ck)) {
-        const kk = we(Ck, ek);
-        if (kk) return kk
+    function ib(hh, bh) {
+      for (let Bh = hh; void 0 !== Bh && null !== Bh; Bh = Tb(Bh)) {
+        const hh = Ob(Bh, bh);
+        if (hh) return hh
       }
     }
-    const pe = [Pe("in", xe, "instantiate", {
+    const Yb = [fb("in", Xb, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), Pe("is", xe, "instantiateStreaming", {
+    }), fb("is", Xb, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Pe("co", xe, "compile", {
+    }), fb("co", Xb, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), Pe("cs", xe, "compileStreaming", {
+    }), fb("cs", Xb, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), Pe("mo", xe, "Module", {
+    }), fb("mo", Xb, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Pe("it", xe, "Instance", {
+    }), fb("it", Xb, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Pe("me", xe, "Memory", {
+    }), fb("me", Xb, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), Pe("ex", (function() {
-      return ce
+    }), fb("ex", (function() {
+      return Kb
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), Pe("bu", ye, "buffer", {
+    }), fb("bu", wb, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), Pe("gr", ye, "grow", {
+    }), fb("gr", wb, "grow", {
       tier: "punished"
-    }), Pe("rc", (function() {
+    }), fb("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), Pe("cr", (function() {
+    }), "clone"), fb("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Pe("su", (function() {
-      return Ue
+    }), fb("su", (function() {
+      return lb
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), Pe("dg", (function() {
-      return Re
+    }), fb("dg", (function() {
+      return Cb
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function ne(kk) {
-      let ek;
+    function Qb(hh) {
+      let bh;
       try {
-        const Ck = ue(globalThis, kk);
-        ek = "function" === typeof Ck ? Ck.prototype : void 0
+        const Bh = Wb(globalThis, hh);
+        bh = "function" === typeof Bh ? Bh.prototype : void 0
       } catch {}
-      return () => ek
+      return () => bh
     }
 
-    function fe(kk, ek, Ck) {
-      return Ck.map((Ck => Pe(kk, ek, Ck)))
+    function Lb(hh, bh, Bh) {
+      return Bh.map((Bh => fb(hh, bh, Bh)))
     }
-    const Ze = Pe("rx", ne("HTMLCanvasElement"), "getContext"),
-      ae = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      qe = {
-        webgpu: [...fe("gd", ne("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...fe("gq", ne("GPUQueue"), ["submit", "writeBuffer"]), ...fe("ge", ne("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...fe("gp", ne("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), Ze],
-        webgl: [...fe("g2", ne("WebGL2RenderingContext"), [...ae, "drawArraysInstanced", "drawElementsInstanced"]), Ze],
-        webgl1: [...fe("g1", ne("WebGLRenderingContext"), ae), Ze]
+    const pb = fb("rx", Qb("HTMLCanvasElement"), "getContext"),
+      db = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      Ib = {
+        webgpu: [...Lb("gd", Qb("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Lb("gq", Qb("GPUQueue"), ["submit", "writeBuffer"]), ...Lb("ge", Qb("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Lb("gp", Qb("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), pb],
+        webgl: [...Lb("g2", Qb("WebGL2RenderingContext"), [...db, "drawArraysInstanced", "drawElementsInstanced"]), pb],
+        webgl1: [...Lb("g1", Qb("WebGLRenderingContext"), db), pb]
       };
-    let be = [];
-    const re = new WeakMap;
+    let Jb = [];
+    const Sb = new WeakMap;
 
-    function Me(kk, ek) {
-      const Ck = Lk();
+    function ab(hh, bh) {
+      const Bh = gh();
       try {
-        Mk(de, re, [kk, ek])
+        ah(ob, Sb, [hh, bh])
       } finally {
-        zk(Ck)
+        Fh(Bh)
       }
     }
 
-    function je(kk) {
+    function Nb(hh) {
       try {
-        const ek = dC(kk),
-          Ck = Mk(Ye, re, [ek]);
-        return kC(Ck, kk) ? Le(kk, !0) : `${Le(kk,!1)}${ke(Ck??ek)}`
+        const bh = oB(hh),
+          Bh = ah(nb, Sb, [bh]);
+        return ub(Bh, hh) ? gb(hh, !0) : `${gb(hh,!1)}${uh(Bh??bh)}`
       } catch {
-        return `${Le(kk,!1)}${ke(void 0)}`
+        return `${gb(hh,!1)}${uh(void 0)}`
       }
     }
 
-    function Le(kk, ek) {
+    function gb(hh, bh) {
       let {
-        code: Ck,
-        key: Xk
-      } = kk;
-      return `wh:${Ck}${ek?"-dbg":""}:${Xk}`
+        code: Bh,
+        key: xh
+      } = hh;
+      return `wh:${Bh}${bh?"-dbg":""}:${xh}`
     }
 
-    function ze(kk) {
-      return Object.values(qe).flatMap((ek => ek.map((ek => Le(ek, kk)))))
+    function Fb(hh) {
+      return Object.values(Ib).flatMap((bh => bh.map((bh => gb(bh, hh)))))
     }
-    const he = new Set(ze(!0)),
-      De = new Set([...ze(!1), ...he]),
-      Ee = Le(Ze, !1);
+    const sb = new Set(Fb(!0)),
+      qb = new Set([...Fb(!1), ...sb]),
+      zb = gb(pb, !1);
 
-    function se(kk) {
-      be = qe[kk]
-    }
-
-    function Ie(kk) {
-      return Mk(Ve, De, [kk])
+    function cb(hh) {
+      Jb = Ib[hh]
     }
 
-    function te(kk) {
-      return new Set(pe.filter((ek => ek.tier === kk)).map((kk => `wh:${kk.code}`)))
-    }
-    const We = te("punished"),
-      He = !1,
-      ve = new Set(ee.e),
-      me = te("weighted");
-
-    function Oe(kk) {
-      return Mk(Ve, me, [kk])
+    function Db(hh) {
+      return ah(Rb, qb, [hh])
     }
 
-    function ge(kk) {
-      return Mk(Ve, ve, [kk])
+    function jb(hh) {
+      return new Set(Yb.filter((bh => bh.tier === hh)).map((hh => `wh:${hh.code}`)))
+    }
+    const eb = jb("punished"),
+      Gb = !1,
+      yb = new Set(hb.e),
+      Pb = jb("weighted");
+
+    function rb(hh) {
+      return ah(Rb, Pb, [hh])
     }
 
-    function Ne(kk) {
-      return oe(kk) || Mk(Ve, We, [kk])
+    function Ub(hh) {
+      return ah(Rb, yb, [hh])
     }
 
-    function Be(kk) {
-      const ek = Lk();
+    function Ab(hh) {
+      return Vb(hh) || ah(Rb, eb, [hh])
+    }
+
+    function Mb(hh) {
+      const bh = gh();
       try {
-        return oe(kk) || He && Ne(kk)
+        return Vb(hh) || Gb && Ab(hh)
       } finally {
-        zk(ek)
+        Fh(bh)
       }
     }
 
-    function Fe(kk, ek) {
+    function Eb(hh, bh) {
       let {
-        isGetter: Ck
-      } = ek;
-      const Xk = we(kk, Ck ? "get" : "value");
-      return void 0 === Xk ? void 0 : Xk.value
+        isGetter: Bh
+      } = bh;
+      const xh = Ob(hh, Bh ? "get" : "value");
+      return void 0 === xh ? void 0 : xh.value
     }
 
-    function kC(kk, ek) {
+    function ub(hh, bh) {
       let {
-        isConstructor: Ck,
-        native: Xk
-      } = ek;
-      return "function" === typeof kk && (!(!Ck && Mk(Ge, kk, ["prototype"])) && null !== Mk(ie, Xk, [Mk(Te, kk, [])]))
+        isConstructor: Bh,
+        native: xh
+      } = bh;
+      return "function" === typeof hh && (!(!Bh && ah(Zb, hh, ["prototype"])) && null !== ah(vb, xh, [ah(kb, hh, [])]))
     }
 
-    function eC(kk, ek) {
-      return kC(kk, Pe("", (() => {}), ek, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function hB(hh, bh) {
+      return ub(hh, fb("", (() => {}), bh, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let CC = null,
-      XC = null;
-    const SC = {
+    let bB = null,
+      BB = null;
+    const xB = {
       __proto__: null
     };
-    let oC = 0,
-      TC = null;
-    const wC = 24,
-      iC = 2e4;
+    let VB = 0,
+      kB = null;
+    const OB = 24,
+      vB = 2e4;
 
-    function GC() {
+    function ZB() {
       try {
-        return globalThis.WebAssembly === Je
+        return globalThis.WebAssembly === tb
       } catch {
         return !1
       }
     }
 
-    function VC(kk) {
+    function RB(hh) {
       try {
-        return function(kk) {
+        return function(hh) {
           const {
-            holder: ek,
-            key: Ck,
-            onNamespace: Xk,
-            inSecureContext: Sk
-          } = kk, Tk = ek(), wk = le(Tk, Ck);
-          if (!wk) return !(Sk && !0 === globalThis.isSecureContext);
-          const ik = Fe(wk, kk);
-          if (!kC(ik, kk)) return !1;
-          if (Xk) {
-            const ek = globalThis.WebAssembly;
-            if (ek !== Tk && null !== ek && ("object" === typeof ek || "function" === typeof ek)) {
-              const Xk = ue(ek, Ck);
-              return Xk === ik || void 0 === Xk || kC(Xk, kk)
+            holder: bh,
+            key: Bh,
+            onNamespace: xh,
+            inSecureContext: Vh
+          } = hh, kh = bh(), Oh = ib(kh, Bh);
+          if (!Oh) return !(Vh && !0 === globalThis.isSecureContext);
+          const vh = Eb(Oh, hh);
+          if (!ub(vh, hh)) return !1;
+          if (xh) {
+            const bh = globalThis.WebAssembly;
+            if (bh !== kh && null !== bh && ("object" === typeof bh || "function" === typeof bh)) {
+              const xh = Wb(bh, Bh);
+              return xh === vh || void 0 === xh || ub(xh, hh)
             }
           }
           return !0
-        }(kk)
+        }(hh)
       } catch {
         return !1
       }
     }
 
-    function YC(kk) {
-      const ek = `wh:${kk.code}`;
-      if ("punished" === kk.tier) return ek;
+    function nB(hh) {
+      const bh = `wh:${hh.code}`;
+      if ("punished" === hh.tier) return bh;
       try {
-        return `${ek}${ke(dC(kk))}`
+        return `${bh}${uh(oB(hh))}`
       } catch {
-        return `${ek}${ke(void 0)}`
+        return `${bh}${uh(void 0)}`
       }
     }
 
-    function dC(kk) {
-      const ek = le(kk.holder(), kk.key),
-        Ck = void 0 === ek ? void 0 : Fe(ek, kk);
-      return kk.onNamespace && !GC() && kC(Ck, kk) ? ue(globalThis.WebAssembly, kk.key) : Ck
+    function oB(hh) {
+      const bh = ib(hh.holder(), hh.key),
+        Bh = void 0 === bh ? void 0 : Eb(bh, hh);
+      return hh.onNamespace && !ZB() && ub(Bh, hh) ? Wb(globalThis.WebAssembly, hh.key) : Bh
     }
 
-    function uC(kk) {
-      if (Ne(kk)) return 5;
-      const ek = function(kk) {
-        const ek = Mk(sk, Bk, [kk]);
-        return null === ek ? kk : ek[1]
-      }(kk);
-      return Oe(ek) ? 4 : ge(kk) ? 3 : Ie(ek) ? function(kk) {
-        return Mk(Ve, he, [kk])
-      }(ek) ? -1 : ek === Ee ? 0 : 1 : 2
+    function WB(hh) {
+      if (Ab(hh)) return 5;
+      const bh = function(hh) {
+        const bh = ah(ch, Mh, [hh]);
+        return null === bh ? hh : bh[1]
+      }(hh);
+      return rb(bh) ? 4 : Ub(hh) ? 3 : Db(bh) ? function(hh) {
+        return ah(Rb, sb, [hh])
+      }(bh) ? -1 : bh === zb ? 0 : 1 : 2
     }
 
-    function KC() {
-      const kk = function() {
-        const kk = jk();
-        return lk === ck || lk === Ak ? (Mk = rk, bk = ak) : Mk = wk, kk
+    function TB() {
+      const hh = function() {
+        const hh = Nh();
+        return ih === Kh || ih === mh ? (ah = Sh, Jh = dh) : ah = Oh, hh
       }();
       try {
-        if (null === CC || !Ne(CC)) {
-          const kk = function() {
-            if (void 0 === Je) return null;
-            let kk = GC() ? null : "wh:wa";
-            const ek = ek => {
-              null !== ek && (null === kk || uC(ek) > uC(kk)) && (kk = ek)
+        if (null === bB || !Ab(bB)) {
+          const hh = function() {
+            if (void 0 === tb) return null;
+            let hh = ZB() ? null : "wh:wa";
+            const bh = bh => {
+              null !== bh && (null === hh || WB(bh) > WB(hh)) && (hh = bh)
             };
-            for (let Ck = 0; Ck < pe.length; Ck++) {
-              const kk = pe[Ck];
-              void 0 === kk || VC(kk) || ek(YC(kk))
+            for (let Bh = 0; Bh < Yb.length; Bh++) {
+              const hh = Yb[Bh];
+              void 0 === hh || RB(hh) || bh(nB(hh))
             }
-            ek((0, ee.r)());
-            for (let Ck = 0; Ck < be.length; Ck++) {
-              const kk = be[Ck];
-              void 0 === kk || VC(kk) || ek(je(kk))
+            bh((0, hb.n)());
+            for (let Bh = 0; Bh < Jb.length; Bh++) {
+              const hh = Jb[Bh];
+              void 0 === hh || RB(hh) || bh(Nb(hh))
             }
-            return kk
+            return hh
           }();
-          (null === CC || null !== kk && uC(kk) > uC(CC)) && (CC = kk)
+          (null === bB || null !== hh && WB(hh) > WB(bB)) && (bB = hh)
         }
       } finally {
-        zk(kk)
+        Fh(hh)
       }
     }
 
-    function QC(kk, ek) {
-      if ("load" === ek) return void(XC ??= Ce(kk, ek));
-      const Ck = Ce(kk, ek);
-      for (let Xk = 0; Xk < oC; Xk++)
-        if (SC[Xk] === Ck) return;
-      oC < wC && (SC[oC++] = Ck)
+    function HB(hh, bh) {
+      if ("load" === bh) return void(BB ??= bb(hh, bh));
+      const Bh = bb(hh, bh);
+      for (let xh = 0; xh < VB; xh++)
+        if (xB[xh] === Bh) return;
+      VB < OB && (xB[VB++] = Bh)
     }
 
-    function JC() {
-      let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== XC) return XC;
-      if (kk && KC(), null !== CC) return CC;
-      if (void 0 === Je) return "wn:unsupported";
-      const ek = (0, Xk.l)();
-      return null === ek ? function(kk) {
-        if (0 === oC) return null;
-        if (kk || null === TC) {
-          let kk = 0;
+    function tB() {
+      let hh = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== BB) return BB;
+      if (hh && TB(), null !== bB) return bB;
+      if (void 0 === tb) return "wn:unsupported";
+      const bh = (0, xh.l)();
+      return null === bh ? function(hh) {
+        if (0 === VB) return null;
+        if (hh || null === kB) {
+          let hh = 0;
           try {
-            kk = (Qe() / iC | 0) % oC
+            hh = (Hb() / vB | 0) % VB
           } catch {}
-          TC = SC[kk] ?? SC[0]
+          kB = xB[hh] ?? xB[0]
         }
-        return TC
-      }(kk) : `wn:${ek}`
+        return kB
+      }(hh) : `wn:${bh}`
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

@@ -1,12 +1,12 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  40283: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Xk
+  39936: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => xh
     });
-    const Xk = 10
+    const xh = 10
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

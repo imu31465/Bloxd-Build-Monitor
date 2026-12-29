@@ -1,90 +1,90 @@
 export const id = 179;
 export const ids = [179];
 export const modules = {
-  43715: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      getBlockFaces: () => uk,
-      getBlockTextureUrl: () => Kk,
-      getIngameIconUrl: () => Pk,
-      getItemIconUrl: () => Jk,
-      getItemTextureUrl: () => Qk,
-      getParticleTextureUrl: () => xk
+  43419: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      getBlockFaces: () => Wh,
+      getBlockTextureUrl: () => Th,
+      getIngameIconUrl: () => fh,
+      getItemIconUrl: () => th,
+      getItemTextureUrl: () => Hh,
+      getParticleTextureUrl: () => Xh
     });
-    var Xk = Ck(10643),
-      Sk = Ck(10561),
-      Tk = Ck(14342),
-      wk = Ck(6779);
-    const ik = new Set,
-      Gk = new Set;
-    let Vk = null;
+    var xh = Bh(10368),
+      Vh = Bh(10283),
+      kh = Bh(14200),
+      Oh = Bh(6658);
+    const vh = new Set,
+      Zh = new Set;
+    let Rh = null;
 
-    function Yk(kk) {
-      ik.has(kk) || (ik.add(kk), Gk.add(kk), Vk ??= setTimeout((() => {
-        console.warn(`Default textures: no default texture for ${Gk.size} names`, [...Gk]), Gk.clear(), Vk = null
+    function nh(hh) {
+      vh.has(hh) || (vh.add(hh), Zh.add(hh), Rh ??= setTimeout((() => {
+        console.warn(`Default textures: no default texture for ${Zh.size} names`, [...Zh]), Zh.clear(), Rh = null
       }), 1e3))
     }
 
-    function dk(kk, ek) {
+    function oh(hh, bh) {
       try {
-        return (0, Tk.getDefaultTexture)(kk, ek).url
+        return (0, kh.getDefaultTexture)(hh, bh).url
       } catch {
-        return Yk(kk), null
+        return nh(hh), null
       }
     }
 
-    function uk(kk) {
-      var ek, Ck;
-      const Tk = Sk.e[kk];
-      if (!Tk || Tk.itemTexture || !Tk.textureInfo) return null;
+    function Wh(hh) {
+      var bh, Bh;
+      const kh = Vh.f[hh];
+      if (!kh || kh.itemTexture || !kh.textureInfo) return null;
       const {
-        textureInfo: ik,
-        texturePerSide: Gk
-      } = Tk, Vk = kk => {
-        return "string" === typeof(ek = Gk && Array.isArray(ik) ? ik[Gk[kk]] : ik) ? dk(ek, wk.c.BLOCK) : ek && "object" === typeof ek && "animTextures" in ek ? dk((0, Xk.g)(ek), wk.c.BLOCK) : null;
-        var ek
-      }, Yk = Vk(2);
-      return Yk ? {
-        top: Yk,
-        left: null !== (ek = Vk(4)) && void 0 !== ek ? ek : Yk,
-        right: null !== (Ck = Vk(0)) && void 0 !== Ck ? Ck : Yk
+        textureInfo: vh,
+        texturePerSide: Zh
+      } = kh, Rh = hh => {
+        return "string" === typeof(bh = Zh && Array.isArray(vh) ? vh[Zh[hh]] : vh) ? oh(bh, Oh.i.BLOCK) : bh && "object" === typeof bh && "animTextures" in bh ? oh((0, xh.g)(bh), Oh.i.BLOCK) : null;
+        var bh
+      }, nh = Rh(2);
+      return nh ? {
+        top: nh,
+        left: null !== (bh = Rh(4)) && void 0 !== bh ? bh : nh,
+        right: null !== (Bh = Rh(0)) && void 0 !== Bh ? Bh : nh
       } : null
     }
 
-    function Kk(kk) {
-      return dk(kk.replace(/\.png$/, ""), wk.c.BLOCK)
+    function Th(hh) {
+      return oh(hh.replace(/\.png$/, ""), Oh.i.BLOCK)
     }
 
-    function Qk(kk) {
-      var ek;
-      const Ck = Sk.e[kk];
-      return dk(null !== (ek = null === Ck || void 0 === Ck ? void 0 : Ck.itemTexture) && void 0 !== ek ? ek : "string" === typeof(null === Ck || void 0 === Ck ? void 0 : Ck.textureInfo) ? Ck.textureInfo : kk, wk.c.ITEM)
+    function Hh(hh) {
+      var bh;
+      const Bh = Vh.f[hh];
+      return oh(null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.itemTexture) && void 0 !== bh ? bh : "string" === typeof(null === Bh || void 0 === Bh ? void 0 : Bh.textureInfo) ? Bh.textureInfo : hh, Oh.i.ITEM)
     }
 
-    function Jk(kk) {
-      var ek, Ck;
-      return Sk.e[kk] ? null !== (ek = null === (Ck = uk(kk)) || void 0 === Ck ? void 0 : Ck.top) && void 0 !== ek ? ek : Qk(kk) : null
+    function th(hh) {
+      var bh, Bh;
+      return Vh.f[hh] ? null !== (bh = null === (Bh = Wh(hh)) || void 0 === Bh ? void 0 : Bh.top) && void 0 !== bh ? bh : Hh(hh) : null
     }
 
-    function Pk(kk) {
-      return dk(kk, wk.c.ICON)
+    function fh(hh) {
+      return oh(hh, Oh.i.ICON)
     }
 
-    function xk(kk) {
+    function Xh(hh) {
       try {
         return Object(function() {
-          var kk = new Error("Cannot find module 'undefined'");
-          throw kk.code = "MODULE_NOT_FOUND", kk
+          var hh = new Error("Cannot find module 'undefined'");
+          throw hh.code = "MODULE_NOT_FOUND", hh
         }())
       } catch {
-        return Yk(kk), null
+        return nh(hh), null
       }
     }
   },
-  10709: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Xk
+  10438: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => xh
     });
-    const Xk = {
+    const xh = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -246,4 +246,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

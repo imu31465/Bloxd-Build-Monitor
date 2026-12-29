@@ -1,42 +1,42 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  11033: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      B: () => qk,
-      C: () => ak,
-      D: () => bk,
-      H: () => Ak,
-      L: () => Rk,
-      O: () => lk,
-      Q: () => rk,
-      T: () => pk,
-      e: () => ck,
-      i: () => Qk,
-      j: () => nk,
-      l: () => Jk,
-      m: () => Uk,
-      o: () => xk,
-      q: () => Pk,
-      t: () => Zk,
-      w: () => yk,
-      y: () => fk
+  10738: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      A: () => Ih,
+      B: () => dh,
+      D: () => Jh,
+      F: () => mh,
+      H: () => Ch,
+      K: () => ih,
+      L: () => Sh,
+      O: () => Yh,
+      c: () => Kh,
+      f: () => Hh,
+      j: () => Qh,
+      l: () => th,
+      m: () => lh,
+      o: () => Xh,
+      p: () => fh,
+      t: () => ph,
+      u: () => wh,
+      w: () => Lh
     });
-    var Xk = Ck(156),
-      Sk = Ck(145),
-      Tk = Ck(417),
-      wk = Ck(10978),
-      ik = Ck(132),
-      Gk = Ck(135),
-      Vk = Ck(10965),
-      Yk = Ck(10942),
-      dk = Ck(10953);
-    const uk = {
+    var xh = Bh(133),
+      Vh = Bh(119),
+      kh = Bh(395),
+      Oh = Bh(10690),
+      vh = Bh(101),
+      Zh = Bh(104),
+      Rh = Bh(10686),
+      nh = Bh(10657),
+      oh = Bh(10673);
+    const Wh = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      Kk = {
+      Th = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -49,233 +49,233 @@ export const modules = {
         }
       };
 
-    function Qk(kk) {
-      const ek = null === kk.team ? void 0 : (0, Xk.kb)(kk.team),
-        Ck = void 0 === ek ? null : (0, dk.c)(ek);
+    function Hh(hh) {
+      const bh = null === hh.team ? void 0 : (0, xh.db)(hh.team),
+        Bh = void 0 === bh ? null : (0, oh.e)(bh);
       return {
-        result: kk.result,
-        resultKey: null === kk.result ? null : uk[kk.result],
-        teamColour: Ck,
-        teamName: null === Ck ? null : kk.team,
-        place: kk.left ? null : kk.place,
-        kd: (Tk = kk.kills, wk = kk.deaths, null === Tk || null === wk ? null : {
-          kills: Tk,
-          deaths: wk,
-          ratio: 0 === wk ? 0 === Tk ? "0.00" : null : (Tk / wk).toFixed(2)
+        result: hh.result,
+        resultKey: null === hh.result ? null : Wh[hh.result],
+        teamColour: Bh,
+        teamName: null === Bh ? null : hh.team,
+        place: hh.left ? null : hh.place,
+        kd: (kh = hh.kills, Oh = hh.deaths, null === kh || null === Oh ? null : {
+          kills: kh,
+          deaths: Oh,
+          ratio: 0 === Oh ? 0 === kh ? "0.00" : null : (kh / Oh).toFixed(2)
         }),
-        stats: kk.stats.flatMap((kk => {
-          const ek = (0, Sk.e)(Kk, kk.key);
-          return void 0 === ek ? [] : [{
-            key: kk.key,
-            value: kk.value,
-            ...ek
+        stats: hh.stats.flatMap((hh => {
+          const bh = (0, Vh.c)(Th, hh.key);
+          return void 0 === bh ? [] : [{
+            key: hh.key,
+            value: hh.value,
+            ...bh
           }]
         })),
-        award: kk.award,
-        potg: null !== kk.potgEntityId,
-        saved: kk.saved,
-        left: kk.left
+        award: hh.award,
+        potg: null !== hh.potgEntityId,
+        saved: hh.saved,
+        left: hh.left
       };
-      var Tk, wk
+      var kh, Oh
     }
 
-    function Jk(kk) {
-      return Array.isArray(null === kk || void 0 === kk ? void 0 : kk.entries)
+    function th(hh) {
+      return Array.isArray(null === hh || void 0 === hh ? void 0 : hh.entries)
     }
 
-    function Pk(kk) {
-      const ek = kk,
-        Ck = null === ek || void 0 === ek ? void 0 : ek.report;
-      return void 0 !== (null === ek || void 0 === ek ? void 0 : ek.potg) && [null === Ck || void 0 === Ck ? void 0 : Ck.players, null === Ck || void 0 === Ck ? void 0 : Ck.winnerIndices, null === Ck || void 0 === Ck ? void 0 : Ck.svpIndices, null === Ck || void 0 === Ck ? void 0 : Ck.columns, null === Ck || void 0 === Ck ? void 0 : Ck.advanced].every((kk => Array.isArray(kk)))
+    function fh(hh) {
+      const bh = hh,
+        Bh = null === bh || void 0 === bh ? void 0 : bh.report;
+      return void 0 !== (null === bh || void 0 === bh ? void 0 : bh.potg) && [null === Bh || void 0 === Bh ? void 0 : Bh.players, null === Bh || void 0 === Bh ? void 0 : Bh.winnerIndices, null === Bh || void 0 === Bh ? void 0 : Bh.svpIndices, null === Bh || void 0 === Bh ? void 0 : Bh.columns, null === Bh || void 0 === Bh ? void 0 : Bh.advanced].every((hh => Array.isArray(hh)))
     }
 
-    function xk(kk) {
-      return kk instanceof Tk.b && 435 === kk.httpCode && (0, wk.f)(kk.responseBody)
+    function Xh(hh) {
+      return hh instanceof kh.d && 435 === hh.httpCode && (0, Oh.j)(hh.responseBody)
     }
 
-    function ck(kk) {
-      const ek = Math.max(0, Math.round(kk / 1e3)),
-        Ck = Math.floor(ek / 3600),
-        Xk = Math.floor(ek % 3600 / 60),
-        Sk = String(ek % 60).padStart(2, "0");
-      return Ck > 0 ? `${Ck}:${String(Xk).padStart(2,"0")}:${Sk}` : `${Xk}:${Sk}`
+    function Kh(hh) {
+      const bh = Math.max(0, Math.round(hh / 1e3)),
+        Bh = Math.floor(bh / 3600),
+        xh = Math.floor(bh % 3600 / 60),
+        Vh = String(bh % 60).padStart(2, "0");
+      return Bh > 0 ? `${Bh}:${String(xh).padStart(2,"0")}:${Vh}` : `${xh}:${Vh}`
     }
 
-    function Ak(kk, ek, Ck) {
-      return (0, Xk.X)(kk, ek, Ck)
+    function mh(hh, bh, Bh) {
+      return (0, xh.R)(hh, bh, Bh)
     }
 
-    function yk(kk) {
-      var ek, Ck;
-      const Xk = Gk.b,
-        Tk = null !== (ek = (0, Sk.e)(Xk, kk)) && void 0 !== ek ? ek : (0, Sk.e)(Xk, kk.split("_")[0]);
-      return null !== (Ck = null === Tk || void 0 === Tk ? void 0 : Tk.title) && void 0 !== Ck ? Ck : null
+    function wh(hh) {
+      var bh, Bh;
+      const xh = Zh.e,
+        kh = null !== (bh = (0, Vh.c)(xh, hh)) && void 0 !== bh ? bh : (0, Vh.c)(xh, hh.split("_")[0]);
+      return null !== (Bh = null === kh || void 0 === kh ? void 0 : kh.title) && void 0 !== Bh ? Bh : null
     }
 
-    function Uk(kk, ek, Ck) {
-      return !ek && kk + wk.d < Ck
+    function lh(hh, bh, Bh) {
+      return !bh && hh + Oh.g < Bh
     }
 
-    function Rk(kk, ek) {
-      return null !== ek && void 0 !== ek ? ek : kk
+    function Ch(hh, bh) {
+      return null !== bh && void 0 !== bh ? bh : hh
     }
 
-    function lk(kk, ek, Ck) {
-      var Xk;
-      const Sk = null !== (Xk = Ck.saved.get(kk)) && void 0 !== Xk ? Xk : ek;
-      return null !== Sk && Ck.removed.has(Sk) ? null : Sk
+    function ih(hh, bh, Bh) {
+      var xh;
+      const Vh = null !== (xh = Bh.saved.get(hh)) && void 0 !== xh ? xh : bh;
+      return null !== Vh && Bh.removed.has(Vh) ? null : Vh
     }
 
-    function pk(kk, ek) {
-      const Ck = lk(kk.key, kk.savedKey, ek),
-        Xk = null !== Ck;
-      return Xk === kk.saved && Ck === kk.savedKey ? kk : {
-        ...kk,
-        saved: Xk,
-        savedKey: Ck
+    function Yh(hh, bh) {
+      const Bh = ih(hh.key, hh.savedKey, bh),
+        xh = null !== Bh;
+      return xh === hh.saved && Bh === hh.savedKey ? hh : {
+        ...hh,
+        saved: xh,
+        savedKey: Bh
       }
     }
 
-    function nk(kk) {
-      var ek;
-      const Ck = null === kk.viewerIndex || kk.viewerIndex === kk.ownerIndex ? void 0 : kk.report.players[kk.viewerIndex];
-      return (0, Yk.n)(kk.report, fk(kk), null !== (ek = null === Ck || void 0 === Ck ? void 0 : Ck.id) && void 0 !== ek ? ek : null)
+    function Qh(hh) {
+      var bh;
+      const Bh = null === hh.viewerIndex || hh.viewerIndex === hh.ownerIndex ? void 0 : hh.report.players[hh.viewerIndex];
+      return (0, nh.i)(hh.report, Lh(hh), null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.id) && void 0 !== bh ? bh : null)
     }
 
-    function fk(kk) {
-      var ek, Ck;
-      return null === kk.ownerIndex ? null : null !== (ek = null === (Ck = kk.report.players[kk.ownerIndex]) || void 0 === Ck ? void 0 : Ck.id) && void 0 !== ek ? ek : null
+    function Lh(hh) {
+      var bh, Bh;
+      return null === hh.ownerIndex ? null : null !== (bh = null === (Bh = hh.report.players[hh.ownerIndex]) || void 0 === Bh ? void 0 : Bh.id) && void 0 !== bh ? bh : null
     }
 
-    function Zk(kk) {
-      return null !== kk.potg && null !== kk.potg.playerIndex && kk.potg.playerIndex === kk.viewerIndex
+    function ph(hh) {
+      return null !== hh.potg && null !== hh.potg.playerIndex && hh.potg.playerIndex === hh.viewerIndex
     }
 
-    function ak(kk) {
-      var ek, Ck, Xk, Sk;
-      const Tk = null !== (ek = null === (Ck = kk.potg) || void 0 === Ck ? void 0 : Ck.playerIndex) && void 0 !== ek ? ek : null;
-      return null === Tk ? null : null !== (Xk = null === (Sk = kk.report.players[Tk]) || void 0 === Sk ? void 0 : Sk.name) && void 0 !== Xk ? Xk : null
+    function dh(hh) {
+      var bh, Bh, xh, Vh;
+      const kh = null !== (bh = null === (Bh = hh.potg) || void 0 === Bh ? void 0 : Bh.playerIndex) && void 0 !== bh ? bh : null;
+      return null === kh ? null : null !== (xh = null === (Vh = hh.report.players[kh]) || void 0 === Vh ? void 0 : Vh.name) && void 0 !== xh ? xh : null
     }
 
-    function qk(kk) {
-      var ek;
-      return null === kk.potg ? null : null !== (ek = Reflect.get(kk.potg, "entityId")) && void 0 !== ek ? ek : null
+    function Ih(hh) {
+      var bh;
+      return null === hh.potg ? null : null !== (bh = Reflect.get(hh.potg, "entityId")) && void 0 !== bh ? bh : null
     }
 
-    function bk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+    function Jh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
         from: "start",
         followEntityId: null
       };
-      return (0, Vk.e)((0, ik.d)(ek), (0, Vk.k)(kk, Ck))
+      return (0, Rh.e)((0, vh.d)(bh), (0, Rh.l)(hh, Bh))
     }
 
-    function rk(kk) {
-      return void 0 === kk.highlights || !0 === kk.savedMatchesHidden ? null : kk.highlights
+    function Sh(hh) {
+      return void 0 === hh.highlights || !0 === hh.savedMatchesHidden ? null : hh.highlights
     }
   },
-  11060: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Jk,
-      e: () => Pk
+  10773: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => th,
+      e: () => fh
     });
-    var Xk = Ck(62),
-      Sk = Ck(6258),
-      Tk = Ck(11040),
-      wk = Ck(2058),
-      ik = Ck(11033),
-      Gk = Ck(11044);
-    const Vk = {
-      save: Tk.l,
-      remove: Tk.i
+    var xh = Bh(52),
+      Vh = Bh(3800),
+      kh = Bh(10744),
+      Oh = Bh(1965),
+      vh = Bh(10738),
+      Zh = Bh(10750);
+    const Rh = {
+      save: kh.j,
+      remove: kh.g
     };
 
-    function Yk(kk) {
-      const ek = new Error(`Social answered with no ${kk}`);
-      return console.error(ek), ek
+    function nh(hh) {
+      const bh = new Error(`Social answered with no ${hh}`);
+      return console.error(bh), bh
     }
 
-    function dk() {
+    function oh() {
       return Promise.reject(new Error("No sample data in player builds"))
     }
-    const uk = [];
+    const Wh = [];
 
-    function Kk(kk) {
-      return "ok" in kk && kk.ok && uk.unshift(kk.clip), kk
+    function Th(hh) {
+      return "ok" in hh && hh.ok && Wh.unshift(hh.clip), hh
     }
-    const Qk = {
-      save: kk => dk().then((ek => ek.labMatchSaver().save(kk))).then(Kk),
-      remove: kk => dk().then((ek => ek.labMatchSaver().remove(kk))).then((ek => {
-        const Ck = uk.findIndex((ek => ek.clipId === kk));
-        return ek && Ck >= 0 && uk.splice(Ck, 1), ek
+    const Hh = {
+      save: hh => oh().then((bh => bh.labMatchSaver().save(hh))).then(Th),
+      remove: hh => oh().then((bh => bh.labMatchSaver().remove(hh))).then((bh => {
+        const Bh = Wh.findIndex((bh => bh.clipId === hh));
+        return bh && Bh >= 0 && Wh.splice(Bh, 1), bh
       }))
     };
 
-    function Jk(kk, ek, Ck, Xk) {
-      return Ck && Xk ? function() {
-        const kk = Date.now();
-        let ek = null;
-        const Ck = () => (ek ??= dk().then((ek => ek.labMatchHistorySource("matches", kk))), ek);
+    function th(hh, bh, Bh, xh) {
+      return Bh && xh ? function() {
+        const hh = Date.now();
+        let bh = null;
+        const Bh = () => (bh ??= oh().then((bh => bh.labMatchHistorySource("matches", hh))), bh);
         return {
-          getPage: (kk, ek) => Ck().then((Ck => Ck.getPage(kk, ek))),
-          getReport: kk => Ck().then((ek => ek.getReport(kk))),
-          saver: Qk
+          getPage: (hh, bh) => Bh().then((Bh => Bh.getPage(hh, bh))),
+          getReport: hh => Bh().then((bh => bh.getReport(hh))),
+          saver: Hh
         }
-      }() : function(kk, ek, Ck) {
+      }() : function(hh, bh, Bh) {
         return {
-          async getPage(Ck, Xk) {
-            const Sk = await wk.c.getMatchHistory(kk, ek, Ck, Xk);
-            if (!(0, ik.l)(Sk)) throw Yk("match history page");
-            return Sk
+          async getPage(Bh, xh) {
+            const Vh = await Oh.c.getMatchHistory(hh, bh, Bh, xh);
+            if (!(0, vh.l)(Vh)) throw nh("match history page");
+            return Vh
           },
-          async getReport(Xk) {
-            const Sk = await wk.c.getMatchReport(kk, Xk, Ck ? null : ek);
-            if (!(0, ik.q)(Sk)) throw Yk("match report");
-            return Sk
+          async getReport(xh) {
+            const Vh = await Oh.c.getMatchReport(hh, xh, Bh ? null : bh);
+            if (!(0, vh.p)(Vh)) throw nh("match report");
+            return Vh
           },
-          saver: Ck && (0, Gk.e)(kk.type) ? Vk : null
+          saver: Bh && (0, Zh.e)(hh.type) ? Rh : null
         }
-      }(kk, ek, Ck)
+      }(hh, bh, Bh)
     }
 
-    function Pk(kk, ek) {
-      const Ck = (0, Sk.f)("matchHistory") && kk,
-        [wk, ik] = (0, Xk.useState)(null),
-        Gk = (0, Tk.o)().version;
-      return (0, Xk.useEffect)((() => {
-        if (!Ck) return;
-        let kk = !1;
-        return dk().then((ek => {
-          kk || ik([...uk, ...ek.labSavedClips(Date.now())])
-        }), (kk => {
-          console.warn("Failed to load sample saved matches", kk)
+    function fh(hh, bh) {
+      const Bh = (0, Vh.d)("matchHistory") && hh,
+        [Oh, vh] = (0, xh.useState)(null),
+        Zh = (0, kh.n)().version;
+      return (0, xh.useEffect)((() => {
+        if (!Bh) return;
+        let hh = !1;
+        return oh().then((bh => {
+          hh || vh([...Wh, ...bh.labSavedClips(Date.now())])
+        }), (hh => {
+          console.warn("Failed to load sample saved matches", hh)
         })), () => {
-          kk = !0
+          hh = !0
         }
-      }), [Ck, Gk]), Ck ? {
-        clips: wk,
-        saver: Qk,
-        sample: Ck
+      }), [Bh, Zh]), Bh ? {
+        clips: Oh,
+        saver: Hh,
+        sample: Bh
       } : {
-        clips: ek,
-        saver: kk ? Vk : null,
-        sample: Ck
+        clips: bh,
+        saver: hh ? Rh : null,
+        sample: Bh
       }
     }
   },
-  11044: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Sk,
-      i: () => Tk
+  10750: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Vh,
+      g: () => kh
     });
-    var Xk = Ck(1205);
+    var xh = Bh(1167);
 
-    function Sk(kk) {
-      return null !== kk && kk !== Xk.e.ANONYMOUS
+    function Vh(hh) {
+      return null !== hh && hh !== xh.c.ANONYMOUS
     }
 
-    function Tk(kk) {
-      switch (kk) {
+    function kh(hh) {
+      switch (hh) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -315,48 +315,48 @@ export const modules = {
       }
     }
   },
-  11040: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Yk,
-      f: () => dk,
-      i: () => Gk,
-      l: () => ik,
-      o: () => uk
+  10744: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => nh,
+      e: () => oh,
+      g: () => Zh,
+      j: () => vh,
+      n: () => Wh
     });
-    var Xk = Ck(2058),
-      Sk = Ck(1420),
-      Tk = Ck(62),
-      wk = Ck(1631);
-    async function ik(kk) {
+    var xh = Bh(1965),
+      Vh = Bh(1391),
+      kh = Bh(52),
+      Oh = Bh(1587);
+    async function vh(hh) {
       try {
-        return await Xk.c.saveMatchHighlight(await Sk.userContextManager.getCurrentUserContext(), kk)
-      } catch (ek) {
-        return console.warn("Couldn't save the match", ek), {
+        return await xh.c.saveMatchHighlight(await Vh.userContextManager.getCurrentUserContext(), hh)
+      } catch (bh) {
+        return console.warn("Couldn't save the match", bh), {
           error: "failed"
         }
       }
     }
-    async function Gk(kk) {
+    async function Zh(hh) {
       try {
-        return await Xk.c.removeMatchHighlight(await Sk.userContextManager.getCurrentUserContext(), kk), !0
-      } catch (ek) {
-        return console.warn("Couldn't remove the saved match", ek), !1
+        return await xh.c.removeMatchHighlight(await Vh.userContextManager.getCurrentUserContext(), hh), !0
+      } catch (bh) {
+        return console.warn("Couldn't remove the saved match", bh), !1
       }
     }
-    const Vk = new class {
-      constructor(kk) {
-        this.value = kk, this.listeners = new wk.d
+    const Rh = new class {
+      constructor(hh) {
+        this.value = hh, this.listeners = new Oh.b
       }
       get() {
         return this.value
       }
-      set(kk) {
-        this.value = kk, this.listeners.forEach((kk => {
-          kk()
+      set(hh) {
+        this.value = hh, this.listeners.forEach((hh => {
+          hh()
         }))
       }
-      subscribe(kk) {
-        return this.listeners.add(kk)
+      subscribe(hh) {
+        return this.listeners.add(hh)
       }
     }({
       saved: new Map,
@@ -364,53 +364,53 @@ export const modules = {
       version: 0
     });
 
-    function Yk(kk, ek) {
+    function nh(hh, bh) {
       const {
-        saved: Ck,
-        removed: Xk,
-        version: Sk
-      } = Vk.get(), Tk = new Set(Xk);
-      Tk.delete(ek), Vk.set({
-        saved: new Map(Ck).set(kk, ek),
-        removed: Tk,
-        version: Sk + 1
+        saved: Bh,
+        removed: xh,
+        version: Vh
+      } = Rh.get(), kh = new Set(xh);
+      kh.delete(bh), Rh.set({
+        saved: new Map(Bh).set(hh, bh),
+        removed: kh,
+        version: Vh + 1
       })
     }
 
-    function dk(kk) {
+    function oh(hh) {
       const {
-        saved: ek,
-        removed: Ck,
-        version: Xk
-      } = Vk.get();
-      Vk.set({
-        saved: ek,
-        removed: new Set(Ck).add(kk),
-        version: Xk + 1
+        saved: bh,
+        removed: Bh,
+        version: xh
+      } = Rh.get();
+      Rh.set({
+        saved: bh,
+        removed: new Set(Bh).add(hh),
+        version: xh + 1
       })
     }
 
-    function uk() {
-      return function(kk) {
-        const [ek, Ck] = (0, Tk.useState)((() => kk.get()));
-        return (0, Tk.useEffect)((() => {
-          const ek = () => {
-            Ck((() => kk.get()))
+    function Wh() {
+      return function(hh) {
+        const [bh, Bh] = (0, kh.useState)((() => hh.get()));
+        return (0, kh.useEffect)((() => {
+          const bh = () => {
+            Bh((() => hh.get()))
           };
-          return ek(), kk.subscribe(ek)
-        }), [kk]), ek
-      }(Vk)
+          return bh(), hh.subscribe(bh)
+        }), [hh]), bh
+      }(Rh)
     }
   },
-  11054: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Sk,
-      d: () => Xk
+  10764: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Vh,
+      e: () => xh
     });
-    const Xk = 3,
-      Sk = 20
+    const xh = 3,
+      Vh = 20
   },
-  10929: () => {}
+  10645: () => {}
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

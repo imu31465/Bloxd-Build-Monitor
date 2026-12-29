@@ -1,80 +1,80 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  44960: (kk, ek, Ck) => {
-    function Xk(kk) {
-      return `hidden ${kk.changes} changes, ${Math.round(kk.hiddenMs)} ms`
+  44696: (hh, bh, Bh) => {
+    function xh(hh) {
+      return `hidden ${hh.changes} changes, ${Math.round(hh.hiddenMs)} ms`
     }
-    Ck.d(ek, {
-      c: () => Sk,
-      g: () => Xk
+    Bh.d(bh, {
+      e: () => Vh,
+      i: () => xh
     });
-    class Sk {
+    class Vh {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(kk) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = kk : this.hiddenSinceMs >= 0 && (this.hiddenMs += kk - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(hh) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = hh : this.hiddenSinceMs >= 0 && (this.hiddenMs += hh - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(kk) {
+      totals(hh) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? kk - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? hh - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  44964: (kk, ek, Ck) => {
-    function Xk(kk) {
-      return "string" === typeof kk ? kk : kk.key
+  44698: (hh, bh, Bh) => {
+    function xh(hh) {
+      return "string" === typeof hh ? hh : hh.key
     }
-    Ck.d(ek, {
-      c: () => Sk,
-      d: () => Xk
+    Bh.d(bh, {
+      c: () => Vh,
+      g: () => xh
     });
-    class Sk {
-      constructor(kk, ek) {
-        this.layout = ek, this.layers = new Map;
-        const Ck = kk.split("\n"),
-          Xk = ek.imagesPerAtlas.reduce(((kk, ek) => kk + ek), 0);
-        Ck.length === Xk && ek.blockAtlasUrls.length === ek.imagesPerAtlas.length ? Ck.forEach(((kk, ek) => {
-          this.layers.set(kk, ek)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${Ck.length} texture names for the built atlas's ${Xk} layers`)
+    class Vh {
+      constructor(hh, bh) {
+        this.layout = bh, this.layers = new Map;
+        const Bh = hh.split("\n"),
+          xh = bh.imagesPerAtlas.reduce(((hh, bh) => hh + bh), 0);
+        Bh.length === xh && bh.blockAtlasUrls.length === bh.imagesPerAtlas.length ? Bh.forEach(((hh, bh) => {
+          this.layers.set(hh, bh)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${Bh.length} texture names for the built atlas's ${xh} layers`)
       }
-      cell(kk, ek) {
-        const Ck = this.layers.get(kk);
-        if (void 0 === Ck) return null;
+      cell(hh, bh) {
+        const Bh = this.layers.get(hh);
+        if (void 0 === Bh) return null;
         const {
-          blockAtlasUrls: Xk,
-          imagesPerAtlas: Sk,
-          blockAtlasWidth: Tk
+          blockAtlasUrls: xh,
+          imagesPerAtlas: Vh,
+          blockAtlasWidth: kh
         } = this.layout;
-        let wk = 0,
-          ik = Ck;
-        for (; ik >= Sk[wk];) ik -= Sk[wk], wk++;
+        let Oh = 0,
+          vh = Bh;
+        for (; vh >= Vh[Oh];) vh -= Vh[Oh], Oh++;
         return {
-          key: `atlas:${Ck}`,
-          sheetUrl: Xk[wk],
-          top: ik * Tk,
-          size: Tk,
-          fileUrl: ek
+          key: `atlas:${Bh}`,
+          sheetUrl: xh[Oh],
+          top: vh * kh,
+          size: kh,
+          fileUrl: bh
         }
       }
     }
   },
-  44972: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Qk,
-      f: () => Kk,
-      g: () => Yk,
-      j: () => dk,
-      m: () => Gk,
-      o: () => Vk,
-      r: () => ik
+  44703: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Hh,
+      c: () => Th,
+      g: () => nh,
+      i: () => oh,
+      k: () => Zh,
+      o: () => Rh,
+      r: () => vh
     });
-    var Xk = Ck(2417),
-      Sk = Ck(26);
-    const Tk = {
+    var xh = Bh(2275),
+      Vh = Bh(23);
+    const kh = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -87,418 +87,418 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function wk() {
-      return (0, Xk.n)("frame")
+    function Oh() {
+      return (0, xh.m)("frame")
     }
 
-    function ik(kk, ek) {
-      if (!wk()) return ek();
-      const Ck = performance.now();
+    function vh(hh, bh) {
+      if (!Oh()) return bh();
+      const Bh = performance.now();
       try {
-        return ek()
+        return bh()
       } finally {
-        const ek = performance.now() - Ck;
-        Tk[kk] += ek, Tk.maxMs = Math.max(Tk.maxMs, ek)
+        const bh = performance.now() - Bh;
+        kh[hh] += bh, kh.maxMs = Math.max(kh.maxMs, bh)
       }
     }
 
-    function Gk(kk) {
-      wk() && (kk ? Tk.modelPageDraws++ : Tk.pageDraws++)
+    function Zh(hh) {
+      Oh() && (hh ? kh.modelPageDraws++ : kh.pageDraws++)
     }
 
-    function Vk() {
-      wk() && Tk.workerDraws++
+    function Rh() {
+      Oh() && kh.workerDraws++
     }
 
-    function Yk() {
-      wk() && Tk.workerAskedMs < 0 && (Tk.workerAskedMs = performance.now())
+    function nh() {
+      Oh() && kh.workerAskedMs < 0 && (kh.workerAskedMs = performance.now())
     }
 
-    function dk() {
-      wk() && Tk.workerStartedMs < 0 && (Tk.workerStartedMs = performance.now())
+    function oh() {
+      Oh() && kh.workerStartedMs < 0 && (kh.workerStartedMs = performance.now())
     }
-    let uk = null;
+    let Wh = null;
 
-    function Kk() {
-      return uk
+    function Th() {
+      return Wh
     }
 
-    function Qk() {
+    function Hh() {
       return {
-        ...Tk
+        ...kh
       }
     }
-    Sk.k.subscribe("gameJoined", (() => {
-      wk() && (Tk.maxMs = 0, uk = {
-        atJoin: Qk(),
+    Vh.i.subscribe("gameJoined", (() => {
+      Oh() && (kh.maxMs = 0, Wh = {
+        atJoin: Hh(),
         joinedMs: performance.now()
       })
     }))
   },
-  44950: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => vk,
-      h: () => mk,
-      i: () => Lk,
-      k: () => Mk,
-      n: () => Hk,
-      o: () => qk,
-      p: () => bk,
-      q: () => jk
+  44691: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => yh,
+      g: () => Ph,
+      j: () => gh,
+      k: () => ah,
+      m: () => Gh,
+      p: () => Ih,
+      t: () => Jh,
+      w: () => Nh
     });
-    var Xk = Ck(795),
-      Sk = Ck(116);
-    const Tk = new(Ck(42298).d)(new URL(Ck.p + Ck.u(2), Ck.b), {
+    var xh = Bh(790),
+      Vh = Bh(87);
+    const kh = new(Bh(42054).b)(new URL(Bh.p + Bh.u(2), Bh.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var wk = Ck(44956),
-      ik = Ck(1152),
-      Gk = Ck(3202),
-      Vk = Ck(44964),
-      Yk = Ck(44972);
-    const dk = 1e4,
-      uk = 3e4,
-      Kk = 2e3,
-      Qk = 1e4;
-    let Jk = null,
-      Pk = null,
-      xk = null,
-      ck = 0,
-      Ak = !1,
-      yk = 0,
-      Uk = null,
-      Rk = -1;
-    const lk = new Map;
-    let pk = null;
-    const nk = new Map,
-      fk = new Map,
-      Zk = new Map,
-      ak = new Map;
+    var Oh = Bh(44694),
+      vh = Bh(1093),
+      Zh = Bh(3058),
+      Rh = Bh(44698),
+      nh = Bh(44703);
+    const oh = 1e4,
+      Wh = 3e4,
+      Th = 2e3,
+      Hh = 1e4;
+    let th = null,
+      fh = null,
+      Xh = null,
+      Kh = 0,
+      mh = !1,
+      wh = 0,
+      lh = null,
+      Ch = -1;
+    const ih = new Map;
+    let Yh = null;
+    const Qh = new Map,
+      Lh = new Map,
+      ph = new Map,
+      dh = new Map;
 
-    function qk(kk) {
-      const ek = new Promise(((ek, Ck) => {
-        const Xk = new Image;
-        Xk.crossOrigin = "anonymous", Xk.fetchPriority = "high", Xk.onload = () => {
-          ek(Xk)
-        }, Xk.onerror = () => {
-          Ck(new Error(`A block icon's texture did not load: ${kk.slice(0,100)}`))
-        }, Xk.src = kk
+    function Ih(hh) {
+      const bh = new Promise(((bh, Bh) => {
+        const xh = new Image;
+        xh.crossOrigin = "anonymous", xh.fetchPriority = "high", xh.onload = () => {
+          bh(xh)
+        }, xh.onerror = () => {
+          Bh(new Error(`A block icon's texture did not load: ${hh.slice(0,100)}`))
+        }, xh.src = hh
       }));
-      return (0, Gk.f)(ek)
+      return (0, Zh.d)(bh)
     }
 
-    function bk(kk) {
-      let ek = ak.get(kk);
-      if (void 0 === ek) {
-        ek = (0, ik.g)(qk(kk), Qk, "the block atlas sheet timed out"), ak.set(kk, ek);
-        const Ck = () => {
-          ak.delete(kk)
+    function Jh(hh) {
+      let bh = dh.get(hh);
+      if (void 0 === bh) {
+        bh = (0, vh.k)(Ih(hh), Hh, "the block atlas sheet timed out"), dh.set(hh, bh);
+        const Bh = () => {
+          dh.delete(hh)
         };
-        ek.then(Ck, Ck)
+        bh.then(Bh, Bh)
       }
-      return ek
+      return bh
     }
 
-    function rk(kk) {
-      var ek, Ck;
-      Ak || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${kk}`), Ak = !0, null === (ek = Jk) || void 0 === ek || ek.terminate(), Jk = null, Pk = null, nk.clear(), Zk.clear(), fk.clear();
+    function Sh(hh) {
+      var bh, Bh;
+      mh || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${hh}`), mh = !0, null === (bh = th) || void 0 === bh || bh.terminate(), th = null, fh = null, Qh.clear(), ph.clear(), Lh.clear();
       for (const {
-          answer: Xk
+          answer: xh
         }
-        of lk.values()) Xk(null);
-      lk.clear(), null === (Ck = pk) || void 0 === Ck || Ck()
+        of ih.values()) xh(null);
+      ih.clear(), null === (Bh = Yh) || void 0 === Bh || Bh()
     }
 
-    function Mk() {
-      return null !== Pk
+    function ah() {
+      return null !== fh
     }
 
-    function jk() {
-      return (0, Yk.g)(), xk ??= async function() {
+    function Nh() {
+      return (0, nh.g)(), Xh ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === Xk.c.ios_icon_worker_v1 && (0, Sk.isWebKit)()) return;
-        const kk = performance.now();
-        Uk = kk;
+        if ("page" === xh.d.ios_icon_worker_v1 && (0, Vh.isWebKit)()) return;
+        const hh = performance.now();
+        lh = hh;
         try {
-          Jk = await async function() {
-            return await Tk.ready(), Tk.start()
+          th = await async function() {
+            return await kh.ready(), kh.start()
           }()
-        } catch (Vk) {
-          return void rk(`did not start (${String(Vk)})`)
+        } catch (Rh) {
+          return void Sh(`did not start (${String(Rh)})`)
         }
-        let ek = () => {};
-        const Ck = new Promise((kk => {
-          ek = kk
+        let bh = () => {};
+        const Bh = new Promise((hh => {
+          bh = hh
         }));
-        Jk.onmessage = Ck => {
+        th.onmessage = Bh => {
           let {
-            data: Xk
-          } = Ck;
-          if ("started" === Xk.type) Pk = Jk, Rk = performance.now() - kk, (0, Yk.j)(), ek();
-          else if ("failed" === Xk.type) rk(`failed a draw (${Xk.message})`);
+            data: xh
+          } = Bh;
+          if ("started" === xh.type) fh = th, Ch = performance.now() - hh, (0, nh.i)(), bh();
+          else if ("failed" === xh.type) Sh(`failed a draw (${xh.message})`);
           else {
-            var Sk;
-            const kk = lk.get(Xk.id);
-            kk && (kk.icon && ((0, wk.g)(Xk.id), (0, Yk.o)()), kk.answer(Xk), lk.delete(Xk.id)), null === (Sk = pk) || void 0 === Sk || Sk()
+            var Vh;
+            const hh = ih.get(xh.id);
+            hh && (hh.icon && ((0, Oh.g)(xh.id), (0, nh.o)()), hh.answer(xh), ih.delete(xh.id)), null === (Vh = Yh) || void 0 === Vh || Vh()
           }
-        }, Jk.onerror = kk => {
-          kk.preventDefault(), rk(`stopped (${kk.message||"its script did not load or run"})`), ek()
+        }, th.onerror = hh => {
+          hh.preventDefault(), Sh(`stopped (${hh.message||"its script did not load or run"})`), bh()
         };
-        const Gk = `did not start in ${uk/1e3} s`;
-        await (0, ik.g)(Ck, uk, Gk).catch((() => {
-          rk(Gk)
+        const Zh = `did not start in ${Wh/1e3} s`;
+        await (0, vh.k)(Bh, Wh, Zh).catch((() => {
+          Sh(Zh)
         }))
-      }(), xk
+      }(), Xh
     }
 
-    function Lk() {
-      return Ak ? {
+    function gh() {
+      return mh ? {
         worker: "stopped",
-        workerStartMs: Rk
-      } : null !== Pk ? {
+        workerStartMs: Ch
+      } : null !== fh ? {
         worker: "started",
-        workerStartMs: Rk
-      } : null !== Uk ? {
+        workerStartMs: Ch
+      } : null !== lh ? {
         worker: "starting",
-        workerStartMs: performance.now() - Uk
+        workerStartMs: performance.now() - lh
       } : {
         worker: "none",
-        workerStartMs: Rk
+        workerStartMs: Ch
       }
     }
 
-    function zk() {
-      if (null !== pk || 0 === lk.size) return;
-      const kk = new Promise((kk => {
-          pk = kk
+    function Fh() {
+      if (null !== Yh || 0 === ih.size) return;
+      const hh = new Promise((hh => {
+          Yh = hh
         })),
-        ek = `did not answer in ${dk/1e3} s`;
-      (0, ik.g)(kk, dk, ek).then((() => {
-        pk = null, zk()
+        bh = `did not answer in ${oh/1e3} s`;
+      (0, vh.k)(hh, oh, bh).then((() => {
+        Yh = null, Fh()
       }), (() => {
-        pk = null, rk(ek)
+        Yh = null, Sh(bh)
       }))
     }
 
-    function hk(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      kk.postMessage(ek, Ck)
+    function sh(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      hh.postMessage(bh, Bh)
     }
 
-    function Dk(kk, ek, Ck) {
-      let Xk = kk.get(ek);
-      return void 0 === Xk && (Xk = Ck(), Xk.catch((() => {
-        kk.get(ek) === Xk && kk.delete(ek)
-      })), kk.set(ek, Xk)), Xk
+    function qh(hh, bh, Bh) {
+      let xh = hh.get(bh);
+      return void 0 === xh && (xh = Bh(), xh.catch((() => {
+        hh.get(bh) === xh && hh.delete(bh)
+      })), hh.set(bh, xh)), xh
     }
-    async function Ek(kk, ek, Ck) {
+    async function zh(hh, bh, Bh) {
       try {
-        const Xk = await createImageBitmap(ek);
-        hk(kk, Ck(Xk), [Xk])
-      } catch (Xk) {
-        rk(`could not take an image (${String(Xk)})`)
+        const xh = await createImageBitmap(bh);
+        sh(hh, Bh(xh), [xh])
+      } catch (xh) {
+        Sh(`could not take an image (${String(xh)})`)
       }
     }
 
-    function sk(kk, ek) {
-      const Ck = (0, Vk.d)(ek);
-      return Dk(nk, Ck, (async () => {
-        if ("string" !== typeof ek) try {
+    function ch(hh, bh) {
+      const Bh = (0, Rh.g)(bh);
+      return qh(Qh, Bh, (async () => {
+        if ("string" !== typeof bh) try {
           return void await
-          function(kk, ek) {
+          function(hh, bh) {
             let {
-              sheetUrl: Ck,
-              key: Xk,
-              top: Sk,
-              size: Tk
-            } = ek, wk = Zk.get(Ck);
-            if (void 0 === wk) {
-              const ek = [];
-              wk = {
-                cells: ek,
-                sent: Ik(kk, Ck, ek)
-              }, Zk.set(Ck, wk)
+              sheetUrl: Bh,
+              key: xh,
+              top: Vh,
+              size: kh
+            } = bh, Oh = ph.get(Bh);
+            if (void 0 === Oh) {
+              const bh = [];
+              Oh = {
+                cells: bh,
+                sent: Dh(hh, Bh, bh)
+              }, ph.set(Bh, Oh)
             }
-            return wk.cells.push({
-              key: Xk,
-              top: Sk,
-              size: Tk
-            }), wk.sent
-          }(kk, ek)
+            return Oh.cells.push({
+              key: xh,
+              top: Vh,
+              size: kh
+            }), Oh.sent
+          }(hh, bh)
         } catch {}
-        const Xk = await qk("string" === typeof ek ? ek : ek.fileUrl);
-        await Ek(kk, Xk, (kk => ({
+        const xh = await Ih("string" === typeof bh ? bh : bh.fileUrl);
+        await zh(hh, xh, (hh => ({
           type: "texture",
-          key: Ck,
-          bitmap: kk
+          key: Bh,
+          bitmap: hh
         })))
       }))
     }
-    async function Ik(kk, ek, Ck) {
+    async function Dh(hh, bh, Bh) {
       try {
-        const Xk = await createImageBitmap(await bk(ek));
-        hk(kk, {
+        const xh = await createImageBitmap(await Jh(bh));
+        sh(hh, {
           type: "sheet",
-          bitmap: Xk,
-          cells: Ck
-        }, [Xk])
+          bitmap: xh,
+          cells: Bh
+        }, [xh])
       } finally {
-        Zk.delete(ek)
+        ph.delete(bh)
       }
     }
-    async function tk(kk, ek) {
-      jk();
-      const Ck = Pk;
-      if (null === Ck) return null;
-      if (await kk(Ck), Pk !== Ck) return null;
-      const Xk = await Wk(Ck, ek);
-      return "drawn" === (null === Xk || void 0 === Xk ? void 0 : Xk.type) ? Xk.url : null
+    async function jh(hh, bh) {
+      Nh();
+      const Bh = fh;
+      if (null === Bh) return null;
+      if (await hh(Bh), fh !== Bh) return null;
+      const xh = await eh(Bh, bh);
+      return "drawn" === (null === xh || void 0 === xh ? void 0 : xh.type) ? xh.url : null
     }
 
-    function Wk(kk, ek, Ck) {
-      const Xk = ++yk;
-      return new Promise((Sk => {
-        const Tk = ek(Xk);
-        lk.set(Xk, {
-          icon: "draw" === Tk.type || "drawModel" === Tk.type,
-          answer: Sk
-        }), hk(kk, Tk, Ck), zk()
+    function eh(hh, bh, Bh) {
+      const xh = ++wh;
+      return new Promise((Vh => {
+        const kh = bh(xh);
+        ih.set(xh, {
+          icon: "draw" === kh.type || "drawModel" === kh.type,
+          answer: Vh
+        }), sh(hh, kh, Bh), Fh()
       }))
     }
-    async function Hk(kk, ek, Ck) {
-      let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const Sk = jk();
-      if (Ak) return "no_worker";
-      if (ck > 0) return "late";
-      let Tk = !1;
-      const Gk = (async () => {
-        var ik;
-        if (null === Pk && await Sk, null === Pk || Tk) return "no_worker";
-        const Gk = kk.slice();
-        if ((0, wk.i)(), null !== Xk) {
-          const kk = [...lk.values()].filter((kk => {
+    async function Gh(hh, bh, Bh) {
+      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const Vh = Nh();
+      if (mh) return "no_worker";
+      if (Kh > 0) return "late";
+      let kh = !1;
+      const Zh = (async () => {
+        var vh;
+        if (null === fh && await Vh, null === fh || kh) return "no_worker";
+        const Zh = hh.slice();
+        if ((0, Oh.h)(), null !== xh) {
+          const hh = [...ih.values()].filter((hh => {
             let {
-              icon: ek
-            } = kk;
-            return ek
+              icon: bh
+            } = hh;
+            return bh
           })).length;
-          Xk.markSent(yk, kk, lk.size - kk)
+          xh.markSent(wh, hh, ih.size - hh)
         }
-        const Vk = await Wk(Pk, (kk => ({
+        const Rh = await eh(fh, (hh => ({
           type: "levels",
-          id: kk,
-          png: Gk,
-          flipY: ek,
-          bleed: Ck
-        })), [Gk.buffer]);
-        return "levels" !== (null === Vk || void 0 === Vk ? void 0 : Vk.type) ? "no_worker" : null !== (ik = Vk.image) && void 0 !== ik ? ik : "unread"
+          id: hh,
+          png: Zh,
+          flipY: bh,
+          bleed: Bh
+        })), [Zh.buffer]);
+        return "levels" !== (null === Rh || void 0 === Rh ? void 0 : Rh.type) ? "no_worker" : null !== (vh = Rh.image) && void 0 !== vh ? vh : "unread"
       })();
       try {
-        return await (0, ik.g)(Gk, Kk, `no levels in ${Kk/1e3} s`)
-      } catch (Vk) {
-        if (!(Vk instanceof ik.e)) throw null === Xk || void 0 === Xk || Xk.markUnsent(), Vk;
-        Tk = !0, ck++;
-        const kk = () => {
-          ck--
+        return await (0, vh.k)(Zh, Th, `no levels in ${Th/1e3} s`)
+      } catch (Rh) {
+        if (!(Rh instanceof vh.f)) throw null === xh || void 0 === xh || xh.markUnsent(), Rh;
+        kh = !0, Kh++;
+        const hh = () => {
+          Kh--
         };
-        return Gk.then(kk, kk), "late"
+        return Zh.then(hh, hh), "late"
       }
     }
 
-    function vk(kk, ek, Ck) {
-      return tk((ek => Promise.all([kk.top, kk.left, kk.right].map((kk => sk(ek, kk))))), (Xk => {
+    function yh(hh, bh, Bh) {
+      return jh((bh => Promise.all([hh.top, hh.left, hh.right].map((hh => ch(bh, hh))))), (xh => {
         const {
-          top: Sk,
-          left: Tk,
-          right: wk,
-          itemType: ik
-        } = kk;
+          top: Vh,
+          left: kh,
+          right: Oh,
+          itemType: vh
+        } = hh;
         return {
           type: "draw",
-          id: Xk,
-          top: (0, Vk.d)(Sk),
-          left: (0, Vk.d)(Tk),
-          right: (0, Vk.d)(wk),
-          itemType: ik,
-          size: ek,
-          outlineWidth: Ck
+          id: xh,
+          top: (0, Rh.g)(Vh),
+          left: (0, Rh.g)(kh),
+          right: (0, Rh.g)(Oh),
+          itemType: vh,
+          size: bh,
+          outlineWidth: Bh
         }
       }))
     }
 
-    function mk(kk, ek, Ck, Xk) {
-      return tk((Ck => function(kk, ek, Ck) {
-        return Dk(fk, ek, (async () => {
+    function Ph(hh, bh, Bh, xh) {
+      return jh((Bh => function(hh, bh, Bh) {
+        return qh(Lh, bh, (async () => {
           const {
-            texture: Xk,
-            ...Sk
-          } = await Ck();
-          await Ek(kk, await qk(Xk), (kk => ({
+            texture: xh,
+            ...Vh
+          } = await Bh();
+          await zh(hh, await Ih(xh), (hh => ({
             type: "model",
-            name: ek,
-            bitmap: kk,
-            geometry: Sk
+            name: bh,
+            bitmap: hh,
+            geometry: Vh
           })))
         }))
-      }(Ck, kk, ek)), (ek => ({
+      }(Bh, hh, bh)), (bh => ({
         type: "drawModel",
-        id: ek,
-        name: kk,
-        size: Ck,
-        outlineWidth: Xk
+        id: bh,
+        name: hh,
+        size: Bh,
+        outlineWidth: xh
       })))
     }
   },
-  44956: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Kk,
-      g: () => Yk,
-      i: () => dk
+  44694: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Th,
+      g: () => nh,
+      h: () => oh
     });
-    var Xk = Ck(1727),
-      Sk = Ck(44960);
-    const Tk = -1,
-      wk = new Set;
-    let ik = null;
+    var xh = Bh(1681),
+      Vh = Bh(44696);
+    const kh = -1,
+      Oh = new Set;
+    let vh = null;
 
-    function Gk(kk) {
+    function Zh(hh) {
       let {
-        startTime: ek,
-        duration: Ck
-      } = kk;
-      for (const Xk of wk) Xk.addLongTask(ek, ek + Ck)
+        startTime: bh,
+        duration: Bh
+      } = hh;
+      for (const xh of Oh) xh.addLongTask(bh, bh + Bh)
     }
 
-    function Vk() {
-      for (const kk of wk) kk.noteVisibility()
+    function Rh() {
+      for (const hh of Oh) hh.noteVisibility()
     }
 
-    function Yk(kk) {
-      for (const ek of wk) ek.addIconAnswered(kk)
+    function nh(hh) {
+      for (const bh of Oh) bh.addIconAnswered(hh)
     }
 
-    function dk() {
-      for (const kk of wk) kk.addPictureSent()
+    function oh() {
+      for (const hh of Oh) hh.addPictureSent()
     }
 
-    function uk() {
-      var kk;
-      wk.clear(), document.removeEventListener("visibilitychange", Vk), null === (kk = ik) || void 0 === kk || kk.disconnect(), ik = null
+    function Wh() {
+      var hh;
+      Oh.clear(), document.removeEventListener("visibilitychange", Rh), null === (hh = vh) || void 0 === hh || hh.disconnect(), vh = null
     }
-    class Kk {
+    class Th {
       constructor() {
-        this.hidden = new Sk.c, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === wk.size && (document.addEventListener("visibilitychange", Vk), ik = (0, Xk.e)("longtask", Gk)), wk.add(this)
+        this.hidden = new Vh.e, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === Oh.size && (document.addEventListener("visibilitychange", Rh), vh = (0, xh.e)("longtask", Zh)), Oh.add(this)
       }
-      markSent(kk, ek, Ck) {
+      markSent(hh, bh, Bh) {
         this.sent = {
           atMs: performance.now(),
-          lastId: kk,
-          iconsAhead: ek,
-          iconsAheadLeft: ek,
-          iconsAheadMs: Tk,
+          lastId: hh,
+          iconsAhead: bh,
+          iconsAheadLeft: bh,
+          iconsAheadMs: kh,
           iconsDrawn: 0,
-          otherPictures: Ck
+          otherPictures: Bh
         }
       }
       markUnsent() {
@@ -510,85 +510,85 @@ export const modules = {
       addPictureSent() {
         null !== this.sent && this.sent.otherPictures++
       }
-      addIconAnswered(kk) {
-        null !== this.sent && (this.sent.iconsDrawn++, kk <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
+      addIconAnswered(hh) {
+        null !== this.sent && (this.sent.iconsDrawn++, hh <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
       }
-      addLongTask(kk, ek) {
-        this.stallMs += Math.max(ek - Math.max(kk, this.askedMs), 0)
+      addLongTask(hh, bh) {
+        this.stallMs += Math.max(bh - Math.max(hh, this.askedMs), 0)
       }
-      report(kk) {
-        var ek;
+      report(hh) {
+        var bh;
         let {
-          worker: Ck,
-          workerStartMs: Xk
-        } = kk;
-        null === (ek = ik) || void 0 === ek || ek.takeRecords().forEach(Gk);
-        const Sk = performance.now(),
-          wk = {
-            waitedMs: Sk - this.askedMs,
-            hiddenMs: this.hidden.totals(Sk).hiddenMs,
-            workerStartMs: Xk,
-            ...this.sentNumbers(Sk),
-            stallMs: null === ik ? Tk : this.stallMs
+          worker: Bh,
+          workerStartMs: xh
+        } = hh;
+        null === (bh = vh) || void 0 === bh || bh.takeRecords().forEach(Zh);
+        const Vh = performance.now(),
+          Oh = {
+            waitedMs: Vh - this.askedMs,
+            hiddenMs: this.hidden.totals(Vh).hiddenMs,
+            workerStartMs: xh,
+            ...this.sentNumbers(Vh),
+            stallMs: null === vh ? kh : this.stallMs
           };
-        uk();
-        const Vk = {
-          worker: Ck
+        Wh();
+        const Rh = {
+          worker: Bh
         };
-        for (const [Tk, ik] of Object.entries(wk)) Vk[Tk] = String(Math.round(ik));
-        return Vk
+        for (const [kh, vh] of Object.entries(Oh)) Rh[kh] = String(Math.round(vh));
+        return Rh
       }
-      sentNumbers(kk) {
+      sentNumbers(hh) {
         if (null === this.sent) return {
-          sentAfterMs: Tk,
-          iconsAhead: Tk,
-          iconsAheadMs: Tk,
-          iconsDrawn: Tk,
-          otherPictures: Tk
+          sentAfterMs: kh,
+          iconsAhead: kh,
+          iconsAheadMs: kh,
+          iconsDrawn: kh,
+          otherPictures: kh
         };
         const {
-          atMs: ek,
-          iconsAhead: Ck,
-          iconsAheadLeft: Xk,
-          iconsAheadMs: Sk,
-          iconsDrawn: wk,
-          otherPictures: ik
+          atMs: bh,
+          iconsAhead: Bh,
+          iconsAheadLeft: xh,
+          iconsAheadMs: Vh,
+          iconsDrawn: Oh,
+          otherPictures: vh
         } = this.sent;
         return {
-          sentAfterMs: ek - this.askedMs,
-          iconsAhead: Ck,
-          iconsAheadMs: Xk > 0 ? kk - ek : Sk,
-          iconsDrawn: wk,
-          otherPictures: ik
+          sentAfterMs: bh - this.askedMs,
+          iconsAhead: Bh,
+          iconsAheadMs: xh > 0 ? hh - bh : Vh,
+          iconsDrawn: Oh,
+          otherPictures: vh
         }
       }
       end() {
-        wk.delete(this), 0 === wk.size && uk()
+        Oh.delete(this), 0 === Oh.size && Wh()
       }
     }
   },
-  42298: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Sk
+  42054: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Vh
     });
-    const Xk = {
-      wait: function(kk) {
-        return new Promise((ek => {
-          setTimeout(ek, kk)
+    const xh = {
+      wait: function(hh) {
+        return new Promise((bh => {
+          setTimeout(bh, hh)
         }))
       },
       stallMs: 2e4
     };
-    class Sk {
-      constructor(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xk;
-        this.url = kk, this.options = ek, this.timing = Ck, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = kk
+    class Vh {
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xh;
+        this.url = hh, this.options = bh, this.timing = Bh, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = hh
       }
       ready() {
         if (null === this.fetched) {
-          const kk = new AbortController;
-          this.fetchAbort = kk, this.fetched = this.fetchWithRetries(kk.signal).then((ek => (this.fetchAbort === kk && (this.fetchAbort = null), ek)))
+          const hh = new AbortController;
+          this.fetchAbort = hh, this.fetched = this.fetchWithRetries(hh.signal).then((bh => (this.fetchAbort === hh && (this.fetchAbort = null), bh)))
         }
         return this.fetched
       }
@@ -604,51 +604,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(kk) {
-        for (let ek = 0;; ek++) {
-          const Ck = new URL(this.url);
-          if (ek > 0 && Ck.searchParams.set("cache-bust", `${Date.now()}-${ek}`), await this.fetchWhole(Ck, kk)) return this.scriptUrl = Ck, !0;
-          if (ek >= 3 || kk.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** ek), kk.aborted) return !1
+      async fetchWithRetries(hh) {
+        for (let bh = 0;; bh++) {
+          const Bh = new URL(this.url);
+          if (bh > 0 && Bh.searchParams.set("cache-bust", `${Date.now()}-${bh}`), await this.fetchWhole(Bh, hh)) return this.scriptUrl = Bh, !0;
+          if (bh >= 3 || hh.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** bh), hh.aborted) return !1
         }
       }
-      async fetchWhole(kk, ek) {
-        const Ck = new AbortController;
-        let Xk;
-        const Sk = () => {
-            clearTimeout(Xk), Xk = setTimeout((() => {
-              Ck.abort()
+      async fetchWhole(hh, bh) {
+        const Bh = new AbortController;
+        let xh;
+        const Vh = () => {
+            clearTimeout(xh), xh = setTimeout((() => {
+              Bh.abort()
             }), this.timing.stallMs)
           },
-          Tk = () => {
-            Ck.abort()
+          kh = () => {
+            Bh.abort()
           };
-        ek.addEventListener("abort", Tk, {
+        bh.addEventListener("abort", kh, {
           once: !0
-        }), Sk();
+        }), Vh();
         try {
-          var wk;
-          const ek = await fetch(kk, {
-            signal: Ck.signal
+          var Oh;
+          const bh = await fetch(hh, {
+            signal: Bh.signal
           });
-          if (!ek.ok) return !1;
-          const Xk = null === (wk = ek.body) || void 0 === wk ? void 0 : wk.getReader();
-          if (!Xk) return !1;
+          if (!bh.ok) return !1;
+          const xh = null === (Oh = bh.body) || void 0 === Oh ? void 0 : Oh.getReader();
+          if (!xh) return !1;
           for (;;) {
             const {
-              done: kk
-            } = await Xk.read();
-            if (kk) return !0;
-            Sk()
+              done: hh
+            } = await xh.read();
+            if (hh) return !0;
+            Vh()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Xk), ek.removeEventListener("abort", Tk)
+          clearTimeout(xh), bh.removeEventListener("abort", kh)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

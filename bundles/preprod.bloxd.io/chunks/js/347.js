@@ -1,161 +1,161 @@
 export const id = 347;
 export const ids = [347];
 export const modules = {
-  44626: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      $: () => kC,
-      $c: () => Xk,
-      $d: () => se,
-      $f: () => PC,
-      Ac: () => Oe,
-      Ag: () => OC,
-      Bc: () => Se,
-      Bd: () => zk,
-      Cb: () => CC,
-      Ce: () => KC,
-      Cf: () => fC,
-      Cg: () => cC,
-      D: () => me,
-      Df: () => eX,
-      Ed: () => Lk,
-      Ee: () => gC,
-      F: () => uk,
-      Fc: () => de,
-      Ff: () => iX,
-      Gb: () => Ke,
-      Ge: () => mC,
-      Gg: () => vC,
-      H: () => oe,
-      Hc: () => fk,
-      Hd: () => Qe,
-      Hf: () => XX,
-      Ib: () => ie,
-      Id: () => Gk,
-      Jb: () => Sk,
-      K: () => Zk,
-      Kb: () => xk,
-      Ke: () => MC,
-      Kf: () => oX,
-      Kg: () => uC,
-      Lb: () => ce,
-      Lc: () => Ve,
-      Ld: () => Yk,
-      Le: () => LC,
-      Me: () => jC,
-      Mf: () => CX,
-      Nb: () => Nk,
-      Ng: () => QC,
-      O: () => qk,
-      Oc: () => Ge,
-      Of: () => SX,
-      Pd: () => Pe,
-      Qb: () => eC,
-      Qd: () => ve,
-      Qe: () => FC,
-      S: () => ak,
-      Sc: () => Xe,
-      Sf: () => TX,
-      Td: () => sk,
-      Te: () => rC,
-      U: () => te,
-      Ub: () => bk,
-      V: () => Kk,
-      Vb: () => Fk,
-      Wb: () => Bk,
-      Wc: () => nk,
-      We: () => EC,
-      Wf: () => NC,
-      X: () => Wk,
-      Xc: () => yk,
-      Xd: () => ue,
-      Y: () => VX,
-      Yb: () => Ce,
-      Yf: () => RC,
-      Zb: () => Je,
-      Ze: () => bC,
-      _b: () => mk,
-      _d: () => ge,
-      af: () => tC,
-      cc: () => rk,
-      cd: () => pk,
-      ce: () => ee,
-      cf: () => IC,
-      db: () => gk,
-      dg: () => BC,
-      e: () => Tk,
-      eb: () => Be,
-      ed: () => we,
-      eg: () => hC,
-      fd: () => Pk,
-      g: () => wk,
-      gc: () => Te,
-      gd: () => Jk,
-      ge: () => ke,
-      gf: () => sC,
-      gg: () => DC,
-      hb: () => Fe,
-      he: () => tk,
-      ic: () => ck,
-      id: () => Qk,
-      ie: () => Uk,
-      ig: () => AC,
-      jd: () => TC,
-      k: () => lk,
-      kc: () => Ak,
-      kf: () => GX,
-      l: () => hk,
-      lb: () => Ok,
-      le: () => dk,
-      lf: () => pC,
-      mc: () => Ye,
-      md: () => wC,
-      mg: () => HC,
-      n: () => VC,
-      nb: () => Ne,
-      ne: () => GC,
-      o: () => iC,
-      pb: () => Dk,
-      pe: () => wX,
-      pf: () => aC,
-      pg: () => JC,
-      q: () => ik,
-      qc: () => Vk,
-      qd: () => Rk,
-      sb: () => SC,
-      se: () => kX,
-      td: () => jk,
-      te: () => xC,
-      tf: () => nC,
-      tg: () => zC,
-      u: () => Ie,
-      uc: () => He,
-      vb: () => oC,
-      we: () => UC,
-      wf: () => qC,
-      wg: () => lC,
-      xb: () => Ek,
-      xc: () => Ik,
-      xd: () => Mk,
-      y: () => We,
-      ye: () => WC,
-      yf: () => ZC,
-      z: () => Hk,
-      zb: () => XC,
-      zc: () => vk,
-      zg: () => yC
+  44382: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      Ad: () => Fh,
+      Bb: () => Vh,
+      Cc: () => rb,
+      Cg: () => wB,
+      D: () => Ih,
+      Dc: () => xb,
+      De: () => eB,
+      Df: () => vx,
+      Ed: () => gh,
+      Eg: () => rB,
+      F: () => dh,
+      Fb: () => Xh,
+      Fe: () => TB,
+      Fg: () => KB,
+      Hc: () => ob,
+      Hf: () => Bx,
+      Hg: () => yB,
+      I: () => jb,
+      Ib: () => Kb,
+      Id: () => Hb,
+      Ie: () => UB,
+      J: () => Th,
+      Je: () => PB,
+      Jg: () => WB,
+      Ke: () => aB,
+      L: () => eh,
+      Lc: () => Lh,
+      Ld: () => Zh,
+      Lf: () => Vx,
+      Mb: () => Ah,
+      Md: () => nh,
+      Me: () => gB,
+      Mg: () => HB,
+      Nb: () => hB,
+      Nd: () => fb,
+      O: () => Rx,
+      Of: () => bx,
+      Pc: () => Rb,
+      Pe: () => NB,
+      Qe: () => EB,
+      Rb: () => Jh,
+      Rd: () => yb,
+      S: () => ub,
+      Sb: () => Eh,
+      Se: () => SB,
+      Sf: () => xx,
+      T: () => Uh,
+      Tc: () => Zb,
+      Te: () => zB,
+      U: () => Mb,
+      Ud: () => ch,
+      Ue: () => JB,
+      V: () => Eb,
+      Vb: () => Mh,
+      Vc: () => Bb,
+      Vd: () => Wb,
+      Vf: () => kx,
+      Wd: () => Ub,
+      We: () => jB,
+      Yb: () => bb,
+      Z: () => rh,
+      Zb: () => tb,
+      Zc: () => Qh,
+      Ze: () => DB,
+      Zf: () => AB,
+      _: () => Ab,
+      _d: () => cb,
+      ac: () => Ph,
+      ad: () => wh,
+      be: () => hb,
+      bf: () => cB,
+      bg: () => CB,
+      c: () => kh,
+      cb: () => qh,
+      cf: () => Zx,
+      db: () => xB,
+      dc: () => Sh,
+      dd: () => xh,
+      de: () => uh,
+      ed: () => Yh,
+      eg: () => fB,
+      f: () => Oh,
+      g: () => ih,
+      gd: () => Ob,
+      gf: () => YB,
+      gg: () => MB,
+      hb: () => VB,
+      hc: () => kb,
+      hd: () => fh,
+      he: () => jh,
+      ig: () => sB,
+      je: () => lh,
+      jf: () => dB,
+      k: () => sh,
+      kc: () => Kh,
+      kd: () => th,
+      l: () => RB,
+      lb: () => zh,
+      ld: () => Hh,
+      le: () => oh,
+      mc: () => mh,
+      mg: () => qB,
+      n: () => vB,
+      ne: () => ZB,
+      nf: () => QB,
+      o: () => vh,
+      ob: () => BB,
+      od: () => kB,
+      pf: () => IB,
+      pg: () => mB,
+      qb: () => bB,
+      qc: () => nb,
+      qg: () => GB,
+      r: () => Db,
+      rd: () => OB,
+      re: () => Ox,
+      s: () => eb,
+      sc: () => Rh,
+      t: () => Gh,
+      tc: () => Gb,
+      td: () => Ch,
+      tf: () => pB,
+      ub: () => Tb,
+      uc: () => Dh,
+      ud: () => Nh,
+      ug: () => tB,
+      v: () => Pb,
+      ve: () => uB,
+      w: () => Wh,
+      wf: () => LB,
+      xb: () => vb,
+      xe: () => XB,
+      y: () => Vb,
+      yc: () => yh,
+      yd: () => ah,
+      yg: () => FB,
+      z: () => ph,
+      ze: () => lB,
+      zf: () => hx,
+      zg: () => iB
     });
-    const Xk = -2147483648,
-      Sk = 12,
-      Tk = 12,
-      wk = 4095,
-      ik = {
+    const xh = -2147483648,
+      Vh = 12,
+      kh = 12,
+      Oh = 4095,
+      vh = {
         Lifeform: 1,
         Throwable: 2,
         Mesh: 3,
         Audio: 4,
         Item: 5
       },
-      Gk = {
+      Zh = {
         Alive: 1,
         Crouching: 2,
         OnGround: 4,
@@ -176,7 +176,7 @@ export const modules = {
         DropAhead: 131072,
         FreeCamMoves: 262144
       },
-      Vk = {
+      Rh = {
         None: 0,
         Entity: 1,
         Open: 2,
@@ -188,21 +188,21 @@ export const modules = {
         Feed: 8,
         Ride: 9
       },
-      Yk = {
+      nh = {
         Off: 0,
         Key: 1,
         Touch: 2
       },
-      dk = {
+      oh = {
         Alive: 16
       },
-      uk = 32,
-      Kk = {
+      Wh = 32,
+      Th = {
         Stored: 1,
         Unloaded: 2,
         ResetAll: 4
       },
-      Qk = {
+      Hh = {
         opacity: 0,
         zIndex: 1,
         overlayColour: 2,
@@ -233,31 +233,31 @@ export const modules = {
         _protectionEnchantSum: 27,
         _receivingDamageMultiplier: 28
       },
-      Jk = 4294967295,
-      Pk = 0,
-      xk = 4294967295,
-      ck = 4,
-      Ak = 123,
-      yk = -2147483648,
-      Uk = {
+      th = 4294967295,
+      fh = 0,
+      Xh = 4294967295,
+      Kh = 4,
+      mh = 123,
+      wh = -2147483648,
+      lh = {
         Off: 0,
         All: 1,
         Filter: 2
       },
-      Rk = 51,
-      lk = 5,
-      pk = 4294967295,
-      nk = 4294967295,
-      fk = 128,
-      Zk = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
-      ak = 16,
-      qk = 255,
-      bk = {
+      Ch = 51,
+      ih = 5,
+      Yh = 4294967295,
+      Qh = 4294967295,
+      Lh = 128,
+      ph = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
+      dh = 16,
+      Ih = 255,
+      Jh = {
         Off: 0,
         On: 1,
         Keep: 2
       },
-      rk = {
+      Sh = {
         AltVeto: 1,
         AltAction: 2,
         Click: 3,
@@ -268,21 +268,21 @@ export const modules = {
         Create: 8,
         Director: 11
       },
-      Mk = {
+      ah = {
         Hotbar: 256,
         Drop: 257
       },
-      jk = {
+      Nh = {
         Down: 1,
         Next: 2,
         Stack: 4,
         Repeat: 8
       },
-      Lk = {
+      gh = {
         Rate: 0,
         Gyro: 1
       },
-      zk = {
+      Fh = {
         Active: 1,
         JumpHeld: 2,
         JumpPressed: 4,
@@ -293,24 +293,24 @@ export const modules = {
         Peek: 128,
         EndToggle: 256
       },
-      hk = {
+      sh = {
         Prevent: 0,
         Allow: 1,
         PreventPlacement: 2
       },
-      Dk = {
+      qh = {
         None: 0,
         Pose: 1,
         FaceMovement: 2,
         FaceCamera: 3,
         FaceCursor: 4
       },
-      Ek = {
+      zh = {
         LookPointed: 1,
         Held: 2
       },
-      sk = 3,
-      Ik = {
+      ch = 3,
+      Dh = {
         Synced: 0,
         ChestOpened: 1,
         ChestClosed: 2,
@@ -321,7 +321,7 @@ export const modules = {
         NumberKey: 7,
         DropRequested: 8
       },
-      tk = {
+      jh = {
         ToggleMenu: 0,
         EditBoard: 1,
         EditCodeBlock: 2,
@@ -342,85 +342,85 @@ export const modules = {
         EmoteWheelClose: 17,
         BlockMined: 18
       },
-      Wk = {
+      eh = {
         Alt: 1,
         Up: 2,
         HasPos: 4,
         AttackOnly: 8
       },
-      Hk = {
+      Gh = {
         Solid: 1,
         Fluid: 2,
         PlaceOver: 4
       },
-      vk = {
+      yh = {
         Stackable: 1
       },
-      mk = {
+      Ph = {
         granule: 1,
         wood: 2,
         rock: 3,
         cuttable: 4
       },
-      Ok = {
+      rh = {
         Detail: 1,
         RoomForOne: 2
       },
-      gk = {
+      Uh = {
         HaveIngredients: 1,
         Listed: 2
       },
-      Nk = {
+      Ah = {
         HasOpts: 1
       },
-      Bk = {
+      Mh = {
         Flat: 0,
         Chevrons: 1,
         FurnaceFire: 2,
         FlatOpaque: 3,
         FlatOnTop: 4
       },
-      Fk = {
+      Eh = {
         Up: 1,
         Down: 2
       },
-      ke = {
+      uh = {
         TwoD: 1,
         Loop: 2
       },
-      ee = {
+      hb = {
         StopAfter: 1
       },
-      Ce = {
+      bb = {
         Anchor: 1,
         Visible: 2,
         UvOffset: 4,
         Visibility: 8,
         Scale: 16
       },
-      Xe = {
+      Bb = {
         Pose: 1,
         Visible: 2,
         Clip: 4,
         Perch: 8,
         Opacity: 16
       },
-      Se = 255,
-      oe = 65535,
-      Te = 255,
-      we = 65535,
-      ie = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
-      Ge = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
-      Ve = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
-      Ye = {
+      xb = 255,
+      Vb = 65535,
+      kb = 255,
+      Ob = 65535,
+      vb = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
+      Zb = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
+      Rb = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
+      nb = {
         Bytes: 16,
         Hidden: 2147483648,
         Max: 262144
       },
-      de = 4294967295,
-      ue = 4294967295,
-      Ke = 255,
-      Qe = {
+      ob = 4294967295,
+      Wb = 4294967295,
+      Tb = 255,
+      Hb = {
         PresetNone: 65535,
         HasBox: 1,
         Anchored: 1,
@@ -432,351 +432,351 @@ export const modules = {
         MaxKey: 1073741823,
         MaxLiveKeys: 256
       },
-      Je = {
+      tb = {
         critical: 123
       },
-      Pe = 4294967295,
-      xe = {
+      fb = 4294967295,
+      Xb = {
         BYTES: 4,
-        pd: (kk, ek) => kk.getUint32(ek + 0, !0)
+        pW: (hh, bh) => hh.getUint32(bh + 0, !0)
       },
-      ce = {
+      Kb = {
         BYTES: 12,
-        serverId: (kk, ek) => kk.getInt32(ek + 0, !0),
-        index: (kk, ek) => kk.getUint32(ek + 4, !0),
-        kind: (kk, ek) => kk.getUint16(ek + 8, !0)
+        serverId: (hh, bh) => hh.getInt32(bh + 0, !0),
+        index: (hh, bh) => hh.getUint32(bh + 4, !0),
+        kind: (hh, bh) => hh.getUint16(bh + 8, !0)
       },
-      Ae = {
+      mb = {
         BYTES: 20,
-        pos: (kk, ek, Ck) => kk.getInt32(ek + 0 + 4 * Ck, !0),
-        actual: (kk, ek) => kk.getUint32(ek + 12, !0),
-        dataLen: (kk, ek) => kk.getUint32(ek + 16, !0)
+        pos: (hh, bh, Bh) => hh.getInt32(bh + 0 + 4 * Bh, !0),
+        actual: (hh, bh) => hh.getUint32(bh + 12, !0),
+        dataLen: (hh, bh) => hh.getUint32(bh + 16, !0)
       },
-      ye = {
+      wb = {
         BYTES: 20,
-        what: (kk, ek) => kk.getUint8(ek + 0),
-        value: (kk, ek) => kk.getInt16(ek + 2, !0),
-        pos: (kk, ek, Ck) => kk.getInt32(ek + 4 + 4 * Ck, !0),
-        block: (kk, ek) => kk.getUint32(ek + 16, !0)
+        what: (hh, bh) => hh.getUint8(bh + 0),
+        value: (hh, bh) => hh.getInt16(bh + 2, !0),
+        pos: (hh, bh, Bh) => hh.getInt32(bh + 4 + 4 * Bh, !0),
+        block: (hh, bh) => hh.getUint32(bh + 16, !0)
       },
-      Ue = {
+      lb = {
         BYTES: 4,
-        item: (kk, ek) => kk.getUint16(ek + 0, !0),
-        slot: (kk, ek) => kk.getUint8(ek + 2)
+        item: (hh, bh) => hh.getUint16(bh + 0, !0),
+        slot: (hh, bh) => hh.getUint8(bh + 2)
       },
-      Re = {
+      Cb = {
         BYTES: 16,
-        target: (kk, ek) => kk.getInt32(ek + 0, !0),
-        damage: (kk, ek) => kk.getFloat32(ek + 4, !0),
-        distance: (kk, ek) => kk.getFloat32(ek + 8, !0),
-        crit: (kk, ek) => kk.getUint8(ek + 12)
+        target: (hh, bh) => hh.getInt32(bh + 0, !0),
+        damage: (hh, bh) => hh.getFloat32(bh + 4, !0),
+        distance: (hh, bh) => hh.getFloat32(bh + 8, !0),
+        crit: (hh, bh) => hh.getUint8(bh + 12)
       },
-      le = {
+      ib = {
         BYTES: 4,
-        slot: (kk, ek) => kk.getUint16(ek + 0, !0)
+        slot: (hh, bh) => hh.getUint16(bh + 0, !0)
       },
-      pe = {
+      Yb = {
         BYTES: 20,
-        what: (kk, ek) => kk.getUint8(ek + 0),
-        value: (kk, ek) => kk.getInt16(ek + 2, !0),
-        pos: (kk, ek, Ck) => kk.getInt32(ek + 4 + 4 * Ck, !0),
-        block: (kk, ek) => kk.getUint32(ek + 16, !0)
+        what: (hh, bh) => hh.getUint8(bh + 0),
+        value: (hh, bh) => hh.getInt16(bh + 2, !0),
+        pos: (hh, bh, Bh) => hh.getInt32(bh + 4 + 4 * Bh, !0),
+        block: (hh, bh) => hh.getUint32(bh + 16, !0)
       },
-      ne = {
+      Qb = {
         BYTES: 12,
-        serverId: (kk, ek) => kk.getInt32(ek + 0, !0),
-        index: (kk, ek) => kk.getUint32(ek + 4, !0),
-        what: (kk, ek) => kk.getUint16(ek + 8, !0)
+        serverId: (hh, bh) => hh.getInt32(bh + 0, !0),
+        index: (hh, bh) => hh.getUint32(bh + 4, !0),
+        what: (hh, bh) => hh.getUint16(bh + 8, !0)
       },
-      fe = {
+      Lb = {
         BYTES: 24,
-        cx: (kk, ek) => kk.getInt32(ek + 0, !0),
-        cy: (kk, ek) => kk.getInt32(ek + 4, !0),
-        cz: (kk, ek) => kk.getInt32(ek + 8, !0),
-        slot: (kk, ek) => kk.getUint32(ek + 12, !0),
-        generation: (kk, ek) => kk.getUint32(ek + 16, !0),
-        flags: (kk, ek) => kk.getUint32(ek + 20, !0)
+        cx: (hh, bh) => hh.getInt32(bh + 0, !0),
+        cy: (hh, bh) => hh.getInt32(bh + 4, !0),
+        cz: (hh, bh) => hh.getInt32(bh + 8, !0),
+        slot: (hh, bh) => hh.getUint32(bh + 12, !0),
+        generation: (hh, bh) => hh.getUint32(bh + 16, !0),
+        flags: (hh, bh) => hh.getUint32(bh + 20, !0)
       },
-      Ze = {
+      pb = {
         BYTES: 44,
-        pos: (kk, ek, Ck) => kk.getFloat64(ek + 0 + 8 * Ck, !0),
-        sound: (kk, ek) => kk.getUint16(ek + 24, !0),
-        flags: (kk, ek) => kk.getUint16(ek + 26, !0),
-        handle: (kk, ek) => kk.getUint32(ek + 28, !0),
-        volume: (kk, ek) => kk.getFloat32(ek + 32, !0),
-        rate: (kk, ek) => kk.getFloat32(ek + 36, !0),
-        refDist: (kk, ek) => kk.getFloat32(ek + 40, !0)
+        pos: (hh, bh, Bh) => hh.getFloat64(bh + 0 + 8 * Bh, !0),
+        sound: (hh, bh) => hh.getUint16(bh + 24, !0),
+        flags: (hh, bh) => hh.getUint16(bh + 26, !0),
+        handle: (hh, bh) => hh.getUint32(bh + 28, !0),
+        volume: (hh, bh) => hh.getFloat32(bh + 32, !0),
+        rate: (hh, bh) => hh.getFloat32(bh + 36, !0),
+        refDist: (hh, bh) => hh.getFloat32(bh + 40, !0)
       },
-      ae = {
+      db = {
         BYTES: 28,
-        pos: (kk, ek, Ck) => kk.getFloat64(ek + 0 + 8 * Ck, !0),
-        handle: (kk, ek) => kk.getUint32(ek + 24, !0)
+        pos: (hh, bh, Bh) => hh.getFloat64(bh + 0 + 8 * Bh, !0),
+        handle: (hh, bh) => hh.getUint32(bh + 24, !0)
       },
-      qe = {
+      Ib = {
         BYTES: 16,
-        handle: (kk, ek) => kk.getUint32(ek + 0, !0),
-        volume: (kk, ek) => kk.getFloat32(ek + 4, !0),
-        rate: (kk, ek) => kk.getFloat32(ek + 8, !0),
-        refDist: (kk, ek) => kk.getFloat32(ek + 12, !0)
+        handle: (hh, bh) => hh.getUint32(bh + 0, !0),
+        volume: (hh, bh) => hh.getFloat32(bh + 4, !0),
+        rate: (hh, bh) => hh.getFloat32(bh + 8, !0),
+        refDist: (hh, bh) => hh.getFloat32(bh + 12, !0)
       },
-      be = {
+      Jb = {
         BYTES: 12,
-        handle: (kk, ek) => kk.getUint32(ek + 0, !0),
-        to: (kk, ek) => kk.getFloat32(ek + 4, !0),
-        ms: (kk, ek) => kk.getUint16(ek + 8, !0),
-        flags: (kk, ek) => kk.getUint16(ek + 10, !0)
+        handle: (hh, bh) => hh.getUint32(bh + 0, !0),
+        to: (hh, bh) => hh.getFloat32(bh + 4, !0),
+        ms: (hh, bh) => hh.getUint16(bh + 8, !0),
+        flags: (hh, bh) => hh.getUint16(bh + 10, !0)
       },
-      re = {
+      Sb = {
         BYTES: 4,
-        handle: (kk, ek) => kk.getUint32(ek + 0, !0)
+        handle: (hh, bh) => hh.getUint32(bh + 0, !0)
       },
-      Me = {
+      ab = {
         BYTES: 8,
-        reason: (kk, ek) => kk.getUint8(ek + 0),
-        code: (kk, ek) => kk.getUint8(ek + 1),
-        version: (kk, ek) => kk.getUint32(ek + 4, !0)
+        reason: (hh, bh) => hh.getUint8(bh + 0),
+        code: (hh, bh) => hh.getUint8(bh + 1),
+        version: (hh, bh) => hh.getUint32(bh + 4, !0)
       },
-      je = {
+      Nb = {
         BYTES: 4,
-        key: (kk, ek) => kk.getUint8(ek + 0),
-        tag: (kk, ek) => kk.getUint8(ek + 1)
+        key: (hh, bh) => hh.getUint8(bh + 0),
+        tag: (hh, bh) => hh.getUint8(bh + 1)
       },
-      Le = {
+      gb = {
         BYTES: 16,
-        save: (kk, ek) => kk.getUint32(ek + 0, !0),
-        index: (kk, ek) => kk.getUint32(ek + 4, !0),
-        ptr: (kk, ek) => kk.getUint32(ek + 8, !0),
-        len: (kk, ek) => kk.getUint32(ek + 12, !0)
+        save: (hh, bh) => hh.getUint32(bh + 0, !0),
+        index: (hh, bh) => hh.getUint32(bh + 4, !0),
+        ptr: (hh, bh) => hh.getUint32(bh + 8, !0),
+        len: (hh, bh) => hh.getUint32(bh + 12, !0)
       },
-      ze = {
+      Fb = {
         BYTES: 16,
-        save: (kk, ek) => kk.getUint32(ek + 0, !0),
-        kind: (kk, ek) => kk.getUint8(ek + 4),
-        parts: (kk, ek) => kk.getUint32(ek + 8, !0),
-        bytes: (kk, ek) => kk.getUint32(ek + 12, !0)
+        save: (hh, bh) => hh.getUint32(bh + 0, !0),
+        kind: (hh, bh) => hh.getUint8(bh + 4),
+        parts: (hh, bh) => hh.getUint32(bh + 8, !0),
+        bytes: (hh, bh) => hh.getUint32(bh + 12, !0)
       },
-      he = {
+      sb = {
         BYTES: 4,
-        totalTicks: (kk, ek) => kk.getUint32(ek + 0, !0)
+        totalTicks: (hh, bh) => hh.getUint32(bh + 0, !0)
       },
-      De = {
+      qb = {
         BYTES: 24,
-        what: (kk, ek) => kk.getUint8(ek + 0),
-        int: (kk, ek) => kk.getInt32(ek + 4, !0),
-        x: (kk, ek) => kk.getFloat64(ek + 8, !0),
-        y: (kk, ek) => kk.getFloat64(ek + 16, !0)
+        what: (hh, bh) => hh.getUint8(bh + 0),
+        int: (hh, bh) => hh.getInt32(bh + 4, !0),
+        x: (hh, bh) => hh.getFloat64(bh + 8, !0),
+        y: (hh, bh) => hh.getFloat64(bh + 16, !0)
       },
-      Ee = {
+      zb = {
         BYTES: 8,
-        what: (kk, ek) => kk.getUint8(ek + 0),
-        kind: (kk, ek) => kk.getUint8(ek + 1),
-        save: (kk, ek) => kk.getUint32(ek + 4, !0)
+        what: (hh, bh) => hh.getUint8(bh + 0),
+        kind: (hh, bh) => hh.getUint8(bh + 1),
+        save: (hh, bh) => hh.getUint32(bh + 4, !0)
       },
-      se = {
+      cb = {
         BYTES: 4,
-        Qw: (kk, ek) => kk.getUint16(ek + 0, !0)
+        kv: (hh, bh) => hh.getUint16(bh + 0, !0)
       },
-      Ie = {
+      Db = {
         BYTES: 360,
-        eye: (kk, ek, Ck) => kk.getFloat64(ek + 0 + 8 * Ck, !0),
-        localPos: (kk, ek, Ck) => kk.getFloat64(ek + 24 + 8 * Ck, !0),
-        zek: (kk, ek, Ck) => kk.getFloat64(ek + 48 + 8 * Ck, !0),
-        viewProj: (kk, ek, Ck) => kk.getFloat32(ek + 72 + 4 * Ck, !0),
-        origin: (kk, ek, Ck) => kk.getInt32(ek + 136 + 4 * Ck, !0),
-        heading: (kk, ek) => kk.getFloat32(ek + 148, !0),
-        pitch: (kk, ek) => kk.getFloat32(ek + 152, !0),
-        tanHalfFovX: (kk, ek) => kk.getFloat32(ek + 156, !0),
-        tanHalfFovY: (kk, ek) => kk.getFloat32(ek + 160, !0),
-        viewportCss: (kk, ek, Ck) => kk.getFloat32(ek + 164 + 4 * Ck, !0),
-        localVel: (kk, ek, Ck) => kk.getFloat32(ek + 172 + 4 * Ck, !0),
-        actionDir: (kk, ek, Ck) => kk.getFloat32(ek + 184 + 4 * Ck, !0),
-        localId: (kk, ek) => kk.getInt32(ek + 196, !0),
-        playerFlags: (kk, ek) => kk.getUint32(ek + 200, !0),
-        targetBlock: (kk, ek, Ck) => kk.getInt32(ek + 204 + 4 * Ck, !0),
-        targetAdjacent: (kk, ek, Ck) => kk.getInt32(ek + 216 + 4 * Ck, !0),
-        targetBlockId: (kk, ek) => kk.getUint32(ek + 228, !0),
-        targetNormal: (kk, ek, Ck) => kk.getInt8(ek + 232 + 1 * Ck),
-        targetFlags: (kk, ek) => kk.getUint8(ek + 235),
-        pickedEntity: (kk, ek) => kk.getInt32(ek + 236, !0),
-        breakingPos: (kk, ek, Ck) => kk.getInt32(ek + 240 + 4 * Ck, !0),
-        breakingProgress: (kk, ek) => kk.getFloat32(ek + 252, !0),
-        XM: (kk, ek) => kk.getUint16(ek + 256, !0),
-        selectedSlot: (kk, ek) => kk.getUint8(ek + 258),
-        heldFlags: (kk, ek) => kk.getUint8(ek + 259),
-        heldAttrVersion: (kk, ek) => kk.getUint32(ek + 260, !0),
-        inventoryVersion: (kk, ek) => kk.getUint32(ek + 264, !0),
-        effectsVersion: (kk, ek) => kk.getUint32(ek + 268, !0),
-        entitiesVersion: (kk, ek) => kk.getUint32(ek + 272, !0),
-        entRenderPtr: (kk, ek) => kk.getUint32(ek + 276, !0),
-        entCapacity: (kk, ek) => kk.getUint32(ek + 280, !0),
-        frameMs: (kk, ek) => kk.getFloat32(ek + 284, !0),
-        fps: (kk, ek) => kk.getFloat32(ek + 288, !0),
-        entVisPtr: (kk, ek) => kk.getUint32(ek + 292, !0),
-        momentumFrac: (kk, ek) => kk.getFloat32(ek + 296, !0),
-        chunkSlotsPtr: (kk, ek) => kk.getUint32(ek + 300, !0),
-        chunkSlotsLen: (kk, ek) => kk.getUint32(ek + 304, !0),
-        walkThroughPtr: (kk, ek) => kk.getUint32(ek + 308, !0),
-        walkThroughLen: (kk, ek) => kk.getUint32(ek + 312, !0),
-        audioViewPtr: (kk, ek) => kk.getUint32(ek + 316, !0),
-        inventoryViewPtr: (kk, ek) => kk.getUint32(ek + 320, !0),
-        eventOverflowGen: (kk, ek) => kk.getUint32(ek + 324, !0),
-        eventOverflowMask: (kk, ek) => kk.getUint32(ek + 328, !0),
-        promptEntity: (kk, ek) => kk.getInt32(ek + 332, !0),
-        replayViewPtr: (kk, ek) => kk.getUint32(ek + 336, !0),
-        slotIcon: (kk, ek) => kk.getUint32(ek + 340, !0),
-        localDeaths: (kk, ek) => kk.getUint32(ek + 344, !0),
-        cameraFar: (kk, ek) => kk.getFloat32(ek + 348, !0),
-        gliderBoostFuel: (kk, ek) => kk.getUint32(ek + 352, !0),
-        interactLabel: (kk, ek) => kk.getUint16(ek + 356, !0),
-        interactIcon: (kk, ek) => kk.getUint16(ek + 358, !0)
+        eye: (hh, bh, Bh) => hh.getFloat64(bh + 0 + 8 * Bh, !0),
+        localPos: (hh, bh, Bh) => hh.getFloat64(bh + 24 + 8 * Bh, !0),
+        Lbh: (hh, bh, Bh) => hh.getFloat64(bh + 48 + 8 * Bh, !0),
+        viewProj: (hh, bh, Bh) => hh.getFloat32(bh + 72 + 4 * Bh, !0),
+        origin: (hh, bh, Bh) => hh.getInt32(bh + 136 + 4 * Bh, !0),
+        heading: (hh, bh) => hh.getFloat32(bh + 148, !0),
+        pitch: (hh, bh) => hh.getFloat32(bh + 152, !0),
+        tanHalfFovX: (hh, bh) => hh.getFloat32(bh + 156, !0),
+        tanHalfFovY: (hh, bh) => hh.getFloat32(bh + 160, !0),
+        viewportCss: (hh, bh, Bh) => hh.getFloat32(bh + 164 + 4 * Bh, !0),
+        localVel: (hh, bh, Bh) => hh.getFloat32(bh + 172 + 4 * Bh, !0),
+        actionDir: (hh, bh, Bh) => hh.getFloat32(bh + 184 + 4 * Bh, !0),
+        localId: (hh, bh) => hh.getInt32(bh + 196, !0),
+        playerFlags: (hh, bh) => hh.getUint32(bh + 200, !0),
+        targetBlock: (hh, bh, Bh) => hh.getInt32(bh + 204 + 4 * Bh, !0),
+        targetAdjacent: (hh, bh, Bh) => hh.getInt32(bh + 216 + 4 * Bh, !0),
+        targetBlockId: (hh, bh) => hh.getUint32(bh + 228, !0),
+        targetNormal: (hh, bh, Bh) => hh.getInt8(bh + 232 + 1 * Bh),
+        targetFlags: (hh, bh) => hh.getUint8(bh + 235),
+        pickedEntity: (hh, bh) => hh.getInt32(bh + 236, !0),
+        breakingPos: (hh, bh, Bh) => hh.getInt32(bh + 240 + 4 * Bh, !0),
+        breakingProgress: (hh, bh) => hh.getFloat32(bh + 252, !0),
+        QJ: (hh, bh) => hh.getUint16(bh + 256, !0),
+        selectedSlot: (hh, bh) => hh.getUint8(bh + 258),
+        heldFlags: (hh, bh) => hh.getUint8(bh + 259),
+        heldAttrVersion: (hh, bh) => hh.getUint32(bh + 260, !0),
+        inventoryVersion: (hh, bh) => hh.getUint32(bh + 264, !0),
+        effectsVersion: (hh, bh) => hh.getUint32(bh + 268, !0),
+        entitiesVersion: (hh, bh) => hh.getUint32(bh + 272, !0),
+        entRenderPtr: (hh, bh) => hh.getUint32(bh + 276, !0),
+        entCapacity: (hh, bh) => hh.getUint32(bh + 280, !0),
+        frameMs: (hh, bh) => hh.getFloat32(bh + 284, !0),
+        fps: (hh, bh) => hh.getFloat32(bh + 288, !0),
+        entVisPtr: (hh, bh) => hh.getUint32(bh + 292, !0),
+        momentumFrac: (hh, bh) => hh.getFloat32(bh + 296, !0),
+        chunkSlotsPtr: (hh, bh) => hh.getUint32(bh + 300, !0),
+        chunkSlotsLen: (hh, bh) => hh.getUint32(bh + 304, !0),
+        walkThroughPtr: (hh, bh) => hh.getUint32(bh + 308, !0),
+        walkThroughLen: (hh, bh) => hh.getUint32(bh + 312, !0),
+        audioViewPtr: (hh, bh) => hh.getUint32(bh + 316, !0),
+        inventoryViewPtr: (hh, bh) => hh.getUint32(bh + 320, !0),
+        eventOverflowGen: (hh, bh) => hh.getUint32(bh + 324, !0),
+        eventOverflowMask: (hh, bh) => hh.getUint32(bh + 328, !0),
+        promptEntity: (hh, bh) => hh.getInt32(bh + 332, !0),
+        replayViewPtr: (hh, bh) => hh.getUint32(bh + 336, !0),
+        slotIcon: (hh, bh) => hh.getUint32(bh + 340, !0),
+        localDeaths: (hh, bh) => hh.getUint32(bh + 344, !0),
+        cameraFar: (hh, bh) => hh.getFloat32(bh + 348, !0),
+        gliderBoostFuel: (hh, bh) => hh.getUint32(bh + 352, !0),
+        interactLabel: (hh, bh) => hh.getUint16(bh + 356, !0),
+        interactIcon: (hh, bh) => hh.getUint16(bh + 358, !0)
       },
-      te = {
+      jb = {
         BYTES: 16,
-        voxelsPtr: (kk, ek) => kk.getUint32(ek + 0, !0),
-        version: (kk, ek) => kk.getUint32(ek + 4, !0),
-        generation: (kk, ek) => kk.getUint32(ek + 8, !0),
-        held: (kk, ek) => kk.getUint32(ek + 12, !0)
+        voxelsPtr: (hh, bh) => hh.getUint32(bh + 0, !0),
+        version: (hh, bh) => hh.getUint32(bh + 4, !0),
+        generation: (hh, bh) => hh.getUint32(bh + 8, !0),
+        held: (hh, bh) => hh.getUint32(bh + 12, !0)
       },
-      We = {
+      eb = {
         BYTES: 64,
-        listener: (kk, ek, Ck) => kk.getFloat64(ek + 0 + 8 * Ck, !0),
-        forward: (kk, ek, Ck) => kk.getFloat32(ek + 24 + 4 * Ck, !0),
-        up: (kk, ek, Ck) => kk.getFloat32(ek + 36 + 4 * Ck, !0),
-        dropped: (kk, ek) => kk.getUint32(ek + 48, !0),
-        unfollowed: (kk, ek) => kk.getUint32(ek + 52, !0),
-        underwater: (kk, ek) => kk.getUint32(ek + 56, !0),
-        waterNear: (kk, ek) => kk.getUint32(ek + 60, !0)
+        listener: (hh, bh, Bh) => hh.getFloat64(bh + 0 + 8 * Bh, !0),
+        forward: (hh, bh, Bh) => hh.getFloat32(bh + 24 + 4 * Bh, !0),
+        up: (hh, bh, Bh) => hh.getFloat32(bh + 36 + 4 * Bh, !0),
+        dropped: (hh, bh) => hh.getUint32(bh + 48, !0),
+        unfollowed: (hh, bh) => hh.getUint32(bh + 52, !0),
+        underwater: (hh, bh) => hh.getUint32(bh + 56, !0),
+        waterNear: (hh, bh) => hh.getUint32(bh + 60, !0)
       },
-      He = {
+      Gb = {
         BYTES: 8,
-        item: (kk, ek) => kk.getUint16(ek + 0, !0),
-        amount: (kk, ek) => kk.getUint16(ek + 2, !0),
-        attrVersion: (kk, ek) => kk.getUint32(ek + 4, !0)
+        item: (hh, bh) => hh.getUint16(bh + 0, !0),
+        amount: (hh, bh) => hh.getUint16(bh + 2, !0),
+        attrVersion: (hh, bh) => hh.getUint32(bh + 4, !0)
       },
-      ve = {
+      yb = {
         BYTES: 76,
-        version: (kk, ek) => kk.getUint32(ek + 0, !0),
-        state: (kk, ek) => kk.getUint8(ek + 4),
-        cameraMode: (kk, ek) => kk.getUint8(ek + 5),
-        pd: (kk, ek) => kk.getUint32(ek + 8, !0),
-        totalTicks: (kk, ek) => kk.getUint32(ek + 12, !0),
-        speed: (kk, ek) => kk.getFloat32(ek + 16, !0),
-        markIn: (kk, ek) => kk.getUint32(ek + 20, !0),
-        markOut: (kk, ek) => kk.getUint32(ek + 24, !0),
-        editVersion: (kk, ek) => kk.getUint32(ek + 28, !0),
-        drops: (kk, ek, Ck) => kk.getUint32(ek + 32 + 4 * Ck, !0)
+        version: (hh, bh) => hh.getUint32(bh + 0, !0),
+        state: (hh, bh) => hh.getUint8(bh + 4),
+        cameraMode: (hh, bh) => hh.getUint8(bh + 5),
+        pW: (hh, bh) => hh.getUint32(bh + 8, !0),
+        totalTicks: (hh, bh) => hh.getUint32(bh + 12, !0),
+        speed: (hh, bh) => hh.getFloat32(bh + 16, !0),
+        markIn: (hh, bh) => hh.getUint32(bh + 20, !0),
+        markOut: (hh, bh) => hh.getUint32(bh + 24, !0),
+        editVersion: (hh, bh) => hh.getUint32(bh + 28, !0),
+        drops: (hh, bh, Bh) => hh.getUint32(bh + 32 + 4 * Bh, !0)
       },
-      me = {
+      Pb = {
         BYTES: 6,
-        flags: (kk, ek) => kk.getUint8(ek + 0),
-        harvestType: (kk, ek) => kk.getUint8(ek + 1),
-        harvestLevel: (kk, ek) => kk.getUint8(ek + 2),
-        attachedTop: (kk, ek) => kk.getUint16(ek + 4, !0)
+        flags: (hh, bh) => hh.getUint8(bh + 0),
+        harvestType: (hh, bh) => hh.getUint8(bh + 1),
+        harvestLevel: (hh, bh) => hh.getUint8(bh + 2),
+        attachedTop: (hh, bh) => hh.getUint16(bh + 4, !0)
       },
-      Oe = {
+      rb = {
         BYTES: 3,
-        flags: (kk, ek) => kk.getUint8(ek + 0),
-        harvests: (kk, ek) => kk.getUint8(ek + 1),
-        level: (kk, ek) => kk.getUint8(ek + 2)
+        flags: (hh, bh) => hh.getUint8(bh + 0),
+        harvests: (hh, bh) => hh.getUint8(bh + 1),
+        level: (hh, bh) => hh.getUint8(bh + 2)
       },
-      ge = {
+      Ub = {
         BYTES: 12,
-        item: (kk, ek) => kk.getUint32(ek + 0, !0),
-        amount: (kk, ek) => kk.getFloat64(ek + 4, !0)
+        item: (hh, bh) => hh.getUint32(bh + 0, !0),
+        amount: (hh, bh) => hh.getFloat64(bh + 4, !0)
       },
-      Ne = {
+      Ab = {
         BYTES: 16,
-        recipes: (kk, ek) => kk.getUint32(ek + 0, !0),
-        ingredients: (kk, ek) => kk.getUint32(ek + 4, !0),
-        craftAllTimes: (kk, ek) => kk.getUint32(ek + 8, !0),
-        flags: (kk, ek) => kk.getUint32(ek + 12, !0)
+        recipes: (hh, bh) => hh.getUint32(bh + 0, !0),
+        ingredients: (hh, bh) => hh.getUint32(bh + 4, !0),
+        craftAllTimes: (hh, bh) => hh.getUint32(bh + 8, !0),
+        flags: (hh, bh) => hh.getUint32(bh + 12, !0)
       },
-      Be = {
+      Mb = {
         BYTES: 10,
-        item: (kk, ek) => kk.getUint16(ek + 0, !0),
-        recipe: (kk, ek) => kk.getUint16(ek + 2, !0),
-        produces: (kk, ek) => kk.getUint16(ek + 4, !0),
-        requires: (kk, ek) => kk.getUint16(ek + 6, !0),
-        flags: (kk, ek) => kk.getUint8(ek + 8)
+        item: (hh, bh) => hh.getUint16(bh + 0, !0),
+        recipe: (hh, bh) => hh.getUint16(bh + 2, !0),
+        produces: (hh, bh) => hh.getUint16(bh + 4, !0),
+        requires: (hh, bh) => hh.getUint16(bh + 6, !0),
+        flags: (hh, bh) => hh.getUint8(bh + 8)
       },
-      Fe = {
+      Eb = {
         BYTES: 4,
-        amount: (kk, ek) => kk.getUint16(ek + 0, !0),
-        items: (kk, ek) => kk.getUint16(ek + 2, !0)
+        amount: (hh, bh) => hh.getUint16(bh + 0, !0),
+        items: (hh, bh) => hh.getUint16(bh + 2, !0)
       },
-      kC = {
+      ub = {
         BYTES: 8,
-        amount: (kk, ek) => kk.getUint32(ek + 0, !0),
-        item: (kk, ek) => kk.getUint16(ek + 4, !0),
-        from: (kk, ek) => kk.getUint16(ek + 6, !0)
+        amount: (hh, bh) => hh.getUint32(bh + 0, !0),
+        item: (hh, bh) => hh.getUint16(bh + 4, !0),
+        from: (hh, bh) => hh.getUint16(bh + 6, !0)
       },
-      eC = {
+      hB = {
         BYTES: 16,
-        serverId: (kk, ek) => kk.getInt32(ek + 0, !0),
-        len: (kk, ek) => kk.getUint32(ek + 4, !0),
-        kind: (kk, ek) => kk.getUint16(ek + 8, !0),
-        variation: (kk, ek) => kk.getUint16(ek + 10, !0),
-        pose: (kk, ek) => kk.getUint8(ek + 12),
-        meta: (kk, ek) => kk.getUint8(ek + 13),
-        mesh: (kk, ek) => kk.getUint8(ek + 14),
-        flags: (kk, ek) => kk.getUint8(ek + 15)
+        serverId: (hh, bh) => hh.getInt32(bh + 0, !0),
+        len: (hh, bh) => hh.getUint32(bh + 4, !0),
+        kind: (hh, bh) => hh.getUint16(bh + 8, !0),
+        variation: (hh, bh) => hh.getUint16(bh + 10, !0),
+        pose: (hh, bh) => hh.getUint8(bh + 12),
+        meta: (hh, bh) => hh.getUint8(bh + 13),
+        mesh: (hh, bh) => hh.getUint8(bh + 14),
+        flags: (hh, bh) => hh.getUint8(bh + 15)
       },
-      CC = {
+      bB = {
         BYTES: 104,
-        terrainOpaque: (kk, ek) => kk.getUint32(ek + 0, !0),
-        terrainTransparent: (kk, ek) => kk.getUint32(ek + 4, !0),
-        terrainPack: (kk, ek) => kk.getUint32(ek + 8, !0),
-        earthSky: (kk, ek) => kk.getUint32(ek + 12, !0),
-        skyMeshes: (kk, ek) => kk.getUint32(ek + 16, !0),
-        regular: (kk, ek) => kk.getUint32(ek + 20, !0),
-        thin: (kk, ek) => kk.getUint32(ek + 24, !0),
-        line: (kk, ek) => kk.getUint32(ek + 28, !0),
-        text: (kk, ek) => kk.getUint32(ek + 32, !0),
-        particles: (kk, ek) => kk.getUint32(ek + 36, !0),
-        terrainParts: (kk, ek) => kk.getUint32(ek + 40, !0),
-        terrainCompiling: (kk, ek) => kk.getUint32(ek + 44, !0),
-        ringCopiesMax: (kk, ek) => kk.getUint32(ek + 48, !0),
-        ringBusyWrites: (kk, ek) => kk.getUint32(ek + 52, !0),
-        glCalls: (kk, ek) => kk.getUint32(ek + 56, !0),
-        glDraws: (kk, ek) => kk.getUint32(ek + 60, !0),
-        glBufferBinds: (kk, ek) => kk.getUint32(ek + 64, !0),
-        glRangeBinds: (kk, ek) => kk.getUint32(ek + 68, !0),
-        glAttributes: (kk, ek) => kk.getUint32(ek + 72, !0),
-        glUniforms: (kk, ek) => kk.getUint32(ek + 76, !0),
-        glBufferWrites: (kk, ek) => kk.getUint32(ek + 80, !0),
-        glBufferBytes: (kk, ek) => kk.getUint32(ek + 84, !0),
-        glTextureUploads: (kk, ek) => kk.getUint32(ek + 88, !0),
-        glTextureBytes: (kk, ek) => kk.getUint32(ek + 92, !0),
-        glPrograms: (kk, ek) => kk.getUint32(ek + 96, !0),
-        glTextureBinds: (kk, ek) => kk.getUint32(ek + 100, !0)
+        terrainOpaque: (hh, bh) => hh.getUint32(bh + 0, !0),
+        terrainTransparent: (hh, bh) => hh.getUint32(bh + 4, !0),
+        terrainPack: (hh, bh) => hh.getUint32(bh + 8, !0),
+        earthSky: (hh, bh) => hh.getUint32(bh + 12, !0),
+        skyMeshes: (hh, bh) => hh.getUint32(bh + 16, !0),
+        regular: (hh, bh) => hh.getUint32(bh + 20, !0),
+        thin: (hh, bh) => hh.getUint32(bh + 24, !0),
+        line: (hh, bh) => hh.getUint32(bh + 28, !0),
+        text: (hh, bh) => hh.getUint32(bh + 32, !0),
+        particles: (hh, bh) => hh.getUint32(bh + 36, !0),
+        terrainParts: (hh, bh) => hh.getUint32(bh + 40, !0),
+        terrainCompiling: (hh, bh) => hh.getUint32(bh + 44, !0),
+        ringCopiesMax: (hh, bh) => hh.getUint32(bh + 48, !0),
+        ringBusyWrites: (hh, bh) => hh.getUint32(bh + 52, !0),
+        glCalls: (hh, bh) => hh.getUint32(bh + 56, !0),
+        glDraws: (hh, bh) => hh.getUint32(bh + 60, !0),
+        glBufferBinds: (hh, bh) => hh.getUint32(bh + 64, !0),
+        glRangeBinds: (hh, bh) => hh.getUint32(bh + 68, !0),
+        glAttributes: (hh, bh) => hh.getUint32(bh + 72, !0),
+        glUniforms: (hh, bh) => hh.getUint32(bh + 76, !0),
+        glBufferWrites: (hh, bh) => hh.getUint32(bh + 80, !0),
+        glBufferBytes: (hh, bh) => hh.getUint32(bh + 84, !0),
+        glTextureUploads: (hh, bh) => hh.getUint32(bh + 88, !0),
+        glTextureBytes: (hh, bh) => hh.getUint32(bh + 92, !0),
+        glPrograms: (hh, bh) => hh.getUint32(bh + 96, !0),
+        glTextureBinds: (hh, bh) => hh.getUint32(bh + 100, !0)
       },
-      XC = {
+      BB = {
         BYTES: 16,
-        fov: (kk, ek) => kk.getFloat32(ek + 0, !0),
-        baseFov: (kk, ek) => kk.getFloat32(ek + 4, !0),
-        aspect: (kk, ek) => kk.getFloat32(ek + 8, !0),
-        bodyHeading: (kk, ek) => kk.getFloat32(ek + 12, !0)
+        fov: (hh, bh) => hh.getFloat32(bh + 0, !0),
+        baseFov: (hh, bh) => hh.getFloat32(bh + 4, !0),
+        aspect: (hh, bh) => hh.getFloat32(bh + 8, !0),
+        bodyHeading: (hh, bh) => hh.getFloat32(bh + 12, !0)
       },
-      SC = {
+      xB = {
         BYTES: 32,
-        eye: (kk, ek, Ck) => kk.getFloat64(ek + 0 + 8 * Ck, !0),
-        heading: (kk, ek) => kk.getFloat32(ek + 24, !0),
-        pitch: (kk, ek) => kk.getFloat32(ek + 28, !0)
+        eye: (hh, bh, Bh) => hh.getFloat64(bh + 0 + 8 * Bh, !0),
+        heading: (hh, bh) => hh.getFloat32(bh + 24, !0),
+        pitch: (hh, bh) => hh.getFloat32(bh + 28, !0)
       },
-      oC = {
+      VB = {
         BYTES: 56,
-        feet: (kk, ek, Ck) => kk.getFloat64(ek + 0 + 8 * Ck, !0),
-        eyeHeight: (kk, ek) => kk.getFloat32(ek + 24, !0),
-        heading: (kk, ek) => kk.getFloat32(ek + 28, !0),
-        headingIsDrawn: (kk, ek) => kk.getUint32(ek + 32, !0),
-        pitch: (kk, ek) => kk.getFloat32(ek + 36, !0),
-        lookHeading: (kk, ek) => kk.getFloat32(ek + 40, !0),
-        armourWorn: (kk, ek) => kk.getUint32(ek + 44, !0),
-        opacity: (kk, ek) => kk.getFloat32(ek + 48, !0)
+        feet: (hh, bh, Bh) => hh.getFloat64(bh + 0 + 8 * Bh, !0),
+        eyeHeight: (hh, bh) => hh.getFloat32(bh + 24, !0),
+        heading: (hh, bh) => hh.getFloat32(bh + 28, !0),
+        headingIsDrawn: (hh, bh) => hh.getUint32(bh + 32, !0),
+        pitch: (hh, bh) => hh.getFloat32(bh + 36, !0),
+        lookHeading: (hh, bh) => hh.getFloat32(bh + 40, !0),
+        armourWorn: (hh, bh) => hh.getUint32(bh + 44, !0),
+        opacity: (hh, bh) => hh.getFloat32(bh + 48, !0)
       },
-      TC = 32,
-      wC = 63,
-      iC = {
+      kB = 32,
+      OB = 63,
+      vB = {
         TickEnd: 32,
         EntitySpawned: 33,
         EntityDespawned: 34,
@@ -804,64 +804,64 @@ export const modules = {
         RecorderEvent: 62
       };
 
-    function GC(kk, ek, Ck, Xk, Sk) {
-      var Tk, wk, ik, Gk, Vk, Yk, dk, uk, Kk, Qk, Jk, Pk, xk, ck, Ak, yk, Uk, Rk, lk, pk, nk, fk, Zk, ak, qk;
-      switch (kk) {
+    function ZB(hh, bh, Bh, xh, Vh) {
+      var kh, Oh, vh, Zh, Rh, nh, oh, Wh, Th, Hh, th, fh, Xh, Kh, mh, wh, lh, Ch, ih, Yh, Qh, Lh, ph, dh, Ih;
+      switch (hh) {
         case 32:
-          return 4 === Xk && (null === (Tk = Sk.tickEnd) || void 0 === Tk || Tk.call(Sk, xe.pd(ek, Ck)), !0);
+          return 4 === xh && (null === (kh = Vh.tickEnd) || void 0 === kh || kh.call(Vh, Xb.pW(bh, Bh)), !0);
         case 33:
-          return 12 === Xk && (null === (wk = Sk.entitySpawned) || void 0 === wk || wk.call(Sk, ce.serverId(ek, Ck), ce.index(ek, Ck), ce.kind(ek, Ck)), !0);
+          return 12 === xh && (null === (Oh = Vh.entitySpawned) || void 0 === Oh || Oh.call(Vh, Kb.serverId(bh, Bh), Kb.index(bh, Bh), Kb.kind(bh, Bh)), !0);
         case 34:
-          return 12 === Xk && (null === (ik = Sk.entityDespawned) || void 0 === ik || ik.call(Sk, ce.serverId(ek, Ck), ce.index(ek, Ck), ce.kind(ek, Ck)), !0);
+          return 12 === xh && (null === (vh = Vh.entityDespawned) || void 0 === vh || vh.call(Vh, Kb.serverId(bh, Bh), Kb.index(bh, Bh), Kb.kind(bh, Bh)), !0);
         case 39:
-          return !(Xk < 20) && (null === (Gk = Sk.changeBlockFail) || void 0 === Gk || Gk.call(Sk, Ae.pos(ek, Ck, 0), Ae.pos(ek, Ck, 1), Ae.pos(ek, Ck, 2), Ae.actual(ek, Ck), Ae.dataLen(ek, Ck), Ck + 20, Xk - 20), !0);
+          return !(xh < 20) && (null === (Zh = Vh.changeBlockFail) || void 0 === Zh || Zh.call(Vh, mb.pos(bh, Bh, 0), mb.pos(bh, Bh, 1), mb.pos(bh, Bh, 2), mb.actual(bh, Bh), mb.dataLen(bh, Bh), Bh + 20, xh - 20), !0);
         case 46:
-          return 0 === Xk && (null === (Vk = Sk.changeBlockFailEnd) || void 0 === Vk || Vk.call(Sk), !0);
+          return 0 === xh && (null === (Rh = Vh.changeBlockFailEnd) || void 0 === Rh || Rh.call(Vh), !0);
         case 48:
-          return 20 === Xk && (null === (Yk = Sk.inventoryEvent) || void 0 === Yk || Yk.call(Sk, ye.what(ek, Ck), ye.value(ek, Ck), ye.pos(ek, Ck, 0), ye.pos(ek, Ck, 1), ye.pos(ek, Ck, 2), ye.block(ek, Ck)), !0);
+          return 20 === xh && (null === (nh = Vh.inventoryEvent) || void 0 === nh || nh.call(Vh, wb.what(bh, Bh), wb.value(bh, Bh), wb.pos(bh, Bh, 0), wb.pos(bh, Bh, 1), wb.pos(bh, Bh, 2), wb.block(bh, Bh)), !0);
         case 49:
-          return 4 === Xk && (null === (dk = Sk.heldItemChanged) || void 0 === dk || dk.call(Sk, Ue.item(ek, Ck), Ue.slot(ek, Ck)), !0);
+          return 4 === xh && (null === (oh = Vh.heldItemChanged) || void 0 === oh || oh.call(Vh, lb.item(bh, Bh), lb.slot(bh, Bh)), !0);
         case 50:
-          return 16 === Xk && (null === (uk = Sk.shotDamage) || void 0 === uk || uk.call(Sk, Re.target(ek, Ck), Re.damage(ek, Ck), Re.distance(ek, Ck), Re.crit(ek, Ck)), !0);
+          return 16 === xh && (null === (Wh = Vh.shotDamage) || void 0 === Wh || Wh.call(Vh, Cb.target(bh, Bh), Cb.damage(bh, Bh), Cb.distance(bh, Bh), Cb.crit(bh, Bh)), !0);
         case 51:
-          return !(Xk < 4) && (null === (Kk = Sk.enchantOffer) || void 0 === Kk || Kk.call(Sk, le.slot(ek, Ck), Ck + 4, Xk - 4), !0);
+          return !(xh < 4) && (null === (Th = Vh.enchantOffer) || void 0 === Th || Th.call(Vh, ib.slot(bh, Bh), Bh + 4, xh - 4), !0);
         case 52:
-          return !(Xk < 20) && (null === (Qk = Sk.uiEvent) || void 0 === Qk || Qk.call(Sk, pe.what(ek, Ck), pe.value(ek, Ck), pe.pos(ek, Ck, 0), pe.pos(ek, Ck, 1), pe.pos(ek, Ck, 2), pe.block(ek, Ck), Ck + 20, Xk - 20), !0);
+          return !(xh < 20) && (null === (Hh = Vh.uiEvent) || void 0 === Hh || Hh.call(Vh, Yb.what(bh, Bh), Yb.value(bh, Bh), Yb.pos(bh, Bh, 0), Yb.pos(bh, Bh, 1), Yb.pos(bh, Bh, 2), Yb.block(bh, Bh), Bh + 20, xh - 20), !0);
         case 53:
-          return 12 === Xk && (null === (Jk = Sk.entityInfoChanged) || void 0 === Jk || Jk.call(Sk, ne.serverId(ek, Ck), ne.index(ek, Ck), ne.what(ek, Ck)), !0);
+          return 12 === xh && (null === (th = Vh.entityInfoChanged) || void 0 === th || th.call(Vh, Qb.serverId(bh, Bh), Qb.index(bh, Bh), Qb.what(bh, Bh)), !0);
         case 55:
-          return 24 === Xk && (null === (Pk = Sk.chunkSlot) || void 0 === Pk || Pk.call(Sk, fe.cx(ek, Ck), fe.cy(ek, Ck), fe.cz(ek, Ck), fe.slot(ek, Ck), fe.generation(ek, Ck), fe.flags(ek, Ck)), !0);
+          return 24 === xh && (null === (fh = Vh.chunkSlot) || void 0 === fh || fh.call(Vh, Lb.cx(bh, Bh), Lb.cy(bh, Bh), Lb.cz(bh, Bh), Lb.slot(bh, Bh), Lb.generation(bh, Bh), Lb.flags(bh, Bh)), !0);
         case 40:
-          return 44 === Xk && (null === (xk = Sk.playSound) || void 0 === xk || xk.call(Sk, Ze.pos(ek, Ck, 0), Ze.pos(ek, Ck, 1), Ze.pos(ek, Ck, 2), Ze.sound(ek, Ck), Ze.flags(ek, Ck), Ze.handle(ek, Ck), Ze.volume(ek, Ck), Ze.rate(ek, Ck), Ze.refDist(ek, Ck)), !0);
+          return 44 === xh && (null === (Xh = Vh.playSound) || void 0 === Xh || Xh.call(Vh, pb.pos(bh, Bh, 0), pb.pos(bh, Bh, 1), pb.pos(bh, Bh, 2), pb.sound(bh, Bh), pb.flags(bh, Bh), pb.handle(bh, Bh), pb.volume(bh, Bh), pb.rate(bh, Bh), pb.refDist(bh, Bh)), !0);
         case 41:
-          return 28 === Xk && (null === (ck = Sk.soundPos) || void 0 === ck || ck.call(Sk, ae.pos(ek, Ck, 0), ae.pos(ek, Ck, 1), ae.pos(ek, Ck, 2), ae.handle(ek, Ck)), !0);
+          return 28 === xh && (null === (Kh = Vh.soundPos) || void 0 === Kh || Kh.call(Vh, db.pos(bh, Bh, 0), db.pos(bh, Bh, 1), db.pos(bh, Bh, 2), db.handle(bh, Bh)), !0);
         case 42:
-          return 16 === Xk && (null === (Ak = Sk.soundSet) || void 0 === Ak || Ak.call(Sk, qe.handle(ek, Ck), qe.volume(ek, Ck), qe.rate(ek, Ck), qe.refDist(ek, Ck)), !0);
+          return 16 === xh && (null === (mh = Vh.soundSet) || void 0 === mh || mh.call(Vh, Ib.handle(bh, Bh), Ib.volume(bh, Bh), Ib.rate(bh, Bh), Ib.refDist(bh, Bh)), !0);
         case 43:
-          return 12 === Xk && (null === (yk = Sk.soundFade) || void 0 === yk || yk.call(Sk, be.handle(ek, Ck), be.to(ek, Ck), be.ms(ek, Ck), be.flags(ek, Ck)), !0);
+          return 12 === xh && (null === (wh = Vh.soundFade) || void 0 === wh || wh.call(Vh, Jb.handle(bh, Bh), Jb.to(bh, Bh), Jb.ms(bh, Bh), Jb.flags(bh, Bh)), !0);
         case 44:
-          return 4 === Xk && (null === (Uk = Sk.soundStop) || void 0 === Uk || Uk.call(Sk, re.handle(ek, Ck)), !0);
+          return 4 === xh && (null === (lh = Vh.soundStop) || void 0 === lh || lh.call(Vh, Sb.handle(bh, Bh)), !0);
         case 45:
-          return 0 === Xk && (null === (Rk = Sk.soundReset) || void 0 === Rk || Rk.call(Sk), !0);
+          return 0 === xh && (null === (Ch = Vh.soundReset) || void 0 === Ch || Ch.call(Vh), !0);
         case 56:
-          return 8 === Xk && (null === (lk = Sk.replayFailed) || void 0 === lk || lk.call(Sk, Me.reason(ek, Ck), Me.code(ek, Ck), Me.version(ek, Ck)), !0);
+          return 8 === xh && (null === (ih = Vh.replayFailed) || void 0 === ih || ih.call(Vh, ab.reason(bh, Bh), ab.code(bh, Bh), ab.version(bh, Bh)), !0);
         case 57:
-          return !(Xk < 4) && (null === (pk = Sk.replayOption) || void 0 === pk || pk.call(Sk, je.key(ek, Ck), je.tag(ek, Ck), Ck + 4, Xk - 4), !0);
+          return !(xh < 4) && (null === (Yh = Vh.replayOption) || void 0 === Yh || Yh.call(Vh, Nb.key(bh, Bh), Nb.tag(bh, Bh), Bh + 4, xh - 4), !0);
         case 58:
-          return 16 === Xk && (null === (nk = Sk.replayFilePart) || void 0 === nk || nk.call(Sk, Le.save(ek, Ck), Le.index(ek, Ck), Le.ptr(ek, Ck), Le.len(ek, Ck)), !0);
+          return 16 === xh && (null === (Qh = Vh.replayFilePart) || void 0 === Qh || Qh.call(Vh, gb.save(bh, Bh), gb.index(bh, Bh), gb.ptr(bh, Bh), gb.len(bh, Bh)), !0);
         case 59:
-          return 16 === Xk && (null === (fk = Sk.replayFileReady) || void 0 === fk || fk.call(Sk, ze.save(ek, Ck), ze.kind(ek, Ck), ze.parts(ek, Ck), ze.bytes(ek, Ck)), !0);
+          return 16 === xh && (null === (Lh = Vh.replayFileReady) || void 0 === Lh || Lh.call(Vh, Fb.save(bh, Bh), Fb.kind(bh, Bh), Fb.parts(bh, Bh), Fb.bytes(bh, Bh)), !0);
         case 60:
-          return !(Xk < 4) && (null === (Zk = Sk.replayOpened) || void 0 === Zk || Zk.call(Sk, he.totalTicks(ek, Ck), Ck + 4, Xk - 4), !0);
+          return !(xh < 4) && (null === (ph = Vh.replayOpened) || void 0 === ph || ph.call(Vh, sb.totalTicks(bh, Bh), Bh + 4, xh - 4), !0);
         case 61:
-          return !(Xk < 24) && (null === (ak = Sk.replayUiEvent) || void 0 === ak || ak.call(Sk, De.what(ek, Ck), De.int(ek, Ck), De.x(ek, Ck), De.y(ek, Ck), Ck + 24, Xk - 24), !0);
+          return !(xh < 24) && (null === (dh = Vh.replayUiEvent) || void 0 === dh || dh.call(Vh, qb.what(bh, Bh), qb.int(bh, Bh), qb.x(bh, Bh), qb.y(bh, Bh), Bh + 24, xh - 24), !0);
         case 62:
-          return 8 === Xk && (null === (qk = Sk.recorderEvent) || void 0 === qk || qk.call(Sk, Ee.what(ek, Ck), Ee.kind(ek, Ck), Ee.save(ek, Ck)), !0);
+          return 8 === xh && (null === (Ih = Vh.recorderEvent) || void 0 === Ih || Ih.call(Vh, zb.what(bh, Bh), zb.kind(bh, Bh), zb.save(bh, Bh)), !0);
         default:
           return !1
       }
     }
-    const VC = {
+    const RB = {
       SetChunkAddDistance: 2,
       WatchEntityInfo: 66,
       EventResync: 67,
@@ -917,519 +917,519 @@ export const modules = {
       PressCustomButton: 578,
       PadMove: 579
     };
-    let YC = new Uint8Array(0);
+    let nB = new Uint8Array(0);
 
-    function dC(kk) {
-      return YC.buffer !== kk.buffer && (YC = new Uint8Array(kk.buffer)), YC
+    function oB(hh) {
+      return nB.buffer !== hh.buffer && (nB = new Uint8Array(hh.buffer)), nB
     }
 
-    function uC(kk, ek, Ck) {
-      const Xk = kk.xd(66, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint8(Xk + 0, Ck), !0
+    function WB(hh, bh, Bh) {
+      const xh = hh.wW(66, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint8(xh + 0, Bh), !0
     }
 
-    function KC(kk, ek, Ck) {
-      const Xk = kk.xd(67, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function TB(hh, bh, Bh) {
+      const xh = hh.wW(67, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function QC(kk, ek, Ck) {
-      const Xk = kk.xd(68, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint8(Xk + 0, Ck), !0
+    function HB(hh, bh, Bh) {
+      const xh = hh.wW(68, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint8(xh + 0, Bh), !0
     }
 
-    function JC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(69, ek, 4 + Xk.length);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setUint8(Sk + 0, Ck), dC(Tk).set(Xk, Tk.byteOffset + Sk + 4), !0
+    function tB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(69, bh, 4 + xh.length);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setUint8(Vh + 0, Bh), oB(kh).set(xh, kh.byteOffset + Vh + 4), !0
     }
 
-    function PC(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(128, ek, 4 + Sk.length);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setUint8(Tk + 0, Ck), wk.setUint16(Tk + 2, Xk, !0), dC(wk).set(Sk, wk.byteOffset + Tk + 4), !0
+    function fB(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(128, bh, 4 + Vh.length);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setUint8(kh + 0, Bh), Oh.setUint16(kh + 2, xh, !0), oB(Oh).set(Vh, Oh.byteOffset + kh + 4), !0
     }
 
-    function xC(kk, ek, Ck) {
-      const Xk = kk.xd(131, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setInt32(Xk + 0, Ck, !0), !0
+    function XB(hh, bh, Bh) {
+      const xh = hh.wW(131, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setInt32(xh + 0, Bh, !0), !0
     }
 
-    function cC(kk, ek, Ck) {
-      const Xk = kk.xd(132, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function KB(hh, bh, Bh) {
+      const xh = hh.wW(132, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function AC(kk, ek, Ck) {
-      const Xk = kk.xd(133, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function mB(hh, bh, Bh) {
+      const xh = hh.wW(133, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function yC(kk, ek, Ck) {
-      const Xk = kk.xd(144, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint8(Xk + 0, Ck), !0
+    function wB(hh, bh, Bh) {
+      const xh = hh.wW(144, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint8(xh + 0, Bh), !0
     }
 
-    function UC(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(145, ek, 12);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setInt32(Tk + 0, Ck, !0), wk.setInt32(Tk + 4, Xk, !0), wk.setInt32(Tk + 8, Sk, !0), !0
+    function lB(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(145, bh, 12);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setInt32(kh + 0, Bh, !0), Oh.setInt32(kh + 4, xh, !0), Oh.setInt32(kh + 8, Vh, !0), !0
     }
 
-    function RC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(256, ek, 4 + Xk.length);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setUint16(Sk + 0, Ck, !0), dC(Tk).set(Xk, Tk.byteOffset + Sk + 4), !0
+    function CB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(256, bh, 4 + xh.length);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setUint16(Vh + 0, Bh, !0), oB(kh).set(xh, kh.byteOffset + Vh + 4), !0
     }
 
-    function lC(kk, ek, Ck) {
-      const Xk = kk.xd(258, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint8(Xk + 0, Ck), !0
+    function iB(hh, bh, Bh) {
+      const xh = hh.wW(258, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint8(xh + 0, Bh), !0
     }
 
-    function pC(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-      const Vk = kk.xd(320, ek, 48 + Gk.length);
-      if (Vk < 0) return !1;
-      const Yk = kk.view;
-      Yk.setUint32(Vk + 0, Ck, !0), Yk.setUint16(Vk + 4, Xk, !0), Yk.setUint16(Vk + 6, Sk, !0), Yk.setUint32(Vk + 8, Tk, !0);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat64(Vk + 12 + 8 * dk, wk[dk], !0);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat32(Vk + 36 + 4 * dk, ik[dk], !0);
-      return dC(Yk).set(Gk, Yk.byteOffset + Vk + 48), !0
+    function YB(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+      const Rh = hh.wW(320, bh, 48 + Zh.length);
+      if (Rh < 0) return !1;
+      const nh = hh.view;
+      nh.setUint32(Rh + 0, Bh, !0), nh.setUint16(Rh + 4, xh, !0), nh.setUint16(Rh + 6, Vh, !0), nh.setUint32(Rh + 8, kh, !0);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat64(Rh + 12 + 8 * oh, Oh[oh], !0);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat32(Rh + 36 + 4 * oh, vh[oh], !0);
+      return oB(nh).set(Zh, nh.byteOffset + Rh + 48), !0
     }
 
-    function nC(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-      const Vk = kk.xd(321, ek, 48 + Gk.length);
-      if (Vk < 0) return !1;
-      const Yk = kk.view;
-      Yk.setUint32(Vk + 0, Ck, !0), Yk.setInt32(Vk + 4, Xk, !0), Yk.setUint16(Vk + 8, Sk, !0), Yk.setUint16(Vk + 10, Tk, !0);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat64(Vk + 12 + 8 * dk, wk[dk], !0);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat32(Vk + 36 + 4 * dk, ik[dk], !0);
-      return dC(Yk).set(Gk, Yk.byteOffset + Vk + 48), !0
+    function QB(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+      const Rh = hh.wW(321, bh, 48 + Zh.length);
+      if (Rh < 0) return !1;
+      const nh = hh.view;
+      nh.setUint32(Rh + 0, Bh, !0), nh.setInt32(Rh + 4, xh, !0), nh.setUint16(Rh + 8, Vh, !0), nh.setUint16(Rh + 10, kh, !0);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat64(Rh + 12 + 8 * oh, Oh[oh], !0);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat32(Rh + 36 + 4 * oh, vh[oh], !0);
+      return oB(nh).set(Zh, nh.byteOffset + Rh + 48), !0
     }
 
-    function fC(kk, ek, Ck, Xk, Sk, Tk, wk) {
-      const ik = kk.xd(322, ek, 44 + wk.length);
-      if (ik < 0) return !1;
-      const Gk = kk.view;
-      Gk.setUint32(ik + 0, Ck, !0), Gk.setUint32(ik + 4, Xk, !0);
-      for (let Vk = 0; Vk < 3; Vk++) Gk.setFloat64(ik + 8 + 8 * Vk, Sk[Vk], !0);
-      for (let Vk = 0; Vk < 3; Vk++) Gk.setFloat32(ik + 32 + 4 * Vk, Tk[Vk], !0);
-      return dC(Gk).set(wk, Gk.byteOffset + ik + 44), !0
+    function LB(hh, bh, Bh, xh, Vh, kh, Oh) {
+      const vh = hh.wW(322, bh, 44 + Oh.length);
+      if (vh < 0) return !1;
+      const Zh = hh.view;
+      Zh.setUint32(vh + 0, Bh, !0), Zh.setUint32(vh + 4, xh, !0);
+      for (let Rh = 0; Rh < 3; Rh++) Zh.setFloat64(vh + 8 + 8 * Rh, Vh[Rh], !0);
+      for (let Rh = 0; Rh < 3; Rh++) Zh.setFloat32(vh + 32 + 4 * Rh, kh[Rh], !0);
+      return oB(Zh).set(Oh, Zh.byteOffset + vh + 44), !0
     }
 
-    function ZC(kk, ek, Ck) {
-      const Xk = kk.xd(323, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function pB(hh, bh, Bh) {
+      const xh = hh.wW(323, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function aC(kk, ek, Ck, Xk, Sk, Tk) {
-      const wk = kk.xd(324, ek, 32 + Tk.length);
-      if (wk < 0) return !1;
-      const ik = kk.view;
-      ik.setUint32(wk + 0, Ck, !0), ik.setUint32(wk + 4, Xk, !0);
-      for (let Gk = 0; Gk < 3; Gk++) ik.setFloat64(wk + 8 + 8 * Gk, Sk[Gk], !0);
-      return dC(ik).set(Tk, ik.byteOffset + wk + 32), !0
+    function dB(hh, bh, Bh, xh, Vh, kh) {
+      const Oh = hh.wW(324, bh, 32 + kh.length);
+      if (Oh < 0) return !1;
+      const vh = hh.view;
+      vh.setUint32(Oh + 0, Bh, !0), vh.setUint32(Oh + 4, xh, !0);
+      for (let Zh = 0; Zh < 3; Zh++) vh.setFloat64(Oh + 8 + 8 * Zh, Vh[Zh], !0);
+      return oB(vh).set(kh, vh.byteOffset + Oh + 32), !0
     }
 
-    function qC(kk, ek) {
-      return !(kk.xd(325, ek, 0) < 0)
+    function IB(hh, bh) {
+      return !(hh.wW(325, bh, 0) < 0)
     }
 
-    function bC(kk, ek, Ck, Xk, Sk, Tk) {
-      const wk = kk.xd(384, ek, 16);
-      if (wk < 0) return !1;
-      const ik = kk.view;
-      return ik.setUint32(wk + 0, Ck, !0), ik.setUint32(wk + 4, Xk, !0), ik.setFloat32(wk + 8, Sk, !0), ik.setFloat32(wk + 12, Tk, !0), !0
+    function JB(hh, bh, Bh, xh, Vh, kh) {
+      const Oh = hh.wW(384, bh, 16);
+      if (Oh < 0) return !1;
+      const vh = hh.view;
+      return vh.setUint32(Oh + 0, Bh, !0), vh.setUint32(Oh + 4, xh, !0), vh.setFloat32(Oh + 8, Vh, !0), vh.setFloat32(Oh + 12, kh, !0), !0
     }
 
-    function rC(kk, ek, Ck, Xk, Sk, Tk, wk) {
-      const ik = kk.xd(385, ek, 36 + wk.length);
-      if (ik < 0) return !1;
-      const Gk = kk.view;
-      Gk.setUint32(ik + 0, Ck, !0), Gk.setUint32(ik + 4, Xk, !0);
-      for (let Vk = 0; Vk < 3; Vk++) Gk.setFloat64(ik + 8 + 8 * Vk, Sk[Vk], !0);
-      return Gk.setUint32(ik + 32, Tk, !0), dC(Gk).set(wk, Gk.byteOffset + ik + 36), !0
+    function SB(hh, bh, Bh, xh, Vh, kh, Oh) {
+      const vh = hh.wW(385, bh, 36 + Oh.length);
+      if (vh < 0) return !1;
+      const Zh = hh.view;
+      Zh.setUint32(vh + 0, Bh, !0), Zh.setUint32(vh + 4, xh, !0);
+      for (let Rh = 0; Rh < 3; Rh++) Zh.setFloat64(vh + 8 + 8 * Rh, Vh[Rh], !0);
+      return Zh.setUint32(vh + 32, kh, !0), oB(Zh).set(Oh, Zh.byteOffset + vh + 36), !0
     }
 
-    function MC(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-      const Vk = kk.xd(386, ek, 56 + Gk.length);
-      if (Vk < 0) return !1;
-      const Yk = kk.view;
-      Yk.setUint32(Vk + 0, Ck, !0), Yk.setUint8(Vk + 4, Xk);
-      for (let dk = 0; dk < 4; dk++) Yk.setFloat32(Vk + 8 + 4 * dk, Sk[dk], !0);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat64(Vk + 24 + 8 * dk, Tk[dk], !0);
-      return Yk.setUint32(Vk + 48, wk, !0), Yk.setUint32(Vk + 52, ik, !0), dC(Yk).set(Gk, Yk.byteOffset + Vk + 56), !0
+    function aB(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+      const Rh = hh.wW(386, bh, 56 + Zh.length);
+      if (Rh < 0) return !1;
+      const nh = hh.view;
+      nh.setUint32(Rh + 0, Bh, !0), nh.setUint8(Rh + 4, xh);
+      for (let oh = 0; oh < 4; oh++) nh.setFloat32(Rh + 8 + 4 * oh, Vh[oh], !0);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat64(Rh + 24 + 8 * oh, kh[oh], !0);
+      return nh.setUint32(Rh + 48, Oh, !0), nh.setUint32(Rh + 52, vh, !0), oB(nh).set(Zh, nh.byteOffset + Rh + 56), !0
     }
 
-    function jC(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk) {
-      const Vk = kk.xd(387, ek, 56);
-      if (Vk < 0) return !1;
-      const Yk = kk.view;
-      Yk.setUint32(Vk + 0, Ck, !0), Yk.setUint16(Vk + 4, Xk, !0), Yk.setUint8(Vk + 6, Sk);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat64(Vk + 8 + 8 * dk, Tk[dk], !0);
-      for (let dk = 0; dk < 2; dk++) Yk.setFloat32(Vk + 32 + 4 * dk, wk[dk], !0);
-      Yk.setFloat32(Vk + 40, ik, !0);
-      for (let dk = 0; dk < 3; dk++) Yk.setFloat32(Vk + 44 + 4 * dk, Gk[dk], !0);
+    function NB(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh) {
+      const Rh = hh.wW(387, bh, 56);
+      if (Rh < 0) return !1;
+      const nh = hh.view;
+      nh.setUint32(Rh + 0, Bh, !0), nh.setUint16(Rh + 4, xh, !0), nh.setUint8(Rh + 6, Vh);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat64(Rh + 8 + 8 * oh, kh[oh], !0);
+      for (let oh = 0; oh < 2; oh++) nh.setFloat32(Rh + 32 + 4 * oh, Oh[oh], !0);
+      nh.setFloat32(Rh + 40, vh, !0);
+      for (let oh = 0; oh < 3; oh++) nh.setFloat32(Rh + 44 + 4 * oh, Zh[oh], !0);
       return !0
     }
 
-    function LC(kk, ek, Ck) {
-      const Xk = kk.xd(388, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function gB(hh, bh, Bh) {
+      const xh = hh.wW(388, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function zC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(389, ek, 8);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setInt32(Sk + 0, Ck, !0), Tk.setFloat32(Sk + 4, Xk, !0), !0
+    function FB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(389, bh, 8);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setInt32(Vh + 0, Bh, !0), kh.setFloat32(Vh + 4, xh, !0), !0
     }
 
-    function hC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(390, ek, 8);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setInt32(Sk + 0, Ck, !0), Tk.setFloat32(Sk + 4, Xk, !0), !0
+    function sB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(390, bh, 8);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setInt32(Vh + 0, Bh, !0), kh.setFloat32(Vh + 4, xh, !0), !0
     }
 
-    function DC(kk, ek, Ck, Xk, Sk, Tk) {
-      const wk = kk.xd(391, ek, 12);
-      if (wk < 0) return !1;
-      const ik = kk.view;
-      return ik.setFloat32(wk + 0, Ck, !0), ik.setFloat32(wk + 4, Xk, !0), ik.setUint8(wk + 8, Sk), ik.setUint8(wk + 9, Tk), !0
+    function qB(hh, bh, Bh, xh, Vh, kh) {
+      const Oh = hh.wW(391, bh, 12);
+      if (Oh < 0) return !1;
+      const vh = hh.view;
+      return vh.setFloat32(Oh + 0, Bh, !0), vh.setFloat32(Oh + 4, xh, !0), vh.setUint8(Oh + 8, Vh), vh.setUint8(Oh + 9, kh), !0
     }
 
-    function EC(kk, ek, Ck) {
-      const Xk = kk.xd(392, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function zB(hh, bh, Bh) {
+      const xh = hh.wW(392, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function sC(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(393, ek, 12);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setUint32(Tk + 0, Ck, !0), wk.setUint16(Tk + 4, Xk, !0), wk.setFloat32(Tk + 8, Sk, !0), !0
+    function cB(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(393, bh, 12);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setUint32(kh + 0, Bh, !0), Oh.setUint16(kh + 4, xh, !0), Oh.setFloat32(kh + 8, Vh, !0), !0
     }
 
-    function IC(kk, ek, Ck, Xk, Sk, Tk, wk, ik, Gk, Vk, Yk, dk, uk) {
-      const Kk = kk.xd(394, ek, 60 + uk.length);
-      if (Kk < 0) return !1;
-      const Qk = kk.view;
-      Qk.setUint32(Kk + 0, Ck, !0), Qk.setUint16(Kk + 4, Xk, !0), Qk.setUint8(Kk + 6, Sk), Qk.setUint8(Kk + 7, Tk);
-      for (let Jk = 0; Jk < 3; Jk++) Qk.setFloat64(Kk + 8 + 8 * Jk, wk[Jk], !0);
-      Qk.setFloat32(Kk + 32, ik, !0), Qk.setInt32(Kk + 36, Gk, !0);
-      for (let Jk = 0; Jk < 3; Jk++) Qk.setFloat32(Kk + 40 + 4 * Jk, Vk[Jk], !0);
-      return Qk.setFloat32(Kk + 52, Yk, !0), Qk.setFloat32(Kk + 56, dk, !0), dC(Qk).set(uk, Qk.byteOffset + Kk + 60), !0
+    function DB(hh, bh, Bh, xh, Vh, kh, Oh, vh, Zh, Rh, nh, oh, Wh) {
+      const Th = hh.wW(394, bh, 60 + Wh.length);
+      if (Th < 0) return !1;
+      const Hh = hh.view;
+      Hh.setUint32(Th + 0, Bh, !0), Hh.setUint16(Th + 4, xh, !0), Hh.setUint8(Th + 6, Vh), Hh.setUint8(Th + 7, kh);
+      for (let th = 0; th < 3; th++) Hh.setFloat64(Th + 8 + 8 * th, Oh[th], !0);
+      Hh.setFloat32(Th + 32, vh, !0), Hh.setInt32(Th + 36, Zh, !0);
+      for (let th = 0; th < 3; th++) Hh.setFloat32(Th + 40 + 4 * th, Rh[th], !0);
+      return Hh.setFloat32(Th + 52, nh, !0), Hh.setFloat32(Th + 56, oh, !0), oB(Hh).set(Wh, Hh.byteOffset + Th + 60), !0
     }
 
-    function tC(kk, ek, Ck) {
-      const Xk = kk.xd(398, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setUint32(Xk + 0, Ck, !0), !0
+    function jB(hh, bh, Bh) {
+      const xh = hh.wW(398, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setUint32(xh + 0, Bh, !0), !0
     }
 
-    function WC(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(399, ek, 12);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setUint32(Tk + 0, Ck, !0), wk.setUint32(Tk + 4, Xk, !0), wk.setFloat32(Tk + 8, Sk, !0), !0
+    function eB(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(399, bh, 12);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setUint32(kh + 0, Bh, !0), Oh.setUint32(kh + 4, xh, !0), Oh.setFloat32(kh + 8, Vh, !0), !0
     }
 
-    function HC(kk, ek, Ck) {
-      const Xk = kk.xd(400, ek, 128);
-      if (Xk < 0) return !1;
-      const Sk = kk.view;
-      for (let Tk = 0; Tk < 32; Tk++) Sk.setFloat32(Xk + 0 + 4 * Tk, Ck[Tk], !0);
+    function GB(hh, bh, Bh) {
+      const xh = hh.wW(400, bh, 128);
+      if (xh < 0) return !1;
+      const Vh = hh.view;
+      for (let kh = 0; kh < 32; kh++) Vh.setFloat32(xh + 0 + 4 * kh, Bh[kh], !0);
       return !0
     }
 
-    function vC(kk, ek, Ck) {
-      const Xk = kk.xd(448, ek, 4);
-      if (Xk < 0) return !1;
-      return kk.view.setFloat32(Xk + 0, Ck, !0), !0
+    function yB(hh, bh, Bh) {
+      const xh = hh.wW(448, bh, 4);
+      if (xh < 0) return !1;
+      return hh.view.setFloat32(xh + 0, Bh, !0), !0
     }
 
-    function mC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(450, ek, 12);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      for (let wk = 0; wk < 2; wk++) Tk.setFloat32(Sk + 0 + 4 * wk, Ck[wk], !0);
-      return Tk.setUint8(Sk + 8, Xk), !0
+    function PB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(450, bh, 12);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      for (let Oh = 0; Oh < 2; Oh++) kh.setFloat32(Vh + 0 + 4 * Oh, Bh[Oh], !0);
+      return kh.setUint8(Vh + 8, xh), !0
     }
 
-    function OC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(452, ek, 8);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setFloat32(Sk + 0, Ck, !0), Tk.setUint8(Sk + 4, Xk), !0
+    function rB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(452, bh, 8);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setFloat32(Vh + 0, Bh, !0), kh.setUint8(Vh + 4, xh), !0
     }
 
-    function gC(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(454, ek, 4);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setUint8(Tk + 0, Ck), wk.setUint8(Tk + 1, Xk), wk.setUint8(Tk + 2, Sk), !0
+    function UB(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(454, bh, 4);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setUint8(kh + 0, Bh), Oh.setUint8(kh + 1, xh), Oh.setUint8(kh + 2, Vh), !0
     }
 
-    function NC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(455, ek, 40);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      for (let wk = 0; wk < 9; wk++) Tk.setInt32(Sk + 0 + 4 * wk, Ck[wk], !0);
-      return Tk.setUint32(Sk + 36, Xk, !0), !0
+    function AB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(455, bh, 40);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      for (let Oh = 0; Oh < 9; Oh++) kh.setInt32(Vh + 0 + 4 * Oh, Bh[Oh], !0);
+      return kh.setUint32(Vh + 36, xh, !0), !0
     }
 
-    function BC(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(456, ek, 8);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setFloat32(Sk + 0, Ck, !0), Tk.setUint8(Sk + 4, Xk), !0
+    function MB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(456, bh, 8);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setFloat32(Vh + 0, Bh, !0), kh.setUint8(Vh + 4, xh), !0
     }
 
-    function FC(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(457, ek, 16);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      for (let ik = 0; ik < 3; ik++) wk.setInt32(Tk + 0 + 4 * ik, Ck[ik], !0);
-      for (let ik = 0; ik < 3; ik++) wk.setInt8(Tk + 12 + 1 * ik, Xk[ik]);
-      return wk.setUint8(Tk + 15, Sk), !0
+    function EB(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(457, bh, 16);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      for (let vh = 0; vh < 3; vh++) Oh.setInt32(kh + 0 + 4 * vh, Bh[vh], !0);
+      for (let vh = 0; vh < 3; vh++) Oh.setInt8(kh + 12 + 1 * vh, xh[vh]);
+      return Oh.setUint8(kh + 15, Vh), !0
     }
 
-    function kX(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(458, ek, 16);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      for (let wk = 0; wk < 3; wk++) Tk.setFloat32(Sk + 0 + 4 * wk, Ck[wk], !0);
-      return Tk.setFloat32(Sk + 12, Xk, !0), !0
+    function uB(hh, bh, Bh, xh) {
+      const Vh = hh.wW(458, bh, 16);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      for (let Oh = 0; Oh < 3; Oh++) kh.setFloat32(Vh + 0 + 4 * Oh, Bh[Oh], !0);
+      return kh.setFloat32(Vh + 12, xh, !0), !0
     }
 
-    function eX(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(459, ek, 12);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setInt32(Tk + 0, Ck, !0), wk.setUint32(Tk + 4, Xk, !0), wk.setUint8(Tk + 8, Sk), !0
+    function hx(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(459, bh, 12);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setInt32(kh + 0, Bh, !0), Oh.setUint32(kh + 4, xh, !0), Oh.setUint8(kh + 8, Vh), !0
     }
 
-    function CX(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(530, ek, 4 + Xk.length);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setUint8(Sk + 0, Ck), dC(Tk).set(Xk, Tk.byteOffset + Sk + 4), !0
+    function bx(hh, bh, Bh, xh) {
+      const Vh = hh.wW(530, bh, 4 + xh.length);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setUint8(Vh + 0, Bh), oB(kh).set(xh, kh.byteOffset + Vh + 4), !0
     }
 
-    function XX(kk, ek, Ck, Xk, Sk, Tk) {
-      const wk = kk.xd(531, ek, 12 + Tk.length);
-      if (wk < 0) return !1;
-      const ik = kk.view;
-      return ik.setFloat32(wk + 0, Ck, !0), ik.setFloat32(wk + 4, Xk, !0), ik.setUint32(wk + 8, Sk, !0), dC(ik).set(Tk, ik.byteOffset + wk + 12), !0
+    function Bx(hh, bh, Bh, xh, Vh, kh) {
+      const Oh = hh.wW(531, bh, 12 + kh.length);
+      if (Oh < 0) return !1;
+      const vh = hh.view;
+      return vh.setFloat32(Oh + 0, Bh, !0), vh.setFloat32(Oh + 4, xh, !0), vh.setUint32(Oh + 8, Vh, !0), oB(vh).set(kh, vh.byteOffset + Oh + 12), !0
     }
 
-    function SX(kk, ek, Ck, Xk, Sk, Tk) {
-      const wk = kk.xd(532, ek, 12 + Tk.length);
-      if (wk < 0) return !1;
-      const ik = kk.view;
-      return ik.setInt32(wk + 0, Ck, !0), ik.setInt32(wk + 4, Xk, !0), ik.setUint32(wk + 8, Sk, !0), dC(ik).set(Tk, ik.byteOffset + wk + 12), !0
+    function xx(hh, bh, Bh, xh, Vh, kh) {
+      const Oh = hh.wW(532, bh, 12 + kh.length);
+      if (Oh < 0) return !1;
+      const vh = hh.view;
+      return vh.setInt32(Oh + 0, Bh, !0), vh.setInt32(Oh + 4, xh, !0), vh.setUint32(Oh + 8, Vh, !0), oB(vh).set(kh, vh.byteOffset + Oh + 12), !0
     }
 
-    function oX(kk, ek, Ck, Xk, Sk) {
-      const Tk = kk.xd(533, ek, 8 + Sk.length);
-      if (Tk < 0) return !1;
-      const wk = kk.view;
-      return wk.setInt32(Tk + 0, Ck, !0), wk.setInt32(Tk + 4, Xk, !0), dC(wk).set(Sk, wk.byteOffset + Tk + 8), !0
+    function Vx(hh, bh, Bh, xh, Vh) {
+      const kh = hh.wW(533, bh, 8 + Vh.length);
+      if (kh < 0) return !1;
+      const Oh = hh.view;
+      return Oh.setInt32(kh + 0, Bh, !0), Oh.setInt32(kh + 4, xh, !0), oB(Oh).set(Vh, Oh.byteOffset + kh + 8), !0
     }
 
-    function TX(kk, ek) {
-      return !(kk.xd(576, ek, 0) < 0)
+    function kx(hh, bh) {
+      return !(hh.wW(576, bh, 0) < 0)
     }
 
-    function wX(kk, ek, Ck, Xk, Sk, Tk) {
-      const wk = kk.xd(577, ek, 36 + Tk.length);
-      if (wk < 0) return !1;
-      const ik = kk.view;
-      ik.setUint8(wk + 0, Ck);
-      for (let Gk = 0; Gk < 16; Gk++) ik.setUint8(wk + 4 + 1 * Gk, Xk[Gk]);
-      for (let Gk = 0; Gk < 16; Gk++) ik.setUint8(wk + 20 + 1 * Gk, Sk[Gk]);
-      return dC(ik).set(Tk, ik.byteOffset + wk + 36), !0
+    function Ox(hh, bh, Bh, xh, Vh, kh) {
+      const Oh = hh.wW(577, bh, 36 + kh.length);
+      if (Oh < 0) return !1;
+      const vh = hh.view;
+      vh.setUint8(Oh + 0, Bh);
+      for (let Zh = 0; Zh < 16; Zh++) vh.setUint8(Oh + 4 + 1 * Zh, xh[Zh]);
+      for (let Zh = 0; Zh < 16; Zh++) vh.setUint8(Oh + 20 + 1 * Zh, Vh[Zh]);
+      return oB(vh).set(kh, vh.byteOffset + Oh + 36), !0
     }
 
-    function iX(kk, ek, Ck, Xk) {
-      const Sk = kk.xd(578, ek, 4 + Xk.length);
-      if (Sk < 0) return !1;
-      const Tk = kk.view;
-      return Tk.setUint8(Sk + 0, Ck), dC(Tk).set(Xk, Tk.byteOffset + Sk + 4), !0
+    function vx(hh, bh, Bh, xh) {
+      const Vh = hh.wW(578, bh, 4 + xh.length);
+      if (Vh < 0) return !1;
+      const kh = hh.view;
+      return kh.setUint8(Vh + 0, Bh), oB(kh).set(xh, kh.byteOffset + Vh + 4), !0
     }
 
-    function GX(kk, ek, Ck, Xk, Sk, Tk, wk, ik) {
-      const Gk = kk.xd(579, ek, 36);
-      if (Gk < 0) return !1;
-      const Vk = kk.view;
-      return Vk.setFloat64(Gk + 0, Ck, !0), Vk.setFloat64(Gk + 8, Xk, !0), Vk.setFloat64(Gk + 16, Sk, !0), Vk.setFloat64(Gk + 24, Tk, !0), Vk.setUint16(Gk + 32, wk, !0), Vk.setUint8(Gk + 34, ik), !0
+    function Zx(hh, bh, Bh, xh, Vh, kh, Oh, vh) {
+      const Zh = hh.wW(579, bh, 36);
+      if (Zh < 0) return !1;
+      const Rh = hh.view;
+      return Rh.setFloat64(Zh + 0, Bh, !0), Rh.setFloat64(Zh + 8, xh, !0), Rh.setFloat64(Zh + 16, Vh, !0), Rh.setFloat64(Zh + 24, kh, !0), Rh.setUint16(Zh + 32, Oh, !0), Rh.setUint8(Zh + 34, vh), !0
     }
-    class VX {
-      constructor(kk, ek) {
-        this.core = kk, this.afterCall = ek
+    class Rx {
+      constructor(hh, bh) {
+        this.core = hh, this.afterCall = bh
       }
-      canModify(kk, ek, Ck) {
-        const Xk = this.core.Y_(kk, ek, Ck);
-        return this.afterCall(), Xk
+      canModify(hh, bh, Bh) {
+        const xh = this.core.x_(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      terrainBlocked(kk, ek, Ck, Xk, Sk) {
-        const Tk = this.core.Bkk(kk, ek, Ck, Xk, Sk);
-        return this.afterCall(), Tk
+      terrainBlocked(hh, bh, Bh, xh, Vh) {
+        const kh = this.core.yhh(hh, bh, Bh, xh, Vh);
+        return this.afterCall(), kh
       }
-      Ed(kk, ek, Ck, Xk) {
-        const Sk = this.core.Zkk(kk, ek, Ck, Xk);
-        return this.afterCall(), Sk
+      rW(hh, bh, Bh, xh) {
+        const Vh = this.core.Chh(hh, bh, Bh, xh);
+        return this.afterCall(), Vh
       }
-      blockData(kk, ek, Ck) {
-        const Xk = this.core.S_(kk, ek, Ck);
-        return this.afterCall(), Xk
+      blockData(hh, bh, Bh) {
+        const xh = this.core.W8(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      cameraSweep(kk, ek, Ck, Xk, Sk, Tk, wk) {
-        const ik = this.core.i_(kk, ek, Ck, Xk, Sk, Tk, wk);
-        return this.afterCall(), ik
+      cameraSweep(hh, bh, Bh, xh, Vh, kh, Oh) {
+        const vh = this.core.b_(hh, bh, Bh, xh, Vh, kh, Oh);
+        return this.afterCall(), vh
       }
-      hasServerTarget(kk) {
-        const ek = this.core.F_(kk);
-        return this.afterCall(), ek
+      hasServerTarget(hh) {
+        const bh = this.core.r_(hh);
+        return this.afterCall(), bh
       }
-      entityInteractable(kk) {
-        const ek = this.core.L_(kk);
-        return this.afterCall(), ek
+      entityInteractable(hh) {
+        const bh = this.core.J_(hh);
+        return this.afterCall(), bh
       }
-      entityCrouching(kk) {
-        const ek = this.core.r_(kk);
-        return this.afterCall(), ek
+      entityCrouching(hh) {
+        const bh = this.core.Q_(hh);
+        return this.afterCall(), bh
       }
-      entityDrawn(kk) {
-        const ek = this.core.M_(kk);
-        return this.afterCall(), ek
+      entityDrawn(hh) {
+        const bh = this.core.L_(hh);
+        return this.afterCall(), bh
       }
-      predictServerPosition(kk, ek, Ck, Xk) {
-        const Sk = this.core.Ykk(kk, ek, Ck, Xk);
-        return this.afterCall(), Sk
+      predictServerPosition(hh, bh, Bh, xh) {
+        const Vh = this.core.Ohh(hh, bh, Bh, xh);
+        return this.afterCall(), Vh
       }
-      setOtherEntitySetting(kk, ek, Ck) {
-        const Xk = this.core.Mkk(kk, ek, Ck);
-        return this.afterCall(), Xk
+      setOtherEntitySetting(hh, bh, Bh) {
+        const xh = this.core.phh(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      entityInfoBatch(kk) {
-        const ek = this.core.j_(kk);
-        return this.afterCall(), ek
+      entityInfoBatch(hh) {
+        const bh = this.core.p_(hh);
+        return this.afterCall(), bh
       }
-      entityName(kk) {
-        const ek = this.core.h_(kk);
-        return this.afterCall(), ek
+      entityName(hh) {
+        const bh = this.core.S_(hh);
+        return this.afterCall(), bh
       }
-      hasEffect(kk, ek) {
-        const Ck = this.core.B_(kk, ek);
-        return this.afterCall(), Ck
+      hasEffect(hh, bh) {
+        const Bh = this.core.P_(hh, bh);
+        return this.afterCall(), Bh
       }
       scratchPtr() {
-        const kk = this.core.lkk();
-        return this.afterCall(), kk
+        const hh = this.core.Khh();
+        return this.afterCall(), hh
       }
-      invSwap(kk, ek) {
-        const Ck = this.core.kkk(kk, ek);
-        return this.afterCall(), Ck
+      invSwap(hh, bh) {
+        const Bh = this.core.K4(hh, bh);
+        return this.afterCall(), Bh
       }
-      invMove(kk, ek, Ck) {
-        const Xk = this.core.o5(kk, ek, Ck);
-        return this.afterCall(), Xk
+      invMove(hh, bh, Bh) {
+        const xh = this.core.Y1(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      invQuickMove(kk, ek, Ck, Xk) {
-        const Sk = this.core.Y5(kk, ek, Ck, Xk);
-        return this.afterCall(), Sk
+      invQuickMove(hh, bh, Bh, xh) {
+        const Vh = this.core.o4(hh, bh, Bh, xh);
+        return this.afterCall(), Vh
       }
-      invRemove(kk, ek, Ck) {
-        const Xk = this.core.I5(kk, ek, Ck);
-        return this.afterCall(), Xk
+      invRemove(hh, bh, Bh) {
+        const xh = this.core.W4(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      invEnchant(kk, ek, Ck, Xk, Sk) {
-        const Tk = this.core.N7(kk, ek, Ck, Xk, Sk);
-        return this.afterCall(), Tk
+      invEnchant(hh, bh, Bh, xh, Vh) {
+        const kh = this.core.E_(hh, bh, Bh, xh, Vh);
+        return this.afterCall(), kh
       }
-      craft(kk, ek, Ck) {
-        const Xk = this.core.craft(kk, ek, Ck);
-        return this.afterCall(), Xk
+      craft(hh, bh, Bh) {
+        const xh = this.core.craft(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      salvage(kk, ek, Ck) {
-        const Xk = this.core.salvage(kk, ek, Ck);
-        return this.afterCall(), Xk
+      salvage(hh, bh, Bh) {
+        const xh = this.core.salvage(hh, bh, Bh);
+        return this.afterCall(), xh
       }
-      selectSlot(kk) {
-        const ek = this.core.pkk(kk);
-        return this.afterCall(), ek
+      selectSlot(hh) {
+        const bh = this.core.mhh(hh);
+        return this.afterCall(), bh
       }
       closeChest() {
-        const kk = this.core.Q_();
-        return this.afterCall(), kk
+        const hh = this.core.k_();
+        return this.afterCall(), hh
       }
-      itemAttributesBatch(kk) {
-        const ek = this.core.ekk(kk);
-        return this.afterCall(), ek
+      itemAttributesBatch(hh) {
+        const bh = this.core.q4(hh);
+        return this.afterCall(), bh
       }
       itemNames() {
-        const kk = this.core.pL();
-        return this.afterCall(), kk
+        const hh = this.core.oN();
+        return this.afterCall(), hh
       }
       blockProps() {
-        const kk = this.core.T_();
-        return this.afterCall(), kk
+        const hh = this.core.h_();
+        return this.afterCall(), hh
       }
       itemProps() {
-        const kk = this.core.Ckk();
-        return this.afterCall(), kk
+        const hh = this.core.Z2();
+        return this.afterCall(), hh
       }
-      salvageRecipe(kk) {
-        const ek = this.core.Rkk(kk);
-        return this.afterCall(), ek
+      salvageRecipe(hh) {
+        const bh = this.core.Xhh(hh);
+        return this.afterCall(), bh
       }
-      craftingView(kk, ek, Ck) {
-        const Xk = this.core.U_(kk, ek, Ck);
-        return this.afterCall(), Xk
+      craftingView(hh, bh, Bh) {
+        const xh = this.core.T_(hh, bh, Bh);
+        return this.afterCall(), xh
       }
       directorView() {
-        const kk = this.core.n_();
-        return this.afterCall(), kk
+        const hh = this.core.i_();
+        return this.afterCall(), hh
       }
       directorDefaultPose() {
-        const kk = this.core.R_();
-        return this.afterCall(), kk
+        const hh = this.core.f_();
+        return this.afterCall(), hh
       }
-      directorEntity(kk) {
-        const ek = this.core.l_(kk);
-        return this.afterCall(), ek
+      directorEntity(hh) {
+        const bh = this.core.m_(hh);
+        return this.afterCall(), bh
       }
-      directorPose(kk, ek, Ck, Xk, Sk, Tk) {
-        const wk = this.core.p_(kk, ek, Ck, Xk, Sk, Tk);
-        return this.afterCall(), wk
+      directorPose(hh, bh, Bh, xh, Vh, kh) {
+        const Oh = this.core.l_(hh, bh, Bh, xh, Vh, kh);
+        return this.afterCall(), Oh
       }
-      passTimings(kk) {
-        const ek = this.core.Tkk(kk);
-        return this.afterCall(), ek
+      passTimings(hh) {
+        const bh = this.core.Bhh(hh);
+        return this.afterCall(), bh
       }
       drawCensus() {
-        const kk = this.core.q_();
-        return this.afterCall(), kk
+        const hh = this.core.Y_();
+        return this.afterCall(), hh
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

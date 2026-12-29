@@ -1,44 +1,44 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  66201: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => Tk
+  66052: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => kh
     });
-    var Xk = Ck(66209),
-      Sk = Ck(66213);
-    const Tk = function(kk, ek, Ck) {
-      let Tk;
-      const wk = new Sk.d({
+    var xh = Bh(66061),
+      Vh = Bh(66067);
+    const kh = function(hh, bh, Bh) {
+      let kh;
+      const Oh = new Vh.e({
         wallet: !0,
         mapImageDir: "bedwars",
-        boardTitleKey: `mode_${null!==Ck&&void 0!==Ck?Ck:"4v4v4v4"}`,
+        boardTitleKey: `mode_${null!==Bh&&void 0!==Bh?Bh:"4v4v4v4"}`,
         noTierLossKey: "nothingLost",
         matchEvents: !1
       });
       return {
         plugins: {
-          placeAgainstBeds: (0, Xk.b)()
+          placeAgainstBeds: (0, xh.e)()
         },
-        onCreate: kk => {
-          Tk = kk, wk.open(Tk)
+        onCreate: hh => {
+          kh = hh, Oh.open(kh)
         },
         onClose: () => {
-          wk.close()
+          Oh.close()
         },
-        onReceivedMessageFromServer: (kk, ek) => {
-          wk.Rd(kk, ek)
+        onReceivedMessageFromServer: (hh, bh) => {
+          Oh.QW(hh, bh)
         },
-        onPlayerAltAction: (kk, ek, Ck, Xk, Sk, wk) => {
-          ((kk, ek) => {
-            if (!ek || "Mesh" !== Tk.getEntityType(ek)) return;
-            const Ck = Tk.getEntityName(ek);
-            "Upgrades" === Ck ? Tk.openShop(kk, !1, "Upgrades") : "Items" === Ck && Tk.openShop(kk, !1, "Recommended")
-          })(kk, wk)
+        onPlayerAltAction: (hh, bh, Bh, xh, Vh, Oh) => {
+          ((hh, bh) => {
+            if (!bh || "Mesh" !== kh.getEntityType(bh)) return;
+            const Bh = kh.getEntityName(bh);
+            "Upgrades" === Bh ? kh.openShop(hh, !1, "Upgrades") : "Items" === Bh && kh.openShop(hh, !1, "Recommended")
+          })(hh, Oh)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

@@ -1,38 +1,38 @@
 export const id = 216;
 export const ids = [216];
 export const modules = {
-  11306: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ik,
-      f: () => Gk
+  11026: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => vh,
+      i: () => Zh
     });
-    var Xk = Ck(1825),
-      Sk = Ck(116);
-    const Tk = "AW-16469618203",
-      wk = !(0, Sk.isMobileApp)() && !Xk.b;
+    var xh = Bh(1772),
+      Vh = Bh(87);
+    const kh = "AW-16469618203",
+      Oh = !(0, Vh.isMobileApp)() && !xh.c;
 
-    function ik() {
-      wk && window.gtag("config", Tk)
+    function vh() {
+      Oh && window.gtag("config", kh)
     }
 
-    function Gk() {
-      wk && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Tk}/ipUBCJKWoJUZEJvcqa09`
+    function Zh() {
+      Oh && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${kh}/ipUBCJKWoJUZEJvcqa09`
       }) : console.error("window.gtag not defined"))
     }
   },
-  11301: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      BloxdFirebaseSdk: () => Kk
+  11019: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      BloxdFirebaseSdk: () => Th
     });
-    var Xk = Ck(1205),
-      Sk = Ck(6394),
-      Tk = Ck(11306),
-      wk = Ck(129),
-      ik = Ck(116),
-      Gk = Ck(2421),
-      Vk = Ck(2998);
-    const Yk = {
+    var xh = Bh(1167),
+      Vh = Bh(6229),
+      kh = Bh(11026),
+      Oh = Bh(93),
+      vh = Bh(87),
+      Zh = Bh(2280),
+      Rh = Bh(2874);
+    const nh = {
       apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
       authDomain: "bloxd-ee1aa.firebaseapp.com",
       projectId: "bloxd-ee1aa",
@@ -40,159 +40,159 @@ export const modules = {
       messagingSenderId: "758847442742",
       appId: "1:758847442742:web:7bb74eb261641e30f02d97"
     };
-    var dk = Ck(2534),
-      uk = Ck(2445);
-    class Kk {
+    var oh = Bh(2419),
+      Wh = Bh(2319);
+    class Th {
       constructor() {}
       static async setup() {
         try {
-          return await Kk.setupInternal()
-        } catch (kk) {
-          return console.error("Failed to setup Firebase SDK:", kk), null
+          return await Th.setupInternal()
+        } catch (hh) {
+          return console.error("Failed to setup Firebase SDK:", hh), null
         }
       }
       static async setupInternal() {
-        const kk = await Promise.all([Ck.e(343), Ck.e(342)]).then((() => Ck(44578))),
-          ek = await Promise.all([Ck.e(343), Ck.e(344)]).then((() => Ck(44603))),
-          Qk = await Promise.all([Ck.e(343), Ck.e(345)]).then((() => Ck(44612))),
-          Jk = kk.initializeApp({
-            ...Yk,
-            measurementId: Sk.bloxdGa4MeasurementId
+        const hh = await Promise.all([Bh.e(343), Bh.e(342)]).then((() => Bh(44332))),
+          bh = await Promise.all([Bh.e(343), Bh.e(344)]).then((() => Bh(44365))),
+          Hh = await Promise.all([Bh.e(343), Bh.e(345)]).then((() => Bh(44367))),
+          th = hh.initializeApp({
+            ...nh,
+            measurementId: Vh.bloxdGa4MeasurementId
           });
-        (0, Sk.setUpGtag)(), window.gtag("config", Sk.bloxdGa4MeasurementId), (0, Sk.markBloxdGa4Configured)(), (0, Tk.b)();
-        const Pk = ek.getAnalytics(Jk),
-          xk = {
-            portal: wk.currentUrl.getSearchParam("portal") || "root",
+        (0, Vh.setUpGtag)(), window.gtag("config", Vh.bloxdGa4MeasurementId), (0, Vh.markBloxdGa4Configured)(), (0, kh.e)();
+        const fh = bh.getAnalytics(th),
+          Xh = {
+            portal: Oh.currentUrl.getSearchParam("portal") || "root",
             loggedIn: !1
           };
-        ek.setUserProperties(Pk, xk);
-        const ck = Qk.initializeAuth(Jk, {
-          persistence: [Qk.indexedDBLocalPersistence, Qk.browserLocalPersistence, Qk.browserSessionPersistence],
-          popupRedirectResolver: (0, ik.isMobileApp)() ? void 0 : Qk.browserPopupRedirectResolver
+        bh.setUserProperties(fh, Xh);
+        const Kh = Hh.initializeAuth(th, {
+          persistence: [Hh.indexedDBLocalPersistence, Hh.browserLocalPersistence, Hh.browserSessionPersistence],
+          popupRedirectResolver: (0, vh.isMobileApp)() ? void 0 : Hh.browserPopupRedirectResolver
         });
-        Qk.useDeviceLanguage(ck);
-        const Ak = new Qk.GoogleAuthProvider;
-        Ak.setCustomParameters({
+        Hh.useDeviceLanguage(Kh);
+        const mh = new Hh.GoogleAuthProvider;
+        mh.setCustomParameters({
           prompt: "select_account"
         });
-        const yk = new Qk.OAuthProvider(Xk.h[Xk.e.APPLE]),
-          Uk = new Qk.OAuthProvider(Xk.h[Xk.e.MICROSOFT]);
-        Uk.setCustomParameters({
+        const wh = new Hh.OAuthProvider(xh.g[xh.c.APPLE]),
+          lh = new Hh.OAuthProvider(xh.g[xh.c.MICROSOFT]);
+        lh.setCustomParameters({
           prompt: "select_account",
           tenant: "consumers"
         });
-        const Rk = {
-          [Xk.e.GOOGLE]: Ak,
-          [Xk.e.APPLE]: yk,
-          [Xk.e.MICROSOFT]: Uk
+        const Ch = {
+          [xh.c.GOOGLE]: mh,
+          [xh.c.APPLE]: wh,
+          [xh.c.MICROSOFT]: lh
         };
         window.gtag("set", {
           cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((kk => {
-          const ek = Qk.onIdTokenChanged(ck, (Ck => {
-            ek(), kk()
+        }), await new Promise((hh => {
+          const bh = Hh.onIdTokenChanged(Kh, (Bh => {
+            bh(), hh()
           }))
         }));
-        const lk = async kk => {
-          const ek = ck.currentUser;
-          return null !== ek && (await ek.getIdTokenResult(!1)).signInProvider === Xk.h[kk] ? ek : null
-        }, pk = async kk => {
-          var ek;
-          const Ck = await lk(kk);
-          if (null === Ck) return null;
-          const Sk = Ck.providerData.find((ek => ek.providerId === Xk.h[kk]));
-          return null !== (ek = null === Sk || void 0 === Sk ? void 0 : Sk.email) && void 0 !== ek ? ek : Ck.email
-        }, nk = () => {
-          const kk = ck.currentUser;
+        const ih = async hh => {
+          const bh = Kh.currentUser;
+          return null !== bh && (await bh.getIdTokenResult(!1)).signInProvider === xh.g[hh] ? bh : null
+        }, Yh = async hh => {
+          var bh;
+          const Bh = await ih(hh);
+          if (null === Bh) return null;
+          const Vh = Bh.providerData.find((bh => bh.providerId === xh.g[hh]));
+          return null !== (bh = null === Vh || void 0 === Vh ? void 0 : Vh.email) && void 0 !== bh ? bh : Bh.email
+        }, Qh = () => {
+          const hh = Kh.currentUser;
           return async () => {
-            var ek;
-            (null === (ek = ck.currentUser) || void 0 === ek ? void 0 : ek.uid) !== (null === kk || void 0 === kk ? void 0 : kk.uid) && (await Qk.signOut(ck), null !== kk && await Qk.updateCurrentUser(ck, kk))
+            var bh;
+            (null === (bh = Kh.currentUser) || void 0 === bh ? void 0 : bh.uid) !== (null === hh || void 0 === hh ? void 0 : hh.uid) && (await Hh.signOut(Kh), null !== hh && await Hh.updateCurrentUser(Kh, hh))
           }
         };
-        class fk extends Kk {
-          setUserProperties(kk) {
-            ek.setUserProperties(Pk, kk)
+        class Lh extends Th {
+          setUserProperties(hh) {
+            bh.setUserProperties(fh, hh)
           }
-          onIdTokenChanged(kk) {
-            Qk.onIdTokenChanged(ck, kk)
+          onIdTokenChanged(hh) {
+            Hh.onIdTokenChanged(Kh, hh)
           }
           canSignIn() {
             return !0
           }
-          async signInWithPopup(kk) {
-            var ek;
-            const Ck = await Qk.signInWithPopup(ck, Rk[kk]);
-            return null !== (ek = null === Ck || void 0 === Ck ? void 0 : Ck.user) && void 0 !== ek ? ek : null
+          async signInWithPopup(hh) {
+            var bh;
+            const Bh = await Hh.signInWithPopup(Kh, Ch[hh]);
+            return null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.user) && void 0 !== bh ? bh : null
           }
-          async getCurrentUser(kk) {
-            return await lk(kk)
+          async getCurrentUser(hh) {
+            return await ih(hh)
           }
           rememberCurrentUser() {
-            return nk()
+            return Qh()
           }
-          async getCurrentUserEmail(kk) {
-            return await pk(kk)
+          async getCurrentUserEmail(hh) {
+            return await Yh(hh)
           }
-          async signOut(kk) {
-            null !== await this.getCurrentUser(kk) && await Qk.signOut(ck)
+          async signOut(hh) {
+            null !== await this.getCurrentUser(hh) && await Hh.signOut(Kh)
           }
         }
-        async function Zk(kk, ek) {
-          const Ck = await Gk.appBridge.request(`${kk}.${ek}`, {});
-          if (null === Ck) return null;
-          const Xk = "google" === kk ? Qk.GoogleAuthProvider.credential(Ck.idToken) : yk.credential({
-            idToken: Ck.idToken
+        async function ph(hh, bh) {
+          const Bh = await Zh.appBridge.request(`${hh}.${bh}`, {});
+          if (null === Bh) return null;
+          const xh = "google" === hh ? Hh.GoogleAuthProvider.credential(Bh.idToken) : wh.credential({
+            idToken: Bh.idToken
           });
-          return (await Qk.signInWithCredential(ck, Xk)).user
+          return (await Hh.signInWithCredential(Kh, xh)).user
         }
-        class ak extends Kk {
-          setUserProperties(kk) {
-            ek.setUserProperties(Pk, kk)
+        class dh extends Th {
+          setUserProperties(hh) {
+            bh.setUserProperties(fh, hh)
           }
-          onIdTokenChanged(kk) {
-            Qk.onIdTokenChanged(ck, kk)
+          onIdTokenChanged(hh) {
+            Hh.onIdTokenChanged(Kh, hh)
           }
-          canSignIn(kk) {
-            return null !== (0, Vk.b)(kk)
+          canSignIn(hh) {
+            return null !== (0, Rh.d)(hh)
           }
-          async signInWithPopup(kk) {
-            const ek = (0, Vk.b)(kk);
-            if (null === ek) return console.warn(`The app can't sign in with ${kk}; check canSignIn first`), null;
+          async signInWithPopup(hh) {
+            const bh = (0, Rh.d)(hh);
+            if (null === bh) return console.warn(`The app can't sign in with ${hh}; check canSignIn first`), null;
             try {
-              return await Zk(ek, "signIn")
-            } catch (Ck) {
-              if (Ck instanceof uk.e && "timeout" === Ck.code) return null;
-              throw (0, dk.reportClientError)("login_failed", Ck, `app_${ek}`), Ck
+              return await ph(bh, "signIn")
+            } catch (Bh) {
+              if (Bh instanceof Wh.d && "timeout" === Bh.code) return null;
+              throw (0, oh.reportClientError)("login_failed", Bh, `app_${bh}`), Bh
             }
           }
-          async getCurrentUser(kk) {
-            const ek = await lk(kk);
-            if (null !== ek) return ek;
-            const Ck = (0, Vk.b)(kk);
-            if (null === Ck) return null;
+          async getCurrentUser(hh) {
+            const bh = await ih(hh);
+            if (null !== bh) return bh;
+            const Bh = (0, Rh.d)(hh);
+            if (null === Bh) return null;
             try {
-              return await Zk(Ck, "getCurrentUser")
-            } catch (Xk) {
-              return console.error(`Failed to get the current ${kk} user from the app:`, Xk), null
+              return await ph(Bh, "getCurrentUser")
+            } catch (xh) {
+              return console.error(`Failed to get the current ${hh} user from the app:`, xh), null
             }
           }
           rememberCurrentUser() {
-            return nk()
+            return Qh()
           }
-          async getCurrentUserEmail(kk) {
-            return await pk(kk)
+          async getCurrentUserEmail(hh) {
+            return await Yh(hh)
           }
-          async signOut(kk) {
-            const ek = (0, Vk.b)(kk);
-            null !== ek && Gk.appBridge.request(`${ek}.signOut`, {}).catch((ek => {
-              console.error(`Failed to sign out of ${kk} in the app:`, ek)
-            })), null !== await lk(kk) && await Qk.signOut(ck)
+          async signOut(hh) {
+            const bh = (0, Rh.d)(hh);
+            null !== bh && Zh.appBridge.request(`${bh}.signOut`, {}).catch((bh => {
+              console.error(`Failed to sign out of ${hh} in the app:`, bh)
+            })), null !== await ih(hh) && await Hh.signOut(Kh)
           }
         }
-        return (0, ik.isMobileApp)() ? (await Gk.appBridge.ready, new ak) : new fk
+        return (0, vh.isMobileApp)() ? (await Zh.appBridge.ready, new dh) : new Lh
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

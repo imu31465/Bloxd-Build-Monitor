@@ -1,349 +1,349 @@
 export const id = 153;
 export const ids = [150, 153];
 export const modules = {
-  45324: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      LobbyManageView: () => Ue
+  45044: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      LobbyManageView: () => lb
     });
-    var Xk = Ck(62),
-      Sk = Ck(2043),
-      Tk = Ck(43412),
-      wk = Ck(4780),
-      ik = Ck(4788),
-      Gk = Ck(43242),
-      Vk = Ck(1363),
-      Yk = Ck.n(Vk),
-      dk = Ck(1510),
-      uk = Ck(40152),
-      Kk = Ck(1917),
-      Qk = Ck(2019),
-      Jk = Ck(1175);
-    var Pk = Ck(2816),
-      xk = Ck(6183),
-      ck = Ck(2007),
-      Ak = Ck(43025),
-      yk = Ck(6028),
-      Uk = Ck(6188),
-      Rk = Ck(2808),
-      lk = Ck(43138),
-      pk = Ck(2261),
-      nk = Ck(5887),
-      fk = Ck(43409),
-      Zk = Ck(2721),
-      ak = Ck(2391),
-      qk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1950),
+      kh = Bh(43155),
+      Oh = Bh(4893),
+      vh = Bh(4901),
+      Zh = Bh(43002),
+      Rh = Bh(1326),
+      nh = Bh.n(Rh),
+      oh = Bh(1467),
+      Wh = Bh(39827),
+      Th = Bh(1835),
+      Hh = Bh(1937),
+      th = Bh(1123);
+    var fh = Bh(2706),
+      Xh = Bh(3867),
+      Kh = Bh(1924),
+      mh = Bh(42798),
+      wh = Bh(3860),
+      lh = Bh(3812),
+      Ch = Bh(2699),
+      ih = Bh(42913),
+      Yh = Bh(2139),
+      Qh = Bh(5858),
+      Lh = Bh(43150),
+      ph = Bh(2601),
+      dh = Bh(2240),
+      Ih = Bh(1364);
 
-    function bk(kk) {
+    function Jh(hh) {
       let {
-        status: ek
-      } = kk;
-      return (0, qk.jsx)("span", {
-        className: Yk()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !ek.ok
+        status: bh
+      } = hh;
+      return (0, Ih.jsx)("span", {
+        className: nh()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !bh.ok
         }),
-        children: (0, qk.jsx)(Zk.c, {
-          text: ek.text
+        children: (0, Ih.jsx)(ph.c, {
+          text: bh.text
         })
       })
     }
 
-    function rk(kk) {
+    function Sh(hh) {
       let {
-        names: ek,
-        cap: Ck,
-        filterFrom: Sk,
-        moreLabel: Tk,
-        reveal: wk = null,
-        renderRow: ik
-      } = kk;
+        names: bh,
+        cap: Bh,
+        filterFrom: Vh,
+        moreLabel: kh,
+        reveal: Oh = null,
+        renderRow: vh
+      } = hh;
       const {
-        t: Gk
-      } = (0, dk.D)(), [Vk, Yk] = (0, Xk.useState)(!1), [uk, Qk] = (0, Xk.useState)(""), Jk = Vk || null !== wk && ek.indexOf(wk) >= Ck, Pk = (Jk || ek.length <= Ck) && null !== Sk && ek.length > Sk, ck = uk.trim().toLowerCase();
-      let Ak = Jk ? ek : ek.slice(0, Ck);
-      return Pk && "" !== ck && (Ak = Ak.filter((kk => kk.toLowerCase().includes(ck)))), (0, qk.jsxs)(qk.Fragment, {
-        children: [Pk && (0, qk.jsx)(ak.c, {
+        t: Zh
+      } = (0, oh.D)(), [Rh, nh] = (0, xh.useState)(!1), [Wh, Hh] = (0, xh.useState)(""), th = Rh || null !== Oh && bh.indexOf(Oh) >= Bh, fh = (th || bh.length <= Bh) && null !== Vh && bh.length > Vh, Kh = Wh.trim().toLowerCase();
+      let mh = th ? bh : bh.slice(0, Bh);
+      return fh && "" !== Kh && (mh = mh.filter((hh => hh.toLowerCase().includes(Kh)))), (0, Ih.jsxs)(Ih.Fragment, {
+        children: [fh && (0, Ih.jsx)(dh.b, {
           className: "LobbyManageFilter",
-          placeholderText: Gk("lobbyManage:findName"),
-          ariaLabel: Gk("lobbyManage:findName"),
-          onValueChange: kk => {
-            Qk(kk)
+          placeholderText: Zh("lobbyManage:findName"),
+          ariaLabel: Zh("lobbyManage:findName"),
+          onValueChange: hh => {
+            Hh(hh)
           }
-        }), Ak.length > 0 && (0, qk.jsx)("div", {
+        }), mh.length > 0 && (0, Ih.jsx)("div", {
           className: "PlayerRows",
-          children: Ak.map(((kk, ek) => ik(kk, Ak.length - ek)))
-        }), !Jk && ek.length > Ck && (0, qk.jsx)("div", {
+          children: mh.map(((hh, bh) => vh(hh, mh.length - bh)))
+        }), !th && bh.length > Bh && (0, Ih.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, qk.jsx)(xk.e, {
-            label: (0, qk.jsxs)(qk.Fragment, {
-              children: [Tk, " ", (0, qk.jsx)(Kk.c, {
+          children: (0, Ih.jsx)(Xh.e, {
+            label: (0, Ih.jsxs)(Ih.Fragment, {
+              children: [kh, " ", (0, Ih.jsx)(Th.b, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              Yk(!0)
+              nh(!0)
             }
           })
         })]
       })
     }
 
-    function Mk(kk) {
+    function ah(hh) {
       let {
-        value: ek,
-        placeholder: Ck,
-        ariaLabel: Sk,
-        maxLength: Tk,
-        wide: wk = !1,
-        onSave: ik
-      } = kk;
-      const Gk = (0, Xk.useRef)(null),
-        [Vk, dk] = (0, Xk.useState)(0),
-        uk = (0, Xk.useRef)(!0),
-        Kk = (0, Xk.useRef)(null),
-        Qk = (0, Xk.useRef)({
-          value: ek,
-          onSave: ik
+        value: bh,
+        placeholder: Bh,
+        ariaLabel: Vh,
+        maxLength: kh,
+        wide: Oh = !1,
+        onSave: vh
+      } = hh;
+      const Zh = (0, xh.useRef)(null),
+        [Rh, oh] = (0, xh.useState)(0),
+        Wh = (0, xh.useRef)(!0),
+        Th = (0, xh.useRef)(null),
+        Hh = (0, xh.useRef)({
+          value: bh,
+          onSave: vh
         });
-      Qk.current = {
-        value: ek,
-        onSave: ik
+      Hh.current = {
+        value: bh,
+        onSave: vh
       };
-      const Jk = () => {
-        const kk = Kk.current;
-        Kk.current = null, null !== kk && kk !== Qk.current.value && Qk.current.onSave(kk).then((() => {
-          uk.current && dk((kk => kk + 1))
+      const th = () => {
+        const hh = Th.current;
+        Th.current = null, null !== hh && hh !== Hh.current.value && Hh.current.onSave(hh).then((() => {
+          Wh.current && oh((hh => hh + 1))
         }))
       };
-      return (0, Xk.useEffect)((() => {
-        null === Kk.current && Gk.current && (Gk.current.value = ek)
-      }), [ek, Vk]), (0, Xk.useEffect)((() => () => {
-        uk.current = !1, Jk()
-      }), []), (0, qk.jsx)("div", {
-        className: Yk()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: wk
+      return (0, xh.useEffect)((() => {
+        null === Th.current && Zh.current && (Zh.current.value = bh)
+      }), [bh, Rh]), (0, xh.useEffect)((() => () => {
+        Wh.current = !1, th()
+      }), []), (0, Ih.jsx)("div", {
+        className: nh()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: Oh
         }),
-        onBlur: Jk,
-        children: (0, qk.jsx)(ak.c, {
-          domRef: Gk,
-          defaultValue: ek,
-          placeholderText: Ck,
-          ariaLabel: Sk,
-          maxLength: Tk,
-          onValueChange: kk => {
-            Kk.current = kk
+        onBlur: th,
+        children: (0, Ih.jsx)(dh.b, {
+          domRef: Zh,
+          defaultValue: bh,
+          placeholderText: Bh,
+          ariaLabel: Vh,
+          maxLength: kh,
+          onValueChange: hh => {
+            Th.current = hh
           },
-          onEnter: Jk
+          onEnter: th
         })
       })
     }
-    const jk = ["mod", "coOwner"],
-      Lk = {
+    const Nh = ["mod", "coOwner"],
+      gh = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function zk(kk) {
-      var ek, Ck, Tk, wk;
+    function Fh(hh) {
+      var bh, Bh, kh, Oh;
       let {
-        name: ik,
-        place: Vk,
-        openedIn: Yk,
-        isYou: uk,
-        manage: Qk,
-        hiddenNames: Jk,
-        zIndex: Pk
-      } = kk;
+        name: vh,
+        place: Rh,
+        openedIn: nh,
+        isYou: Wh,
+        manage: Hh,
+        hiddenNames: th,
+        zIndex: fh
+      } = hh;
       const {
-        t: xk,
-        selectedLanguage: Zk
-      } = (0, dk.D)(), [ak, rk] = (0, Xk.useState)(null), {
-        state: Mk
-      } = Qk, zk = `player:${ik}`, hk = (0, Ak.i)(Vk, null !== Mk.gamemodes), Dk = Qk.statusOf(zk), Ek = Qk.isPending(zk), sk = (0, Gk.f)(), Ik = Date.now(), tk = kk => {
-        var ek, Ck;
-        return null !== (ek = null === (Ck = (kk => Mk.roles.find((ek => ek.role === kk)))(kk)) || void 0 === Ck ? void 0 : Ck.label) && void 0 !== ek ? ek : kk
-      }, Wk = kk => {
-        const ek = Lk[kk];
-        return void 0 === ek ? void 0 : xk(ek)
-      }, Hk = "here" === Vk.section || "away" === Vk.section ? Vk.player : null, vk = null !== (ek = sk.get("role")) && void 0 !== ek ? ek : null === Hk || void 0 === Hk ? void 0 : Hk.role, mk = "here" === Vk.section ? Vk.player.id : null, Ok = (0, Rk.c)(ik), gk = null === mk ? null !== (Ck = (0, Uk.d)(ik)) && void 0 !== Ck ? Ck : (0, lk.g)(ik, null) : (0, Uk.i)(mk, ik).playerSocialPreview, Nk = function() {
-        Qk.send(...arguments)
-      }, Bk = (kk, ek) => {
-        sk.hold("role", kk, Qk.send({
+        t: Xh,
+        selectedLanguage: ph
+      } = (0, oh.D)(), [dh, Sh] = (0, xh.useState)(null), {
+        state: ah
+      } = Hh, Fh = `player:${vh}`, sh = (0, mh.d)(Rh, null !== ah.gamemodes), qh = Hh.statusOf(Fh), zh = Hh.isPending(Fh), ch = (0, Zh.f)(), Dh = Date.now(), jh = hh => {
+        var bh, Bh;
+        return null !== (bh = null === (Bh = (hh => ah.roles.find((bh => bh.role === hh)))(hh)) || void 0 === Bh ? void 0 : Bh.label) && void 0 !== bh ? bh : hh
+      }, eh = hh => {
+        const bh = gh[hh];
+        return void 0 === bh ? void 0 : Xh(bh)
+      }, Gh = "here" === Rh.section || "away" === Rh.section ? Rh.player : null, yh = null !== (bh = ch.get("role")) && void 0 !== bh ? bh : null === Gh || void 0 === Gh ? void 0 : Gh.role, Ph = "here" === Rh.section ? Rh.player.id : null, rh = (0, Ch.b)(vh), Uh = null === Ph ? null !== (Bh = (0, lh.d)(vh)) && void 0 !== Bh ? Bh : (0, ih.i)(vh, null) : (0, lh.g)(Ph, vh).playerSocialPreview, Ah = function() {
+        Hh.send(...arguments)
+      }, Mh = (hh, bh) => {
+        ch.hold("role", hh, Hh.send({
           type: "setRole",
-          name: ik,
-          role: kk
-        }, zk, ek))
+          name: vh,
+          role: hh
+        }, Fh, bh))
       };
-      let Fk = null;
-      if ("ban" === (null === ak || void 0 === ak ? void 0 : ak.kind)) Fk = xk("lobbyManageEntry:banConfirm", {
-        playerName: ik
+      let Eh = null;
+      if ("ban" === (null === dh || void 0 === dh ? void 0 : dh.kind)) Eh = Xh("lobbyManageEntry:banConfirm", {
+        playerName: vh
       });
-      else if ("role" === (null === ak || void 0 === ak ? void 0 : ak.kind)) {
-        var ke;
-        Fk = `${xk("lobbyManage:roleConfirm",{playerName:ik,role:tk(ak.role)})} ${null!==(ke=Wk(ak.role))&&void 0!==ke?ke:""}`
-      } else if (Dk) Fk = (0, qk.jsx)(bk, {
-        status: Dk
+      else if ("role" === (null === dh || void 0 === dh ? void 0 : dh.kind)) {
+        var uh;
+        Eh = `${Xh("lobbyManage:roleConfirm",{playerName:vh,role:jh(dh.role)})} ${null!==(uh=eh(dh.role))&&void 0!==uh?uh:""}`
+      } else if (qh) Eh = (0, Ih.jsx)(Jh, {
+        status: qh
       });
-      else if (uk) Fk = xk("lobbyManage:you");
-      else if ("here" === Vk.section) "none" === Vk.player.role && Ik - Vk.player.at < 6e5 && (Fk = (0, fk.f)(xk, Zk.code, "lobbyManage:joinedAgo", Vk.player.at, Ik));
-      else if ("away" === Vk.section) {
-        if (Vk.player.at > 0) {
-          const kk = "kicked" === Vk.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          Fk = (0, fk.f)(xk, Zk.code, kk, Vk.player.at, Ik)
+      else if (Wh) Eh = Xh("lobbyManage:you");
+      else if ("here" === Rh.section) "none" === Rh.player.role && Dh - Rh.player.at < 6e5 && (Eh = (0, Lh.d)(Xh, ph.code, "lobbyManage:joinedAgo", Rh.player.at, Dh));
+      else if ("away" === Rh.section) {
+        if (Rh.player.at > 0) {
+          const hh = "kicked" === Rh.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          Eh = (0, Lh.d)(Xh, ph.code, hh, Rh.player.at, Dh)
         }
-      } else "banned" === Vk.section ? null !== Vk.bannedAt && (Fk = (0, fk.f)(xk, Zk.code, "lobbyManage:bannedAgo", Vk.bannedAt, Ik)) : "banned" === Yk && (Fk = xk("lobbyManageEntry:unbanned"));
-      return (0, qk.jsx)("div", {
+      } else "banned" === Rh.section ? null !== Rh.bannedAt && (Eh = (0, Lh.d)(Xh, ph.code, "lobbyManage:bannedAgo", Rh.bannedAt, Dh)) : "banned" === nh && (Eh = Xh("lobbyManageEntry:unbanned"));
+      return (0, Ih.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": ik,
-        children: (0, qk.jsxs)(yk.g, {
-          playerSocialPreview: gk,
-          isFriend: Ok,
-          onFriendRemoved: kk => {
-            pk.e.removeFriendFromState(kk)
+        "data-lobby-manage-row": vh,
+        children: (0, Ih.jsxs)(wh.g, {
+          playerSocialPreview: Uh,
+          isFriend: rh,
+          onFriendRemoved: hh => {
+            Yh.d.removeFriendFromState(hh)
           },
-          status: Fk,
-          opensProfileCard: !uk && (0, Uk.m)(!0, ik, Jk),
-          zIndex: Pk,
-          children: [null !== ak && (0, qk.jsxs)("div", {
+          status: Eh,
+          opensProfileCard: !Wh && (0, lh.i)(!0, vh, th),
+          zIndex: fh,
+          children: [null !== dh && (0, Ih.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === ak.kind && (0, qk.jsxs)(ck.S, {
+            children: ["ban" === dh.kind && (0, Ih.jsxs)(Kh.R, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                rk(null), Nk({
+                Sh(null), Ah({
                   type: "ban",
-                  name: ik
-                }, zk)
+                  name: vh
+                }, Fh)
               },
-              children: [(0, qk.jsx)(Kk.c, {
+              children: [(0, Ih.jsx)(Th.b, {
                 name: "gavel"
-              }), (0, qk.jsx)("span", {
+              }), (0, Ih.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: xk("lobbyManageEntry:ban")
+                children: Xh("lobbyManageEntry:ban")
               })]
-            }), "role" === ak.kind && (0, qk.jsx)(ck.d, {
+            }), "role" === dh.kind && (0, Ih.jsx)(Kh.c, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: ak.role
+                value: dh.role
               },
               onClick: () => {
-                rk(null), Bk(ak.role)
+                Sh(null), Mh(dh.role)
               },
-              children: xk("lobbyManage:makeRole", {
-                role: tk(ak.role)
+              children: Xh("lobbyManage:makeRole", {
+                role: jh(dh.role)
               })
-            }), (0, qk.jsx)(ck.g, {
+            }), (0, Ih.jsx)(Kh.f, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                rk(null)
+                Sh(null)
               },
-              children: xk("general:cancel")
+              children: Xh("general:cancel")
             })]
-          }), null === ak && (0, qk.jsxs)(qk.Fragment, {
-            children: [(0, qk.jsxs)("div", {
+          }), null === dh && (0, Ih.jsxs)(Ih.Fragment, {
+            children: [(0, Ih.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [hk.gamemode && null !== Hk && (0, qk.jsx)(nk.c, {
-                options: (null !== (Tk = Mk.gamemodes) && void 0 !== Tk ? Tk : []).map((kk => ({
-                  value: kk.value,
-                  label: (0, fk.b)(xk, kk.label, Jk)
+              children: [sh.gamemode && null !== Gh && (0, Ih.jsx)(Qh.e, {
+                options: (null !== (kh = ah.gamemodes) && void 0 !== kh ? kh : []).map((hh => ({
+                  value: hh.value,
+                  label: (0, Lh.c)(Xh, hh.label, th)
                 }))),
-                value: null !== (wk = sk.get("gamemode")) && void 0 !== wk ? wk : Hk.gamemode,
-                disabled: Ek,
+                value: null !== (Oh = ch.get("gamemode")) && void 0 !== Oh ? Oh : Gh.gamemode,
+                disabled: zh,
                 revealOnOpen: !0,
-                onChange: kk => {
-                  (0, Sk.reportAnalyticsClick)({
+                onChange: hh => {
+                  (0, Vh.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: kk.value
-                  }), sk.hold("gamemode", kk.value, Qk.send({
+                    value: hh.value
+                  }), ch.hold("gamemode", hh.value, Hh.send({
                     type: "setGamemode",
-                    name: ik,
-                    gamemode: kk.value
-                  }, zk))
+                    name: vh,
+                    gamemode: hh.value
+                  }, Fh))
                 }
-              }), hk.roles.length > 0 && null !== Hk && (0, qk.jsx)(nk.c, {
-                options: [...Mk.roles].reverse().filter((kk => hk.roles.includes(kk.role))).map((kk => ({
-                  value: kk.role,
-                  label: kk.label
+              }), sh.roles.length > 0 && null !== Gh && (0, Ih.jsx)(Qh.e, {
+                options: [...ah.roles].reverse().filter((hh => sh.roles.includes(hh.role))).map((hh => ({
+                  value: hh.role,
+                  label: hh.label
                 }))),
-                value: "none" === vk ? void 0 : vk,
-                placeholder: xk("lobbyManageEntry:giveRole"),
-                disabled: Ek,
+                value: "none" === yh ? void 0 : yh,
+                placeholder: Xh("lobbyManageEntry:giveRole"),
+                disabled: zh,
                 revealOnOpen: !0,
-                onChange: kk => {
-                  var ek;
-                  (ek = kk.value) !== (null === Hk || void 0 === Hk ? void 0 : Hk.role) && (jk.includes(ek) ? rk({
+                onChange: hh => {
+                  var bh;
+                  (bh = hh.value) !== (null === Gh || void 0 === Gh ? void 0 : Gh.role) && (Nh.includes(bh) ? Sh({
                     kind: "role",
-                    role: ek
-                  }) : ((0, Sk.reportAnalyticsClick)({
+                    role: bh
+                  }) : ((0, Vh.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: ek
-                  }), Bk(ek, Wk(ek))))
+                    value: bh
+                  }), Mh(bh, eh(bh))))
                 }
-              }), null !== hk.fixedRole && (0, qk.jsx)("div", {
+              }), null !== sh.fixedRole && (0, Ih.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: tk(hk.fixedRole)
+                children: jh(sh.fixedRole)
               })]
-            }), (0, qk.jsxs)("div", {
+            }), (0, Ih.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [hk.kick && (0, qk.jsxs)(ck.g, {
+              children: [sh.kick && (0, Ih.jsxs)(Kh.f, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${xk("lobbyManageEntry:kick")} ${ik}`,
-                disabled: Ek,
+                ariaLabel: `${Xh("lobbyManageEntry:kick")} ${vh}`,
+                disabled: zh,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  Nk({
+                  Ah({
                     type: "kick",
-                    name: ik
-                  }, zk)
+                    name: vh
+                  }, Fh)
                 },
-                children: [(0, qk.jsx)(Kk.c, {
+                children: [(0, Ih.jsx)(Th.b, {
                   name: "person-falling-burst"
-                }), (0, qk.jsx)("span", {
+                }), (0, Ih.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: xk("lobbyManageEntry:kick")
+                  children: Xh("lobbyManageEntry:kick")
                 })]
-              }), hk.ban && (0, qk.jsxs)(ck.V, {
+              }), sh.ban && (0, Ih.jsxs)(Kh.U, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${xk("lobbyManageEntry:ban")} ${ik}`,
-                disabled: Ek,
+                ariaLabel: `${Xh("lobbyManageEntry:ban")} ${vh}`,
+                disabled: zh,
                 padDestructive: !0,
                 onClick: () => {
-                  rk({
+                  Sh({
                     kind: "ban"
                   })
                 },
-                children: [(0, qk.jsx)(Kk.c, {
+                children: [(0, Ih.jsx)(Th.b, {
                   name: "gavel"
-                }), (0, qk.jsx)("span", {
+                }), (0, Ih.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: xk("lobbyManageEntry:ban")
+                  children: Xh("lobbyManageEntry:ban")
                 })]
-              }), hk.unban && (0, qk.jsxs)(ck.g, {
+              }), sh.unban && (0, Ih.jsxs)(Kh.f, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${xk("lobbyManageEntry:unban")} ${ik}`,
-                disabled: Ek,
+                ariaLabel: `${Xh("lobbyManageEntry:unban")} ${vh}`,
+                disabled: zh,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  Nk({
+                  Ah({
                     type: "unban",
-                    name: ik
-                  }, zk)
+                    name: vh
+                  }, Fh)
                 },
-                children: [(0, qk.jsx)(Kk.c, {
+                children: [(0, Ih.jsx)(Th.b, {
                   name: "user-unlock"
-                }), (0, qk.jsx)("span", {
+                }), (0, Ih.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: xk("lobbyManageEntry:unban")
+                  children: Xh("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -351,773 +351,773 @@ export const modules = {
         })
       })
     }
-    var hk = Ck(6279);
+    var sh = Bh(3880);
 
-    function Dk(kk) {
-      var ek, Ck, Sk, Tk;
+    function qh(hh) {
+      var bh, Bh, Vh, kh;
       let {
-        manage: wk,
-        focusRequest: ik,
-        onFocused: Gk
-      } = kk;
+        manage: Oh,
+        focusRequest: vh,
+        onFocused: Zh
+      } = hh;
       const {
-        t: Vk
-      } = (0, dk.D)(), Yk = (0, Pk.i)("players"), uk = (0, Pk.i)("hiddenPlayerNames"), Qk = (0, Xk.useRef)(null), {
-        state: Jk
-      } = wk, yk = null === Yk.localId ? null : null !== (ek = null === (Ck = Yk.byId[Yk.localId]) || void 0 === Ck ? void 0 : Ck.name) && void 0 !== ek ? ek : null, [Uk] = (0, Xk.useState)((() => (0, Ak.t)(Jk, yk))), Rk = (0, Ak.n)(Uk, Jk, yk), [lk, pk] = (0, Xk.useState)(!1), nk = (0, Ak.g)(Jk, yk), fk = wk.statusOf("kickAll");
-      (0, Xk.useEffect)((() => {
-        var kk, ek;
-        if (null === ik) return;
-        const Ck = null === (kk = Qk.current) || void 0 === kk ? void 0 : kk.querySelector(`[data-lobby-manage-row="${CSS.escape(ik.name)}"]`);
-        null === Ck || void 0 === Ck || Ck.scrollIntoView({
+        t: Rh
+      } = (0, oh.D)(), nh = (0, fh.m)("players"), Wh = (0, fh.m)("hiddenPlayerNames"), Hh = (0, xh.useRef)(null), {
+        state: th
+      } = Oh, wh = null === nh.localId ? null : null !== (bh = null === (Bh = nh.byId[nh.localId]) || void 0 === Bh ? void 0 : Bh.name) && void 0 !== bh ? bh : null, [lh] = (0, xh.useState)((() => (0, mh.k)(th, wh))), Ch = (0, mh.g)(lh, th, wh), [ih, Yh] = (0, xh.useState)(!1), Qh = (0, mh.c)(th, wh), Lh = Oh.statusOf("kickAll");
+      (0, xh.useEffect)((() => {
+        var hh, bh;
+        if (null === vh) return;
+        const Bh = null === (hh = Hh.current) || void 0 === hh ? void 0 : hh.querySelector(`[data-lobby-manage-row="${CSS.escape(vh.name)}"]`);
+        null === Bh || void 0 === Bh || Bh.scrollIntoView({
           block: "center"
-        }), null === Ck || void 0 === Ck || null === (ek = Ck.querySelector(".ProfilePreview")) || void 0 === ek || ek.focus({
+        }), null === Bh || void 0 === Bh || null === (bh = Bh.querySelector(".ProfilePreview")) || void 0 === bh || bh.focus({
           preventScroll: !0
-        }), Gk(ik.seq)
-      }), [null === ik || void 0 === ik ? void 0 : ik.seq]);
-      const Zk = kk => (ek, Ck) => (0, qk.jsx)(zk, {
-        name: ek,
-        place: (0, Ak.c)(Jk, ek),
-        openedIn: kk,
-        isYou: ek === yk,
-        manage: wk,
-        hiddenNames: uk,
-        zIndex: Ck
-      }, ek);
-      return (0, qk.jsxs)("div", {
-        ref: Qk,
+        }), Zh(vh.seq)
+      }), [null === vh || void 0 === vh ? void 0 : vh.seq]);
+      const ph = hh => (bh, Bh) => (0, Ih.jsx)(Fh, {
+        name: bh,
+        place: (0, mh.b)(th, bh),
+        openedIn: hh,
+        isYou: bh === wh,
+        manage: Oh,
+        hiddenNames: Wh,
+        zIndex: Bh
+      }, bh);
+      return (0, Ih.jsxs)("div", {
+        ref: Hh,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [Rk.here.length > 0 && (0, qk.jsxs)(hk.b, {
+        children: [Ch.here.length > 0 && (0, Ih.jsxs)(sh.e, {
           className: "LobbyManageBox",
-          children: [(0, qk.jsxs)("div", {
+          children: [(0, Ih.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, qk.jsx)(xk.e, {
-              label: Vk("lobbyManage:here"),
-              meta: Jk.here.length
-            }), nk >= Ak.p && !lk && (0, qk.jsxs)(ck.V, {
+            children: [(0, Ih.jsx)(Xh.e, {
+              label: Rh("lobbyManage:here"),
+              meta: th.here.length
+            }), Qh >= mh.h && !ih && (0, Ih.jsxs)(Kh.U, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: wk.isPending("kickAll"),
+              disabled: Oh.isPending("kickAll"),
               onClick: () => {
-                pk(!0)
+                Yh(!0)
               },
-              children: [(0, qk.jsx)(Kk.c, {
+              children: [(0, Ih.jsx)(Th.b, {
                 name: "person-falling-burst"
-              }), " ", Vk("lobbyManage:kickAll")]
+              }), " ", Rh("lobbyManage:kickAll")]
             })]
-          }), lk && nk >= Ak.p && (0, qk.jsxs)("div", {
+          }), ih && Qh >= mh.h && (0, Ih.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, qk.jsx)("span", {
+            children: [(0, Ih.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: Vk("lobbyManage:kickAllConfirm", {
-                count: nk
+              children: Rh("lobbyManage:kickAllConfirm", {
+                count: Qh
               })
-            }), (0, qk.jsxs)("div", {
+            }), (0, Ih.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, qk.jsx)(ck.S, {
+              children: [(0, Ih.jsx)(Kh.R, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  pk(!1), wk.send({
+                  Yh(!1), Oh.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: Vk("lobbyManage:kickAll")
-              }), (0, qk.jsx)(ck.g, {
+                children: Rh("lobbyManage:kickAll")
+              }), (0, Ih.jsx)(Kh.f, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  pk(!1)
+                  Yh(!1)
                 },
-                children: Vk("general:cancel")
+                children: Rh("general:cancel")
               })]
             })]
-          }), fk && (0, qk.jsx)("div", {
+          }), Lh && (0, Ih.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, qk.jsx)(bk, {
-              status: fk
+            children: (0, Ih.jsx)(Jh, {
+              status: Lh
             })
-          }), (0, qk.jsx)(rk, {
-            names: Rk.here,
-            cap: Rk.here.length,
+          }), (0, Ih.jsx)(Sh, {
+            names: Ch.here,
+            cap: Ch.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: Zk("here")
+            renderRow: ph("here")
           })]
-        }), Rk.away.length > 0 && (0, qk.jsxs)(hk.b, {
+        }), Ch.away.length > 0 && (0, Ih.jsxs)(sh.e, {
           className: "LobbyManageBox",
-          children: [(0, qk.jsx)(xk.e, {
-            label: Vk("lobbyManage:notHere"),
-            meta: Rk.away.length
-          }), (0, qk.jsx)(rk, {
-            names: Rk.away,
+          children: [(0, Ih.jsx)(Xh.e, {
+            label: Rh("lobbyManage:notHere"),
+            meta: Ch.away.length
+          }), (0, Ih.jsx)(Sh, {
+            names: Ch.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: Vk("lobbyManage:allCount", {
-              count: Rk.away.length
+            moreLabel: Rh("lobbyManage:allCount", {
+              count: Ch.away.length
             }),
-            reveal: null !== (Sk = null === ik || void 0 === ik ? void 0 : ik.name) && void 0 !== Sk ? Sk : null,
-            renderRow: Zk("away")
+            reveal: null !== (Vh = null === vh || void 0 === vh ? void 0 : vh.name) && void 0 !== Vh ? Vh : null,
+            renderRow: ph("away")
           })]
-        }), Rk.banned.length > 0 && (0, qk.jsxs)(hk.b, {
+        }), Ch.banned.length > 0 && (0, Ih.jsxs)(sh.e, {
           className: "LobbyManageBox",
-          children: [(0, qk.jsx)(xk.e, {
-            label: Vk("lobbyManage:banned"),
-            meta: Rk.banned.length
-          }), (0, qk.jsx)(rk, {
-            names: Rk.banned,
+          children: [(0, Ih.jsx)(Xh.e, {
+            label: Rh("lobbyManage:banned"),
+            meta: Ch.banned.length
+          }), (0, Ih.jsx)(Sh, {
+            names: Ch.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: Vk("lobbyManage:allCount", {
-              count: Rk.banned.length
+            moreLabel: Rh("lobbyManage:allCount", {
+              count: Ch.banned.length
             }),
-            reveal: null !== (Tk = null === ik || void 0 === ik ? void 0 : ik.name) && void 0 !== Tk ? Tk : null,
-            renderRow: Zk("banned")
+            reveal: null !== (kh = null === vh || void 0 === vh ? void 0 : vh.name) && void 0 !== kh ? kh : null,
+            renderRow: ph("banned")
           })]
         })]
       })
     }
-    var Ek = Ck(8779),
-      sk = Ck(43119),
-      Ik = Ck(43133),
-      tk = Ck(43130),
-      Wk = Ck(43121),
-      Hk = Ck(3239),
-      vk = Ck(43140),
-      mk = Ck(43148);
+    var zh = Bh(8533),
+      ch = Bh(42899),
+      Dh = Bh(42911),
+      jh = Bh(42908),
+      eh = Bh(42905),
+      Gh = Bh(3118),
+      yh = Bh(42916),
+      Ph = Bh(42921);
 
-    function Ok(kk) {
-      const ek = new Set;
-      for (const Ck of kk) ek.add(Ck.toLowerCase());
-      return ek
+    function rh(hh) {
+      const bh = new Set;
+      for (const Bh of hh) bh.add(Bh.toLowerCase());
+      return bh
     }
 
-    function gk(kk) {
-      var ek, Ck;
+    function Uh(hh) {
+      var bh, Bh;
       let {
-        state: Sk,
-        lobbyName: Tk,
-        listed: wk,
-        isListed: ik,
-        Iy: Gk,
-        YL: Vk,
-        statusOf: Yk
-      } = kk;
+        state: Vh,
+        lobbyName: kh,
+        listed: Oh,
+        isListed: vh,
+        ZC: Zh,
+        kS: Rh,
+        statusOf: nh
+      } = hh;
       const {
-        t: uk,
-        selectedLanguage: Kk
-      } = (0, dk.D)(), Qk = (0, pk.m)(), Jk = (0, Pk.i)("players"), ck = null === Jk.localId ? null : null !== (ek = null === (Ck = Jk.byId[Jk.localId]) || void 0 === Ck ? void 0 : Ck.name) && void 0 !== ek ? ek : null, Ak = (0, Xk.useMemo)((() => (0, Wk.h)(Qk.friends, Tk, Sk.here.map((kk => kk.name)))), [Qk.friends, Tk, Sk.here]), yk = new Map(Ak.map((kk => [kk.friend.name.toLowerCase(), kk]))), Rk = function(kk) {
+        t: Wh,
+        selectedLanguage: Th
+      } = (0, oh.D)(), Hh = (0, Yh.n)(), th = (0, fh.m)("players"), Kh = null === th.localId ? null : null !== (bh = null === (Bh = th.byId[th.localId]) || void 0 === Bh ? void 0 : Bh.name) && void 0 !== bh ? bh : null, mh = (0, xh.useMemo)((() => (0, eh.j)(Hh.friends, kh, Vh.here.map((hh => hh.name)))), [Hh.friends, kh, Vh.here]), wh = new Map(mh.map((hh => [hh.friend.name.toLowerCase(), hh]))), Ch = function(hh) {
         let {
-          refused: ek,
-          listed: Ck,
-          here: Xk,
-          friends: Sk,
-          excluded: Tk
-        } = kk;
-        const wk = Ok(Tk),
-          ik = kk => kk.filter((kk => {
-            const ek = kk.toLowerCase();
-            return !wk.has(ek) && (wk.add(ek), !0)
+          refused: bh,
+          listed: Bh,
+          here: xh,
+          friends: Vh,
+          excluded: kh
+        } = hh;
+        const Oh = rh(kh),
+          vh = hh => hh.filter((hh => {
+            const bh = hh.toLowerCase();
+            return !Oh.has(bh) && (Oh.add(bh), !0)
           }));
         return {
           added: [],
-          refused: ik(ek),
-          listed: ik(Ck),
-          suggested: ik([...Xk, ...Sk])
+          refused: vh(bh),
+          listed: vh(Bh),
+          suggested: vh([...xh, ...Vh])
         }
       }({
-        refused: Sk.refused.map((kk => kk.name)),
-        listed: wk,
-        here: Sk.here.map((kk => kk.name)),
-        friends: Ak.flatMap((kk => "here" === kk.place ? [] : [kk.friend.name])),
-        excluded: [...null === ck ? [] : [ck], ...[...Sk.here, ...Sk.away].flatMap((kk => "none" === kk.role || (0, Wk.l)(wk, kk.name) ? [] : [kk.name]))]
-      }), [nk] = (0, Xk.useState)(Rk), [Zk, ak] = (0, Xk.useState)([]), Mk = function(kk, ek, Ck) {
-        const Xk = Ok(Ck),
-          Sk = Ok([...Ck, ...kk.refused, ...kk.listed, ...kk.suggested]),
-          Tk = Ck => [...kk[Ck].filter((kk => !Xk.has(kk.toLowerCase()))), ...ek[Ck].filter((kk => {
-            const ek = kk.toLowerCase();
-            return !Sk.has(ek) && (Sk.add(ek), !0)
+        refused: Vh.refused.map((hh => hh.name)),
+        listed: Oh,
+        here: Vh.here.map((hh => hh.name)),
+        friends: mh.flatMap((hh => "here" === hh.place ? [] : [hh.friend.name])),
+        excluded: [...null === Kh ? [] : [Kh], ...[...Vh.here, ...Vh.away].flatMap((hh => "none" === hh.role || (0, eh.l)(Oh, hh.name) ? [] : [hh.name]))]
+      }), [Qh] = (0, xh.useState)(Ch), [ph, dh] = (0, xh.useState)([]), ah = function(hh, bh, Bh) {
+        const xh = rh(Bh),
+          Vh = rh([...Bh, ...hh.refused, ...hh.listed, ...hh.suggested]),
+          kh = Bh => [...hh[Bh].filter((hh => !xh.has(hh.toLowerCase()))), ...bh[Bh].filter((hh => {
+            const bh = hh.toLowerCase();
+            return !Vh.has(bh) && (Vh.add(bh), !0)
           }))];
         return {
-          added: [...Ck],
-          refused: Tk("refused"),
-          listed: Tk("listed"),
-          suggested: Tk("suggested")
+          added: [...Bh],
+          refused: kh("refused"),
+          listed: kh("listed"),
+          suggested: kh("suggested")
         }
-      }(nk, Rk, Zk), jk = (kk, ek) => {
-        var Ck, Xk;
-        const Tk = kk.toLowerCase(),
-          wk = yk.get(Tk),
-          Vk = Sk.here.find((kk => kk.name.toLowerCase() === Tk)),
-          dk = Sk.refused.find((kk => kk.name.toLowerCase() === Tk)),
-          Qk = null !== (Ck = null === Yk || void 0 === Yk ? void 0 : Yk(kk)) && void 0 !== Ck ? Ck : null;
-        let Jk = null;
-        Qk ? Jk = (0, qk.jsx)(bk, {
-          status: Qk
-        }) : dk ? Jk = (0, fk.f)(uk, Kk.code, "lobbyManage:triedToJoinAgo", dk.at, Date.now()) : wk && Vk ? Jk = uk("lobbyManage:friendHere") : wk ? Jk = "online" === wk.place ? uk("lobbyManage:friendOnline") : uk("lobbyManage:friend") : Vk && (Jk = uk("lobbyManage:hereStatus"));
-        let Pk = null !== (Xk = null === wk || void 0 === wk ? void 0 : wk.friend) && void 0 !== Xk ? Xk : (0, lk.g)(kk, null);
-        return !wk && null !== Vk && void 0 !== Vk && Vk.id && (Pk = (0, Uk.i)(Vk.id, Vk.name).playerSocialPreview), (0, qk.jsx)(vk.d, {
-          playerSocialPreview: Pk,
-          isFriend: void 0 !== wk,
+      }(Qh, Ch, ph), Nh = (hh, bh) => {
+        var Bh, xh;
+        const kh = hh.toLowerCase(),
+          Oh = wh.get(kh),
+          Rh = Vh.here.find((hh => hh.name.toLowerCase() === kh)),
+          oh = Vh.refused.find((hh => hh.name.toLowerCase() === kh)),
+          Hh = null !== (Bh = null === nh || void 0 === nh ? void 0 : nh(hh)) && void 0 !== Bh ? Bh : null;
+        let th = null;
+        Hh ? th = (0, Ih.jsx)(Jh, {
+          status: Hh
+        }) : oh ? th = (0, Lh.d)(Wh, Th.code, "lobbyManage:triedToJoinAgo", oh.at, Date.now()) : Oh && Rh ? th = Wh("lobbyManage:friendHere") : Oh ? th = "online" === Oh.place ? Wh("lobbyManage:friendOnline") : Wh("lobbyManage:friend") : Rh && (th = Wh("lobbyManage:hereStatus"));
+        let fh = null !== (xh = null === Oh || void 0 === Oh ? void 0 : Oh.friend) && void 0 !== xh ? xh : (0, ih.i)(hh, null);
+        return !Oh && null !== Rh && void 0 !== Rh && Rh.id && (fh = (0, lh.g)(Rh.id, Rh.name).playerSocialPreview), (0, Ih.jsx)(yh.d, {
+          playerSocialPreview: fh,
+          isFriend: void 0 !== Oh,
           hideFriendBadge: !0,
-          status: Jk,
-          zIndex: ek,
-          pd: {
-            on: ik(kk),
-            onChange: ek => {
-              Gk(kk, ek)
+          status: th,
+          zIndex: bh,
+          pW: {
+            on: vh(hh),
+            onChange: bh => {
+              Zh(hh, bh)
             }
           }
-        }, Tk)
-      }, Lk = [...Mk.added, ...Mk.refused];
-      return (0, qk.jsxs)(hk.b, {
+        }, kh)
+      }, gh = [...ah.added, ...ah.refused];
+      return (0, Ih.jsxs)(sh.e, {
         className: "LobbyManageBox",
-        children: [(0, qk.jsx)(xk.e, {
-          label: uk("worldSocial:whitelist"),
-          meta: wk.length
-        }), (0, qk.jsx)(mk.d, {
-          label: uk("lobbyManage:add"),
+        children: [(0, Ih.jsx)(Xh.e, {
+          label: Wh("worldSocial:whitelist"),
+          meta: Oh.length
+        }), (0, Ih.jsx)(Ph.e, {
+          label: Wh("lobbyManage:add"),
           icon: "user-check",
-          placeholder: uk("socialBar:enterPlayerName"),
-          onSubmit: async kk => {
-            const ek = await Vk(kk);
-            return ek.ok && ak((ek => [kk, ...ek])), ek
+          placeholder: Wh("socialBar:enterPlayerName"),
+          onSubmit: async hh => {
+            const bh = await Rh(hh);
+            return bh.ok && dh((bh => [hh, ...bh])), bh
           }
-        }), Lk.length > 0 && (0, qk.jsx)("div", {
+        }), gh.length > 0 && (0, Ih.jsx)("div", {
           className: "PlayerRows",
-          children: Lk.map(((kk, ek) => jk(kk, Lk.length - ek)))
-        }), (0, qk.jsx)(rk, {
-          names: Mk.listed,
+          children: gh.map(((hh, bh) => Nh(hh, gh.length - bh)))
+        }), (0, Ih.jsx)(Sh, {
+          names: ah.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: uk("lobbyManage:allOnWhitelist", {
-            count: Mk.listed.length
+          moreLabel: Wh("lobbyManage:allOnWhitelist", {
+            count: ah.listed.length
           }),
-          renderRow: jk
-        }), (0, qk.jsx)(rk, {
-          names: Mk.suggested,
+          renderRow: Nh
+        }), (0, Ih.jsx)(Sh, {
+          names: ah.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: uk("lobbyManage:allCount", {
-            count: Mk.suggested.length
+          moreLabel: Wh("lobbyManage:allCount", {
+            count: ah.suggested.length
           }),
-          renderRow: jk
+          renderRow: Nh
         })]
       })
     }
 
-    function Nk(kk) {
+    function Ah(hh) {
       let {
-        manage: ek,
-        listing: Ck
-      } = kk;
+        manage: bh,
+        listing: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, dk.D)(), Tk = (kk, Ck) => ((0, Sk.reportAnalyticsClick)({
+        t: xh
+      } = (0, oh.D)(), kh = (hh, Bh) => ((0, Vh.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: kk
-      }), ek.send({
+        value: hh
+      }), bh.send({
         type: "setListing",
-        field: kk,
-        value: Ck
-      }, `listing:${kk}`)), wk = kk => {
-        const Ck = ek.statusOf(`listing:${kk}`);
-        return Ck && !Ck.ok && (0, qk.jsx)("div", {
+        field: hh,
+        value: Bh
+      }, `listing:${hh}`)), Oh = hh => {
+        const Bh = bh.statusOf(`listing:${hh}`);
+        return Bh && !Bh.ok && (0, Ih.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, qk.jsx)(bk, {
-            status: Ck
+          children: (0, Ih.jsx)(Jh, {
+            status: Bh
           })
         })
       };
-      return (0, qk.jsxs)(hk.b, {
+      return (0, Ih.jsxs)(sh.e, {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, qk.jsx)(xk.e, {
-          label: Xk("lobbyManage:inWorldsList")
-        }), (0, qk.jsxs)("div", {
+        children: [(0, Ih.jsx)(Xh.e, {
+          label: xh("lobbyManage:inWorldsList")
+        }), (0, Ih.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)("div", {
             className: "SliderText",
-            children: Xk("lobbyManage:description")
-          }), (0, qk.jsx)(Mk, {
-            value: Ck.description,
-            ariaLabel: Xk("lobbyManage:description"),
+            children: xh("lobbyManage:description")
+          }), (0, Ih.jsx)(ah, {
+            value: Bh.description,
+            ariaLabel: xh("lobbyManage:description"),
             wide: !0,
-            onSave: kk => Tk("description", kk)
+            onSave: hh => kh("description", hh)
           })]
-        }), wk("description"), (0, qk.jsxs)("div", {
+        }), Oh("description"), (0, Ih.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)("div", {
             className: "SliderText",
-            children: Xk("lobbyManage:emojis")
-          }), (0, qk.jsx)(Mk, {
-            value: Ck.emojis,
-            ariaLabel: Xk("lobbyManage:emojis"),
-            onSave: kk => Tk("emojis", kk)
+            children: xh("lobbyManage:emojis")
+          }), (0, Ih.jsx)(ah, {
+            value: Bh.emojis,
+            ariaLabel: xh("lobbyManage:emojis"),
+            onSave: hh => kh("emojis", hh)
           })]
-        }), wk("emojis"), (0, qk.jsxs)("div", {
+        }), Oh("emojis"), (0, Ih.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)("div", {
             className: "SliderText",
-            children: Xk("lobbyManage:colour")
-          }), (0, qk.jsx)(Bk, {
-            value: Ck.colour,
-            ariaLabel: Xk("lobbyManage:colour"),
-            onSave: kk => {
-              Tk("colour", kk)
+            children: xh("lobbyManage:colour")
+          }), (0, Ih.jsx)(Mh, {
+            value: Bh.colour,
+            ariaLabel: xh("lobbyManage:colour"),
+            onSave: hh => {
+              kh("colour", hh)
             }
           })]
-        }), wk("colour")]
+        }), Oh("colour")]
       })
     }
 
-    function Bk(kk) {
+    function Mh(hh) {
       let {
-        value: ek,
-        ariaLabel: Ck,
-        onSave: Sk
-      } = kk;
-      const Tk = (0, Xk.useRef)(null),
-        wk = (0, Xk.useRef)({
-          value: ek,
-          onSave: Sk
+        value: bh,
+        ariaLabel: Bh,
+        onSave: Vh
+      } = hh;
+      const kh = (0, xh.useRef)(null),
+        Oh = (0, xh.useRef)({
+          value: bh,
+          onSave: Vh
         });
-      wk.current = {
-        value: ek,
-        onSave: Sk
+      Oh.current = {
+        value: bh,
+        onSave: Vh
       };
-      const ik = (0, Xk.useRef)(null),
-        Gk = (0, Xk.useRef)(!1),
-        Vk = kk => {
-          Gk.current && kk.value !== wk.current.value && kk.value !== ik.current && (ik.current = kk.value, wk.current.onSave(kk.value))
+      const vh = (0, xh.useRef)(null),
+        Zh = (0, xh.useRef)(!1),
+        Rh = hh => {
+          Zh.current && hh.value !== Oh.current.value && hh.value !== vh.current && (vh.current = hh.value, Oh.current.onSave(hh.value))
         };
-      return (0, Xk.useEffect)((() => {
-        Tk.current && document.activeElement !== Tk.current && (Tk.current.value = ek)
-      }), [ek]), (0, Xk.useEffect)((() => {
-        const kk = Tk.current,
-          ek = () => {
-            Vk(kk)
+      return (0, xh.useEffect)((() => {
+        kh.current && document.activeElement !== kh.current && (kh.current.value = bh)
+      }), [bh]), (0, xh.useEffect)((() => {
+        const hh = kh.current,
+          bh = () => {
+            Rh(hh)
           };
-        return kk.addEventListener("change", ek), () => {
-          kk.removeEventListener("change", ek), Vk(kk)
+        return hh.addEventListener("change", bh), () => {
+          hh.removeEventListener("change", bh), Rh(hh)
         }
-      }), []), (0, qk.jsx)("input", {
-        ref: Tk,
+      }), []), (0, Ih.jsx)("input", {
+        ref: kh,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: ek,
-        "aria-label": Ck,
+        defaultValue: bh,
+        "aria-label": Bh,
         onInput: () => {
-          Gk.current = !0
+          Zh.current = !0
         },
-        onBlur: kk => {
-          Vk(kk.currentTarget)
+        onBlur: hh => {
+          Rh(hh.currentTarget)
         }
       })
     }
 
-    function Fk(kk) {
+    function Eh(hh) {
       let {
-        manage: ek
-      } = kk;
+        manage: bh
+      } = hh;
       const {
-        lobbyName: Ck,
-        shownLobbyName: Xk
-      } = (0, Pk.i)("connectedGame");
-      return ek.state.you.canSetVisibility && null !== Ck ? (0, qk.jsx)(ee, {
-        manage: ek,
-        lobbyName: Ck,
-        worldCode: null !== Xk && void 0 !== Xk ? Xk : Ck
-      }, Ck) : (0, qk.jsx)(Ce, {
-        manage: ek,
-        lobbyName: null !== Ck && void 0 !== Ck ? Ck : ""
+        lobbyName: Bh,
+        shownLobbyName: xh
+      } = (0, fh.m)("connectedGame");
+      return bh.state.you.canSetVisibility && null !== Bh ? (0, Ih.jsx)(hb, {
+        manage: bh,
+        lobbyName: Bh,
+        worldCode: null !== xh && void 0 !== xh ? xh : Bh
+      }, Bh) : (0, Ih.jsx)(bb, {
+        manage: bh,
+        lobbyName: null !== Bh && void 0 !== Bh ? Bh : ""
       })
     }
 
-    function ke(kk) {
-      return kk.map((kk => kk.toLowerCase())).sort().join(",")
+    function uh(hh) {
+      return hh.map((hh => hh.toLowerCase())).sort().join(",")
     }
 
-    function ee(kk) {
-      var ek;
+    function hb(hh) {
+      var bh;
       let {
-        manage: Ck,
-        lobbyName: Tk,
-        worldCode: wk
-      } = kk;
+        manage: Bh,
+        lobbyName: kh,
+        worldCode: Oh
+      } = hh;
       const {
-        t: ik
-      } = (0, dk.D)(), {
-        settings: Gk,
-        loading: Vk,
-        change: Yk,
-        retry: uk,
-        refresh: Kk
-      } = (0, sk.j)(Tk), Jk = (0, pk.m)(), {
-        state: Pk
-      } = Ck, Ak = (0, Xk.useRef)(Gk);
-      Ak.current = Gk;
-      const yk = ke(null !== (ek = Pk.whitelist) && void 0 !== ek ? ek : []),
-        Uk = null !== Pk.whitelist;
-      (0, Xk.useEffect)((() => {
-        const kk = Ak.current;
-        null !== kk && (kk.visibility !== Pk.visibility || Uk && ke(kk.whitelist) !== yk) && Kk()
-      }), [Pk.visibility, yk, Uk, Kk]);
-      const Rk = async (kk, ek) => {
-        let Ck = null;
-        return await Yk(kk, ek, {
+        t: vh
+      } = (0, oh.D)(), {
+        settings: Zh,
+        loading: Rh,
+        change: nh,
+        retry: Wh,
+        refresh: Th
+      } = (0, ch.k)(kh), th = (0, Yh.n)(), {
+        state: fh
+      } = Bh, mh = (0, xh.useRef)(Zh);
+      mh.current = Zh;
+      const wh = uh(null !== (bh = fh.whitelist) && void 0 !== bh ? bh : []),
+        lh = null !== fh.whitelist;
+      (0, xh.useEffect)((() => {
+        const hh = mh.current;
+        null !== hh && (hh.visibility !== fh.visibility || lh && uh(hh.whitelist) !== wh) && Th()
+      }), [fh.visibility, wh, lh, Th]);
+      const Ch = async (hh, bh) => {
+        let Bh = null;
+        return await nh(hh, bh, {
           quiet: !0,
-          onAnswer: kk => {
-            Ck = kk
+          onAnswer: hh => {
+            Bh = hh
           }
-        }), Ck
-      }, lk = (kk, ek) => {
-        null !== ek && "error" in ek && Ck.showStatus(kk, {
+        }), Bh
+      }, ih = (hh, bh) => {
+        null !== bh && "error" in bh && Bh.showStatus(hh, {
           ok: !1,
-          text: [ik(ek.error)]
+          text: [vh(bh.error)]
         })
-      }, nk = async kk => {
-        if (null === Gk || kk === Gk.visibility) return;
-        (0, Sk.reportAnalyticsClick)({
+      }, Qh = async hh => {
+        if (null === Zh || hh === Zh.visibility) return;
+        (0, Vh.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: kk
+          value: hh
         });
-        const ek = "whitelist" === kk ? (0, Wk.g)((0, Wk.h)(Jk.friends, Tk, Pk.here.map((kk => kk.name))), Hk.e.getRecentlyInvited(Tk), Gk.whitelist) : [],
-          Ck = await Rk({
-            setVisibility: kk
-          }, (ek => ({
-            ...ek,
-            visibility: kk
+        const bh = "whitelist" === hh ? (0, eh.g)((0, eh.j)(th.friends, kh, fh.here.map((hh => hh.name))), Gh.f.getRecentlyInvited(kh), Zh.whitelist) : [],
+          Bh = await Ch({
+            setVisibility: hh
+          }, (bh => ({
+            ...bh,
+            visibility: hh
           })));
-        lk("mode", Ck), null === Ck || "error" in Ck || await (async kk => {
-          for (const ek of (0, Wk.n)(kk, Ek.A))
-            if (!await Yk({
-                whitelistAdd: ek
-              }, (kk => (0, Wk.t)(kk, ek, !0)))) return !1;
+        ih("mode", Bh), null === Bh || "error" in Bh || await (async hh => {
+          for (const bh of (0, eh.n)(hh, zh.D))
+            if (!await nh({
+                whitelistAdd: bh
+              }, (hh => (0, eh.q)(hh, bh, !0)))) return !1;
           return !0
-        })(ek)
-      }, fk = (0, Xk.useMemo)((() => {
-        var kk;
-        if (null === Gk) return [];
-        const ek = null !== (kk = Pk.whitelist) && void 0 !== kk ? kk : [];
-        return [...ek.filter((kk => (0, Wk.l)(Gk.whitelist, kk))), ...Gk.whitelist.filter((kk => !(0, Wk.l)(ek, kk)))]
-      }), [Gk, Pk.whitelist]), Zk = Ck.statusOf("mode");
-      return (0, qk.jsxs)("div", {
+        })(bh)
+      }, Lh = (0, xh.useMemo)((() => {
+        var hh;
+        if (null === Zh) return [];
+        const bh = null !== (hh = fh.whitelist) && void 0 !== hh ? hh : [];
+        return [...bh.filter((hh => (0, eh.l)(Zh.whitelist, hh))), ...Zh.whitelist.filter((hh => !(0, eh.l)(bh, hh)))]
+      }), [Zh, fh.whitelist]), ph = Bh.statusOf("mode");
+      return (0, Ih.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, qk.jsxs)(hk.b, {
+        children: [(0, Ih.jsxs)(sh.e, {
           className: "LobbyManageBox",
-          children: [(0, qk.jsx)(xk.e, {
-            label: ik("worldSocial:whoCanJoin")
-          }), null === Gk && Vk && (0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)(Xh.e, {
+            label: vh("worldSocial:whoCanJoin")
+          }), null === Zh && Rh && (0, Ih.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, qk.jsx)(Qk.b, {})
-          }), null === Gk && !Vk && (0, qk.jsx)(ck.g, {
+            children: (0, Ih.jsx)(Hh.c, {})
+          }), null === Zh && !Rh && (0, Ih.jsx)(Kh.f, {
             className: "SmallTextLight",
-            onClick: uk,
-            children: ik("worldSocial:loadFailed")
-          }), null !== Gk && (0, qk.jsx)(Ik.d, {
-            visibility: Gk.visibility,
-            onPick: kk => {
-              nk(kk)
+            onClick: Wh,
+            children: vh("worldSocial:loadFailed")
+          }), null !== Zh && (0, Ih.jsx)(Dh.b, {
+            visibility: Zh.visibility,
+            onPick: hh => {
+              Qh(hh)
             }
-          }), Zk && (0, qk.jsx)("div", {
+          }), ph && (0, Ih.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, qk.jsx)(bk, {
-              status: Zk
+            children: (0, Ih.jsx)(Jh, {
+              status: ph
             })
-          }), null !== Gk && "private" !== Gk.visibility && (0, qk.jsx)(tk.b, {
-            worldCode: wk,
+          }), null !== Zh && "private" !== Zh.visibility && (0, Ih.jsx)(jh.e, {
+            worldCode: Oh,
             message: null,
             discordInvite: !1,
             pending: !1
           })]
-        }), "whitelist" === (null === Gk || void 0 === Gk ? void 0 : Gk.visibility) && (0, qk.jsx)(gk, {
-          state: Pk,
-          lobbyName: Tk,
-          listed: fk,
-          isListed: kk => (0, Wk.l)(Gk.whitelist, kk),
-          Iy: (kk, ek) => {
-            (0, Sk.reportAnalyticsClick)(ek ? {
+        }), "whitelist" === (null === Zh || void 0 === Zh ? void 0 : Zh.visibility) && (0, Ih.jsx)(Uh, {
+          state: fh,
+          lobbyName: kh,
+          listed: Lh,
+          isListed: hh => (0, eh.l)(Zh.whitelist, hh),
+          ZC: (hh, bh) => {
+            (0, Vh.reportAnalyticsClick)(bh ? {
               id: "lobby_manage.whitelist_add",
-              value: "pd"
+              value: "pW"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), Rk(ek ? {
-              whitelistAdd: [kk]
+            }), Ch(bh ? {
+              whitelistAdd: [hh]
             } : {
-              whitelistRemove: kk
-            }, (Ck => (0, Wk.t)(Ck, [kk], ek))).then((ek => {
-              lk(`whitelist:${kk.toLowerCase()}`, ek)
+              whitelistRemove: hh
+            }, (Bh => (0, eh.q)(Bh, [hh], bh))).then((bh => {
+              ih(`whitelist:${hh.toLowerCase()}`, bh)
             }))
           },
-          YL: async kk => {
-            (0, Sk.reportAnalyticsClick)({
+          kS: async hh => {
+            (0, Vh.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const ek = await Rk({
-              whitelistAdd: [kk]
-            }, (ek => (0, Wk.t)(ek, [kk], !0)));
-            return null === ek ? {
+            const bh = await Ch({
+              whitelistAdd: [hh]
+            }, (bh => (0, eh.q)(bh, [hh], !0)));
+            return null === bh ? {
               ok: !1,
-              error: ik("worldSocial:changeFailed")
-            } : "error" in ek ? {
+              error: vh("worldSocial:changeFailed")
+            } : "error" in bh ? {
               ok: !1,
-              error: ik(ek.error)
-            } : (0, Wk.l)(ek.notFound, kk) ? {
+              error: vh(bh.error)
+            } : (0, eh.l)(bh.notFound, hh) ? {
               ok: !1,
-              error: ik("lobbyManage:noPlayerCalled", {
-                playerName: kk
+              error: vh("lobbyManage:noPlayerCalled", {
+                playerName: hh
               })
             } : {
               ok: !0
             }
           },
-          statusOf: kk => Ck.statusOf(`whitelist:${kk.toLowerCase()}`)
-        }), "public" === (null === Gk || void 0 === Gk ? void 0 : Gk.visibility) && null !== Pk.listing && (0, qk.jsx)(Nk, {
-          manage: Ck,
-          listing: Pk.listing
+          statusOf: hh => Bh.statusOf(`whitelist:${hh.toLowerCase()}`)
+        }), "public" === (null === Zh || void 0 === Zh ? void 0 : Zh.visibility) && null !== fh.listing && (0, Ih.jsx)(Ah, {
+          manage: Bh,
+          listing: fh.listing
         })]
       })
     }
 
-    function Ce(kk) {
-      var ek;
+    function bb(hh) {
+      var bh;
       let {
-        manage: Ck,
-        lobbyName: Xk
-      } = kk;
+        manage: Bh,
+        lobbyName: xh
+      } = hh;
       const {
-        t: Tk
-      } = (0, dk.D)(), {
-        state: wk
-      } = Ck, ik = (0, Gk.f)(), Vk = null !== (ek = wk.whitelist) && void 0 !== ek ? ek : [];
-      return (0, qk.jsxs)("div", {
+        t: kh
+      } = (0, oh.D)(), {
+        state: Oh
+      } = Bh, vh = (0, Zh.f)(), Rh = null !== (bh = Oh.whitelist) && void 0 !== bh ? bh : [];
+      return (0, Ih.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, qk.jsxs)(hk.b, {
+        children: [(0, Ih.jsxs)(sh.e, {
           className: "LobbyManageBox",
-          children: [(0, qk.jsx)(xk.e, {
-            label: Tk("worldSocial:whoCanJoin")
-          }), (0, qk.jsx)("div", {
+          children: [(0, Ih.jsx)(Xh.e, {
+            label: kh("worldSocial:whoCanJoin")
+          }), (0, Ih.jsx)("div", {
             className: "LobbyManageModeText",
-            children: Tk(`worldSocial:${wk.visibility}`)
+            children: kh(`worldSocial:${Oh.visibility}`)
           })]
-        }), "whitelist" === wk.visibility && wk.you.canEditWhitelist && (0, qk.jsx)(gk, {
-          state: wk,
-          lobbyName: Xk,
-          listed: Vk,
-          isListed: kk => {
-            var ek;
-            return null !== (ek = ik.get(kk.toLowerCase())) && void 0 !== ek ? ek : (0, Wk.l)(Vk, kk)
+        }), "whitelist" === Oh.visibility && Oh.you.canEditWhitelist && (0, Ih.jsx)(Uh, {
+          state: Oh,
+          lobbyName: xh,
+          listed: Rh,
+          isListed: hh => {
+            var bh;
+            return null !== (bh = vh.get(hh.toLowerCase())) && void 0 !== bh ? bh : (0, eh.l)(Rh, hh)
           },
-          Iy: (kk, ek) => {
-            (0, Sk.reportAnalyticsClick)(ek ? {
+          ZC: (hh, bh) => {
+            (0, Vh.reportAnalyticsClick)(bh ? {
               id: "lobby_manage.whitelist_add",
-              value: "pd"
+              value: "pW"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const Xk = kk.toLowerCase();
-            ik.hold(Xk, ek, Ck.send(ek ? {
+            const xh = hh.toLowerCase();
+            vh.hold(xh, bh, Bh.send(bh ? {
               type: "whitelistAdd",
-              names: [kk]
+              names: [hh]
             } : {
               type: "whitelistRemove",
-              name: kk
-            }, `whitelist:${Xk}`))
+              name: hh
+            }, `whitelist:${xh}`))
           },
-          YL: async kk => {
-            (0, Sk.reportAnalyticsClick)({
+          kS: async hh => {
+            (0, Vh.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const ek = await Ck.send({
+            const bh = await Bh.send({
               type: "whitelistAdd",
-              names: [kk]
+              names: [hh]
             }, "whitelist-field");
-            return ek.ok ? {
+            return bh.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, qk.jsx)(Zk.c, {
-                text: ek.message
+              error: (0, Ih.jsx)(ph.c, {
+                text: bh.message
               })
             }
           },
-          statusOf: kk => Ck.statusOf(`whitelist:${kk.toLowerCase()}`)
-        }), "public" === wk.visibility && null !== wk.listing && (0, qk.jsx)(Nk, {
-          manage: Ck,
-          listing: wk.listing
+          statusOf: hh => Bh.statusOf(`whitelist:${hh.toLowerCase()}`)
+        }), "public" === Oh.visibility && null !== Oh.listing && (0, Ih.jsx)(Ah, {
+          manage: Bh,
+          listing: Oh.listing
         })]
       })
     }
-    var Xe = Ck(11241),
-      Se = Ck(1884);
-    const oe = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const Te = (0, Xk.memo)((function(kk) {
-      var ek;
+    var Bb = Bh(10949),
+      xb = Bh(1815);
+    const Vb = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const kb = (0, xh.memo)((function(hh) {
+      var bh;
       let {
-        rule: Ck,
-        value: Xk,
-        status: Sk,
-        pending: Tk,
-        hiddenNames: wk,
-        uB: ik,
-        onAction: Gk
-      } = kk;
+        rule: Bh,
+        value: xh,
+        status: Vh,
+        pending: kh,
+        hiddenNames: Oh,
+        rM: vh,
+        onAction: Zh
+      } = hh;
       const {
-        t: Vk
-      } = (0, dk.D)(), Yk = kk => ik(Ck, kk), uk = (kk, ek) => {
-        Gk(Ck, kk, ek)
-      }, Kk = (0, fk.b)(Vk, Ck.label, wk), Qk = Ck.info ? (0, fk.b)(Vk, Ck.info, wk) : void 0, Jk = Ck.placeholder ? (0, fk.b)(Vk, Ck.placeholder, wk) : void 0, Pk = (null !== (ek = Ck.options) && void 0 !== ek ? ek : []).map((kk => ({
-        value: kk.value,
-        label: (0, fk.b)(Vk, kk.label, wk)
-      }))), xk = Math.max(0, ...Pk.map((kk => function(kk) {
-        let ek = 0;
-        for (const Ck of kk) ek += oe.test(Ck) ? 2 : 1;
-        return ek
-      }(kk.label)))), Ak = Sk && (0, qk.jsx)("div", {
+        t: Rh
+      } = (0, oh.D)(), nh = hh => vh(Bh, hh), Wh = (hh, bh) => {
+        Zh(Bh, hh, bh)
+      }, Th = (0, Lh.c)(Rh, Bh.label, Oh), Hh = Bh.info ? (0, Lh.c)(Rh, Bh.info, Oh) : void 0, th = Bh.placeholder ? (0, Lh.c)(Rh, Bh.placeholder, Oh) : void 0, fh = (null !== (bh = Bh.options) && void 0 !== bh ? bh : []).map((hh => ({
+        value: hh.value,
+        label: (0, Lh.c)(Rh, hh.label, Oh)
+      }))), Xh = Math.max(0, ...fh.map((hh => function(hh) {
+        let bh = 0;
+        for (const Bh of hh) bh += Vb.test(Bh) ? 2 : 1;
+        return bh
+      }(hh.label)))), mh = Vh && (0, Ih.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, qk.jsx)(bk, {
-          status: Sk
+        children: (0, Ih.jsx)(Jh, {
+          status: Vh
         })
-      }), yk = (0, qk.jsxs)("div", {
+      }), wh = (0, Ih.jsxs)("div", {
         className: "SliderText",
-        children: [Kk, void 0 !== Qk && (0, qk.jsx)(Se.e, {
+        children: [Th, void 0 !== Hh && (0, Ih.jsx)(xb.b, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: Qk
+          hoverInfo: Hh
         })]
       });
-      return "toggle" === Ck.kind ? (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsx)(Xe.d, {
-          label: Kk,
-          checked: !0 === Xk,
-          circleInfoText: Qk,
-          disabled: Tk,
-          onClick: Yk
-        }), Ak]
-      }) : "choice" === Ck.kind && Pk.length <= 3 ? (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsx)(Xe.g, {
-          label: Kk,
-          options: Pk,
-          value: String(Xk),
-          circleInfoText: Qk,
-          onChange: Yk
-        }), Ak]
-      }) : (0, qk.jsxs)("div", {
+      return "toggle" === Bh.kind ? (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsx)(Bb.b, {
+          label: Th,
+          checked: !0 === xh,
+          circleInfoText: Hh,
+          disabled: kh,
+          onClick: nh
+        }), mh]
+      }) : "choice" === Bh.kind && fh.length <= 3 ? (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsx)(Bb.f, {
+          label: Th,
+          options: fh,
+          value: String(xh),
+          circleInfoText: Hh,
+          onChange: nh
+        }), mh]
+      }) : (0, Ih.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [yk, "choice" === Ck.kind && (0, qk.jsx)("span", {
+        children: [wh, "choice" === Bh.kind && (0, Ih.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": xk
+            "--lobby-choice-chars": Xh
           },
-          children: (0, qk.jsx)(nk.c, {
-            options: Pk,
-            value: String(Xk),
-            disabled: Tk,
+          children: (0, Ih.jsx)(Qh.e, {
+            options: fh,
+            value: String(xh),
+            disabled: kh,
             revealOnOpen: !0,
-            onChange: kk => {
-              Yk(kk.value)
+            onChange: hh => {
+              nh(hh.value)
             }
           })
-        }), ("number" === Ck.kind || "text" === Ck.kind) && (0, qk.jsx)(Mk, {
-          value: null === Xk ? "" : String(Xk),
-          placeholder: Jk,
-          ariaLabel: Kk,
-          onSave: kk => {
-            const ek = kk.trim(),
-              Xk = Number(ek);
-            return Yk("number" === Ck.kind && "" !== ek && Number.isFinite(Xk) ? Xk : ek)
+        }), ("number" === Bh.kind || "text" === Bh.kind) && (0, Ih.jsx)(ah, {
+          value: null === xh ? "" : String(xh),
+          placeholder: th,
+          ariaLabel: Th,
+          onSave: hh => {
+            const bh = hh.trim(),
+              xh = Number(bh);
+            return nh("number" === Bh.kind && "" !== bh && Number.isFinite(xh) ? xh : bh)
           }
-        }), "action" === Ck.kind && (0, qk.jsxs)("div", {
+        }), "action" === Bh.kind && (0, Ih.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [Pk.length > 3 && (0, qk.jsx)(nk.c, {
-            options: Pk,
+          children: [fh.length > 3 && (0, Ih.jsx)(Qh.e, {
+            options: fh,
             value: {
               value: "",
-              label: null !== Jk && void 0 !== Jk ? Jk : Kk
+              label: null !== th && void 0 !== th ? th : Th
             },
-            disabled: Tk,
+            disabled: kh,
             revealOnOpen: !0,
-            onChange: kk => {
-              uk(kk.value)
+            onChange: hh => {
+              Wh(hh.value)
             }
-          }), Pk.length > 0 && Pk.length <= 3 && Pk.map((kk => (0, qk.jsx)(ck.g, {
+          }), fh.length > 0 && fh.length <= 3 && fh.map((hh => (0, Ih.jsx)(Kh.f, {
             className: "SmallTextLight",
-            disabled: Tk,
+            disabled: kh,
             onClick: () => {
-              uk(kk.value)
+              Wh(hh.value)
             },
-            children: kk.label
-          }, kk.value))), 0 === Pk.length && (0, qk.jsx)(ck.g, {
+            children: hh.label
+          }, hh.value))), 0 === fh.length && (0, Ih.jsx)(Kh.f, {
             className: "SmallTextLight",
-            disabled: Tk,
+            disabled: kh,
             onClick: () => {
-              uk()
+              Wh()
             },
-            children: null !== Jk && void 0 !== Jk ? Jk : Kk
+            children: null !== th && void 0 !== th ? th : Th
           })]
-        }), "names" === Ck.kind && (0, qk.jsx)(we, {
-          names: Array.isArray(Xk) ? Xk : [],
-          pending: Tk,
-          onAction: uk
-        }), Ak]
+        }), "names" === Bh.kind && (0, Ih.jsx)(Ob, {
+          names: Array.isArray(xh) ? xh : [],
+          pending: kh,
+          onAction: Wh
+        }), mh]
       })
     }));
 
-    function we(kk) {
+    function Ob(hh) {
       let {
-        names: ek,
-        pending: Ck,
-        onAction: Sk
-      } = kk;
+        names: bh,
+        pending: Bh,
+        onAction: Vh
+      } = hh;
       const {
-        t: Tk
-      } = (0, dk.D)(), wk = (0, Xk.useRef)(null), [ik, Gk] = (0, Xk.useState)(""), Vk = () => {
-        const kk = ik.trim();
-        "" !== kk && (Sk(kk, "add"), wk.current && (wk.current.value = ""), Gk(""))
+        t: kh
+      } = (0, oh.D)(), Oh = (0, xh.useRef)(null), [vh, Zh] = (0, xh.useState)(""), Rh = () => {
+        const hh = vh.trim();
+        "" !== hh && (Vh(hh, "add"), Oh.current && (Oh.current.value = ""), Zh(""))
       };
-      return (0, qk.jsxs)("div", {
+      return (0, Ih.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [ek.map((kk => (0, qk.jsxs)("div", {
+        children: [bh.map((hh => (0, Ih.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, qk.jsx)("span", {
+          children: [(0, Ih.jsx)("span", {
             className: "LobbyManageNameText",
-            children: kk
-          }), (0, qk.jsx)(ck.g, {
+            children: hh
+          }), (0, Ih.jsx)(Kh.f, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: Tk("lobbyManage:removeName", {
-              name: kk
+            ariaLabel: kh("lobbyManage:removeName", {
+              name: hh
             }),
-            disabled: Ck,
+            disabled: Bh,
             onClick: () => {
-              Sk(kk, "remove")
+              Vh(hh, "remove")
             },
-            children: (0, qk.jsx)(Kk.c, {
+            children: (0, Ih.jsx)(Th.b, {
               name: "xmark"
             })
           })]
-        }, kk))), (0, qk.jsxs)("div", {
+        }, hh))), (0, Ih.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, qk.jsx)(ak.c, {
-            domRef: wk,
-            placeholderText: Tk("lobbyManage:namePlaceholder"),
-            ariaLabel: Tk("lobbyManage:namePlaceholder"),
+          children: [(0, Ih.jsx)(dh.b, {
+            domRef: Oh,
+            placeholderText: kh("lobbyManage:namePlaceholder"),
+            ariaLabel: kh("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: kk => {
-              Gk(kk)
+            onValueChange: hh => {
+              Zh(hh)
             },
-            onEnter: Vk
-          }), (0, qk.jsx)(ck.g, {
+            onEnter: Rh
+          }), (0, Ih.jsx)(Kh.f, {
             className: "SmallTextLight",
-            disabled: Ck || "" === ik.trim(),
-            onClick: Vk,
-            children: Tk("lobbyManage:addHere")
+            disabled: Bh || "" === vh.trim(),
+            onClick: Rh,
+            children: kh("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const ie = [{
+    const vb = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1125,150 +1125,150 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function Ge(kk, ek) {
-      return ie.map((Ck => {
+    function Zb(hh, bh) {
+      return vb.map((Bh => {
         let {
-          group: Xk,
-          title: Sk
-        } = Ck;
-        const Tk = kk.filter((kk => kk.group === Xk && void 0 === kk.parent)).map((Ck => {
-          const Xk = !0 === ek(Ck) ? kk.filter((kk => kk.parent === Ck.key)) : [];
+          group: xh,
+          title: Vh
+        } = Bh;
+        const kh = hh.filter((hh => hh.group === xh && void 0 === hh.parent)).map((Bh => {
+          const xh = !0 === bh(Bh) ? hh.filter((hh => hh.parent === Bh.key)) : [];
           return {
-            rule: Ck,
-            children: Xk
+            rule: Bh,
+            children: xh
           }
         }));
         return {
-          group: Xk,
-          title: Sk,
-          items: Tk
+          group: xh,
+          title: Vh,
+          items: kh
         }
       }))
     }
 
-    function Ve(kk) {
-      return kk.flatMap((kk => {
+    function Rb(hh) {
+      return hh.flatMap((hh => {
         let {
-          items: ek
-        } = kk;
-        return ek.flatMap((kk => {
+          items: bh
+        } = hh;
+        return bh.flatMap((hh => {
           let {
-            rule: ek,
-            children: Ck
-          } = kk;
-          return [ek, ...Ck]
+            rule: bh,
+            children: Bh
+          } = hh;
+          return [bh, ...Bh]
         }))
       }))
     }
 
-    function Ye(kk) {
+    function nb(hh) {
       let {
-        manage: ek,
-        rowsShown: Ck
-      } = kk;
+        manage: bh,
+        rowsShown: Bh
+      } = hh;
       const {
-        t: Tk
-      } = (0, dk.D)(), wk = (0, Pk.i)("hiddenPlayerNames"), {
-        rules: ik
-      } = ek.state, Vk = (0, Gk.f)(), Yk = kk => {
-        const ek = Vk.get(kk.key);
-        return void 0 === ek ? kk.value : ek
-      }, uk = Ge(ik, Yk), [Kk] = (0, Xk.useState)((() => Ve(uk).map((kk => kk.key)))), Qk = Ck === 1 / 0 ? null : new Set(Kk.slice(0, Ck)), Jk = kk => null === Qk || Qk.has(kk.key), {
-        hold: ck
-      } = Vk, Ak = (0, Xk.useCallback)(((kk, Ck) => {
-        (0, Sk.reportAnalyticsClick)({
+        t: kh
+      } = (0, oh.D)(), Oh = (0, fh.m)("hiddenPlayerNames"), {
+        rules: vh
+      } = bh.state, Rh = (0, Zh.f)(), nh = hh => {
+        const bh = Rh.get(hh.key);
+        return void 0 === bh ? hh.value : bh
+      }, Wh = Zb(vh, nh), [Th] = (0, xh.useState)((() => Rb(Wh).map((hh => hh.key)))), Hh = Bh === 1 / 0 ? null : new Set(Th.slice(0, Bh)), th = hh => null === Hh || Hh.has(hh.key), {
+        hold: Kh
+      } = Rh, mh = (0, xh.useCallback)(((hh, Bh) => {
+        (0, Vh.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: kk.key
+          value: hh.key
         });
-        const Xk = ek.send({
+        const xh = bh.send({
           type: "setRule",
-          key: kk.key,
-          value: Ck
-        }, `rule:${kk.key}`);
-        return ck(kk.key, Ck, Xk), Xk
-      }), [ek, ck]), yk = (0, Xk.useCallback)(((kk, Ck, Xk) => {
-        (0, Sk.reportAnalyticsClick)({
+          key: hh.key,
+          value: Bh
+        }, `rule:${hh.key}`);
+        return Kh(hh.key, Bh, xh), xh
+      }), [bh, Kh]), wh = (0, xh.useCallback)(((hh, Bh, xh) => {
+        (0, Vh.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: kk.key
-        }), ek.send({
+          value: hh.key
+        }), bh.send({
           type: "ruleAction",
-          key: kk.key,
-          ...void 0 === Ck ? {} : {
-            arg: Ck
+          key: hh.key,
+          ...void 0 === Bh ? {} : {
+            arg: Bh
           },
-          ...void 0 === Xk ? {} : {
-            op: Xk
+          ...void 0 === xh ? {} : {
+            op: xh
           }
-        }, `rule:${kk.key}`, void 0 === Xk ? Tk("lobbyManage:setJustNow") : void 0)
-      }), [ek, Tk]), Uk = kk => {
-        const Ck = `rule:${kk.key}`;
-        return (0, qk.jsx)(Te, {
-          rule: kk,
-          value: Yk(kk),
-          status: ek.statusOf(Ck),
-          pending: ek.isPending(Ck),
-          hiddenNames: wk,
-          uB: Ak,
-          onAction: yk
-        }, kk.key)
+        }, `rule:${hh.key}`, void 0 === xh ? kh("lobbyManage:setJustNow") : void 0)
+      }), [bh, kh]), lh = hh => {
+        const Bh = `rule:${hh.key}`;
+        return (0, Ih.jsx)(kb, {
+          rule: hh,
+          value: nh(hh),
+          status: bh.statusOf(Bh),
+          pending: bh.isPending(Bh),
+          hiddenNames: Oh,
+          rM: mh,
+          onAction: wh
+        }, hh.key)
       };
-      return (0, qk.jsx)("div", {
+      return (0, Ih.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: uk.map((kk => {
+        children: Wh.map((hh => {
           let {
-            group: ek,
-            title: Ck,
-            items: Sk
-          } = kk;
-          const wk = Sk.filter((kk => {
+            group: bh,
+            title: Bh,
+            items: Vh
+          } = hh;
+          const Oh = Vh.filter((hh => {
             let {
-              rule: ek
-            } = kk;
-            return Jk(ek)
+              rule: bh
+            } = hh;
+            return th(bh)
           }));
-          return 0 === wk.length ? null : (0, qk.jsxs)(Xk.Fragment, {
-            children: [(0, qk.jsx)(xk.e, {
-              label: Tk(Ck)
-            }), wk.map((kk => {
+          return 0 === Oh.length ? null : (0, Ih.jsxs)(xh.Fragment, {
+            children: [(0, Ih.jsx)(Xh.e, {
+              label: kh(Bh)
+            }), Oh.map((hh => {
               let {
-                rule: ek,
-                children: Ck
-              } = kk;
-              return 0 === Ck.length ? Uk(ek) : (0, qk.jsxs)("div", {
+                rule: bh,
+                children: Bh
+              } = hh;
+              return 0 === Bh.length ? lh(bh) : (0, Ih.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [Uk(ek), Ck.filter(Jk).map(Uk)]
-              }, ek.key)
+                children: [lh(bh), Bh.filter(th).map(lh)]
+              }, bh.key)
             }))]
-          }, ek)
+          }, bh)
         }))
       })
     }
-    var de = Ck(39885),
-      ue = Ck(39883);
+    var ob = Bh(39557),
+      Wb = Bh(39554);
 
-    function Ke(kk) {
+    function Tb(hh) {
       let {
-        sectionRef: ek,
-        held: Ck,
-        heading: Xk,
-        children: Sk
-      } = kk;
-      return (0, qk.jsxs)("section", {
-        ref: ek,
+        sectionRef: bh,
+        held: Bh,
+        heading: xh,
+        children: Vh
+      } = hh;
+      return (0, Ih.jsxs)("section", {
+        ref: bh,
         className: "ScrollSection",
-        "data-pad-initial-area": Ck || void 0,
-        children: [Xk && (0, qk.jsx)("div", {
+        "data-pad-initial-area": Bh || void 0,
+        children: [xh && (0, Ih.jsx)("div", {
           className: "ScrollSectionHeading",
-          "data-pad-focusable": Ck || void 0,
-          "data-pad-unavailable": Ck || void 0,
-          children: (0, qk.jsx)(xk.e, {
-            label: Xk
+          "data-pad-focusable": Bh || void 0,
+          "data-pad-unavailable": Bh || void 0,
+          children: (0, Ih.jsx)(Xh.e, {
+            label: xh
           })
-        }), Sk]
+        }), Vh]
       })
     }
-    var Qe = Ck(45272);
-    const Je = {
+    var Hb = Bh(44987);
+    const tb = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1286,358 +1286,358 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      Pe = 5,
-      xe = (0, Xk.memo)((function(kk) {
+      fb = 5,
+      Xb = (0, xh.memo)((function(hh) {
         let {
-          page: ek,
-          manage: Ck,
-          leaderboard: Sk,
-          focusRequest: Tk,
-          onFocused: wk,
-          ruleRowsShown: ik
-        } = kk;
-        return "leaderboard" === ek ? (0, qk.jsx)(Xk.Suspense, {
-          fallback: (0, qk.jsx)("div", {
+          page: bh,
+          manage: Bh,
+          leaderboard: Vh,
+          focusRequest: kh,
+          onFocused: Oh,
+          ruleRowsShown: vh
+        } = hh;
+        return "leaderboard" === bh ? (0, Ih.jsx)(xh.Suspense, {
+          fallback: (0, Ih.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, qk.jsx)(Qk.b, {})
+            children: (0, Ih.jsx)(Hh.c, {})
           }),
-          children: Sk
-        }) : "joining" === ek ? (0, qk.jsx)(Fk, {
-          manage: Ck
-        }) : "rules" === ek ? (0, qk.jsx)(Ye, {
-          manage: Ck,
-          rowsShown: ik
-        }) : (0, qk.jsx)(Dk, {
-          manage: Ck,
-          focusRequest: Tk,
-          onFocused: wk
+          children: Vh
+        }) : "joining" === bh ? (0, Ih.jsx)(Eh, {
+          manage: Bh
+        }) : "rules" === bh ? (0, Ih.jsx)(nb, {
+          manage: Bh,
+          rowsShown: vh
+        }) : (0, Ih.jsx)(qh, {
+          manage: Bh,
+          focusRequest: kh,
+          onFocused: Oh
         })
       }));
 
-    function ce(kk) {
+    function Kb(hh) {
       let {
-        page: ek
-      } = kk;
+        page: bh
+      } = hh;
       const {
-        t: Ck
-      } = (0, dk.D)(), Xk = Je[ek];
-      return (0, qk.jsxs)(qk.Fragment, {
-        children: [(0, qk.jsx)(Kk.c, {
-          name: Xk.icon
-        }), " ", Ck(Xk.title)]
+        t: Bh
+      } = (0, oh.D)(), xh = tb[bh];
+      return (0, Ih.jsxs)(Ih.Fragment, {
+        children: [(0, Ih.jsx)(Th.b, {
+          name: xh.icon
+        }), " ", Bh(xh.title)]
       })
     }
 
-    function Ae(kk) {
-      var ek;
+    function mb(hh) {
+      var bh;
       const {
-        t: Ck
-      } = (0, dk.D)(), {
-        pages: Tk,
-        landing: wk
-      } = kk, ik = (0, Xk.useRef)(null), Gk = (0, Xk.useRef)(null), Vk = (0, Xk.useRef)(null), [Kk] = (0, Xk.useState)(null !== (ek = null === wk || void 0 === wk ? void 0 : wk.page) && void 0 !== ek ? ek : null), Qk = null !== Kk && Tk.includes(Kk) ? [Kk, ...Tk.filter((kk => kk !== Kk))] : Tk, [Pk] = (0, Xk.useState)((() => {
-        const ek = Ve(Ge(kk.manage.state.rules, (kk => kk.value)));
-        return Math.max(1, Math.ceil(ek.length / Pe))
-      })), xk = Qk.flatMap((kk => "rules" === kk ? Array(Pk).fill(kk) : [kk])), ck = function(kk, ek) {
-        const [Ck, Sk] = (0, Xk.useState)(kk), Tk = Ck >= ek;
-        return Tk && Ck !== 1 / 0 && Sk(1 / 0), (0, Xk.useLayoutEffect)((() => {
-          if (Tk) return;
-          let kk = !0;
-          return (0, Jk.g)().then((() => {
-            kk && Sk((kk => kk + 1))
+        t: Bh
+      } = (0, oh.D)(), {
+        pages: kh,
+        landing: Oh
+      } = hh, vh = (0, xh.useRef)(null), Zh = (0, xh.useRef)(null), Rh = (0, xh.useRef)(null), [Th] = (0, xh.useState)(null !== (bh = null === Oh || void 0 === Oh ? void 0 : Oh.page) && void 0 !== bh ? bh : null), Hh = null !== Th && kh.includes(Th) ? [Th, ...kh.filter((hh => hh !== Th))] : kh, [fh] = (0, xh.useState)((() => {
+        const bh = Rb(Zb(hh.manage.state.rules, (hh => hh.value)));
+        return Math.max(1, Math.ceil(bh.length / fb))
+      })), Xh = Hh.flatMap((hh => "rules" === hh ? Array(fh).fill(hh) : [hh])), Kh = function(hh, bh) {
+        const [Bh, Vh] = (0, xh.useState)(hh), kh = Bh >= bh;
+        return kh && Bh !== 1 / 0 && Vh(1 / 0), (0, xh.useLayoutEffect)((() => {
+          if (kh) return;
+          let hh = !0;
+          return (0, th.g)().then((() => {
+            hh && Vh((hh => hh + 1))
           })), () => {
-            kk = !1
+            hh = !1
           }
-        }), [Ck, Tk]), Tk ? 1 / 0 : Ck
-      }(1, xk.length), Ak = xk.slice(0, ck), yk = new Set(Ak), Uk = ck < xk.length, Rk = Uk ? Ak.filter((kk => "rules" === kk)).length * Pe : 1 / 0, lk = (0, Xk.useRef)(kk.focusRequest);
-      lk.current = kk.focusRequest;
-      const pk = (0, Qe.e)({
-          pages: Tk,
-          bodyRef: ik,
-          innerRef: Gk,
-          tabsRef: Vk,
-          mountedCount: ck,
-          lastMounted: Uk ? xk[ck - 1] : null,
-          placeFocused: kk => {
-            const ek = document.activeElement,
-              Ck = lk.current,
-              Xk = null === Ck ? null : kk.querySelector(`[data-lobby-manage-row="${CSS.escape(Ck.name)}"]`);
-            return !!(ek instanceof HTMLElement && null !== Xk && void 0 !== Xk && Xk.contains(ek)) && (ek.scrollIntoView({
+        }), [Bh, kh]), kh ? 1 / 0 : Bh
+      }(1, Xh.length), mh = Xh.slice(0, Kh), wh = new Set(mh), lh = Kh < Xh.length, Ch = lh ? mh.filter((hh => "rules" === hh)).length * fb : 1 / 0, ih = (0, xh.useRef)(hh.focusRequest);
+      ih.current = hh.focusRequest;
+      const Yh = (0, Hb.c)({
+          pages: kh,
+          bodyRef: vh,
+          innerRef: Zh,
+          tabsRef: Rh,
+          mountedCount: Kh,
+          lastMounted: lh ? Xh[Kh - 1] : null,
+          placeFocused: hh => {
+            const bh = document.activeElement,
+              Bh = ih.current,
+              xh = null === Bh ? null : hh.querySelector(`[data-lobby-manage-row="${CSS.escape(Bh.name)}"]`);
+            return !!(bh instanceof HTMLElement && null !== xh && void 0 !== xh && xh.contains(bh)) && (bh.scrollIntoView({
               block: "center"
             }), !0)
           }
         }),
-        nk = kk => {
-          (0, Sk.reportAnalyticsClick)({
+        Qh = hh => {
+          (0, Vh.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: kk
-          }), pk.jumpTo(kk)
+            value: hh
+          }), Yh.jumpTo(hh)
         };
-      (0, Xk.useLayoutEffect)((() => {
-        null !== wk && Tk.includes(wk.page) && nk(wk.page)
-      }), [null === wk || void 0 === wk ? void 0 : wk.seq]);
+      (0, xh.useLayoutEffect)((() => {
+        null !== Oh && kh.includes(Oh.page) && Qh(Oh.page)
+      }), [null === Oh || void 0 === Oh ? void 0 : Oh.seq]);
       const {
-        onFocused: fk
-      } = kk, {
-        placeHeld: Zk
-      } = pk, ak = (0, Xk.useCallback)((kk => {
-        Zk(), fk(kk)
-      }), [fk]);
-      return (0, qk.jsx)(ue.b, {
-        children: (0, qk.jsxs)("div", {
-          ref: ik,
+        onFocused: Lh
+      } = hh, {
+        placeHeld: ph
+      } = Yh, dh = (0, xh.useCallback)((hh => {
+        ph(), Lh(hh)
+      }), [Lh]);
+      return (0, Ih.jsx)(Wb.d, {
+        children: (0, Ih.jsxs)("div", {
+          ref: vh,
           className: "LobbyManage",
-          ...pk.scrollerProps,
-          children: [Tk.length > 1 && (0, qk.jsx)(de.e, {
-            tabs: Tk.map((kk => ({
-              value: kk,
-              icon: Je[kk].icon,
-              label: Ck(Je[kk].title)
+          ...Yh.scrollerProps,
+          children: [kh.length > 1 && (0, Ih.jsx)(ob.d, {
+            tabs: kh.map((hh => ({
+              value: hh,
+              icon: tb[hh].icon,
+              label: Bh(tb[hh].title)
             }))),
-            value: pk.lit,
-            ariaLabel: Ck("lobbyManageEntry:manageLobby"),
+            value: Yh.lit,
+            ariaLabel: Bh("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: nk,
-            rowRef: Vk
-          }), (0, qk.jsx)(uk.c, {}), (0, qk.jsx)("div", {
-            ref: Gk,
-            className: Yk()("ScrollSections", {
-              Staging: Uk
+            onChange: Qh,
+            rowRef: Rh
+          }), (0, Ih.jsx)(Wh.d, {}), (0, Ih.jsx)("div", {
+            ref: Zh,
+            className: nh()("ScrollSections", {
+              Staging: lh
             }),
-            children: Tk.filter((kk => yk.has(kk))).map((ek => (0, qk.jsx)(Ke, {
-              sectionRef: pk.sectionRef(ek),
-              held: ek === pk.held,
-              heading: Tk.length > 1 && (0, qk.jsx)(ce, {
-                page: ek
+            children: kh.filter((hh => wh.has(hh))).map((bh => (0, Ih.jsx)(Tb, {
+              sectionRef: Yh.sectionRef(bh),
+              held: bh === Yh.held,
+              heading: kh.length > 1 && (0, Ih.jsx)(Kb, {
+                page: bh
               }),
-              children: (0, qk.jsx)(xe, {
-                page: ek,
-                manage: kk.manage,
-                leaderboard: kk.leaderboard,
-                focusRequest: kk.focusRequest,
-                onFocused: ak,
-                ruleRowsShown: "rules" === ek ? Rk : 1 / 0
+              children: (0, Ih.jsx)(Xb, {
+                page: bh,
+                manage: hh.manage,
+                leaderboard: hh.leaderboard,
+                focusRequest: hh.focusRequest,
+                onFocused: dh,
+                ruleRowsShown: "rules" === bh ? Ch : 1 / 0
               })
-            }, ek)))
+            }, bh)))
           })]
         })
       })
     }
 
-    function ye(kk) {
-      return void 0 === (null === kk || void 0 === kk ? void 0 : kk.page) ? null : {
-        page: kk.page,
-        seq: kk.seq
+    function wb(hh) {
+      return void 0 === (null === hh || void 0 === hh ? void 0 : hh.page) ? null : {
+        page: hh.page,
+        seq: hh.seq
       }
     }
 
-    function Ue(kk) {
+    function lb(hh) {
       let {
-        leaderboard: ek
-      } = kk;
-      const Ck = (0, Gk.b)(),
-        Vk = (0, ik.g)((0, Tk.e)()),
-        Yk = (0, wk.h)(),
-        [dk, uk] = (0, Xk.useState)((() => ye(Yk))),
-        [Kk, Qk] = (0, Xk.useState)(null);
-      return (0, Xk.useEffect)((() => {
-        null === Yk && (0, Sk.reportAnalyticsClick)({
+        leaderboard: bh
+      } = hh;
+      const Bh = (0, Zh.b)(),
+        Rh = (0, vh.l)((0, kh.d)()),
+        nh = (0, Oh.j)(),
+        [oh, Wh] = (0, xh.useState)((() => wb(nh))),
+        [Th, Hh] = (0, xh.useState)(null);
+      return (0, xh.useEffect)((() => {
+        null === nh && (0, Vh.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, Xk.useEffect)((() => {
-        null !== Yk && (uk((kk => (null === kk || void 0 === kk ? void 0 : kk.seq) === Yk.seq ? kk : ye(Yk))), void 0 !== Yk.focusName && "players" === Yk.page ? Qk({
-          name: Yk.focusName,
-          seq: Yk.seq
-        }) : (0, wk.e)(Yk.seq))
-      }), [null === Yk || void 0 === Yk ? void 0 : Yk.seq]), null === Ck ? null : (0, qk.jsx)(Ae, {
-        pages: (0, ik.d)(Ck.state, Vk),
-        manage: Ck,
-        leaderboard: ek,
-        focusRequest: Kk,
-        onFocused: wk.e,
-        landing: dk
+      }), []), (0, xh.useEffect)((() => {
+        null !== nh && (Wh((hh => (null === hh || void 0 === hh ? void 0 : hh.seq) === nh.seq ? hh : wb(nh))), void 0 !== nh.focusName && "players" === nh.page ? Hh({
+          name: nh.focusName,
+          seq: nh.seq
+        }) : (0, Oh.h)(nh.seq))
+      }), [null === nh || void 0 === nh ? void 0 : nh.seq]), null === Bh ? null : (0, Ih.jsx)(mb, {
+        pages: (0, vh.h)(Bh.state, Rh),
+        manage: Bh,
+        leaderboard: bh,
+        focusRequest: Th,
+        onFocused: Oh.h,
+        landing: oh
       })
     }
   },
-  43022: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Yk,
-      e: () => Gk
+  42792: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => nh,
+      h: () => Zh
     });
-    var Xk = Ck(2043),
-      Sk = Ck(2792),
-      Tk = Ck(2756);
-    const wk = 1e4;
-    let ik = 0;
+    var xh = Bh(1950),
+      Vh = Bh(2678),
+      kh = Bh(2639);
+    const Oh = 1e4;
+    let vh = 0;
 
-    function Gk(kk) {
-      const ek = ++ik;
-      return new Promise((Ck => {
-        const ik = ek => {
-            Gk(), clearTimeout(Vk), !1 === (null === ek || void 0 === ek ? void 0 : ek.ok) && (0, Xk.reportAnalyticsClick)({
+    function Zh(hh) {
+      const bh = ++vh;
+      return new Promise((Bh => {
+        const vh = bh => {
+            Zh(), clearTimeout(Rh), !1 === (null === bh || void 0 === bh ? void 0 : bh.ok) && (0, xh.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: kk.type
-            }), Ck(ek)
+              value: hh.type
+            }), Bh(bh)
           },
-          Gk = Sk.c.subscribe("lobbyManage", (kk => {
-            const Ck = function(kk, ek) {
-              var Ck;
-              return null !== (Ck = null === kk || void 0 === kk ? void 0 : kk.results.find((kk => kk.requestId === ek))) && void 0 !== Ck ? Ck : null
-            }(kk, ek);
-            null !== Ck && ik(Ck)
+          Zh = Vh.c.subscribe("lobbyManage", (hh => {
+            const Bh = function(hh, bh) {
+              var Bh;
+              return null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.results.find((hh => hh.requestId === bh))) && void 0 !== Bh ? Bh : null
+            }(hh, bh);
+            null !== Bh && vh(Bh)
           })),
-          Vk = setTimeout((() => {
-            ik(null)
-          }), wk);
-        Tk.gameBridge.send("lobbyManage", {
-          ...kk,
-          requestId: ek
+          Rh = setTimeout((() => {
+            vh(null)
+          }), Oh);
+        kh.gameBridge.send("lobbyManage", {
+          ...hh,
+          requestId: bh
         })
       }))
     }
-    const Vk = [{
+    const Rh = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class Yk {
-      constructor(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gk;
-        this.onChange = kk, this.sendAction = ek, this.pending = new Map, this.statuses = new Map
+    class nh {
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zh;
+        this.onChange = hh, this.sendAction = bh, this.pending = new Map, this.statuses = new Map
       }
-      send(kk, ek, Ck) {
-        var Xk;
-        return this.statuses.delete(ek), this.pending.set(ek, (null !== (Xk = this.pending.get(ek)) && void 0 !== Xk ? Xk : 0) + 1), this.sendAction(kk).then((kk => {
-          var Xk;
-          const Sk = null !== kk && void 0 !== kk ? kk : {
+      send(hh, bh, Bh) {
+        var xh;
+        return this.statuses.delete(bh), this.pending.set(bh, (null !== (xh = this.pending.get(bh)) && void 0 !== xh ? xh : 0) + 1), this.sendAction(hh).then((hh => {
+          var xh;
+          const Vh = null !== hh && void 0 !== hh ? hh : {
               requestId: -1,
               ok: !1,
-              message: Vk
+              message: Rh
             },
-            Tk = (null !== (Xk = this.pending.get(ek)) && void 0 !== Xk ? Xk : 1) - 1;
-          Tk > 0 ? this.pending.set(ek, Tk) : this.pending.delete(ek);
-          const wk = !Sk.ok || Sk.message.length > 0 ? Sk.message : null === Ck ? null : [Ck];
-          return null !== wk && this.statuses.set(ek, {
-            ok: Sk.ok,
-            text: wk,
+            kh = (null !== (xh = this.pending.get(bh)) && void 0 !== xh ? xh : 1) - 1;
+          kh > 0 ? this.pending.set(bh, kh) : this.pending.delete(bh);
+          const Oh = !Vh.ok || Vh.message.length > 0 ? Vh.message : null === Bh ? null : [Bh];
+          return null !== Oh && this.statuses.set(bh, {
+            ok: Vh.ok,
+            text: Oh,
             until: Date.now() + 4e3
-          }), this.onChange(), Sk
+          }), this.onChange(), Vh
         }))
       }
-      show(kk, ek) {
-        this.statuses.set(kk, {
-          ...ek,
+      show(hh, bh) {
+        this.statuses.set(hh, {
+          ...bh,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(kk) {
-        for (const [ek, Ck] of this.statuses) Ck.until <= kk && this.statuses.delete(ek)
+      expire(hh) {
+        for (const [bh, Bh] of this.statuses) Bh.until <= hh && this.statuses.delete(bh)
       }
       nextDeadline() {
-        let kk = null;
-        for (const Ck of this.statuses.values()) {
-          var ek;
-          kk = Math.min(null !== (ek = kk) && void 0 !== ek ? ek : 1 / 0, Ck.until)
+        let hh = null;
+        for (const Bh of this.statuses.values()) {
+          var bh;
+          hh = Math.min(null !== (bh = hh) && void 0 !== bh ? bh : 1 / 0, Bh.until)
         }
-        return kk
+        return hh
       }
-      statusOf(kk, ek) {
-        const Ck = this.statuses.get(kk);
-        return !Ck || Ck.until <= ek ? null : {
-          ok: Ck.ok,
-          text: Ck.text
+      statusOf(hh, bh) {
+        const Bh = this.statuses.get(hh);
+        return !Bh || Bh.until <= bh ? null : {
+          ok: Bh.ok,
+          text: Bh.text
         }
       }
-      isPending(kk) {
-        return this.pending.has(kk)
+      isPending(hh) {
+        return this.pending.has(hh)
       }
     }
   },
-  43409: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Tk,
-      f: () => wk
+  43150: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      d: () => Oh
     });
-    var Xk = Ck(156),
-      Sk = Ck(1510);
+    var xh = Bh(133),
+      Vh = Bh(1467);
 
-    function Tk(kk, ek, Ck) {
-      return ek.map((ek => {
-        if ("string" === typeof ek) return ek;
-        const Xk = "str" in ek ? ek.str : ek;
-        return "string" === typeof Xk ? Xk : "entityName" in Xk ? Xk.entityName : "translationKey" in Xk ? kk(Xk.translationKey, (0, Sk.s)(Xk.params, Ck)) : ""
+    function kh(hh, bh, Bh) {
+      return bh.map((bh => {
+        if ("string" === typeof bh) return bh;
+        const xh = "str" in bh ? bh.str : bh;
+        return "string" === typeof xh ? xh : "entityName" in xh ? xh.entityName : "translationKey" in xh ? hh(xh.translationKey, (0, Vh.t)(xh.params, Bh)) : ""
       })).join("")
     }
 
-    function wk(kk, ek, Ck, Tk, wk) {
-      return wk - Tk < 6e4 ? kk(`${Ck}JustNow`) : kk(Ck, {
-        time: (0, Xk.X)((0, Sk.r)(ek, Ck), Tk, wk)
+    function Oh(hh, bh, Bh, kh, Oh) {
+      return Oh - kh < 6e4 ? hh(`${Bh}JustNow`) : hh(Bh, {
+        time: (0, xh.R)((0, Vh.p)(bh, Bh), kh, Oh)
       })
     }
   },
-  43025: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => ik,
-      g: () => dk,
-      i: () => Yk,
-      m: () => Vk,
-      n: () => wk,
-      p: () => Xk,
-      t: () => Tk
+  42798: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => vh,
+      c: () => oh,
+      d: () => nh,
+      e: () => Rh,
+      g: () => Oh,
+      h: () => xh,
+      k: () => kh
     });
-    const Xk = 2;
+    const xh = 2;
 
-    function Sk(kk, ek, Ck) {
-      const Xk = kk.filter((kk => kk.name !== ek)),
-        Sk = Xk.filter((kk => "none" === kk.role)).sort(((kk, ek) => ek.at - kk.at)),
-        Tk = Xk.filter((kk => "none" !== kk.role)).sort(((kk, ek) => Ck.indexOf(kk.role) - Ck.indexOf(ek.role) || ek.at - kk.at));
-      return [...kk.some((kk => kk.name === ek)) && null !== ek ? [ek] : [], ...[...Sk, ...Tk].map((kk => kk.name))]
+    function Vh(hh, bh, Bh) {
+      const xh = hh.filter((hh => hh.name !== bh)),
+        Vh = xh.filter((hh => "none" === hh.role)).sort(((hh, bh) => bh.at - hh.at)),
+        kh = xh.filter((hh => "none" !== hh.role)).sort(((hh, bh) => Bh.indexOf(hh.role) - Bh.indexOf(bh.role) || bh.at - hh.at));
+      return [...hh.some((hh => hh.name === bh)) && null !== bh ? [bh] : [], ...[...Vh, ...kh].map((hh => hh.name))]
     }
 
-    function Tk(kk, ek) {
-      const Ck = kk.banned.map((kk => kk.name)),
-        Xk = new Set(Ck);
+    function kh(hh, bh) {
+      const Bh = hh.banned.map((hh => hh.name)),
+        xh = new Set(Bh);
       return {
-        here: Sk(kk.here, ek, kk.roles.map((kk => kk.role))),
-        away: kk.away.filter((kk => !Xk.has(kk.name))).map((kk => kk.name)),
-        banned: Ck
+        here: Vh(hh.here, bh, hh.roles.map((hh => hh.role))),
+        away: hh.away.filter((hh => !xh.has(hh.name))).map((hh => hh.name)),
+        banned: Bh
       }
     }
 
-    function wk(kk, ek, Ck) {
-      const Xk = new Set([...kk.here, ...kk.away, ...kk.banned]),
-        Sk = Tk(ek, Ck),
-        wk = ek => {
-          const Ck = Sk[ek].filter((kk => !Xk.has(kk)));
-          for (const kk of Ck) Xk.add(kk);
-          return [...kk[ek], ...Ck]
+    function Oh(hh, bh, Bh) {
+      const xh = new Set([...hh.here, ...hh.away, ...hh.banned]),
+        Vh = kh(bh, Bh),
+        Oh = bh => {
+          const Bh = Vh[bh].filter((hh => !xh.has(hh)));
+          for (const hh of Bh) xh.add(hh);
+          return [...hh[bh], ...Bh]
         };
       return {
-        here: wk("here"),
-        away: wk("away"),
-        banned: wk("banned")
+        here: Oh("here"),
+        away: Oh("away"),
+        banned: Oh("banned")
       }
     }
 
-    function ik(kk, ek) {
-      const Ck = kk.here.find((kk => kk.name === ek));
-      if (Ck) return {
+    function vh(hh, bh) {
+      const Bh = hh.here.find((hh => hh.name === bh));
+      if (Bh) return {
         section: "here",
-        player: Ck
+        player: Bh
       };
-      const Xk = kk.banned.find((kk => kk.name === ek));
-      if (Xk) return {
+      const xh = hh.banned.find((hh => hh.name === bh));
+      if (xh) return {
         section: "banned",
-        bannedAt: Xk.at
+        bannedAt: xh.at
       };
-      const Sk = kk.away.find((kk => kk.name === ek));
-      return Sk ? {
+      const Vh = hh.away.find((hh => hh.name === bh));
+      return Vh ? {
         section: "away",
-        player: Sk
+        player: Vh
       } : {
         section: "gone"
       }
     }
-    const Gk = {
+    const Zh = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1646,371 +1646,371 @@ export const modules = {
       unban: !1
     };
 
-    function Vk(kk) {
-      const ek = kk.can.roles.filter((ek => "none" !== ek || "none" !== kk.role));
-      return ek.some((ek => ek !== kk.role)) ? ek : []
+    function Rh(hh) {
+      const bh = hh.can.roles.filter((bh => "none" !== bh || "none" !== hh.role));
+      return bh.some((bh => bh !== hh.role)) ? bh : []
     }
 
-    function Yk(kk, ek) {
-      if ("banned" === kk.section) return {
-        ...Gk,
+    function nh(hh, bh) {
+      if ("banned" === hh.section) return {
+        ...Zh,
         unban: !0
       };
-      if ("gone" === kk.section) return Gk;
+      if ("gone" === hh.section) return Zh;
       const {
-        player: Ck
-      } = kk, Xk = "here" === kk.section, Sk = Vk(Ck), Tk = Xk && ek && null !== Ck.gamemode && Ck.can.gamemode;
+        player: Bh
+      } = hh, xh = "here" === hh.section, Vh = Rh(Bh), kh = xh && bh && null !== Bh.gamemode && Bh.can.gamemode;
       return {
-        gamemode: Tk,
-        roles: Sk,
-        fixedRole: 0 !== Sk.length || "none" === Ck.role && !Tk ? null : Ck.role,
-        kick: Xk && Ck.can.kick,
-        ban: Ck.can.ban,
+        gamemode: kh,
+        roles: Vh,
+        fixedRole: 0 !== Vh.length || "none" === Bh.role && !kh ? null : Bh.role,
+        kick: xh && Bh.can.kick,
+        ban: Bh.can.ban,
         unban: !1
       }
     }
 
-    function dk(kk, ek) {
-      return kk.here.filter((kk => kk.name !== ek && "none" === kk.role && kk.can.kick)).length
+    function oh(hh, bh) {
+      return hh.here.filter((hh => hh.name !== bh && "none" === hh.role && hh.can.kick)).length
     }
   },
-  43242: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => wk,
-      f: () => ik
+  43002: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh,
+      f: () => vh
     });
-    var Xk = Ck(62),
-      Sk = Ck(4762),
-      Tk = Ck(43022);
+    var xh = Bh(52),
+      Vh = Bh(4869),
+      kh = Bh(42792);
 
-    function wk() {
-      const kk = (0, Sk.i)("lobbyManage"),
-        [ek, Ck] = (0, Xk.useReducer)((kk => kk + 1), 0),
-        [wk] = (0, Xk.useState)((() => new Tk.b(Ck)));
-      return (0, Xk.useEffect)((() => {
-        const kk = wk.nextDeadline();
-        if (null === kk) return;
-        const ek = setTimeout((() => {
-          wk.expire(Date.now()), Ck()
-        }), Math.max(0, kk - Date.now()));
+    function Oh() {
+      const hh = (0, Vh.h)("lobbyManage"),
+        [bh, Bh] = (0, xh.useReducer)((hh => hh + 1), 0),
+        [Oh] = (0, xh.useState)((() => new kh.e(Bh)));
+      return (0, xh.useEffect)((() => {
+        const hh = Oh.nextDeadline();
+        if (null === hh) return;
+        const bh = setTimeout((() => {
+          Oh.expire(Date.now()), Bh()
+        }), Math.max(0, hh - Date.now()));
         return () => {
-          clearTimeout(ek)
+          clearTimeout(bh)
         }
-      })), (0, Xk.useMemo)((() => null === kk ? null : {
-        state: kk,
-        send: (kk, ek, Xk) => {
-          const Sk = wk.send(kk, ek, null !== Xk && void 0 !== Xk ? Xk : null);
-          return Ck(), Sk
+      })), (0, xh.useMemo)((() => null === hh ? null : {
+        state: hh,
+        send: (hh, bh, xh) => {
+          const Vh = Oh.send(hh, bh, null !== xh && void 0 !== xh ? xh : null);
+          return Bh(), Vh
         },
-        statusOf: kk => wk.statusOf(kk, Date.now()),
-        showStatus: (kk, ek) => {
-          wk.show(kk, ek)
+        statusOf: hh => Oh.statusOf(hh, Date.now()),
+        showStatus: (hh, bh) => {
+          Oh.show(hh, bh)
         },
-        isPending: kk => wk.isPending(kk)
-      }), [kk, ek, wk])
+        isPending: hh => Oh.isPending(hh)
+      }), [hh, bh, Oh])
     }
 
-    function ik() {
-      const [kk, ek] = (0, Xk.useState)(new Map);
+    function vh() {
+      const [hh, bh] = (0, xh.useState)(new Map);
       return {
-        get: ek => kk.get(ek),
-        hold: (0, Xk.useCallback)(((kk, Ck, Xk) => {
-          ek((ek => new Map(ek).set(kk, Ck))), Xk.then((() => {
-            ek((ek => {
-              const Ck = new Map(ek);
-              return Ck.delete(kk), Ck
+        get: bh => hh.get(bh),
+        hold: (0, xh.useCallback)(((hh, Bh, xh) => {
+          bh((bh => new Map(bh).set(hh, Bh))), xh.then((() => {
+            bh((bh => {
+              const Bh = new Map(bh);
+              return Bh.delete(hh), Bh
             }))
           }))
         }), [])
       }
     }
   },
-  45272: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Sk
+  44987: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => Vh
     });
-    var Xk = Ck(62);
+    var xh = Bh(52);
 
-    function Sk(kk) {
+    function Vh(hh) {
       let {
-        pages: ek,
-        bodyRef: Ck,
-        innerRef: Sk,
-        tabsRef: Tk,
-        mountedCount: wk,
-        lastMounted: ik,
-        placeFocused: Gk
-      } = kk;
-      const Vk = (0, Xk.useRef)(new Map),
-        [Yk, dk] = (0, Xk.useState)(null),
-        uk = (0, Xk.useRef)(Yk),
-        Kk = (0, Xk.useRef)(0),
-        [Qk, Jk] = (0, Xk.useState)(ek[0]),
-        Pk = null !== Yk && void 0 !== Yk ? Yk : ek.includes(Qk) ? Qk : ek[0],
-        xk = (0, Xk.useRef)(Gk);
-      xk.current = Gk;
-      const ck = kk => {
-          uk.current = kk, dk(kk)
+        pages: bh,
+        bodyRef: Bh,
+        innerRef: Vh,
+        tabsRef: kh,
+        mountedCount: Oh,
+        lastMounted: vh,
+        placeFocused: Zh
+      } = hh;
+      const Rh = (0, xh.useRef)(new Map),
+        [nh, oh] = (0, xh.useState)(null),
+        Wh = (0, xh.useRef)(nh),
+        Th = (0, xh.useRef)(0),
+        [Hh, th] = (0, xh.useState)(bh[0]),
+        fh = null !== nh && void 0 !== nh ? nh : bh.includes(Hh) ? Hh : bh[0],
+        Xh = (0, xh.useRef)(Zh);
+      Xh.current = Zh;
+      const Kh = hh => {
+          Wh.current = hh, oh(hh)
         },
-        Ak = kk => {
-          var ek;
-          const Xk = Ck.current,
-            Sk = Vk.current.get(kk);
-          void 0 !== Sk && (!0 !== (null === (ek = xk.current) || void 0 === ek ? void 0 : ek.call(xk, Sk)) && (null === Sk.previousElementSibling ? Xk.scrollTop = 0 : Sk.scrollIntoView({
+        mh = hh => {
+          var bh;
+          const xh = Bh.current,
+            Vh = Rh.current.get(hh);
+          void 0 !== Vh && (!0 !== (null === (bh = Xh.current) || void 0 === bh ? void 0 : bh.call(Xh, Vh)) && (null === Vh.previousElementSibling ? xh.scrollTop = 0 : Vh.scrollIntoView({
             block: "start"
-          })), Kk.current = Xk.scrollTop)
+          })), Th.current = xh.scrollTop)
         },
-        yk = () => {
-          null !== uk.current && Ak(uk.current)
+        wh = () => {
+          null !== Wh.current && mh(Wh.current)
         },
-        Uk = () => {
-          const kk = Ck.current,
-            Xk = kk.getBoundingClientRect().top,
-            Sk = ek.map((kk => {
-              var ek, Ck;
-              return (null !== (ek = null === (Ck = Vk.current.get(kk)) || void 0 === Ck ? void 0 : Ck.getBoundingClientRect().top) && void 0 !== ek ? ek : 1 / 0) - Xk
+        lh = () => {
+          const hh = Bh.current,
+            xh = hh.getBoundingClientRect().top,
+            Vh = bh.map((hh => {
+              var bh, Bh;
+              return (null !== (bh = null === (Bh = Rh.current.get(hh)) || void 0 === Bh ? void 0 : Bh.getBoundingClientRect().top) && void 0 !== bh ? bh : 1 / 0) - xh
             })),
-            Tk = null === ik && kk.scrollTop + kk.clientHeight >= kk.scrollHeight - 1;
-          Jk(ek[function(kk, ek) {
-            if (ek) return kk.length - 1;
-            const Ck = kk.findLastIndex((kk => kk <= 1));
-            return Math.max(0, Ck)
-          }(Sk, Tk)])
+            kh = null === vh && hh.scrollTop + hh.clientHeight >= hh.scrollHeight - 1;
+          th(bh[function(hh, bh) {
+            if (bh) return hh.length - 1;
+            const Bh = hh.findLastIndex((hh => hh <= 1));
+            return Math.max(0, Bh)
+          }(Vh, kh)])
         },
-        Rk = () => {
-          null !== uk.current && (ck(null), Uk())
+        Ch = () => {
+          null !== Wh.current && (Kh(null), lh())
         };
-      (0, Xk.useLayoutEffect)((() => {
-        null === uk.current || ek.includes(uk.current) || Rk()
-      })), (0, Xk.useLayoutEffect)((() => {
-        const kk = uk.current;
-        null !== kk && (null === ik || ek.indexOf(ik) < ek.indexOf(kk)) && Ak(kk)
-      }), [wk]), (0, Xk.useEffect)((() => {
-        const kk = new ResizeObserver(yk);
-        return kk.observe(Ck.current), kk.observe(Sk.current), () => {
-          kk.disconnect()
+      (0, xh.useLayoutEffect)((() => {
+        null === Wh.current || bh.includes(Wh.current) || Ch()
+      })), (0, xh.useLayoutEffect)((() => {
+        const hh = Wh.current;
+        null !== hh && (null === vh || bh.indexOf(vh) < bh.indexOf(hh)) && mh(hh)
+      }), [Oh]), (0, xh.useEffect)((() => {
+        const hh = new ResizeObserver(wh);
+        return hh.observe(Bh.current), hh.observe(Vh.current), () => {
+          hh.disconnect()
         }
       }), []);
-      const lk = (0, Xk.useRef)(new Map);
+      const ih = (0, xh.useRef)(new Map);
       return {
-        lit: Pk,
-        held: Yk,
-        jumpTo: kk => {
-          ck(kk), Ak(kk)
+        lit: fh,
+        held: nh,
+        jumpTo: hh => {
+          Kh(hh), mh(hh)
         },
-        placeHeld: yk,
-        sectionRef: kk => {
-          let ek = lk.current.get(kk);
-          return void 0 === ek && (ek = ek => {
-            ek ? Vk.current.set(kk, ek) : Vk.current.delete(kk)
-          }, lk.current.set(kk, ek)), ek
+        placeHeld: wh,
+        sectionRef: hh => {
+          let bh = ih.current.get(hh);
+          return void 0 === bh && (bh = bh => {
+            bh ? Rh.current.set(hh, bh) : Rh.current.delete(hh)
+          }, ih.current.set(hh, bh)), bh
         },
         scrollerProps: {
           onScroll: () => {
-            null === uk.current ? Uk() : Math.abs(Ck.current.scrollTop - Kk.current) > 1 && Rk()
+            null === Wh.current ? lh() : Math.abs(Bh.current.scrollTop - Th.current) > 1 && Ch()
           },
-          onClick: kk => {
-            var ek;
-            null !== (ek = Tk.current) && void 0 !== ek && ek.contains(kk.target) || Rk()
+          onClick: hh => {
+            var bh;
+            null !== (bh = kh.current) && void 0 !== bh && bh.contains(hh.target) || Ch()
           },
-          onFocus: kk => {
-            var ek;
-            const Ck = null === uk.current ? null : Vk.current.get(uk.current);
-            !Ck || Ck.contains(kk.target) || null !== (ek = Tk.current) && void 0 !== ek && ek.contains(kk.target) || Rk()
+          onFocus: hh => {
+            var bh;
+            const Bh = null === Wh.current ? null : Rh.current.get(Wh.current);
+            !Bh || Bh.contains(hh.target) || null !== (bh = kh.current) && void 0 !== bh && bh.contains(hh.target) || Ch()
           }
         }
       }
     }
   },
-  43148: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => dk
+  42921: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => oh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(2391),
-      ik = Ck(2007),
-      Gk = Ck(2019),
-      Vk = Ck(1917),
-      Yk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(2240),
+      vh = Bh(1924),
+      Zh = Bh(1937),
+      Rh = Bh(1835),
+      nh = Bh(1364);
 
-    function dk(kk) {
+    function oh(hh) {
       let {
-        label: ek,
-        icon: Ck,
-        placeholder: Sk,
-        onSubmit: dk
-      } = kk;
-      const uk = (0, Xk.useRef)(null),
-        [Kk, Qk] = (0, Xk.useState)(""),
-        [Jk, Pk] = (0, Xk.useState)("Enter"),
-        [xk, ck] = (0, Xk.useState)(null);
-      (0, Xk.useEffect)((() => {
-        if ("Success" !== Jk && "Error" !== Jk) return;
-        const kk = setTimeout((() => {
-          "Success" === Jk && uk.current && (uk.current.value = "", Qk("")), Pk("Enter")
-        }), "Success" === Jk ? 1e3 : 4e3);
+        label: bh,
+        icon: Bh,
+        placeholder: Vh,
+        onSubmit: oh
+      } = hh;
+      const Wh = (0, xh.useRef)(null),
+        [Th, Hh] = (0, xh.useState)(""),
+        [th, fh] = (0, xh.useState)("Enter"),
+        [Xh, Kh] = (0, xh.useState)(null);
+      (0, xh.useEffect)((() => {
+        if ("Success" !== th && "Error" !== th) return;
+        const hh = setTimeout((() => {
+          "Success" === th && Wh.current && (Wh.current.value = "", Hh("")), fh("Enter")
+        }), "Success" === th ? 1e3 : 4e3);
         return () => {
-          clearTimeout(kk)
+          clearTimeout(hh)
         }
-      }), [Jk]);
-      const Ak = () => {
-        const kk = Kk.trim();
-        "" !== kk && "Enter" === Jk && (Pk("Loading"), dk(kk).then((kk => {
-          uk.current && ("error" in kk ? null === kk.error ? Pk("Enter") : (ck(kk.error), Pk("Error")) : Pk("Success"))
+      }), [th]);
+      const mh = () => {
+        const hh = Th.trim();
+        "" !== hh && "Enter" === th && (fh("Loading"), oh(hh).then((hh => {
+          Wh.current && ("error" in hh ? null === hh.error ? fh("Enter") : (Kh(hh.error), fh("Error")) : fh("Success"))
         })))
       };
-      return (0, Yk.jsxs)("div", {
+      return (0, nh.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: kk => {
-          kk.target === uk.current && "Escape" !== kk.key && kk.stopPropagation()
+        onKeyDown: hh => {
+          hh.target === Wh.current && "Escape" !== hh.key && hh.stopPropagation()
         },
-        children: [(0, Yk.jsxs)("div", {
-          className: Tk()("AddFriendBodyOverlay", `AddFriendBodyOverlay${Jk}`),
-          children: ["Loading" === Jk && (0, Yk.jsx)(Gk.b, {}), "Success" === Jk && (0, Yk.jsx)(Vk.c, {
+        children: [(0, nh.jsxs)("div", {
+          className: kh()("AddFriendBodyOverlay", `AddFriendBodyOverlay${th}`),
+          children: ["Loading" === th && (0, nh.jsx)(Zh.c, {}), "Success" === th && (0, nh.jsx)(Rh.b, {
             name: "check"
-          }), "Error" === Jk && xk]
-        }), (0, Yk.jsxs)("div", {
+          }), "Error" === th && Xh]
+        }), (0, nh.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, Yk.jsx)(wk.c, {
+          children: [(0, nh.jsx)(Oh.b, {
             className: "PlayerSearchInput",
-            domRef: uk,
+            domRef: Wh,
             maxLength: 32,
-            placeholderText: Sk,
-            ariaLabel: Sk,
+            placeholderText: Vh,
+            ariaLabel: Vh,
             stopPropagation: !1,
-            onValueChange: kk => {
-              Qk(kk)
+            onValueChange: hh => {
+              Hh(hh)
             },
-            onEnter: Ak
-          }), (0, Yk.jsxs)(ik.d, {
+            onEnter: mh
+          }), (0, nh.jsxs)(vh.c, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== Jk || "" === Kk.trim(),
-            onClick: Ak,
-            children: [(0, Yk.jsx)(Vk.c, {
-              name: Ck
-            }), " ", ek]
+            disabled: "Enter" !== th || "" === Th.trim(),
+            onClick: mh,
+            children: [(0, nh.jsx)(Rh.b, {
+              name: Bh
+            }), " ", bh]
           })]
         })]
       })
     }
   },
-  43133: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => dk
+  42911: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => oh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(1510),
-      ik = Ck(1917),
-      Gk = Ck(1402);
-    const Vk = {
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(1467),
+      vh = Bh(1835),
+      Zh = Bh(1364);
+    const Rh = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      Yk = ["unlisted", "public", "whitelist", "private"];
+      nh = ["unlisted", "public", "whitelist", "private"];
 
-    function dk(kk) {
+    function oh(hh) {
       let {
-        visibility: ek,
-        onPick: Ck
-      } = kk;
+        visibility: bh,
+        onPick: Bh
+      } = hh;
       const {
-        t: Sk
-      } = (0, wk.D)(), dk = (0, Xk.useRef)([]);
-      return (0, Gk.jsx)("div", {
+        t: Vh
+      } = (0, Oh.D)(), oh = (0, xh.useRef)([]);
+      return (0, Zh.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": Sk("worldSocial:whoCanJoin"),
-        children: Yk.map(((kk, Xk) => {
-          const wk = kk === ek;
-          return (0, Gk.jsxs)("button", {
-            ref: kk => {
-              dk.current[Xk] = kk
+        "aria-label": Vh("worldSocial:whoCanJoin"),
+        children: nh.map(((hh, xh) => {
+          const Oh = hh === bh;
+          return (0, Zh.jsxs)("button", {
+            ref: hh => {
+              oh.current[xh] = hh
             },
             type: "button",
-            className: Tk()("WorldSocialTile", {
-              WorldSocialTileSelected: wk
+            className: kh()("WorldSocialTile", {
+              WorldSocialTileSelected: Oh
             }),
-            "aria-pressed": wk,
-            tabIndex: wk ? 0 : -1,
-            onKeyDown: kk => {
-              ((kk, ek) => {
-                const Ck = "ArrowRight" === kk.key || "ArrowDown" === kk.key ? 1 : "ArrowLeft" === kk.key || "ArrowUp" === kk.key ? -1 : 0;
-                var Xk;
-                0 !== Ck && (kk.preventDefault(), null === (Xk = dk.current[(ek + Ck + Yk.length) % Yk.length]) || void 0 === Xk || Xk.focus())
-              })(kk, Xk)
+            "aria-pressed": Oh,
+            tabIndex: Oh ? 0 : -1,
+            onKeyDown: hh => {
+              ((hh, bh) => {
+                const Bh = "ArrowRight" === hh.key || "ArrowDown" === hh.key ? 1 : "ArrowLeft" === hh.key || "ArrowUp" === hh.key ? -1 : 0;
+                var xh;
+                0 !== Bh && (hh.preventDefault(), null === (xh = oh.current[(bh + Bh + nh.length) % nh.length]) || void 0 === xh || xh.focus())
+              })(hh, xh)
             },
             onClick: () => {
-              Ck(kk)
+              Bh(hh)
             },
-            children: [(0, Gk.jsx)("span", {
+            children: [(0, Zh.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, Gk.jsx)(ik.c, {
-                name: Vk[kk]
+              children: (0, Zh.jsx)(vh.b, {
+                name: Rh[hh]
               })
-            }), (0, Gk.jsxs)("span", {
+            }), (0, Zh.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, Gk.jsx)("span", {
+              children: [(0, Zh.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: Sk(`worldSocial:${kk}`)
-              }), (0, Gk.jsx)("span", {
+                children: Vh(`worldSocial:${hh}`)
+              }), (0, Zh.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: Sk(`worldSocial:${kk}Description`)
+                children: Vh(`worldSocial:${hh}Description`)
               })]
             })]
-          }, kk)
+          }, hh)
         }))
       })
     }
   },
-  43140: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => ik
+  42916: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => vh
     });
-    var Xk = Ck(1510),
-      Sk = Ck(6028),
-      Tk = Ck(7495),
-      wk = Ck(1402);
+    var xh = Bh(1467),
+      Vh = Bh(3860),
+      kh = Bh(7290),
+      Oh = Bh(1364);
 
-    function ik(kk) {
+    function vh(hh) {
       let {
-        pd: ek,
-        children: Ck,
-        ...ik
-      } = kk;
+        pW: bh,
+        children: Bh,
+        ...vh
+      } = hh;
       const {
-        t: Gk
-      } = (0, Xk.D)();
-      return (0, wk.jsx)("div", {
+        t: Zh
+      } = (0, xh.D)();
+      return (0, Oh.jsx)("div", {
         className: "WhitelistTickRow",
         "data-click-sound": "on",
         onClick: () => {
-          ek.onChange(!ek.on)
+          bh.onChange(!bh.on)
         },
-        children: (0, wk.jsx)(Sk.g, {
-          ...ik,
+        children: (0, Oh.jsx)(Vh.g, {
+          ...vh,
           opensProfileCard: !1,
-          children: (0, wk.jsxs)("div", {
+          children: (0, Oh.jsxs)("div", {
             className: "WhitelistTickRowActions",
             "data-click-sound": "off",
-            onClick: kk => {
-              kk.stopPropagation()
+            onClick: hh => {
+              hh.stopPropagation()
             },
-            children: [Ck, (0, wk.jsx)("label", {
+            children: [Bh, (0, Oh.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, wk.jsx)(Tk.b, {
-                checked: ek.on,
+              children: (0, Oh.jsx)(kh.c, {
+                checked: bh.on,
                 disabled: !1,
-                ariaLabel: Gk("worldSocial:letJoin", {
-                  playerName: ik.playerSocialPreview.name
+                ariaLabel: Zh("worldSocial:letJoin", {
+                  playerName: vh.playerSocialPreview.name
                 }),
-                onChange: kk => {
-                  ek.onChange(kk.target.checked)
+                onChange: hh => {
+                  bh.onChange(hh.target.checked)
                 }
               })
             })]
@@ -2019,484 +2019,484 @@ export const modules = {
       })
     }
   },
-  43130: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => ck
+  42908: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Kh
     });
-    var Xk = Ck(62),
-      Sk = Ck(1363),
-      Tk = Ck.n(Sk),
-      wk = Ck(1510),
-      ik = Ck(2278),
-      Gk = Ck(116),
-      Vk = Ck(21),
-      Yk = Ck(2043),
-      dk = Ck(6077),
-      uk = Ck(7410),
-      Kk = Ck(39969),
-      Qk = Ck(2007),
-      Jk = Ck(1917),
-      Pk = Ck(1579),
-      xk = Ck(1402);
+    var xh = Bh(52),
+      Vh = Bh(1326),
+      kh = Bh.n(Vh),
+      Oh = Bh(1467),
+      vh = Bh(2150),
+      Zh = Bh(87),
+      Rh = Bh(19),
+      nh = Bh(1950),
+      oh = Bh(6017),
+      Wh = Bh(7226),
+      Th = Bh(39615),
+      Hh = Bh(1924),
+      th = Bh(1835),
+      fh = Bh(1546),
+      Xh = Bh(1364);
 
-    function ck(kk) {
+    function Kh(hh) {
       let {
-        worldCode: ek,
-        message: Ck,
-        discordInvite: Sk,
-        pending: ck
-      } = kk;
+        worldCode: bh,
+        message: Bh,
+        discordInvite: Vh,
+        pending: Kh
+      } = hh;
       const {
-        t: Ak
-      } = (0, wk.D)(), {
-        isTouchScreen: yk
-      } = (0, Vk.r)(["isTouchScreen"]), [Uk] = (0, Xk.useState)(yk), Rk = Gk.featureFlags.canUseInviteLinks || (0, dk.d)(), lk = (0, Kk.j)(Rk && null === Ck), [pk, nk] = (0, dk.k)(), fk = (0, Xk.useRef)(null);
-      if (null !== Ck) return (0, xk.jsxs)("div", {
+        t: mh
+      } = (0, Oh.D)(), {
+        isTouchScreen: wh
+      } = (0, Rh.m)(["isTouchScreen"]), [lh] = (0, xh.useState)(wh), Ch = Zh.featureFlags.canUseInviteLinks || (0, oh.c)(), ih = (0, Th.j)(Ch && null === Bh), [Yh, Qh] = (0, oh.k)(), Lh = (0, xh.useRef)(null);
+      if (null !== Bh) return (0, Xh.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, xk.jsx)(Jk.c, {
+        children: [(0, Xh.jsx)(th.b, {
           name: "lock"
-        }), (0, xk.jsx)("span", {
-          children: Ck
+        }), (0, Xh.jsx)("span", {
+          children: Bh
         })]
       });
-      const Zk = Rk ? lk : ek,
-        ak = Uk && Rk && (0, dk.e)(),
-        qk = kk => {
-          null !== Zk && (0, dk.g)(Zk, {
-            useShareSheet: kk,
-            shareText: Ak("socialBar:worldLinkShareText"),
-            onOutcome: kk => {
-              if ((0, Yk.reportAnalyticsClick)({
+      const ph = Ch ? ih : bh,
+        dh = lh && Ch && (0, oh.d)(),
+        Ih = hh => {
+          null !== ph && (0, oh.g)(ph, {
+            useShareSheet: hh,
+            shareText: mh("socialBar:worldLinkShareText"),
+            onOutcome: hh => {
+              if ((0, nh.reportAnalyticsClick)({
                   id: "world_social.copy_link",
-                  value: "copied" !== kk || Rk ? kk : "code"
-                }), "copied" === kk) nk();
-              else if ("failed" === kk) {
-                var ek;
-                null === (ek = fk.current) || void 0 === ek || ek.focus(), ik.i.showMessage({
+                  value: "copied" !== hh || Ch ? hh : "code"
+                }), "copied" === hh) Qh();
+              else if ("failed" === hh) {
+                var bh;
+                null === (bh = Lh.current) || void 0 === bh || bh.focus(), vh.f.showMessage({
                   translationKey: "partyBar:copyFailed"
                 })
               }
             }
           })
         };
-      return (0, xk.jsxs)("div", {
-        className: Tk()("WorldSocialLinkRow", {
-          WorldSocialLinkRowShares: ak
+      return (0, Xh.jsxs)("div", {
+        className: kh()("WorldSocialLinkRow", {
+          WorldSocialLinkRowShares: dh
         }),
-        children: [!Rk && (0, xk.jsx)("span", {
+        children: [!Ch && (0, Xh.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: Ak("worldSocial:worldCode")
-        }), (0, xk.jsx)(Pk.e, {
+          children: mh("worldSocial:worldCode")
+        }), (0, Xh.jsx)(fh.c, {
           as: "input",
           level: 2,
           surface: "input",
-          ref: fk,
+          ref: Lh,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== Zk && void 0 !== Zk ? Zk : "",
-          "aria-label": Ak(Rk ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: kk => {
-            kk.currentTarget.select()
+          value: null !== ph && void 0 !== ph ? ph : "",
+          "aria-label": mh(Ch ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: hh => {
+            hh.currentTarget.select()
           }
-        }), (0, xk.jsxs)(Qk.d, {
+        }), (0, Xh.jsxs)(Hh.c, {
           className: "WorldSocialCopy",
-          disabled: ck || null === Zk,
+          disabled: Kh || null === ph,
           onClick: () => {
-            qk(!1)
+            Ih(!1)
           },
-          children: [(0, xk.jsx)(Jk.c, {
-            name: pk ? "check" : "copy"
-          }), " ", Ak(pk ? "general:copied" : "general:copy")]
-        }), Sk && (0, xk.jsxs)(Qk.d, {
+          children: [(0, Xh.jsx)(th.b, {
+            name: Yh ? "check" : "copy"
+          }), " ", mh(Yh ? "general:copied" : "general:copy")]
+        }), Vh && (0, Xh.jsxs)(Hh.c, {
           className: "WorldSocialCopy",
-          disabled: ck,
-          onClick: uk.openDiscordInvite,
-          children: [(0, xk.jsx)(Jk.c, {
+          disabled: Kh,
+          onClick: Wh.openDiscordInvite,
+          children: [(0, Xh.jsx)(th.b, {
             name: "user-plus"
-          }), " ", Ak("general:invite")]
-        }), ak && (0, xk.jsxs)(Qk.d, {
+          }), " ", mh("general:invite")]
+        }), dh && (0, Xh.jsxs)(Hh.c, {
           className: "WorldSocialShare",
-          disabled: ck || null === Zk,
+          disabled: Kh || null === ph,
           onClick: () => {
-            qk(!0)
+            Ih(!0)
           },
-          children: [(0, xk.jsx)(Jk.c, {
+          children: [(0, Xh.jsx)(th.b, {
             name: "up-from-bracket"
-          }), " ", Ak("worldSocial:share")]
+          }), " ", mh("worldSocial:share")]
         })]
       })
     }
   },
-  43138: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Kk,
-      d: () => uk,
-      g: () => dk
+  42913: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => Th,
+      h: () => Wh,
+      i: () => oh
     });
-    var Xk = Ck(413),
-      Sk = Ck(1510),
-      Tk = Ck(2261),
-      wk = Ck(6028),
-      ik = Ck(5535),
-      Gk = Ck(2007),
-      Vk = Ck(43140),
-      Yk = Ck(1402);
+    var xh = Bh(391),
+      Vh = Bh(1467),
+      kh = Bh(2139),
+      Oh = Bh(3860),
+      vh = Bh(3306),
+      Zh = Bh(1924),
+      Rh = Bh(42916),
+      nh = Bh(1364);
 
-    function dk(kk, ek) {
-      var Ck;
+    function oh(hh, bh) {
+      var Bh;
       return {
         isError: !1,
-        name: kk,
+        name: hh,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== ek && void 0 !== ek ? ek : {},
-        nameColour: null !== (Ck = null === ek || void 0 === ek ? void 0 : ek.nameColour) && void 0 !== Ck ? Ck : Xk.d,
+        cosmetics: null !== bh && void 0 !== bh ? bh : {},
+        nameColour: null !== (Bh = null === bh || void 0 === bh ? void 0 : bh.nameColour) && void 0 !== Bh ? Bh : xh.b,
         location: {
           status: "offline"
         }
       }
     }
 
-    function uk(kk) {
+    function Wh(hh) {
       let {
-        player: ek,
-        isFriend: Ck = !1,
-        status: Xk,
-        showLocation: Gk = void 0 === Xk,
-        pd: dk,
-        onSendFriendRequest: uk,
-        actions: Kk,
-        zIndex: Qk
-      } = kk;
+        player: bh,
+        isFriend: Bh = !1,
+        status: xh,
+        showLocation: Zh = void 0 === xh,
+        pW: oh,
+        onSendFriendRequest: Wh,
+        actions: Th,
+        zIndex: Hh
+      } = hh;
       const {
-        t: Jk
-      } = (0, Sk.D)();
-      let Pk = Xk;
-      null !== dk && void 0 !== dk && dk.on && (Pk = (0, Yk.jsxs)(Yk.Fragment, {
-        children: [null !== Xk && void 0 !== Xk ? Xk : (0, Yk.jsx)(ik.e, {
-          socialPreview: ek
-        }), (0, Yk.jsxs)("span", {
+        t: th
+      } = (0, Vh.D)();
+      let fh = xh;
+      null !== oh && void 0 !== oh && oh.on && (fh = (0, nh.jsxs)(nh.Fragment, {
+        children: [null !== xh && void 0 !== xh ? xh : (0, nh.jsx)(vh.c, {
+          socialPreview: bh
+        }), (0, nh.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", Jk("worldSocial:canJoin")]
+          children: [" \xb7 ", th("worldSocial:canJoin")]
         })]
       }));
-      const xk = {
-        playerSocialPreview: ek,
-        isFriend: Ck,
+      const Xh = {
+        playerSocialPreview: bh,
+        isFriend: Bh,
         hideFriendBadge: !0,
-        onFriendRemoved: Ck ? kk => {
-          Tk.e.removeFriendFromState(kk)
+        onFriendRemoved: Bh ? hh => {
+          kh.d.removeFriendFromState(hh)
         } : void 0,
-        status: Pk,
-        showLocation: Gk,
-        onSendFriendRequest: uk,
-        zIndex: Qk
+        status: fh,
+        showLocation: Zh,
+        onSendFriendRequest: Wh,
+        zIndex: Hh
       };
-      return dk ? (0, Yk.jsx)(Vk.d, {
-        ...xk,
-        pd: dk,
-        children: Kk
-      }) : (0, Yk.jsx)(wk.g, {
-        ...xk,
+      return oh ? (0, nh.jsx)(Rh.d, {
+        ...Xh,
+        pW: oh,
+        children: Th
+      }) : (0, nh.jsx)(Oh.g, {
+        ...Xh,
         opensProfileCard: !1,
-        children: Kk || void 0
+        children: Th || void 0
       })
     }
 
-    function Kk(kk) {
+    function Th(hh) {
       let {
-        row: ek,
-        pd: Ck,
-        canInvite: Xk,
-        pending: Tk,
-        invited: wk,
-        onInvite: ik,
-        zIndex: Vk
-      } = kk;
+        row: bh,
+        pW: Bh,
+        canInvite: xh,
+        pending: kh,
+        invited: Oh,
+        onInvite: vh,
+        zIndex: Rh
+      } = hh;
       const {
-        t: dk
-      } = (0, Sk.D)(), Kk = "online" === ek.place ? Gk.d : Gk.g;
-      return (0, Yk.jsx)(uk, {
-        player: ek.friend,
+        t: oh
+      } = (0, Vh.D)(), Th = "online" === bh.place ? Zh.c : Zh.f;
+      return (0, nh.jsx)(Wh, {
+        player: bh.friend,
         isFriend: !0,
-        status: "here" === ek.place ? dk("worldSocial:inThisWorld") : void 0,
+        status: "here" === bh.place ? oh("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        pd: Ck,
-        zIndex: Vk,
-        actions: Xk && (0, Yk.jsx)(Kk, {
+        pW: Bh,
+        zIndex: Rh,
+        actions: xh && (0, nh.jsx)(Th, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: Tk || wk,
-          onClick: ik,
-          ariaLabel: `${dk("worldSocial:invite")} ${ek.friend.name}`,
-          children: dk(wk ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: kh || Oh,
+          onClick: vh,
+          ariaLabel: `${oh("worldSocial:invite")} ${bh.friend.name}`,
+          children: oh(Oh ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  43119: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Yk,
-      f: () => Gk,
-      j: () => Kk
+  42899: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => nh,
+      h: () => Zh,
+      k: () => Th
     });
-    var Xk = Ck(62),
-      Sk = Ck(3259),
-      Tk = Ck(2792),
-      wk = Ck(1420),
-      ik = Ck(2278);
+    var xh = Bh(52),
+      Vh = Bh(3127),
+      kh = Bh(2678),
+      Oh = Bh(1391),
+      vh = Bh(2150);
 
-    function Gk(kk) {
-      const ek = {
-        lobbyName: kk,
+    function Zh(hh) {
+      const bh = {
+        lobbyName: hh,
         answer: null,
-        response: Sk.d.getSocialSettings(kk)
+        response: Vh.e.getSocialSettings(hh)
       };
-      return ek.response.then((kk => {
-        ek.answer = kk
-      })), ek
+      return bh.response.then((hh => {
+        bh.answer = hh
+      })), bh
     }
-    const Vk = new Map;
+    const Rh = new Map;
 
-    function Yk(kk) {
-      Vk.set(kk.lobbyName, kk)
+    function nh(hh) {
+      Rh.set(hh.lobbyName, hh)
     }
-    const dk = new Map;
+    const oh = new Map;
 
-    function uk() {
-      var kk, ek;
-      return null !== (kk = null === (ek = wk.userContextManager.peekCurrentUserContextOwner()) || void 0 === ek ? void 0 : ek.whamm) && void 0 !== kk ? kk : null
+    function Wh() {
+      var hh, bh;
+      return null !== (hh = null === (bh = Oh.userContextManager.peekCurrentUserContextOwner()) || void 0 === bh ? void 0 : bh.whamm) && void 0 !== hh ? hh : null
     }
 
-    function Kk(kk) {
-      const [ek] = (0, Xk.useState)((() => function(kk) {
-        var ek;
-        const Ck = null !== (ek = Vk.get(kk)) && void 0 !== ek ? ek : null;
-        return null !== Ck && void 0 !== Ck && Ck.answer && "error" in Ck.answer ? null : Ck
-      }(kk))), [Ck] = (0, Xk.useState)((() => function(kk, ek) {
-        if (null !== ek && void 0 !== ek && ek.answer && "settings" in ek.answer) return {
-          settings: ek.answer.settings,
+    function Th(hh) {
+      const [bh] = (0, xh.useState)((() => function(hh) {
+        var bh;
+        const Bh = null !== (bh = Rh.get(hh)) && void 0 !== bh ? bh : null;
+        return null !== Bh && void 0 !== Bh && Bh.answer && "error" in Bh.answer ? null : Bh
+      }(hh))), [Bh] = (0, xh.useState)((() => function(hh, bh) {
+        if (null !== bh && void 0 !== bh && bh.answer && "settings" in bh.answer) return {
+          settings: bh.answer.settings,
           cached: !1
         };
-        const Ck = function(kk) {
-          var ek;
-          if (!kk) return null;
-          const Ck = "owner" === kk.you.role || "coOwner" === kk.you.role;
+        const Bh = function(hh) {
+          var bh;
+          if (!hh) return null;
+          const Bh = "owner" === hh.you.role || "coOwner" === hh.you.role;
           return {
-            visibility: kk.visibility,
-            canManage: Ck,
-            whitelist: Ck ? [...null !== (ek = kk.whitelist) && void 0 !== ek ? ek : []] : []
+            visibility: hh.visibility,
+            canManage: Bh,
+            whitelist: Bh ? [...null !== (bh = hh.whitelist) && void 0 !== bh ? bh : []] : []
           }
-        }(Tk.c.get("lobbyManage"));
-        if (Ck) return {
-          settings: Ck,
+        }(kh.c.get("lobbyManage"));
+        if (Bh) return {
+          settings: Bh,
           cached: !1
         };
-        const Xk = dk.get(kk),
-          Sk = uk(),
-          wk = Xk && null !== Sk && Xk.account === Sk && !Xk.settings.canManage ? Xk.settings : null;
+        const xh = oh.get(hh),
+          Vh = Wh(),
+          Oh = xh && null !== Vh && xh.account === Vh && !xh.settings.canManage ? xh.settings : null;
         return {
-          settings: wk,
-          cached: null !== wk
+          settings: Oh,
+          cached: null !== Oh
         }
-      }(kk, ek))), [wk, Gk] = (0, Xk.useState)(Ck.settings), [Yk, Kk] = (0, Xk.useState)(null === Ck.settings || Ck.cached), [Qk, Jk] = (0, Xk.useState)(!0), Pk = (0, Xk.useRef)(wk);
-      Pk.current = wk;
-      const xk = (0, Xk.useRef)(Ck.cached),
-        ck = (0, Xk.useRef)(0),
-        Ak = (0, Xk.useRef)(0),
-        yk = (0, Xk.useRef)(!1),
-        Uk = (0, Xk.useRef)(!0),
-        Rk = (0, Xk.useCallback)(((ek, Ck) => {
-          xk.current = !1, null !== Ck && Ck === uk() && dk.set(kk, {
-            account: Ck,
-            settings: ek
+      }(hh, bh))), [Oh, Zh] = (0, xh.useState)(Bh.settings), [nh, Th] = (0, xh.useState)(null === Bh.settings || Bh.cached), [Hh, th] = (0, xh.useState)(!0), fh = (0, xh.useRef)(Oh);
+      fh.current = Oh;
+      const Xh = (0, xh.useRef)(Bh.cached),
+        Kh = (0, xh.useRef)(0),
+        mh = (0, xh.useRef)(0),
+        wh = (0, xh.useRef)(!1),
+        lh = (0, xh.useRef)(!0),
+        Ch = (0, xh.useCallback)(((bh, Bh) => {
+          Xh.current = !1, null !== Bh && Bh === Wh() && oh.set(hh, {
+            account: Bh,
+            settings: bh
           })
-        }), [kk]),
-        lk = (0, Xk.useCallback)((async ek => {
-          const Ck = ++ck.current,
-            Xk = uk(),
-            Tk = await (null !== ek && void 0 !== ek ? ek : Sk.d.getSocialSettings(kk));
-          Uk.current && Ck === ck.current && (Jk(!1), Kk(!1), "error" in Tk ? xk.current && (xk.current = !1, dk.delete(kk), Pk.current = null, Gk(null)) : (Rk(Tk.settings, Xk), Gk(Tk.settings)))
-        }), [kk, Rk]),
-        pk = (0, Xk.useCallback)((() => {
-          Jk(!0), lk()
-        }), [lk]),
-        nk = (0, Xk.useCallback)((() => {
-          Ak.current > 0 ? yk.current = !0 : lk()
-        }), [lk]);
-      (0, Xk.useEffect)((() => (Uk.current = !0, Vk.delete(kk), Jk(!0), lk(null === ek || void 0 === ek ? void 0 : ek.response), () => {
-        Uk.current = !1
-      })), [lk, kk, ek]);
-      const fk = kk => {
-        ck.current++, xk.current = !1, Jk(!1), Kk(!1), Pk.current = kk, Gk(kk)
+        }), [hh]),
+        ih = (0, xh.useCallback)((async bh => {
+          const Bh = ++Kh.current,
+            xh = Wh(),
+            kh = await (null !== bh && void 0 !== bh ? bh : Vh.e.getSocialSettings(hh));
+          lh.current && Bh === Kh.current && (th(!1), Th(!1), "error" in kh ? Xh.current && (Xh.current = !1, oh.delete(hh), fh.current = null, Zh(null)) : (Ch(kh.settings, xh), Zh(kh.settings)))
+        }), [hh, Ch]),
+        Yh = (0, xh.useCallback)((() => {
+          th(!0), ih()
+        }), [ih]),
+        Qh = (0, xh.useCallback)((() => {
+          mh.current > 0 ? wh.current = !0 : ih()
+        }), [ih]);
+      (0, xh.useEffect)((() => (lh.current = !0, Rh.delete(hh), th(!0), ih(null === bh || void 0 === bh ? void 0 : bh.response), () => {
+        lh.current = !1
+      })), [ih, hh, bh]);
+      const Lh = hh => {
+        Kh.current++, Xh.current = !1, th(!1), Th(!1), fh.current = hh, Zh(hh)
       };
       return {
-        settings: wk,
-        unconfirmed: Yk,
-        loading: Qk,
-        retry: pk,
-        refresh: nk,
-        change: async function(ek, Ck) {
+        settings: Oh,
+        unconfirmed: nh,
+        loading: Hh,
+        retry: Yh,
+        refresh: Qh,
+        change: async function(bh, Bh) {
           let {
-            quiet: Xk = !1,
-            onAnswer: Tk
+            quiet: xh = !1,
+            onAnswer: kh
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const wk = Pk.current;
-          if (null === wk) return !1;
-          const Gk = uk();
-          fk(Ck(wk)), Ak.current > 0 && (yk.current = !0), Ak.current++;
-          const Vk = await Sk.d.setSocialSettings(kk, ek);
-          Ak.current--;
-          const Yk = !("error" in Vk);
-          if (!Uk.current) return Yk;
-          if (null === Tk || void 0 === Tk || Tk(Vk), Xk);
-          else if ("error" in Vk) ik.i.showMessage({
-            translationKey: Vk.error
+          const Oh = fh.current;
+          if (null === Oh) return !1;
+          const Zh = Wh();
+          Lh(Bh(Oh)), mh.current > 0 && (wh.current = !0), mh.current++;
+          const Rh = await Vh.e.setSocialSettings(hh, bh);
+          mh.current--;
+          const nh = !("error" in Rh);
+          if (!lh.current) return nh;
+          if (null === kh || void 0 === kh || kh(Rh), xh);
+          else if ("error" in Rh) vh.f.showMessage({
+            translationKey: Rh.error
           });
           else
-            for (const kk of Vk.notFound) ik.i.showMessage({
+            for (const hh of Rh.notFound) vh.f.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: kk
+                playerName: hh
               }
             });
-          if (Ak.current > 0) return Yk;
-          const dk = yk.current;
-          return yk.current = !1, !dk && "settings" in Vk ? (Rk(Vk.settings, Gk), fk(Vk.settings)) : (dk || fk(wk), lk()), Yk
+          if (mh.current > 0) return nh;
+          const oh = wh.current;
+          return wh.current = !1, !oh && "settings" in Rh ? (Ch(Rh.settings, Zh), Lh(Rh.settings)) : (oh || Lh(Oh), ih()), nh
         }
       }
     }
   },
-  43121: (kk, ek, Ck) => {
-    function Xk(kk, ek) {
-      const Ck = ek.toLowerCase();
-      for (const Xk of kk)
-        if (Xk.toLowerCase() === Ck) return !0;
+  42905: (hh, bh, Bh) => {
+    function xh(hh, bh) {
+      const Bh = bh.toLowerCase();
+      for (const xh of hh)
+        if (xh.toLowerCase() === Bh) return !0;
       return !1
     }
 
-    function Sk(kk, ek, Ck) {
-      const Sk = [],
-        Tk = [],
-        wk = [];
-      for (const ik of kk) !ik.isError && ik.name && ("inGame" === ik.location.status && ik.location.inLobbyName === ek || Xk(Ck, ik.name) ? Tk.push({
-        friend: ik,
+    function Vh(hh, bh, Bh) {
+      const Vh = [],
+        kh = [],
+        Oh = [];
+      for (const vh of hh) !vh.isError && vh.name && ("inGame" === vh.location.status && vh.location.inLobbyName === bh || xh(Bh, vh.name) ? kh.push({
+        friend: vh,
         place: "here"
-      }) : "offline" === ik.location.status ? wk.push({
-        friend: ik,
+      }) : "offline" === vh.location.status ? Oh.push({
+        friend: vh,
         place: "offline"
-      }) : Sk.push({
-        friend: ik,
+      }) : Vh.push({
+        friend: vh,
         place: "online"
       }));
-      return [...Sk, ...Tk, ...wk]
+      return [...Vh, ...kh, ...Oh]
     }
 
-    function Tk(kk, ek, Ck) {
-      const Sk = [],
-        Tk = kk.flatMap((kk => "here" === kk.place ? [kk.friend.name] : []));
-      for (const wk of [...Tk, ...ek]) Xk(Sk, wk) || Xk(Ck, wk) || Sk.push(wk);
-      return Sk
+    function kh(hh, bh, Bh) {
+      const Vh = [],
+        kh = hh.flatMap((hh => "here" === hh.place ? [hh.friend.name] : []));
+      for (const Oh of [...kh, ...bh]) xh(Vh, Oh) || xh(Bh, Oh) || Vh.push(Oh);
+      return Vh
     }
 
-    function wk(kk, ek) {
-      return null === kk || void 0 === kk || !kk.canManage || Xk(kk.whitelist, ek) ? "none" : "whitelist" === kk.visibility ? "required" : "quiet"
+    function Oh(hh, bh) {
+      return null === hh || void 0 === hh || !hh.canManage || xh(hh.whitelist, bh) ? "none" : "whitelist" === hh.visibility ? "required" : "quiet"
     }
 
-    function ik(kk) {
-      if (null === kk) return !0;
+    function vh(hh) {
+      if (null === hh) return !0;
       const {
-        visibility: ek
-      } = kk;
-      return "public" === ek || "unlisted" === ek || "whitelist" === ek && kk.canManage
+        visibility: bh
+      } = hh;
+      return "public" === bh || "unlisted" === bh || "whitelist" === bh && hh.canManage
     }
 
-    function Gk(kk, ek, Ck) {
-      if (Ck) {
-        const Ck = ek.filter((ek => !Xk(kk.whitelist, ek)));
+    function Zh(hh, bh, Bh) {
+      if (Bh) {
+        const Bh = bh.filter((bh => !xh(hh.whitelist, bh)));
         return {
-          ...kk,
-          whitelist: [...kk.whitelist, ...Ck]
+          ...hh,
+          whitelist: [...hh.whitelist, ...Bh]
         }
       }
       return {
-        ...kk,
-        whitelist: kk.whitelist.filter((kk => !Xk(ek, kk)))
+        ...hh,
+        whitelist: hh.whitelist.filter((hh => !xh(bh, hh)))
       }
     }
 
-    function Vk(kk, ek) {
-      const Ck = [];
-      for (let Xk = 0; Xk < kk.length; Xk += ek) Ck.push(kk.slice(Xk, Xk + ek));
-      return Ck
+    function Rh(hh, bh) {
+      const Bh = [];
+      for (let xh = 0; xh < hh.length; xh += bh) Bh.push(hh.slice(xh, xh + bh));
+      return Bh
     }
-    Ck.d(ek, {
-      e: () => ik,
-      g: () => Tk,
-      h: () => Sk,
-      l: () => Xk,
-      n: () => Vk,
-      p: () => wk,
-      t: () => Gk
+    Bh.d(bh, {
+      c: () => vh,
+      g: () => kh,
+      j: () => Vh,
+      l: () => xh,
+      n: () => Rh,
+      o: () => Oh,
+      q: () => Zh
     })
   },
-  43412: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Tk
+  43155: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => kh
     });
-    var Xk = Ck(62),
-      Sk = Ck(4762);
+    var xh = Bh(52),
+      Vh = Bh(4869);
 
-    function Tk() {
-      const kk = (0, Sk.i)("lobbyLeaderboardInfo");
-      return (0, Xk.useMemo)((() => function(kk) {
-        if (null === kk) return null;
-        const ek = Object.entries(kk),
-          Ck = ek.filter((kk => {
-            let [, ek] = kk;
-            return void 0 !== ek
+    function kh() {
+      const hh = (0, Vh.h)("lobbyLeaderboardInfo");
+      return (0, xh.useMemo)((() => function(hh) {
+        if (null === hh) return null;
+        const bh = Object.entries(hh),
+          Bh = bh.filter((hh => {
+            let [, bh] = hh;
+            return void 0 !== bh
           }));
-        if (Ck.length === ek.length) return kk;
-        const Xk = Object.fromEntries(Ck),
-          Sk = Object.keys(kk).filter((kk => !Object.hasOwn(Xk, kk)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Sk.join(", ")}`), Xk
-      }(kk)), [kk])
+        if (Bh.length === bh.length) return hh;
+        const xh = Object.fromEntries(Bh),
+          Vh = Object.keys(hh).filter((hh => !Object.hasOwn(xh, hh)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Vh.join(", ")}`), xh
+      }(hh)), [hh])
     }
   },
-  8779: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      A: () => Tk,
-      D: () => ik,
-      F: () => Vk,
-      b: () => wk,
-      e: () => Sk,
-      f: () => dk,
-      h: () => uk,
-      i: () => Pk,
-      l: () => Gk,
-      p: () => Xk,
-      t: () => Kk,
-      v: () => Qk,
-      x: () => Jk
+  8533: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      B: () => Hh,
+      C: () => th,
+      D: () => kh,
+      E: () => vh,
+      H: () => Rh,
+      b: () => Oh,
+      f: () => Vh,
+      j: () => oh,
+      l: () => Wh,
+      p: () => fh,
+      q: () => Zh,
+      u: () => xh,
+      y: () => Th
     });
-    const Xk = ["public", "unlisted", "private"],
-      Sk = {
+    const xh = ["public", "unlisted", "private"],
+      Vh = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      Tk = 20,
-      wk = {
+      kh = 20,
+      Oh = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      ik = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Gk = ["default", "customSchematic"],
-      Vk = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Yk = ["survival", "peaceful", "creative"],
-      dk = ["default", "flat", "twoDimensions", "skyGrid"],
-      uk = ["dayNight", "fallDamage", "survivalGuns"],
-      Kk = {
+      vh = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Zh = ["default", "customSchematic"],
+      Rh = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      nh = ["survival", "peaceful", "creative"],
+      oh = ["default", "flat", "twoDimensions", "skyGrid"],
+      Wh = ["dayNight", "fallDamage", "survivalGuns"],
+      Th = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -2506,15 +2506,15 @@ export const modules = {
         }
       };
 
-    function Qk(kk) {
-      return Yk.includes(kk)
+    function Hh(hh) {
+      return nh.includes(hh)
     }
 
-    function Jk(kk) {
-      return dk.includes(kk)
+    function th(hh) {
+      return oh.includes(hh)
     }
-    const Pk = ["global", "perLobby", "none"]
+    const fh = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

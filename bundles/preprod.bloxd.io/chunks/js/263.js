@@ -1,2445 +1,2445 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  14251: (kk, ek) => {
-    ek.discordURLBuilder = function(kk) {
-      var ek;
-      const Ck = (null === (ek = null === window || void 0 === window ? void 0 : window.location) || void 0 === ek ? void 0 : ek.hostname) || "localhost",
-        Xk = kk.hostname.split("."),
-        Sk = !kk.hostname.includes("trycloudflare.com") && !kk.hostname.includes("discordsays.com") && Xk.length > 2 ? `/${Xk[0]}` : "";
-      return kk.pathname.startsWith("/.proxy") ? `${kk.protocol}//${Ck}${Sk}${kk.pathname}${kk.search}` : `${kk.protocol}//${Ck}/.proxy/colyseus${Sk}${kk.pathname}${kk.search}`
+  14103: (hh, bh) => {
+    bh.discordURLBuilder = function(hh) {
+      var bh;
+      const Bh = (null === (bh = null === window || void 0 === window ? void 0 : window.location) || void 0 === bh ? void 0 : bh.hostname) || "localhost",
+        xh = hh.hostname.split("."),
+        Vh = !hh.hostname.includes("trycloudflare.com") && !hh.hostname.includes("discordsays.com") && xh.length > 2 ? `/${xh[0]}` : "";
+      return hh.pathname.startsWith("/.proxy") ? `${hh.protocol}//${Bh}${Vh}${hh.pathname}${hh.search}` : `${hh.protocol}//${Bh}/.proxy/colyseus${Vh}${hh.pathname}${hh.search}`
     }
   },
-  14235: (kk, ek, Ck) => {
-    var Xk, Sk, Tk, wk, ik = Ck(14156),
-      Gk = Ck(14242),
-      Vk = Ck(14206);
-    Xk = new WeakMap, Sk = new WeakMap, Tk = new WeakMap, wk = new WeakMap, ek.Auth = class {
-      constructor(kk) {
-        this.http = kk, this.settings = {
+  14087: (hh, bh, Bh) => {
+    var xh, Vh, kh, Oh, vh = Bh(14001),
+      Zh = Bh(14094),
+      Rh = Bh(14061);
+    xh = new WeakMap, Vh = new WeakMap, kh = new WeakMap, Oh = new WeakMap, bh.Auth = class {
+      constructor(hh) {
+        this.http = hh, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, Xk.set(this, !1), Sk.set(this, void 0), Tk.set(this, void 0), wk.set(this, Vk.createNanoEvents()), Gk.getItem(this.settings.key, (kk => this.token = kk))
+        }, xh.set(this, !1), Vh.set(this, void 0), kh.set(this, void 0), Oh.set(this, Rh.createNanoEvents()), Zh.getItem(this.settings.key, (hh => this.token = hh))
       }
-      set token(kk) {
-        this.http.authToken = kk
+      set token(hh) {
+        this.http.authToken = hh
       }
       get token() {
         return this.http.authToken
       }
-      onChange(kk) {
-        const ek = ik.__classPrivateFieldGet(this, wk, "f").on("change", kk);
-        return ik.__classPrivateFieldGet(this, Xk, "f") || ik.__classPrivateFieldSet(this, Sk, new Promise(((kk, ek) => {
-          this.getUserData().then((kk => {
-            this.emitChange(Object.assign(Object.assign({}, kk), {
+      onChange(hh) {
+        const bh = vh.__classPrivateFieldGet(this, Oh, "f").on("change", hh);
+        return vh.__classPrivateFieldGet(this, xh, "f") || vh.__classPrivateFieldSet(this, Vh, new Promise(((hh, bh) => {
+          this.getUserData().then((hh => {
+            this.emitChange(Object.assign(Object.assign({}, hh), {
               token: this.token
             }))
-          })).catch((kk => {
+          })).catch((hh => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            kk()
+            hh()
           }))
-        })), "f"), ik.__classPrivateFieldSet(this, Xk, !0, "f"), ek
+        })), "f"), vh.__classPrivateFieldSet(this, xh, !0, "f"), bh
       }
       getUserData() {
-        return ik.__awaiter(this, void 0, void 0, (function*() {
+        return vh.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(kk, ek, Ck) {
-        return ik.__awaiter(this, void 0, void 0, (function*() {
-          const Xk = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(hh, bh, Bh) {
+        return vh.__awaiter(this, void 0, void 0, (function*() {
+          const xh = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: kk,
-              password: ek,
-              options: Ck
+              email: hh,
+              password: bh,
+              options: Bh
             }
           })).data;
-          return this.emitChange(Xk), Xk
+          return this.emitChange(xh), xh
         }))
       }
-      signInWithEmailAndPassword(kk, ek) {
-        return ik.__awaiter(this, void 0, void 0, (function*() {
-          const Ck = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(hh, bh) {
+        return vh.__awaiter(this, void 0, void 0, (function*() {
+          const Bh = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: kk,
-              password: ek
+              email: hh,
+              password: bh
             }
           })).data;
-          return this.emitChange(Ck), Ck
+          return this.emitChange(Bh), Bh
         }))
       }
-      signInAnonymously(kk) {
-        return ik.__awaiter(this, void 0, void 0, (function*() {
-          const ek = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(hh) {
+        return vh.__awaiter(this, void 0, void 0, (function*() {
+          const bh = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: kk
+              options: hh
             }
           })).data;
-          return this.emitChange(ek), ek
+          return this.emitChange(bh), bh
         }))
       }
-      sendPasswordResetEmail(kk) {
-        return ik.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(hh) {
+        return vh.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: kk
+              email: hh
             }
           })).data
         }))
       }
-      signInWithProvider(kk) {
-        return ik.__awaiter(this, arguments, void 0, (function*(kk) {
-          let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((Ck, Xk) => {
-            const Sk = ek.width || 480,
-              wk = ek.height || 768,
-              Gk = this.token ? `?token=${this.token}` : "",
-              Vk = `Login with ${kk[0].toUpperCase()+kk.substring(1)}`,
-              Yk = this.http.client.getHttpEndpoint(`${ek.prefix||`${this.settings.path}/provider`}/${kk}${Gk}`),
-              dk = screen.width / 2 - Sk / 2,
-              uk = screen.height / 2 - wk / 2;
-            ik.__classPrivateFieldSet(this, Tk, window.open(Yk, Vk, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + Sk + ", height=" + wk + ", top=" + uk + ", left=" + dk), "f");
-            const Kk = kk => {
-                void 0 === kk.data.user && void 0 === kk.data.token || (clearInterval(Qk), ik.__classPrivateFieldGet(this, Tk, "f").close(), ik.__classPrivateFieldSet(this, Tk, void 0, "f"), window.removeEventListener("message", Kk), void 0 !== kk.data.error ? Xk(kk.data.error) : (Ck(kk.data), this.emitChange(kk.data)))
+      signInWithProvider(hh) {
+        return vh.__awaiter(this, arguments, void 0, (function*(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((Bh, xh) => {
+            const Vh = bh.width || 480,
+              Oh = bh.height || 768,
+              Zh = this.token ? `?token=${this.token}` : "",
+              Rh = `Login with ${hh[0].toUpperCase()+hh.substring(1)}`,
+              nh = this.http.client.getHttpEndpoint(`${bh.prefix||`${this.settings.path}/provider`}/${hh}${Zh}`),
+              oh = screen.width / 2 - Vh / 2,
+              Wh = screen.height / 2 - Oh / 2;
+            vh.__classPrivateFieldSet(this, kh, window.open(nh, Rh, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + Vh + ", height=" + Oh + ", top=" + Wh + ", left=" + oh), "f");
+            const Th = hh => {
+                void 0 === hh.data.user && void 0 === hh.data.token || (clearInterval(Hh), vh.__classPrivateFieldGet(this, kh, "f").close(), vh.__classPrivateFieldSet(this, kh, void 0, "f"), window.removeEventListener("message", Th), void 0 !== hh.data.error ? xh(hh.data.error) : (Bh(hh.data), this.emitChange(hh.data)))
               },
-              Qk = setInterval((() => {
-                ik.__classPrivateFieldGet(this, Tk, "f") && !ik.__classPrivateFieldGet(this, Tk, "f").closed || (ik.__classPrivateFieldSet(this, Tk, void 0, "f"), Xk("ik"), window.removeEventListener("message", Kk))
+              Hh = setInterval((() => {
+                vh.__classPrivateFieldGet(this, kh, "f") && !vh.__classPrivateFieldGet(this, kh, "f").closed || (vh.__classPrivateFieldSet(this, kh, void 0, "f"), xh("Zh"), window.removeEventListener("message", Th))
               }), 200);
-            window.addEventListener("message", Kk)
+            window.addEventListener("message", Th)
           }))
         }))
       }
       signOut() {
-        return ik.__awaiter(this, void 0, void 0, (function*() {
+        return vh.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(kk) {
-        void 0 !== kk.token && (this.token = kk.token, null === kk.token ? Gk.removeItem(this.settings.key) : Gk.setItem(this.settings.key, kk.token)), ik.__classPrivateFieldGet(this, wk, "f").emit("change", kk)
+      emitChange(hh) {
+        void 0 !== hh.token && (this.token = hh.token, null === hh.token ? Zh.removeItem(this.settings.key) : Zh.setItem(this.settings.key, hh.token)), vh.__classPrivateFieldGet(this, Oh, "f").emit("change", hh)
       }
     }
   },
-  14150: (kk, ek, Ck) => {
-    var Xk, Sk = Ck(14156),
-      Tk = Ck(14161),
-      wk = Ck(14166),
-      ik = Ck(14224),
-      Gk = Ck(14235),
-      Vk = Ck(14251);
-    class Yk extends Error {
-      constructor(kk, ek) {
-        super(kk), this.code = ek, this.name = "MatchMakeError", Object.setPrototypeOf(this, Yk.prototype)
+  13993: (hh, bh, Bh) => {
+    var xh, Vh = Bh(14001),
+      kh = Bh(14005),
+      Oh = Bh(14012),
+      vh = Bh(14079),
+      Zh = Bh(14087),
+      Rh = Bh(14103);
+    class nh extends Error {
+      constructor(hh, bh) {
+        super(hh), this.code = bh, this.name = "MatchMakeError", Object.setPrototypeOf(this, nh.prototype)
       }
     }
-    const dk = "undefined" !== typeof window && "undefined" !== typeof(null === (Xk = null === window || void 0 === window ? void 0 : window.location) || void 0 === Xk ? void 0 : Xk.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class uk {
+    const oh = "undefined" !== typeof window && "undefined" !== typeof(null === (xh = null === window || void 0 === window ? void 0 : window.location) || void 0 === xh ? void 0 : xh.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class Wh {
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : dk,
-          ek = arguments.length > 1 ? arguments[1] : void 0;
-        var Ck, Xk;
-        if ("string" === typeof kk) {
-          const ek = kk.startsWith("/") ? new URL(kk, dk) : new URL(kk),
-            Ck = "https:" === ek.protocol || "wss:" === ek.protocol,
-            Xk = Number(ek.port || (Ck ? 443 : 80));
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : oh,
+          bh = arguments.length > 1 ? arguments[1] : void 0;
+        var Bh, xh;
+        if ("string" === typeof hh) {
+          const bh = hh.startsWith("/") ? new URL(hh, oh) : new URL(hh),
+            Bh = "https:" === bh.protocol || "wss:" === bh.protocol,
+            xh = Number(bh.port || (Bh ? 443 : 80));
           this.settings = {
-            hostname: ek.hostname,
-            pathname: ek.pathname,
-            port: Xk,
-            secure: Ck,
-            searchParams: ek.searchParams.toString() || void 0
+            hostname: bh.hostname,
+            pathname: bh.pathname,
+            port: xh,
+            secure: Bh,
+            searchParams: bh.searchParams.toString() || void 0
           }
-        } else void 0 === kk.port && (kk.port = kk.secure ? 443 : 80), void 0 === kk.pathname && (kk.pathname = ""), this.settings = kk;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new ik.HTTP(this, (null === ek || void 0 === ek ? void 0 : ek.headers) || {}), this.auth = new Gk.Auth(this.http), this.urlBuilder = null === ek || void 0 === ek ? void 0 : ek.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (Xk = null === (Ck = null === window || void 0 === window ? void 0 : window.location) || void 0 === Ck ? void 0 : Ck.hostname) || void 0 === Xk ? void 0 : Xk.includes("discordsays.com")) && (this.urlBuilder = Vk.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === hh.port && (hh.port = hh.secure ? 443 : 80), void 0 === hh.pathname && (hh.pathname = ""), this.settings = hh;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new vh.HTTP(this, (null === bh || void 0 === bh ? void 0 : bh.headers) || {}), this.auth = new Zh.Auth(this.http), this.urlBuilder = null === bh || void 0 === bh ? void 0 : bh.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (xh = null === (Bh = null === window || void 0 === window ? void 0 : window.location) || void 0 === Bh ? void 0 : Bh.hostname) || void 0 === xh ? void 0 : xh.includes("discordsays.com")) && (this.urlBuilder = Rh.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(kk) {
-        return Sk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Ck = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", kk, ek, Ck)
+      joinOrCreate(hh) {
+        return Vh.__awaiter(this, arguments, void 0, (function*(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            Bh = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", hh, bh, Bh)
         }))
       }
-      create(kk) {
-        return Sk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Ck = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", kk, ek, Ck)
+      create(hh) {
+        return Vh.__awaiter(this, arguments, void 0, (function*(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            Bh = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", hh, bh, Bh)
         }))
       }
-      join(kk) {
-        return Sk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Ck = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", kk, ek, Ck)
+      join(hh) {
+        return Vh.__awaiter(this, arguments, void 0, (function*(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            Bh = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", hh, bh, Bh)
         }))
       }
-      joinById(kk) {
-        return Sk.__awaiter(this, arguments, void 0, (function*(kk) {
-          let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Ck = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", kk, ek, Ck)
+      joinById(hh) {
+        return Vh.__awaiter(this, arguments, void 0, (function*(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            Bh = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", hh, bh, Bh)
         }))
       }
-      reconnect(kk, ek) {
-        return Sk.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof kk && "string" === typeof ek) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [Ck, Xk] = kk.split(":");
-          if (!Ck || !Xk) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", Ck, {
-            reconnectionToken: Xk
-          }, ek)
+      reconnect(hh, bh) {
+        return Vh.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof hh && "string" === typeof bh) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [Bh, xh] = hh.split(":");
+          if (!Bh || !xh) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", Bh, {
+            reconnectionToken: xh
+          }, bh)
         }))
       }
-      consumeSeatReservation(kk, ek, Ck) {
-        return Sk.__awaiter(this, void 0, void 0, (function*() {
-          const Xk = this.createRoom(kk.room.name, ek);
-          Xk.roomId = kk.room.roomId, Xk.sessionId = kk.sessionId;
-          const wk = {
-            sessionId: Xk.sessionId
+      consumeSeatReservation(hh, bh, Bh) {
+        return Vh.__awaiter(this, void 0, void 0, (function*() {
+          const xh = this.createRoom(hh.room.name, bh);
+          xh.roomId = hh.room.roomId, xh.sessionId = hh.sessionId;
+          const Oh = {
+            sessionId: xh.sessionId
           };
-          kk.reconnectionToken && (wk.reconnectionToken = kk.reconnectionToken);
-          const ik = Ck || Xk;
-          return Xk.connect(this.buildEndpoint(kk.room, wk, kk.protocol), kk.devMode && (() => Sk.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${Xk.roomId}'...`);
-            let Ck = 0;
-            const Tk = () => Sk.__awaiter(this, void 0, void 0, (function*() {
-              Ck++;
+          hh.reconnectionToken && (Oh.reconnectionToken = hh.reconnectionToken);
+          const vh = Bh || xh;
+          return xh.connect(this.buildEndpoint(hh.room, Oh, hh.protocol), hh.devMode && (() => Vh.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${xh.roomId}'...`);
+            let Bh = 0;
+            const kh = () => Vh.__awaiter(this, void 0, void 0, (function*() {
+              Bh++;
               try {
-                yield this.consumeSeatReservation(kk, ek, ik), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${Xk.roomId}'`)
-              } catch (Sk) {
-                Ck < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${Ck} out of 8)`), setTimeout(Tk, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(hh, bh, vh), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${xh.roomId}'`)
+              } catch (Vh) {
+                Bh < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${Bh} out of 8)`), setTimeout(kh, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(Tk, 2e3)
-          }))), ik, kk, this.http.headers), new Promise(((kk, ek) => {
-            const Ck = (kk, Ck) => ek(new Tk.ServerError(kk, Ck));
-            ik.onError.once(Ck), ik.onJoin.once((() => {
-              ik.onError.remove(Ck), setTimeout((() => {
+            setTimeout(kh, 2e3)
+          }))), vh, hh, this.http.headers), new Promise(((hh, bh) => {
+            const Bh = (hh, Bh) => bh(new kh.ServerError(hh, Bh));
+            vh.onError.once(Bh), vh.onJoin.once((() => {
+              vh.onError.remove(Bh), setTimeout((() => {
                 try {
-                  const kk = [26, 227, 67, 174, 16, 198, 245, 111, 2, 100, 93, 62, 150, 43, 17, 103, 102, 104, 164, 26];
-                  kk && ik.Bp(128, new Uint8Array(kk))
+                  const hh = [26, 227, 67, 174, 16, 198, 245, 111, 2, 100, 93, 62, 150, 43, 17, 103, 102, 104, 164, 26];
+                  hh && vh.uL(128, new Uint8Array(hh))
                 } catch {}
-              }), 3e3), kk(ik)
+              }), 3e3), hh(vh)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(kk, ek) {
-        return Sk.__awaiter(this, arguments, void 0, (function*(kk, ek) {
-          let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            Xk = arguments.length > 3 ? arguments[3] : void 0,
-            Sk = arguments.length > 4 ? arguments[4] : void 0;
-          const Tk = (yield this.http.post(`matchmake/${kk}/${ek}`, {
+      createMatchMakeRequest(hh, bh) {
+        return Vh.__awaiter(this, arguments, void 0, (function*(hh, bh) {
+          let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            xh = arguments.length > 3 ? arguments[3] : void 0,
+            Vh = arguments.length > 4 ? arguments[4] : void 0;
+          const kh = (yield this.http.post(`matchmake/${hh}/${bh}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(Ck)
+            body: JSON.stringify(Bh)
           })).data;
-          if (Tk.error) throw new Yk(Tk.error, Tk.code);
-          return "reconnect" === kk && (Tk.reconnectionToken = Ck.reconnectionToken), yield this.consumeSeatReservation(Tk, Xk, Sk)
+          if (kh.error) throw new nh(kh.error, kh.code);
+          return "reconnect" === hh && (kh.reconnectionToken = Bh.reconnectionToken), yield this.consumeSeatReservation(kh, xh, Vh)
         }))
       }
-      createRoom(kk, ek) {
-        return new wk.lK(kk, ek)
+      createRoom(hh, bh) {
+        return new Oh.rH(hh, bh)
       }
-      buildEndpoint(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          Xk = this.settings.searchParams || "";
-        this.http.authToken && (ek._authToken = this.http.authToken);
-        for (const wk in ek) ek.hasOwnProperty(wk) && (Xk += (Xk ? "&" : "") + `${wk}=${ek[wk]}`);
-        "h3" === Ck && (Ck = "http");
-        let Sk = this.settings.secure ? `${Ck}s://` : `${Ck}://`;
-        kk.publicAddress ? Sk += `${kk.publicAddress}` : Sk += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const Tk = `${Sk}/${kk.processId}/${kk.roomId}?${Xk}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(Tk)) : Tk
+      buildEndpoint(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          xh = this.settings.searchParams || "";
+        this.http.authToken && (bh._authToken = this.http.authToken);
+        for (const Oh in bh) bh.hasOwnProperty(Oh) && (xh += (xh ? "&" : "") + `${Oh}=${bh[Oh]}`);
+        "h3" === Bh && (Bh = "http");
+        let Vh = this.settings.secure ? `${Bh}s://` : `${Bh}://`;
+        hh.publicAddress ? Vh += `${hh.publicAddress}` : Vh += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const kh = `${Vh}/${hh.processId}/${hh.roomId}?${xh}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(kh)) : kh
       }
       getHttpEndpoint() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const ek = kk.startsWith("/") ? kk : `/${kk}`;
-        let Ck = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${ek}`;
-        return this.settings.searchParams && (Ck += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(Ck)) : Ck
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const bh = hh.startsWith("/") ? hh : `/${hh}`;
+        let Bh = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${bh}`;
+        return this.settings.searchParams && (Bh += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(Bh)) : Bh
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    uk.VERSION = "0.16.22", ek.Client = uk, ek.MatchMakeError = Yk
+    Wh.VERSION = "0.16.22", bh.Client = Wh, bh.MatchMakeError = nh
   },
-  14168: (kk, ek, Ck) => {
-    var Xk = Ck(14176),
-      Sk = Ck(14181);
-    ek.Connection = class {
-      constructor(kk) {
-        if (this.events = {}, "h3" === kk) this.transport = new Xk.H3TransportTransport(this.events);
-        else this.transport = new Sk.WebSocketTransport(this.events)
+  14020: (hh, bh, Bh) => {
+    var xh = Bh(14025),
+      Vh = Bh(14037);
+    bh.Connection = class {
+      constructor(hh) {
+        if (this.events = {}, "h3" === hh) this.transport = new xh.H3TransportTransport(this.events);
+        else this.transport = new Vh.WebSocketTransport(this.events)
       }
-      connect(kk, ek) {
-        this.transport.connect.call(this.transport, kk, ek)
+      connect(hh, bh) {
+        this.transport.connect.call(this.transport, hh, bh)
       }
-      send(kk) {
-        this.transport.send(kk)
+      send(hh) {
+        this.transport.send(hh)
       }
-      sendUnreliable(kk) {
-        this.transport.sendUnreliable(kk)
+      sendUnreliable(hh) {
+        this.transport.sendUnreliable(hh)
       }
-      close(kk, ek) {
-        this.transport.close(kk, ek)
+      close(hh, bh) {
+        this.transport.close(hh, bh)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  14224: (kk, ek, Ck) => {
-    var Xk = Ck(14161);
+  14079: (hh, bh, Bh) => {
+    var xh = Bh(14005);
 
-    function Sk(kk) {
-      var ek = Object.create(null);
-      return kk && Object.keys(kk).forEach((function(Ck) {
-        if ("default" !== Ck) {
-          var Xk = Object.getOwnPropertyDescriptor(kk, Ck);
-          Object.defineProperty(ek, Ck, Xk.get ? Xk : {
+    function Vh(hh) {
+      var bh = Object.create(null);
+      return hh && Object.keys(hh).forEach((function(Bh) {
+        if ("default" !== Bh) {
+          var xh = Object.getOwnPropertyDescriptor(hh, Bh);
+          Object.defineProperty(bh, Bh, xh.get ? xh : {
             enumerable: !0,
             get: function() {
-              return kk[Ck]
+              return hh[Bh]
             }
           })
         }
-      })), ek.default = kk, Object.freeze(ek)
+      })), bh.default = hh, Object.freeze(bh)
     }
-    var Tk = Sk(Ck(14228));
-    ek.HTTP = class {
-      constructor(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = kk, this.headers = ek
+    var kh = Vh(Bh(14081));
+    bh.HTTP = class {
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = hh, this.headers = bh
       }
-      get(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", kk, ek)
+      get(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", hh, bh)
       }
-      post(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", kk, ek)
+      post(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", hh, bh)
       }
-      del(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", kk, ek)
+      del(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", hh, bh)
       }
-      put(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", kk, ek)
+      put(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", hh, bh)
       }
-      request(kk, ek) {
-        let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return Tk[kk](this.client.getHttpEndpoint(ek), this.getOptions(Ck)).catch((kk => {
-          var ek;
-          if (kk.aborted) throw new Xk.AbortError("Request aborted");
-          const Ck = kk.statusCode,
-            Sk = (null === (ek = kk.data) || void 0 === ek ? void 0 : ek.error) || kk.statusMessage || kk.message;
-          if (!Ck && !Sk) throw kk;
-          throw new Xk.ServerError(Ck, Sk)
+      request(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return kh[hh](this.client.getHttpEndpoint(bh), this.getOptions(Bh)).catch((hh => {
+          var bh;
+          if (hh.aborted) throw new xh.AbortError("Request aborted");
+          const Bh = hh.statusCode,
+            Vh = (null === (bh = hh.data) || void 0 === bh ? void 0 : bh.error) || hh.statusMessage || hh.message;
+          if (!Bh && !Vh) throw hh;
+          throw new xh.ServerError(Bh, Vh)
         }))
       }
-      getOptions(kk) {
-        return kk.headers = Object.assign({}, this.headers, kk.headers), this.authToken && (kk.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (kk.withCredentials = !0), kk
+      getOptions(hh) {
+        return hh.headers = Object.assign({}, this.headers, hh.headers), this.authToken && (hh.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (hh.withCredentials = !0), hh
       }
     }
   },
-  14192: (kk, ek) => {
-    var Ck, Xk;
-    ek.Protocol = void 0, (Ck = ek.Protocol || (ek.Protocol = {}))[Ck.HANDSHAKE = 9] = "HANDSHAKE", Ck[Ck.JOIN_ROOM = 10] = "JOIN_ROOM", Ck[Ck.ERROR = 11] = "ERROR", Ck[Ck.LEAVE_ROOM = 12] = "LEAVE_ROOM", Ck[Ck.ROOM_DATA = 13] = "ROOM_DATA", Ck[Ck.ROOM_STATE = 14] = "ROOM_STATE", Ck[Ck.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", Ck[Ck.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", Ck[Ck.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", ek.ErrorCode = void 0, (Xk = ek.ErrorCode || (ek.ErrorCode = {}))[Xk.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", Xk[Xk.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", Xk[Xk.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", Xk[Xk.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", Xk[Xk.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", Xk[Xk.AUTH_FAILED = 4215] = "AUTH_FAILED", Xk[Xk.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  14046: (hh, bh) => {
+    var Bh, xh;
+    bh.Protocol = void 0, (Bh = bh.Protocol || (bh.Protocol = {}))[Bh.HANDSHAKE = 9] = "HANDSHAKE", Bh[Bh.JOIN_ROOM = 10] = "JOIN_ROOM", Bh[Bh.ERROR = 11] = "ERROR", Bh[Bh.LEAVE_ROOM = 12] = "LEAVE_ROOM", Bh[Bh.ROOM_DATA = 13] = "ROOM_DATA", Bh[Bh.ROOM_STATE = 14] = "ROOM_STATE", Bh[Bh.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", Bh[Bh.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", Bh[Bh.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", bh.ErrorCode = void 0, (xh = bh.ErrorCode || (bh.ErrorCode = {}))[xh.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", xh[xh.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", xh[xh.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", xh[xh.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", xh[xh.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", xh[xh.AUTH_FAILED = 4215] = "AUTH_FAILED", xh[xh.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  14166: (kk, ek, Ck) => {
-    var Xk = Ck(14168),
-      Sk = Ck(14192),
-      Tk = Ck(14198),
-      wk = Ck(14206),
-      ik = Ck(14208),
-      Gk = Ck(14178),
-      Vk = Ck(14215),
-      Yk = Ck(14161),
-      dk = Ck(14222);
-    class uk {
-      constructor(kk, ek) {
-        this.onStateChange = ik.createSignal(), this.onError = ik.createSignal(), this.aU = ik.createSignal(), this.onJoin = ik.createSignal(), this.hasJoined = !1, this.onMessageHandlers = wk.createNanoEvents(), this.roomId = null, this.name = kk, this.packr = new dk.Packr, this.packr.encode(void 0), ek && (this.KJ = new(Tk.getSerializer("schema")), this.rootSchema = ek, this.KJ.state = new ek), this.onError(((kk, ek) => {
-          var Ck;
-          return null === (Ck = console.warn) || void 0 === Ck ? void 0 : Ck.call(console, `colyseus.js - onError => (${kk}) ${ek}`)
-        })), this.aU((() => this.zd()))
+  14012: (hh, bh, Bh) => {
+    var xh = Bh(14020),
+      Vh = Bh(14046),
+      kh = Bh(14052),
+      Oh = Bh(14061),
+      vh = Bh(14066),
+      Zh = Bh(14028),
+      Rh = Bh(14073),
+      nh = Bh(14005),
+      oh = Bh(14075);
+    class Wh {
+      constructor(hh, bh) {
+        this.onStateChange = vh.createSignal(), this.onError = vh.createSignal(), this.JC = vh.createSignal(), this.onJoin = vh.createSignal(), this.hasJoined = !1, this.onMessageHandlers = Oh.createNanoEvents(), this.roomId = null, this.name = hh, this.packr = new oh.Packr, this.packr.encode(void 0), bh && (this.aK = new(kh.getSerializer("schema")), this.rootSchema = bh, this.aK.state = new bh), this.onError(((hh, bh) => {
+          var Bh;
+          return null === (Bh = console.warn) || void 0 === Bh ? void 0 : Bh.call(console, `colyseus.js - onError => (${hh}) ${bh}`)
+        })), this.JC((() => this.GW()))
       }
-      connect(kk, ek) {
-        let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          Sk = arguments.length > 3 ? arguments[3] : void 0,
-          Tk = arguments.length > 4 ? arguments[4] : void 0;
-        const wk = new Xk.Connection(Sk.protocol);
-        if (Ck.connection = wk, wk.events.onmessage = uk.prototype.onMessageCallback.bind(Ck), wk.events.onclose = function(kk) {
-            var Xk;
-            if (!Ck.hasJoined) return null === (Xk = console.warn) || void 0 === Xk || Xk.call(console, `Room connection was closed unexpectedly (${kk.code}): ${kk.reason}`), void Ck.onError.invoke(kk.code, kk.reason);
-            kk.code === Yk.CloseCode.DEVMODE_RESTART && ek ? ek() : (Ck.aU.invoke(kk.code, kk.reason), Ck.destroy())
-          }, wk.events.onerror = function(kk) {
-            var ek;
-            null === (ek = console.warn) || void 0 === ek || ek.call(console, `Room, onError (${kk.code}): ${kk.reason}`), Ck.onError.invoke(kk.code, kk.reason)
-          }, "h3" === Sk.protocol) {
-          const ek = new URL(kk);
-          wk.connect(ek.origin, Sk)
-        } else wk.connect(kk, Tk)
+      connect(hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          Vh = arguments.length > 3 ? arguments[3] : void 0,
+          kh = arguments.length > 4 ? arguments[4] : void 0;
+        const Oh = new xh.Connection(Vh.protocol);
+        if (Bh.connection = Oh, Oh.events.onmessage = Wh.prototype.onMessageCallback.bind(Bh), Oh.events.onclose = function(hh) {
+            var xh;
+            if (!Bh.hasJoined) return null === (xh = console.warn) || void 0 === xh || xh.call(console, `Room connection was closed unexpectedly (${hh.code}): ${hh.reason}`), void Bh.onError.invoke(hh.code, hh.reason);
+            hh.code === nh.CloseCode.DEVMODE_RESTART && bh ? bh() : (Bh.JC.invoke(hh.code, hh.reason), Bh.destroy())
+          }, Oh.events.onerror = function(hh) {
+            var bh;
+            null === (bh = console.warn) || void 0 === bh || bh.call(console, `Room, onError (${hh.code}): ${hh.reason}`), Bh.onError.invoke(hh.code, hh.reason)
+          }, "h3" === Vh.protocol) {
+          const bh = new URL(hh);
+          Oh.connect(bh.origin, Vh)
+        } else Oh.connect(hh, kh)
       }
       leave() {
-        let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((ek => {
-          this.aU((kk => ek(kk))), this.connection ? kk ? (this.packr.buffer[0] = Sk.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.aU.invoke(Yk.CloseCode.CONSENTED)
+        let hh = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((bh => {
+          this.JC((hh => bh(hh))), this.connection ? hh ? (this.packr.buffer[0] = Vh.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.JC.invoke(nh.CloseCode.CONSENTED)
         }))
       }
-      jd(kk, ek) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(kk), ek)
+      jW(hh, bh) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(hh), bh)
       }
-      send(kk, ek) {
-        const Ck = {
+      send(hh, bh) {
+        const Bh = {
           offset: 1
         };
-        this.packr.buffer[0] = Sk.Protocol.ROOM_DATA, "string" === typeof kk ? Gk.encode.string(this.packr.buffer, kk, Ck) : Gk.encode.number(this.packr.buffer, kk, Ck), this.packr.position = 0;
-        const Xk = void 0 !== ek ? this.packr.pack(ek, 2048 + Ck.offset) : this.packr.buffer.subarray(0, Ck.offset);
-        this.connection.send(Xk)
+        this.packr.buffer[0] = Vh.Protocol.ROOM_DATA, "string" === typeof hh ? Zh.encode.string(this.packr.buffer, hh, Bh) : Zh.encode.number(this.packr.buffer, hh, Bh), this.packr.position = 0;
+        const xh = void 0 !== bh ? this.packr.pack(bh, 2048 + Bh.offset) : this.packr.buffer.subarray(0, Bh.offset);
+        this.connection.send(xh)
       }
-      sendUnreliable(kk, ek) {
-        const Ck = {
+      sendUnreliable(hh, bh) {
+        const Bh = {
           offset: 1
         };
-        this.packr.buffer[0] = Sk.Protocol.ROOM_DATA, "string" === typeof kk ? Gk.encode.string(this.packr.buffer, kk, Ck) : Gk.encode.number(this.packr.buffer, kk, Ck), this.packr.position = 0;
-        const Xk = void 0 !== ek ? this.packr.pack(ek, 2048 + Ck.offset) : this.packr.buffer.subarray(0, Ck.offset);
-        this.connection.sendUnreliable(Xk)
+        this.packr.buffer[0] = Vh.Protocol.ROOM_DATA, "string" === typeof hh ? Zh.encode.string(this.packr.buffer, hh, Bh) : Zh.encode.number(this.packr.buffer, hh, Bh), this.packr.position = 0;
+        const xh = void 0 !== bh ? this.packr.pack(bh, 2048 + Bh.offset) : this.packr.buffer.subarray(0, Bh.offset);
+        this.connection.sendUnreliable(xh)
       }
-      Bp(kk, ek) {
-        const Ck = {
+      uL(hh, bh) {
+        const Bh = {
           offset: 1
         };
-        if (this.packr.buffer[0] = Sk.Protocol.ROOM_DATA_BYTES, "string" === typeof kk ? Gk.encode.string(this.packr.buffer, kk, Ck) : Gk.encode.number(this.packr.buffer, kk, Ck), ek.byteLength + Ck.offset > this.packr.buffer.byteLength) {
-          const kk = new Uint8Array(Ck.offset + ek.byteLength);
-          kk.set(this.packr.buffer), this.packr.useBuffer(kk)
+        if (this.packr.buffer[0] = Vh.Protocol.ROOM_DATA_BYTES, "string" === typeof hh ? Zh.encode.string(this.packr.buffer, hh, Bh) : Zh.encode.number(this.packr.buffer, hh, Bh), bh.byteLength + Bh.offset > this.packr.buffer.byteLength) {
+          const hh = new Uint8Array(Bh.offset + bh.byteLength);
+          hh.set(this.packr.buffer), this.packr.useBuffer(hh)
         }
-        this.packr.buffer.set(ek, Ck.offset), this.connection.send(this.packr.buffer.subarray(0, Ck.offset + ek.byteLength))
+        this.packr.buffer.set(bh, Bh.offset), this.connection.send(this.packr.buffer.subarray(0, Bh.offset + bh.byteLength))
       }
       get state() {
-        return this.KJ.getState()
+        return this.aK.getState()
       }
-      zd() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.aU.clear(), this.onMessageHandlers.events = {}, this.KJ instanceof Vk.uE && (this.KJ.Vd.root.callbacks = {})
+      GW() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.JC.clear(), this.onMessageHandlers.events = {}, this.aK instanceof Rh.oq && (this.aK.WW.root.callbacks = {})
       }
-      onMessageCallback(kk) {
-        const ek = new Uint8Array(kk.data),
-          Ck = {
+      onMessageCallback(hh) {
+        const bh = new Uint8Array(hh.data),
+          Bh = {
             offset: 1
           },
-          Xk = ek[0];
-        if (Xk === Sk.Protocol.JOIN_ROOM) {
-          const kk = Gk.decode.utf8Read(ek, Ck, ek[Ck.offset++]);
-          if (this.serializerId = Gk.decode.utf8Read(ek, Ck, ek[Ck.offset++]), !this.KJ) {
-            const kk = Tk.getSerializer(this.serializerId);
-            this.KJ = new kk
+          xh = bh[0];
+        if (xh === Vh.Protocol.JOIN_ROOM) {
+          const hh = Zh.decode.utf8Read(bh, Bh, bh[Bh.offset++]);
+          if (this.serializerId = Zh.decode.utf8Read(bh, Bh, bh[Bh.offset++]), !this.aK) {
+            const hh = kh.getSerializer(this.serializerId);
+            this.aK = new hh
           }
-          ek.byteLength > Ck.offset && this.KJ.handshake && this.KJ.handshake(ek, Ck), this.reconnectionToken = `${this.roomId}:${kk}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = Sk.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (Xk === Sk.Protocol.ERROR) {
-          const kk = Gk.decode.number(ek, Ck),
-            Xk = Gk.decode.string(ek, Ck);
-          this.onError.invoke(kk, Xk)
-        } else if (Xk === Sk.Protocol.LEAVE_ROOM) this.leave();
-        else if (Xk === Sk.Protocol.ROOM_STATE) this.KJ.setState(ek, Ck), this.onStateChange.invoke(this.KJ.getState());
-        else if (Xk === Sk.Protocol.ROOM_STATE_PATCH) this.KJ.patch(ek, Ck), this.onStateChange.invoke(this.KJ.getState());
-        else if (Xk === Sk.Protocol.ROOM_DATA) {
-          const kk = Gk.decode.stringCheck(ek, Ck) ? Gk.decode.string(ek, Ck) : Gk.decode.number(ek, Ck),
-            Xk = ek.byteLength > Ck.offset ? dk.unpack(ek, {
-              start: Ck.offset
+          bh.byteLength > Bh.offset && this.aK.handshake && this.aK.handshake(bh, Bh), this.reconnectionToken = `${this.roomId}:${hh}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = Vh.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (xh === Vh.Protocol.ERROR) {
+          const hh = Zh.decode.number(bh, Bh),
+            xh = Zh.decode.string(bh, Bh);
+          this.onError.invoke(hh, xh)
+        } else if (xh === Vh.Protocol.LEAVE_ROOM) this.leave();
+        else if (xh === Vh.Protocol.ROOM_STATE) this.aK.setState(bh, Bh), this.onStateChange.invoke(this.aK.getState());
+        else if (xh === Vh.Protocol.ROOM_STATE_PATCH) this.aK.patch(bh, Bh), this.onStateChange.invoke(this.aK.getState());
+        else if (xh === Vh.Protocol.ROOM_DATA) {
+          const hh = Zh.decode.stringCheck(bh, Bh) ? Zh.decode.string(bh, Bh) : Zh.decode.number(bh, Bh),
+            xh = bh.byteLength > Bh.offset ? oh.unpack(bh, {
+              start: Bh.offset
             }) : void 0;
-          this.dispatchMessage(kk, Xk)
-        } else if (Xk === Sk.Protocol.ROOM_DATA_BYTES) {
-          const kk = Gk.decode.stringCheck(ek, Ck) ? Gk.decode.string(ek, Ck) : Gk.decode.number(ek, Ck);
-          this.dispatchMessage(kk, ek.subarray(Ck.offset))
+          this.dispatchMessage(hh, xh)
+        } else if (xh === Vh.Protocol.ROOM_DATA_BYTES) {
+          const hh = Zh.decode.stringCheck(bh, Bh) ? Zh.decode.string(bh, Bh) : Zh.decode.number(bh, Bh);
+          this.dispatchMessage(hh, bh.subarray(Bh.offset))
         }
       }
-      dispatchMessage(kk, ek) {
-        var Ck;
-        const Xk = this.getMessageHandlerKey(kk);
-        this.onMessageHandlers.events[Xk] ? this.onMessageHandlers.emit(Xk, ek) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", kk, ek) : null === (Ck = console.warn) || void 0 === Ck || Ck.call(console, `colyseus.js: onMessage() not registered for type '${kk}'.`)
+      dispatchMessage(hh, bh) {
+        var Bh;
+        const xh = this.getMessageHandlerKey(hh);
+        this.onMessageHandlers.events[xh] ? this.onMessageHandlers.emit(xh, bh) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", hh, bh) : null === (Bh = console.warn) || void 0 === Bh || Bh.call(console, `colyseus.js: onMessage() not registered for type '${hh}'.`)
       }
       destroy() {
-        this.KJ && this.KJ.teardown()
+        this.aK && this.aK.teardown()
       }
-      getMessageHandlerKey(kk) {
-        switch (typeof kk) {
+      getMessageHandlerKey(hh) {
+        switch (typeof hh) {
           case "string":
-            return kk;
+            return hh;
           case "number":
-            return `i${kk}`;
+            return `i${hh}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    ek.lK = uk
+    bh.rH = Wh
   },
-  14242: (kk, ek, Ck) => {
-    var Xk = Ck(14156);
-    let Sk;
+  14094: (hh, bh, Bh) => {
+    var xh = Bh(14001);
+    let Vh;
 
-    function Tk() {
-      if (!Sk) try {
-        Sk = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (kk) {}
-      return Sk || "undefined" === typeof globalThis.indexedDB || (Sk = new wk), Sk || (Sk = {
+    function kh() {
+      if (!Vh) try {
+        Vh = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (hh) {}
+      return Vh || "undefined" === typeof globalThis.indexedDB || (Vh = new Oh), Vh || (Vh = {
         cache: {},
-        setItem: function(kk, ek) {
-          this.cache[kk] = ek
+        setItem: function(hh, bh) {
+          this.cache[hh] = bh
         },
-        getItem: function(kk) {
-          this.cache[kk]
+        getItem: function(hh) {
+          this.cache[hh]
         },
-        removeItem: function(kk) {
-          delete this.cache[kk]
+        removeItem: function(hh) {
+          delete this.cache[hh]
         }
-      }), Sk
+      }), Vh
     }
-    class wk {
+    class Oh {
       constructor() {
-        this.dbPromise = new Promise((kk => {
-          const ek = indexedDB.open("_colyseus_storage", 1);
-          ek.onupgradeneeded = () => ek.result.createObjectStore("store"), ek.onsuccess = () => kk(ek.result)
+        this.dbPromise = new Promise((hh => {
+          const bh = indexedDB.open("_colyseus_storage", 1);
+          bh.onupgradeneeded = () => bh.result.createObjectStore("store"), bh.onsuccess = () => hh(bh.result)
         }))
       }
-      tx(kk, ek) {
-        return Xk.__awaiter(this, void 0, void 0, (function*() {
-          const Ck = (yield this.dbPromise).transaction("store", kk).objectStore("store");
-          return ek(Ck)
+      tx(hh, bh) {
+        return xh.__awaiter(this, void 0, void 0, (function*() {
+          const Bh = (yield this.dbPromise).transaction("store", hh).objectStore("store");
+          return bh(Bh)
         }))
       }
-      setItem(kk, ek) {
-        return this.tx("readwrite", (Ck => Ck.put(ek, kk))).then()
+      setItem(hh, bh) {
+        return this.tx("readwrite", (Bh => Bh.put(bh, hh))).then()
       }
-      getItem(kk) {
-        return Xk.__awaiter(this, void 0, void 0, (function*() {
-          const ek = yield this.tx("readonly", (ek => ek.get(kk)));
-          return new Promise((kk => {
-            ek.onsuccess = () => kk(ek.result)
+      getItem(hh) {
+        return xh.__awaiter(this, void 0, void 0, (function*() {
+          const bh = yield this.tx("readonly", (bh => bh.get(hh)));
+          return new Promise((hh => {
+            bh.onsuccess = () => hh(bh.result)
           }))
         }))
       }
-      removeItem(kk) {
-        return this.tx("readwrite", (ek => ek.delete(kk))).then()
+      removeItem(hh) {
+        return this.tx("readwrite", (bh => bh.delete(hh))).then()
       }
     }
-    ek.getItem = function(kk, ek) {
-      const Ck = Tk().getItem(kk);
-      "undefined" !== typeof Promise && Ck instanceof Promise ? Ck.then((kk => ek(kk))) : ek(Ck)
-    }, ek.removeItem = function(kk) {
-      Tk().removeItem(kk)
-    }, ek.setItem = function(kk, ek) {
-      Tk().setItem(kk, ek)
+    bh.getItem = function(hh, bh) {
+      const Bh = kh().getItem(hh);
+      "undefined" !== typeof Promise && Bh instanceof Promise ? Bh.then((hh => bh(hh))) : bh(Bh)
+    }, bh.removeItem = function(hh) {
+      kh().removeItem(hh)
+    }, bh.setItem = function(hh, bh) {
+      kh().setItem(hh, bh)
     }
   },
-  14206: (kk, ek) => {
-    ek.createNanoEvents = () => ({
-      emit(kk) {
-        let ek = this.events[kk] || [];
-        for (var Ck = arguments.length, Xk = new Array(Ck > 1 ? Ck - 1 : 0), Sk = 1; Sk < Ck; Sk++) Xk[Sk - 1] = arguments[Sk];
-        for (let Tk = 0, wk = ek.length; Tk < wk; Tk++) ek[Tk](...Xk)
+  14061: (hh, bh) => {
+    bh.createNanoEvents = () => ({
+      emit(hh) {
+        let bh = this.events[hh] || [];
+        for (var Bh = arguments.length, xh = new Array(Bh > 1 ? Bh - 1 : 0), Vh = 1; Vh < Bh; Vh++) xh[Vh - 1] = arguments[Vh];
+        for (let kh = 0, Oh = bh.length; kh < Oh; kh++) bh[kh](...xh)
       },
       events: {},
-      on(kk, ek) {
-        var Ck;
-        return (null === (Ck = this.events[kk]) || void 0 === Ck ? void 0 : Ck.push(ek)) || (this.events[kk] = [ek]), () => {
-          var Ck;
-          this.events[kk] = null === (Ck = this.events[kk]) || void 0 === Ck ? void 0 : Ck.filter((kk => ek !== kk))
+      on(hh, bh) {
+        var Bh;
+        return (null === (Bh = this.events[hh]) || void 0 === Bh ? void 0 : Bh.push(bh)) || (this.events[hh] = [bh]), () => {
+          var Bh;
+          this.events[hh] = null === (Bh = this.events[hh]) || void 0 === Bh ? void 0 : Bh.filter((hh => bh !== hh))
         }
       }
     })
   },
-  14208: (kk, ek) => {
-    class Ck {
+  14066: (hh, bh) => {
+    class Bh {
       constructor() {
         this.handlers = []
       }
-      register(kk) {
-        return this.handlers.push(kk), this
+      register(hh) {
+        return this.handlers.push(hh), this
       }
       invoke() {
-        for (var kk = arguments.length, ek = new Array(kk), Ck = 0; Ck < kk; Ck++) ek[Ck] = arguments[Ck];
-        this.handlers.forEach((kk => kk.apply(this, ek)))
+        for (var hh = arguments.length, bh = new Array(hh), Bh = 0; Bh < hh; Bh++) bh[Bh] = arguments[Bh];
+        this.handlers.forEach((hh => hh.apply(this, bh)))
       }
       invokeAsync() {
-        for (var kk = arguments.length, ek = new Array(kk), Ck = 0; Ck < kk; Ck++) ek[Ck] = arguments[Ck];
-        return Promise.all(this.handlers.map((kk => kk.apply(this, ek))))
+        for (var hh = arguments.length, bh = new Array(hh), Bh = 0; Bh < hh; Bh++) bh[Bh] = arguments[Bh];
+        return Promise.all(this.handlers.map((hh => hh.apply(this, bh))))
       }
-      remove(kk) {
-        const ek = this.handlers.indexOf(kk);
-        this.handlers[ek] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(hh) {
+        const bh = this.handlers.indexOf(hh);
+        this.handlers[bh] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    ek.EventEmitter = Ck, ek.createSignal = function() {
-      const kk = new Ck;
+    bh.EventEmitter = Bh, bh.createSignal = function() {
+      const hh = new Bh;
 
-      function ek(ek) {
-        return kk.register(ek, null === this)
+      function bh(bh) {
+        return hh.register(bh, null === this)
       }
-      return ek.once = ek => {
-        const Ck = function() {
-          for (var Xk = arguments.length, Sk = new Array(Xk), Tk = 0; Tk < Xk; Tk++) Sk[Tk] = arguments[Tk];
-          ek.apply(this, Sk), kk.remove(Ck)
+      return bh.once = bh => {
+        const Bh = function() {
+          for (var xh = arguments.length, Vh = new Array(xh), kh = 0; kh < xh; kh++) Vh[kh] = arguments[kh];
+          bh.apply(this, Vh), hh.remove(Bh)
         };
-        kk.register(Ck)
-      }, ek.remove = ek => kk.remove(ek), ek.invoke = function() {
-        return kk.invoke(...arguments)
-      }, ek.invokeAsync = function() {
-        return kk.invokeAsync(...arguments)
-      }, ek.clear = () => kk.clear(), ek
+        hh.register(Bh)
+      }, bh.remove = bh => hh.remove(bh), bh.invoke = function() {
+        return hh.invoke(...arguments)
+      }, bh.invokeAsync = function() {
+        return hh.invokeAsync(...arguments)
+      }, bh.clear = () => hh.clear(), bh
     }
   },
-  14161: (kk, ek) => {
-    var Ck;
-    ek.CloseCode = void 0, (Ck = ek.CloseCode || (ek.CloseCode = {}))[Ck.CONSENTED = 4e3] = "CONSENTED", Ck[Ck.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class Xk extends Error {
-      constructor(kk, ek) {
-        super(ek), this.name = "ServerError", this.code = kk
+  14005: (hh, bh) => {
+    var Bh;
+    bh.CloseCode = void 0, (Bh = bh.CloseCode || (bh.CloseCode = {}))[Bh.CONSENTED = 4e3] = "CONSENTED", Bh[Bh.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class xh extends Error {
+      constructor(hh, bh) {
+        super(bh), this.name = "ServerError", this.code = hh
       }
     }
-    class Sk extends Error {
-      constructor(kk) {
-        super(kk), this.name = "AbortError"
+    class Vh extends Error {
+      constructor(hh) {
+        super(hh), this.name = "AbortError"
       }
     }
-    ek.AbortError = Sk, ek.ServerError = Xk
+    bh.AbortError = Vh, bh.ServerError = xh
   },
-  14138: (kk, ek, Ck) => {
-    Ck(14141);
-    var Xk = Ck(14150),
-      Sk = Ck(14192),
-      Tk = Ck(14166),
-      wk = Ck(14235),
-      ik = Ck(14161),
-      Gk = Ck(14215),
-      Vk = Ck(14257),
-      Yk = Ck(14198);
-    Yk.registerSerializer("schema", Gk.uE), Yk.registerSerializer("none", Vk.NoneSerializer), ek.Client = Xk.Client, ek.MatchMakeError = Xk.MatchMakeError, Object.defineProperty(ek, "ErrorCode", {
+  13984: (hh, bh, Bh) => {
+    Bh(13990);
+    var xh = Bh(13993),
+      Vh = Bh(14046),
+      kh = Bh(14012),
+      Oh = Bh(14087),
+      vh = Bh(14005),
+      Zh = Bh(14073),
+      Rh = Bh(14111),
+      nh = Bh(14052);
+    nh.registerSerializer("schema", Zh.oq), nh.registerSerializer("none", Rh.NoneSerializer), bh.Client = xh.Client, bh.MatchMakeError = xh.MatchMakeError, Object.defineProperty(bh, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return Sk.ErrorCode
+        return Vh.ErrorCode
       }
-    }), Object.defineProperty(ek, "Protocol", {
+    }), Object.defineProperty(bh, "Protocol", {
       enumerable: !0,
       get: function() {
-        return Sk.Protocol
+        return Vh.Protocol
       }
-    }), ek.lK = Tk.lK, ek.Auth = wk.Auth, ek.ServerError = ik.ServerError, ek.uE = Gk.uE, ek.getStateCallbacks = Gk.getStateCallbacks, ek.registerSerializer = Yk.registerSerializer
+    }), bh.rH = kh.rH, bh.Auth = Oh.Auth, bh.ServerError = vh.ServerError, bh.oq = Zh.oq, bh.getStateCallbacks = Zh.getStateCallbacks, bh.registerSerializer = nh.registerSerializer
   },
-  14141: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = kk => null !== kk && "object" === typeof kk && kk.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  13990: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = hh => null !== hh && "object" === typeof hh && hh.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  14257: (kk, ek) => {
-    ek.NoneSerializer = class {
-      setState(kk) {}
+  14111: (hh, bh) => {
+    bh.NoneSerializer = class {
+      setState(hh) {}
       getState() {
         return null
       }
-      patch(kk) {}
+      patch(hh) {}
       teardown() {}
-      handshake(kk) {}
+      handshake(hh) {}
     }
   },
-  14215: (kk, ek, Ck) => {
-    var Xk = Ck(14178);
-    ek.uE = class {
-      setState(kk, ek) {
-        this.Vd.decode(kk, ek)
+  14073: (hh, bh, Bh) => {
+    var xh = Bh(14028);
+    bh.oq = class {
+      setState(hh, bh) {
+        this.WW.decode(hh, bh)
       }
       getState() {
         return this.state
       }
-      patch(kk, ek) {
-        return this.Vd.decode(kk, ek)
+      patch(hh, bh) {
+        return this.WW.decode(hh, bh)
       }
       teardown() {
-        this.Vd.root.clearRefs()
+        this.WW.root.clearRefs()
       }
-      handshake(kk, ek) {
-        this.state ? (Xk.Reflection.decode(kk, ek), this.Vd = new Xk.Decoder(this.state)) : (this.Vd = Xk.Reflection.decode(kk, ek), this.state = this.Vd.state)
+      handshake(hh, bh) {
+        this.state ? (xh.Reflection.decode(hh, bh), this.WW = new xh.Decoder(this.state)) : (this.WW = xh.Reflection.decode(hh, bh), this.state = this.WW.state)
       }
-    }, ek.getStateCallbacks = function(kk) {
+    }, bh.getStateCallbacks = function(hh) {
       try {
-        return Xk.getDecoderStateCallbacks(kk.KJ.Vd)
-      } catch (ek) {
+        return xh.getDecoderStateCallbacks(hh.aK.WW)
+      } catch (bh) {
         return
       }
     }
   },
-  14198: (kk, ek) => {
-    const Ck = {};
-    ek.getSerializer = function(kk) {
-      const ek = Ck[kk];
-      if (!ek) throw new Error("missing serializer: " + kk);
-      return ek
-    }, ek.registerSerializer = function(kk, ek) {
-      Ck[kk] = ek
+  14052: (hh, bh) => {
+    const Bh = {};
+    bh.getSerializer = function(hh) {
+      const bh = Bh[hh];
+      if (!bh) throw new Error("missing serializer: " + hh);
+      return bh
+    }, bh.registerSerializer = function(hh, bh) {
+      Bh[hh] = bh
     }
   },
-  14176: (kk, ek, Ck) => {
-    var Xk = Ck(14156),
-      Sk = Ck(14178);
-    ek.H3TransportTransport = class {
-      constructor(kk) {
-        this.events = kk, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  14025: (hh, bh, Bh) => {
+    var xh = Bh(14001),
+      Vh = Bh(14028);
+    bh.H3TransportTransport = class {
+      constructor(hh) {
+        this.events = hh, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Ck = ek.fingerprint && {
+      connect(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const Bh = bh.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(ek.fingerprint).buffer
+            value: new Uint8Array(bh.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(kk, Ck), this.wt.ready.then((kk => {
-          console.log("WebTransport ready!", kk), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((kk => {
-            this.reader = kk.value.readable.getReader(), this.writer = kk.value.writable.getWriter(), this.sendSeatReservation(ek.room.roomId, ek.sessionId, ek.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((kk => {
-            console.error("failed to read incoming stream", kk), console.error("TODO: close the connection")
+        this.wt = new WebTransport(hh, Bh), this.wt.ready.then((hh => {
+          console.log("WebTransport ready!", hh), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((hh => {
+            this.reader = hh.value.readable.getReader(), this.writer = hh.value.writable.getWriter(), this.sendSeatReservation(bh.room.roomId, bh.sessionId, bh.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((hh => {
+            console.error("failed to read incoming stream", hh), console.error("TODO: close the connection")
           }))
-        })).catch((kk => {
-          console.log("WebTransport not ready!", kk), this._close()
-        })), this.wt.closed.then((kk => {
-          console.log("WebTransport closed w/ success", kk), this.events.onclose({
-            code: kk.closeCode,
-            reason: kk.reason
+        })).catch((hh => {
+          console.log("WebTransport not ready!", hh), this._close()
+        })), this.wt.closed.then((hh => {
+          console.log("WebTransport closed w/ success", hh), this.events.onclose({
+            code: hh.closeCode,
+            reason: hh.reason
           })
-        })).catch((kk => {
-          console.log("WebTransport closed w/ error", kk), this.events.onerror(kk), this.events.onclose({
-            code: kk.closeCode,
-            reason: kk.reason
+        })).catch((hh => {
+          console.log("WebTransport closed w/ error", hh), this.events.onerror(hh), this.events.onclose({
+            code: hh.closeCode,
+            reason: hh.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(kk) {
-        const ek = Sk.encode.number(this.lengthPrefixBuffer, kk.length, {
+      send(hh) {
+        const bh = Vh.encode.number(this.lengthPrefixBuffer, hh.length, {
             offset: 0
           }),
-          Ck = new Uint8Array(ek + kk.length);
-        Ck.set(this.lengthPrefixBuffer.subarray(0, ek), 0), Ck.set(kk, ek), this.writer.write(Ck)
+          Bh = new Uint8Array(bh + hh.length);
+        Bh.set(this.lengthPrefixBuffer.subarray(0, bh), 0), Bh.set(hh, bh), this.writer.write(Bh)
       }
-      sendUnreliable(kk) {
-        const ek = Sk.encode.number(this.lengthPrefixBuffer, kk.length, {
+      sendUnreliable(hh) {
+        const bh = Vh.encode.number(this.lengthPrefixBuffer, hh.length, {
             offset: 0
           }),
-          Ck = new Uint8Array(ek + kk.length);
-        Ck.set(this.lengthPrefixBuffer.subarray(0, ek), 0), Ck.set(kk, ek), this.unreliableWriter.write(Ck)
+          Bh = new Uint8Array(bh + hh.length);
+        Bh.set(this.lengthPrefixBuffer.subarray(0, bh), 0), Bh.set(hh, bh), this.unreliableWriter.write(Bh)
       }
-      close(kk, ek) {
+      close(hh, bh) {
         try {
           this.wt.close({
-            closeCode: kk,
-            reason: ek
+            closeCode: hh,
+            reason: bh
           })
-        } catch (Ck) {
-          console.error(Ck)
+        } catch (Bh) {
+          console.error(Bh)
         }
       }
       readIncomingData() {
-        return Xk.__awaiter(this, void 0, void 0, (function*() {
-          let kk;
+        return xh.__awaiter(this, void 0, void 0, (function*() {
+          let hh;
           for (; this.isOpen;) {
             try {
-              kk = yield this.reader.read();
-              const ek = kk.value,
-                Ck = {
+              hh = yield this.reader.read();
+              const bh = hh.value,
+                Bh = {
                   offset: 0
                 };
               do {
-                const kk = Sk.decode.number(ek, Ck);
+                const hh = Vh.decode.number(bh, Bh);
                 this.events.onmessage({
-                  data: ek.subarray(Ck.offset, Ck.offset + kk)
-                }), Ck.offset += kk
-              } while (Ck.offset < ek.length)
-            } catch (ek) {
-              -1 === ek.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", ek);
+                  data: bh.subarray(Bh.offset, Bh.offset + hh)
+                }), Bh.offset += hh
+              } while (Bh.offset < bh.length)
+            } catch (bh) {
+              -1 === bh.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", bh);
               break
             }
-            if (kk.done) break
+            if (hh.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return Xk.__awaiter(this, void 0, void 0, (function*() {
-          let kk;
+        return xh.__awaiter(this, void 0, void 0, (function*() {
+          let hh;
           for (; this.isOpen;) {
             try {
-              kk = yield this.unreliableReader.read();
-              const ek = kk.value,
-                Ck = {
+              hh = yield this.unreliableReader.read();
+              const bh = hh.value,
+                Bh = {
                   offset: 0
                 };
               do {
-                const kk = Sk.decode.number(ek, Ck);
+                const hh = Vh.decode.number(bh, Bh);
                 this.events.onmessage({
-                  data: ek.subarray(Ck.offset, Ck.offset + kk)
-                }), Ck.offset += kk
-              } while (Ck.offset < ek.length)
-            } catch (ek) {
-              -1 === ek.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", ek);
+                  data: bh.subarray(Bh.offset, Bh.offset + hh)
+                }), Bh.offset += hh
+              } while (Bh.offset < bh.length)
+            } catch (bh) {
+              -1 === bh.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", bh);
               break
             }
-            if (kk.done) break
+            if (hh.done) break
           }
         }))
       }
-      sendSeatReservation(kk, ek, Ck) {
-        const Xk = {
+      sendSeatReservation(hh, bh, Bh) {
+        const xh = {
             offset: 0
           },
-          Tk = [];
-        Sk.encode.string(Tk, kk, Xk), Sk.encode.string(Tk, ek, Xk), Ck && Sk.encode.string(Tk, Ck, Xk), this.writer.write(new Uint8Array(Tk).buffer)
+          kh = [];
+        Vh.encode.string(kh, hh, xh), Vh.encode.string(kh, bh, xh), Bh && Vh.encode.string(kh, Bh, xh), this.writer.write(new Uint8Array(kh).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  14181: (kk, ek, Ck) => {
-    var Xk = Ck(14189);
-    const Sk = globalThis.WebSocket || Xk;
-    ek.WebSocketTransport = class {
-      constructor(kk) {
-        this.events = kk
+  14037: (hh, bh, Bh) => {
+    var xh = Bh(14040);
+    const Vh = globalThis.WebSocket || xh;
+    bh.WebSocketTransport = class {
+      constructor(hh) {
+        this.events = hh
       }
-      send(kk) {
-        this.ws.send(kk)
+      send(hh) {
+        this.ws.send(hh)
       }
-      sendUnreliable(kk) {
+      sendUnreliable(hh) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(kk, ek) {
+      connect(hh, bh) {
         try {
-          this.ws = new Sk(kk, {
-            headers: ek,
+          this.ws = new Vh(hh, {
+            headers: bh,
             protocols: this.protocols
           })
-        } catch (Ck) {
-          this.ws = new Sk(kk, this.protocols)
+        } catch (Bh) {
+          this.ws = new Vh(hh, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(kk, ek) {
-        this.ws.close(kk, ek)
+      close(hh, bh) {
+        this.ws.close(hh, bh)
       }
       get isOpen() {
-        return this.ws.readyState === Sk.OPEN
+        return this.ws.readyState === Vh.OPEN
       }
     }
   },
-  14189: kk => {
-    kk.exports = function() {
+  14040: hh => {
+    hh.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  14228: (kk, ek, Ck) => {
-    function Xk(kk, ek) {
-      ek.headers = kk.headers || {}, ek.statusMessage = kk.statusText, ek.statusCode = kk.status, ek.data = kk.response
+  14081: (hh, bh, Bh) => {
+    function xh(hh, bh) {
+      bh.headers = hh.headers || {}, bh.statusMessage = hh.statusText, bh.statusCode = hh.status, bh.data = hh.response
     }
 
-    function Sk(kk, ek, Ck) {
-      return new Promise((function(Sk, Tk) {
-        Ck = Ck || {};
-        var wk, ik, Gk, Vk = new XMLHttpRequest,
-          Yk = Ck.body,
-          dk = Ck.headers || {};
-        for (wk in Ck.timeout && (Vk.timeout = Ck.timeout), Vk.ontimeout = Vk.onerror = function(kk) {
-            kk.timeout = "timeout" == kk.type, Tk(kk)
-          }, Vk.onabort = function(kk) {
-            kk.aborted = !0, Tk(kk)
-          }, Vk.open(kk, ek.href || ek), Vk.onload = function() {
-            for (Gk = Vk.getAllResponseHeaders().trim().split(/[\r\n]+/), Xk(Vk, Vk); ik = Gk.shift();) ik = ik.split(": "), Vk.headers[ik.shift().toLowerCase()] = ik.join(": ");
-            if ((ik = Vk.headers["content-type"]) && ~ik.indexOf("application/json")) try {
-              Vk.data = JSON.parse(Vk.data, Ck.reviver)
-            } catch (kk) {
-              return Xk(Vk, kk), Tk(kk)
-            }(Vk.status >= 400 ? Tk : Sk)(Vk)
-          }, typeof FormData < "u" && Yk instanceof FormData || Yk && "object" == typeof Yk && (dk["content-type"] = "application/json", Yk = JSON.stringify(Yk)), Vk.withCredentials = !!Ck.withCredentials, dk) Vk.setRequestHeader(wk, dk[wk]);
-        Vk.send(Yk), Ck.signal && Ck.signal.addEventListener("abort", (function() {
-          Vk.abort()
+    function Vh(hh, bh, Bh) {
+      return new Promise((function(Vh, kh) {
+        Bh = Bh || {};
+        var Oh, vh, Zh, Rh = new XMLHttpRequest,
+          nh = Bh.body,
+          oh = Bh.headers || {};
+        for (Oh in Bh.timeout && (Rh.timeout = Bh.timeout), Rh.ontimeout = Rh.onerror = function(hh) {
+            hh.timeout = "timeout" == hh.type, kh(hh)
+          }, Rh.onabort = function(hh) {
+            hh.aborted = !0, kh(hh)
+          }, Rh.open(hh, bh.href || bh), Rh.onload = function() {
+            for (Zh = Rh.getAllResponseHeaders().trim().split(/[\r\n]+/), xh(Rh, Rh); vh = Zh.shift();) vh = vh.split(": "), Rh.headers[vh.shift().toLowerCase()] = vh.join(": ");
+            if ((vh = Rh.headers["content-type"]) && ~vh.indexOf("application/json")) try {
+              Rh.data = JSON.parse(Rh.data, Bh.reviver)
+            } catch (hh) {
+              return xh(Rh, hh), kh(hh)
+            }(Rh.status >= 400 ? kh : Vh)(Rh)
+          }, typeof FormData < "u" && nh instanceof FormData || nh && "object" == typeof nh && (oh["content-type"] = "application/json", nh = JSON.stringify(nh)), Rh.withCredentials = !!Bh.withCredentials, oh) Rh.setRequestHeader(Oh, oh[Oh]);
+        Rh.send(nh), Bh.signal && Bh.signal.addEventListener("abort", (function() {
+          Rh.abort()
         }))
       }))
     }
-    Ck.r(ek), Ck.d(ek, {
-      del: () => Gk,
-      get: () => Tk,
-      patch: () => ik,
-      post: () => wk,
-      put: () => Vk,
-      send: () => Sk
+    Bh.r(bh), Bh.d(bh, {
+      del: () => Zh,
+      get: () => kh,
+      patch: () => vh,
+      post: () => Oh,
+      put: () => Rh,
+      send: () => Vh
     });
-    var Tk = Sk.bind(Sk, "GET"),
-      wk = Sk.bind(Sk, "POST"),
-      ik = Sk.bind(Sk, "PATCH"),
-      Gk = Sk.bind(Sk, "DELETE"),
-      Vk = Sk.bind(Sk, "PUT")
+    var kh = Vh.bind(Vh, "GET"),
+      Oh = Vh.bind(Vh, "POST"),
+      vh = Vh.bind(Vh, "PATCH"),
+      Zh = Vh.bind(Vh, "DELETE"),
+      Rh = Vh.bind(Vh, "PUT")
   },
-  14222: (kk, ek, Ck) => {
-    var Xk, Sk, Tk;
-    Ck.r(ek), Ck.d(ek, {
-      ALWAYS: () => me,
-      C1: () => Uk,
-      DECIMAL_FIT: () => ge,
-      DECIMAL_ROUND: () => Oe,
-      Decoder: () => Ge,
-      Encoder: () => He,
-      FLOAT32_OPTIONS: () => Ke,
-      NEVER: () => ve,
-      Packr: () => je,
-      RESERVE_START_SPACE: () => Fe,
-      RESET_BUFFER_MODE: () => Be,
-      REUSE_BUFFER_MODE: () => Ne,
-      Unpackr: () => Zk,
-      addExtension: () => Ee,
-      clearSource: () => we,
-      decode: () => ue,
-      decodeIter: () => kC,
-      encode: () => We,
-      encodeIter: () => eC,
-      isNativeAccelerationEnabled: () => sk,
-      mapsAsObjects: () => XC,
-      pack: () => te,
-      roundFloat32: () => Ae,
-      unpack: () => Ye,
-      unpackMultiple: () => de,
-      useRecords: () => CC
+  14075: (hh, bh, Bh) => {
+    var xh, Vh, kh;
+    Bh.r(bh), Bh.d(bh, {
+      ALWAYS: () => Pb,
+      C1: () => lh,
+      DECIMAL_FIT: () => Ub,
+      DECIMAL_ROUND: () => rb,
+      Decoder: () => Zb,
+      Encoder: () => Gb,
+      FLOAT32_OPTIONS: () => Tb,
+      NEVER: () => yb,
+      Packr: () => Nb,
+      RESERVE_START_SPACE: () => Eb,
+      RESET_BUFFER_MODE: () => Mb,
+      REUSE_BUFFER_MODE: () => Ab,
+      Unpackr: () => ph,
+      addExtension: () => zb,
+      clearSource: () => Ob,
+      decode: () => Wb,
+      decodeIter: () => ub,
+      encode: () => eb,
+      encodeIter: () => hB,
+      isNativeAccelerationEnabled: () => ch,
+      mapsAsObjects: () => BB,
+      pack: () => jb,
+      roundFloat32: () => mb,
+      unpack: () => nb,
+      unpackMultiple: () => ob,
+      useRecords: () => bB
     });
     try {
-      Xk = new TextDecoder
-    } catch (SC) {}
-    var wk = 0;
-    const ik = [];
-    var Gk, Vk, Yk, dk, uk, Kk = ik,
-      Qk = 0,
-      Jk = {},
-      Pk = 0,
-      xk = 0,
-      ck = [],
-      Ak = {
+      xh = new TextDecoder
+    } catch (xB) {}
+    var Oh = 0;
+    const vh = [];
+    var Zh, Rh, nh, oh, Wh, Th = vh,
+      Hh = 0,
+      th = {},
+      fh = 0,
+      Xh = 0,
+      Kh = [],
+      mh = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class yk {}
-    const Uk = new yk;
-    Uk.name = "MessagePack 0xC1";
-    var Rk, lk, pk, nk = !1,
-      fk = 2;
+    class wh {}
+    const lh = new wh;
+    lh.name = "MessagePack 0xC1";
+    var Ch, ih, Yh, Qh = !1,
+      Lh = 2;
     try {
       new Function("")
-    } catch (SC) {
-      fk = 1 / 0
+    } catch (xB) {
+      Lh = 1 / 0
     }
-    class Zk {
-      constructor(kk) {
-        kk && (!1 === kk.useRecords && void 0 === kk.mapsAsObjects && (kk.mapsAsObjects = !0), kk.sequential && !1 !== kk.trusted && (kk.trusted = !0, kk.structures || 0 == kk.useRecords || (kk.structures = [], kk.maxSharedStructures || (kk.maxSharedStructures = 0))), kk.structures ? kk.structures.sharedLength = kk.structures.length : kk.getStructures && ((kk.structures = []).uninitialized = !0, kk.structures.sharedLength = 0), kk.int64AsNumber && (kk.int64AsType = "number")), Object.assign(this, kk)
+    class ph {
+      constructor(hh) {
+        hh && (!1 === hh.useRecords && void 0 === hh.mapsAsObjects && (hh.mapsAsObjects = !0), hh.sequential && !1 !== hh.trusted && (hh.trusted = !0, hh.structures || 0 == hh.useRecords || (hh.structures = [], hh.maxSharedStructures || (hh.maxSharedStructures = 0))), hh.structures ? hh.structures.sharedLength = hh.structures.length : hh.getStructures && ((hh.structures = []).uninitialized = !0, hh.structures.sharedLength = 0), hh.int64AsNumber && (hh.int64AsType = "number")), Object.assign(this, hh)
       }
-      unpack(kk, ek) {
-        if (Sk) return Te((() => (we(), this ? this.unpack(kk, ek) : Zk.prototype.unpack.call(Ak, kk, ek))));
-        kk.buffer || kk.constructor !== ArrayBuffer || (kk = "undefined" !== typeof Buffer ? Buffer.from(kk) : new Uint8Array(kk)), "object" === typeof ek ? (Tk = ek.end || kk.length, wk = ek.start || 0) : (wk = 0, Tk = ek > -1 ? ek : kk.length), Qk = 0, xk = 0, Vk = null, Kk = ik, Yk = null, Sk = kk;
+      unpack(hh, bh) {
+        if (Vh) return kb((() => (Ob(), this ? this.unpack(hh, bh) : ph.prototype.unpack.call(mh, hh, bh))));
+        hh.buffer || hh.constructor !== ArrayBuffer || (hh = "undefined" !== typeof Buffer ? Buffer.from(hh) : new Uint8Array(hh)), "object" === typeof bh ? (kh = bh.end || hh.length, Oh = bh.start || 0) : (Oh = 0, kh = bh > -1 ? bh : hh.length), Hh = 0, Xh = 0, Rh = null, Th = vh, nh = null, Vh = hh;
         try {
-          uk = kk.dataView || (kk.dataView = new DataView(kk.buffer, kk.byteOffset, kk.byteLength))
-        } catch (SC) {
-          if (Sk = null, kk instanceof Uint8Array) throw SC;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (kk && "object" == typeof kk ? kk.constructor.name : typeof kk))
+          Wh = hh.dataView || (hh.dataView = new DataView(hh.buffer, hh.byteOffset, hh.byteLength))
+        } catch (xB) {
+          if (Vh = null, hh instanceof Uint8Array) throw xB;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (hh && "object" == typeof hh ? hh.constructor.name : typeof hh))
         }
-        if (this instanceof Zk) {
-          if (Jk = this, this.structures) return Gk = this.structures, ak(ek);
-          (!Gk || Gk.length > 0) && (Gk = [])
-        } else Jk = Ak, (!Gk || Gk.length > 0) && (Gk = []);
-        return ak(ek)
+        if (this instanceof ph) {
+          if (th = this, this.structures) return Zh = this.structures, dh(bh);
+          (!Zh || Zh.length > 0) && (Zh = [])
+        } else th = mh, (!Zh || Zh.length > 0) && (Zh = []);
+        return dh(bh)
       }
-      unpackMultiple(kk, ek) {
-        let Ck, Xk = 0;
+      unpackMultiple(hh, bh) {
+        let Bh, xh = 0;
         try {
-          nk = !0;
-          let Sk = kk.length,
-            Tk = this ? this.unpack(kk, Sk) : Ve.unpack(kk, Sk);
-          if (!ek) {
-            for (Ck = [Tk]; wk < Sk;) Xk = wk, Ck.push(ak());
-            return Ck
+          Qh = !0;
+          let Vh = hh.length,
+            kh = this ? this.unpack(hh, Vh) : Rb.unpack(hh, Vh);
+          if (!bh) {
+            for (Bh = [kh]; Oh < Vh;) xh = Oh, Bh.push(dh());
+            return Bh
           }
-          if (!1 === ek(Tk, Xk, wk)) return;
-          for (; wk < Sk;)
-            if (Xk = wk, !1 === ek(ak(), Xk, wk)) return
-        } catch (SC) {
-          throw SC.lastPosition = Xk, SC.values = Ck, SC
+          if (!1 === bh(kh, xh, Oh)) return;
+          for (; Oh < Vh;)
+            if (xh = Oh, !1 === bh(dh(), xh, Oh)) return
+        } catch (xB) {
+          throw xB.lastPosition = xh, xB.values = Bh, xB
         } finally {
-          nk = !1, we()
+          Qh = !1, Ob()
         }
       }
-      _mergeStructures(kk, ek) {
-        lk && (kk = lk.call(this, kk)), kk = kk || [], Object.isFrozen(kk) && (kk = kk.map((kk => kk.slice(0))));
-        for (let Ck = 0, Xk = kk.length; Ck < Xk; Ck++) {
-          let ek = kk[Ck];
-          ek && (ek.isShared = !0, Ck >= 32 && (ek.highByte = Ck - 32 >> 5))
+      _mergeStructures(hh, bh) {
+        ih && (hh = ih.call(this, hh)), hh = hh || [], Object.isFrozen(hh) && (hh = hh.map((hh => hh.slice(0))));
+        for (let Bh = 0, xh = hh.length; Bh < xh; Bh++) {
+          let bh = hh[Bh];
+          bh && (bh.isShared = !0, Bh >= 32 && (bh.highByte = Bh - 32 >> 5))
         }
-        kk.sharedLength = kk.length;
-        for (let Ck in ek || [])
-          if (Ck >= 0) {
-            let Xk = kk[Ck],
-              Sk = ek[Ck];
-            Sk && (Xk && ((kk.restoreStructures || (kk.restoreStructures = []))[Ck] = Xk), kk[Ck] = Sk)
-          } return this.structures = kk
+        hh.sharedLength = hh.length;
+        for (let Bh in bh || [])
+          if (Bh >= 0) {
+            let xh = hh[Bh],
+              Vh = bh[Bh];
+            Vh && (xh && ((hh.restoreStructures || (hh.restoreStructures = []))[Bh] = xh), hh[Bh] = Vh)
+          } return this.structures = hh
       }
-      decode(kk, ek) {
-        return this.unpack(kk, ek)
+      decode(hh, bh) {
+        return this.unpack(hh, bh)
       }
     }
 
-    function ak(kk) {
+    function dh(hh) {
       try {
-        if (!Jk.trusted && !nk) {
-          let kk = Gk.sharedLength || 0;
-          kk < Gk.length && (Gk.length = kk)
+        if (!th.trusted && !Qh) {
+          let hh = Zh.sharedLength || 0;
+          hh < Zh.length && (Zh.length = hh)
         }
-        let ek;
-        if (Jk.randomAccessStructure && Sk[wk] < 64 && Sk[wk] >= 32 && Rk ? (ek = Rk(Sk, wk, Tk, Jk), Sk = null, kk && kk.lazy || !ek || (ek = ek.toJSON()), wk = Tk) : ek = bk(), Yk && (wk = Yk.postBundlePosition, Yk = null), nk && (Gk.restoreStructures = null), wk == Tk) Gk && Gk.restoreStructures && qk(), Gk = null, Sk = null, dk && (dk = null);
+        let bh;
+        if (th.randomAccessStructure && Vh[Oh] < 64 && Vh[Oh] >= 32 && Ch ? (bh = Ch(Vh, Oh, kh, th), Vh = null, hh && hh.lazy || !bh || (bh = bh.toJSON()), Oh = kh) : bh = Jh(), nh && (Oh = nh.postBundlePosition, nh = null), Qh && (Zh.restoreStructures = null), Oh == kh) Zh && Zh.restoreStructures && Ih(), Zh = null, Vh = null, oh && (oh = null);
         else {
-          if (wk > Tk) throw new Error("Unexpected end of MessagePack data");
-          if (!nk) {
-            let kk;
+          if (Oh > kh) throw new Error("Unexpected end of MessagePack data");
+          if (!Qh) {
+            let hh;
             try {
-              kk = JSON.stringify(ek, ((kk, ek) => "bigint" === typeof ek ? `${ek}n` : ek)).slice(0, 100)
-            } catch (SC) {
-              kk = "(JSON view not available " + SC + ")"
+              hh = JSON.stringify(bh, ((hh, bh) => "bigint" === typeof bh ? `${bh}n` : bh)).slice(0, 100)
+            } catch (xB) {
+              hh = "(JSON view not available " + xB + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + kk)
+            throw new Error("Data read, but end of buffer not reached " + hh)
           }
         }
-        return ek
-      } catch (SC) {
-        throw Gk && Gk.restoreStructures && qk(), we(), (SC instanceof RangeError || SC.message.startsWith("Unexpected end of buffer") || wk > Tk) && (SC.incomplete = !0), SC
+        return bh
+      } catch (xB) {
+        throw Zh && Zh.restoreStructures && Ih(), Ob(), (xB instanceof RangeError || xB.message.startsWith("Unexpected end of buffer") || Oh > kh) && (xB.incomplete = !0), xB
       }
     }
 
-    function qk() {
-      for (let kk in Gk.restoreStructures) Gk[kk] = Gk.restoreStructures[kk];
-      Gk.restoreStructures = null
+    function Ih() {
+      for (let hh in Zh.restoreStructures) Zh[hh] = Zh.restoreStructures[hh];
+      Zh.restoreStructures = null
     }
 
-    function bk() {
-      let kk = Sk[wk++];
-      if (kk < 160) {
-        if (kk < 128) {
-          if (kk < 64) return kk;
+    function Jh() {
+      let hh = Vh[Oh++];
+      if (hh < 160) {
+        if (hh < 128) {
+          if (hh < 64) return hh;
           {
-            let ek = Gk[63 & kk] || Jk.getStructures && Lk()[63 & kk];
-            return ek ? (ek.read || (ek.read = Mk(ek, 63 & kk)), ek.read()) : kk
+            let bh = Zh[63 & hh] || th.getStructures && gh()[63 & hh];
+            return bh ? (bh.read || (bh.read = ah(bh, 63 & hh)), bh.read()) : hh
           }
         }
-        if (kk < 144) {
-          if (kk -= 128, Jk.mapsAsObjects) {
-            let ek = {};
-            for (let Ck = 0; Ck < kk; Ck++) {
-              let kk = Fk();
-              "__proto__" === kk && (kk = "__proto_"), ek[kk] = bk()
+        if (hh < 144) {
+          if (hh -= 128, th.mapsAsObjects) {
+            let bh = {};
+            for (let Bh = 0; Bh < hh; Bh++) {
+              let hh = Eh();
+              "__proto__" === hh && (hh = "__proto_"), bh[hh] = Jh()
             }
-            return ek
+            return bh
           } {
-            let ek = new Map;
-            for (let Ck = 0; Ck < kk; Ck++) ek.set(bk(), bk());
-            return ek
+            let bh = new Map;
+            for (let Bh = 0; Bh < hh; Bh++) bh.set(Jh(), Jh());
+            return bh
           }
         } {
-          kk -= 144;
-          let ek = new Array(kk);
-          for (let Ck = 0; Ck < kk; Ck++) ek[Ck] = bk();
-          return Jk.freezeData ? Object.freeze(ek) : ek
+          hh -= 144;
+          let bh = new Array(hh);
+          for (let Bh = 0; Bh < hh; Bh++) bh[Bh] = Jh();
+          return th.freezeData ? Object.freeze(bh) : bh
         }
       }
-      if (kk < 192) {
-        let ek = kk - 160;
-        if (xk >= wk) return Vk.slice(wk - Pk, (wk += ek) - Pk);
-        if (0 == xk && Tk < 140) {
-          let kk = ek < 16 ? mk(ek) : vk(ek);
-          if (null != kk) return kk
+      if (hh < 192) {
+        let bh = hh - 160;
+        if (Xh >= Oh) return Rh.slice(Oh - fh, (Oh += bh) - fh);
+        if (0 == Xh && kh < 140) {
+          let hh = bh < 16 ? Ph(bh) : yh(bh);
+          if (null != hh) return hh
         }
-        return zk(ek)
+        return Fh(bh)
       } {
-        let ek;
-        switch (kk) {
+        let bh;
+        switch (hh) {
           case 192:
             return null;
           case 193:
-            return Yk ? (ek = bk(), ek > 0 ? Yk[1].slice(Yk.position1, Yk.position1 += ek) : Yk[0].slice(Yk.position0, Yk.position0 -= ek)) : Uk;
+            return nh ? (bh = Jh(), bh > 0 ? nh[1].slice(nh.position1, nh.position1 += bh) : nh[0].slice(nh.position0, nh.position0 -= bh)) : lh;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (ek = Sk[wk++], void 0 === ek) throw new Error("Unexpected end of buffer");
-            return gk(ek);
+            if (bh = Vh[Oh++], void 0 === bh) throw new Error("Unexpected end of buffer");
+            return Uh(bh);
           case 197:
-            return ek = uk.getUint16(wk), wk += 2, gk(ek);
+            return bh = Wh.getUint16(Oh), Oh += 2, Uh(bh);
           case 198:
-            return ek = uk.getUint32(wk), wk += 4, gk(ek);
+            return bh = Wh.getUint32(Oh), Oh += 4, Uh(bh);
           case 199:
-            return Nk(Sk[wk++]);
+            return Ah(Vh[Oh++]);
           case 200:
-            return ek = uk.getUint16(wk), wk += 2, Nk(ek);
+            return bh = Wh.getUint16(Oh), Oh += 2, Ah(bh);
           case 201:
-            return ek = uk.getUint32(wk), wk += 4, Nk(ek);
+            return bh = Wh.getUint32(Oh), Oh += 4, Ah(bh);
           case 202:
-            if (ek = uk.getFloat32(wk), Jk.useFloat32 > 2) {
-              let kk = ie[(127 & Sk[wk]) << 1 | Sk[wk + 1] >> 7];
-              return wk += 4, (kk * ek + (ek > 0 ? .5 : -.5) | 0) / kk
+            if (bh = Wh.getFloat32(Oh), th.useFloat32 > 2) {
+              let hh = vb[(127 & Vh[Oh]) << 1 | Vh[Oh + 1] >> 7];
+              return Oh += 4, (hh * bh + (bh > 0 ? .5 : -.5) | 0) / hh
             }
-            return wk += 4, ek;
+            return Oh += 4, bh;
           case 203:
-            return ek = uk.getFloat64(wk), wk += 8, ek;
+            return bh = Wh.getFloat64(Oh), Oh += 8, bh;
           case 204:
-            return Sk[wk++];
+            return Vh[Oh++];
           case 205:
-            return ek = uk.getUint16(wk), wk += 2, ek;
+            return bh = Wh.getUint16(Oh), Oh += 2, bh;
           case 206:
-            return ek = uk.getUint32(wk), wk += 4, ek;
+            return bh = Wh.getUint32(Oh), Oh += 4, bh;
           case 207:
-            return "number" === Jk.int64AsType ? (ek = 4294967296 * uk.getUint32(wk), ek += uk.getUint32(wk + 4)) : "string" === Jk.int64AsType ? ek = uk.getBigUint64(wk).toString() : "auto" === Jk.int64AsType ? (ek = uk.getBigUint64(wk), ek <= BigInt(2) << BigInt(52) && (ek = Number(ek))) : ek = uk.getBigUint64(wk), wk += 8, ek;
+            return "number" === th.int64AsType ? (bh = 4294967296 * Wh.getUint32(Oh), bh += Wh.getUint32(Oh + 4)) : "string" === th.int64AsType ? bh = Wh.getBigUint64(Oh).toString() : "auto" === th.int64AsType ? (bh = Wh.getBigUint64(Oh), bh <= BigInt(2) << BigInt(52) && (bh = Number(bh))) : bh = Wh.getBigUint64(Oh), Oh += 8, bh;
           case 208:
-            return uk.getInt8(wk++);
+            return Wh.getInt8(Oh++);
           case 209:
-            return ek = uk.getInt16(wk), wk += 2, ek;
+            return bh = Wh.getInt16(Oh), Oh += 2, bh;
           case 210:
-            return ek = uk.getInt32(wk), wk += 4, ek;
+            return bh = Wh.getInt32(Oh), Oh += 4, bh;
           case 211:
-            return "number" === Jk.int64AsType ? (ek = 4294967296 * uk.getInt32(wk), ek += uk.getUint32(wk + 4)) : "string" === Jk.int64AsType ? ek = uk.getBigInt64(wk).toString() : "auto" === Jk.int64AsType ? (ek = uk.getBigInt64(wk), ek >= BigInt(-2) << BigInt(52) && ek <= BigInt(2) << BigInt(52) && (ek = Number(ek))) : ek = uk.getBigInt64(wk), wk += 8, ek;
+            return "number" === th.int64AsType ? (bh = 4294967296 * Wh.getInt32(Oh), bh += Wh.getUint32(Oh + 4)) : "string" === th.int64AsType ? bh = Wh.getBigInt64(Oh).toString() : "auto" === th.int64AsType ? (bh = Wh.getBigInt64(Oh), bh >= BigInt(-2) << BigInt(52) && bh <= BigInt(2) << BigInt(52) && (bh = Number(bh))) : bh = Wh.getBigInt64(Oh), Oh += 8, bh;
           case 212:
-            if (ek = Sk[wk++], 114 == ek) return ee(63 & Sk[wk++]);
+            if (bh = Vh[Oh++], 114 == bh) return hb(63 & Vh[Oh++]);
             {
-              let kk = ck[ek];
-              if (kk) return kk.read ? (wk++, kk.read(bk())) : kk.noBuffer ? (wk++, kk()) : kk(Sk.subarray(wk, ++wk));
-              throw new Error("Unknown extension " + ek)
+              let hh = Kh[bh];
+              if (hh) return hh.read ? (Oh++, hh.read(Jh())) : hh.noBuffer ? (Oh++, hh()) : hh(Vh.subarray(Oh, ++Oh));
+              throw new Error("Unknown extension " + bh)
             }
           case 213:
-            return ek = Sk[wk], 114 == ek ? (wk++, ee(63 & Sk[wk++], Sk[wk++])) : Nk(2);
+            return bh = Vh[Oh], 114 == bh ? (Oh++, hb(63 & Vh[Oh++], Vh[Oh++])) : Ah(2);
           case 214:
-            return Nk(4);
+            return Ah(4);
           case 215:
-            return Nk(8);
+            return Ah(8);
           case 216:
-            return Nk(16);
+            return Ah(16);
           case 217:
-            return ek = Sk[wk++], xk >= wk ? Vk.slice(wk - Pk, (wk += ek) - Pk) : hk(ek);
+            return bh = Vh[Oh++], Xh >= Oh ? Rh.slice(Oh - fh, (Oh += bh) - fh) : sh(bh);
           case 218:
-            return ek = uk.getUint16(wk), xk >= (wk += 2) ? Vk.slice(wk - Pk, (wk += ek) - Pk) : Dk(ek);
+            return bh = Wh.getUint16(Oh), Xh >= (Oh += 2) ? Rh.slice(Oh - fh, (Oh += bh) - fh) : qh(bh);
           case 219:
-            return ek = uk.getUint32(wk), xk >= (wk += 4) ? Vk.slice(wk - Pk, (wk += ek) - Pk) : Ek(ek);
+            return bh = Wh.getUint32(Oh), Xh >= (Oh += 4) ? Rh.slice(Oh - fh, (Oh += bh) - fh) : zh(bh);
           case 220:
-            return ek = uk.getUint16(wk), wk += 2, tk(ek);
+            return bh = Wh.getUint16(Oh), Oh += 2, jh(bh);
           case 221:
-            return ek = uk.getUint32(wk), wk += 4, tk(ek);
+            return bh = Wh.getUint32(Oh), Oh += 4, jh(bh);
           case 222:
-            return ek = uk.getUint16(wk), wk += 2, Wk(ek);
+            return bh = Wh.getUint16(Oh), Oh += 2, eh(bh);
           case 223:
-            return ek = uk.getUint32(wk), wk += 4, Wk(ek);
+            return bh = Wh.getUint32(Oh), Oh += 4, eh(bh);
           default:
-            if (kk >= 224) return kk - 256;
-            if (void 0 === kk) {
-              let kk = new Error("Unexpected end of MessagePack data");
-              throw kk.incomplete = !0, kk
+            if (hh >= 224) return hh - 256;
+            if (void 0 === hh) {
+              let hh = new Error("Unexpected end of MessagePack data");
+              throw hh.incomplete = !0, hh
             }
-            throw new Error("Unknown MessagePack token " + kk)
+            throw new Error("Unknown MessagePack token " + hh)
         }
       }
     }
-    const rk = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const Sh = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function Mk(kk, ek) {
-      function Ck() {
-        if (Ck.count++ > fk) {
-          let Ck = kk.read = new Function("r", "return function(){return " + (Jk.freezeData ? "Object.freeze" : "") + "({" + kk.map((kk => "__proto__" === kk ? "__proto_:r()" : rk.test(kk) ? kk + ":r()" : "[" + JSON.stringify(kk) + "]:r()")).join(",") + "})}")(bk);
-          return 0 === kk.highByte && (kk.read = jk(ek, kk.read)), Ck()
+    function ah(hh, bh) {
+      function Bh() {
+        if (Bh.count++ > Lh) {
+          let Bh = hh.read = new Function("r", "return function(){return " + (th.freezeData ? "Object.freeze" : "") + "({" + hh.map((hh => "__proto__" === hh ? "__proto_:r()" : Sh.test(hh) ? hh + ":r()" : "[" + JSON.stringify(hh) + "]:r()")).join(",") + "})}")(Jh);
+          return 0 === hh.highByte && (hh.read = Nh(bh, hh.read)), Bh()
         }
-        let Xk = {};
-        for (let ek = 0, Ck = kk.length; ek < Ck; ek++) {
-          let Ck = kk[ek];
-          "__proto__" === Ck && (Ck = "__proto_"), Xk[Ck] = bk()
+        let xh = {};
+        for (let bh = 0, Bh = hh.length; bh < Bh; bh++) {
+          let Bh = hh[bh];
+          "__proto__" === Bh && (Bh = "__proto_"), xh[Bh] = Jh()
         }
-        return Jk.freezeData ? Object.freeze(Xk) : Xk
+        return th.freezeData ? Object.freeze(xh) : xh
       }
-      return Ck.count = 0, 0 === kk.highByte ? jk(ek, Ck) : Ck
+      return Bh.count = 0, 0 === hh.highByte ? Nh(bh, Bh) : Bh
     }
-    const jk = (kk, ek) => function() {
-      let Ck = Sk[wk++];
-      if (0 === Ck) return ek();
-      let Xk = kk < 32 ? -(kk + (Ck << 5)) : kk + (Ck << 5),
-        Tk = Gk[Xk] || Lk()[Xk];
-      if (!Tk) throw new Error("Record id is not defined for " + Xk);
-      return Tk.read || (Tk.read = Mk(Tk, kk)), Tk.read()
+    const Nh = (hh, bh) => function() {
+      let Bh = Vh[Oh++];
+      if (0 === Bh) return bh();
+      let xh = hh < 32 ? -(hh + (Bh << 5)) : hh + (Bh << 5),
+        kh = Zh[xh] || gh()[xh];
+      if (!kh) throw new Error("Record id is not defined for " + xh);
+      return kh.read || (kh.read = ah(kh, hh)), kh.read()
     };
 
-    function Lk() {
-      let kk = Te((() => (Sk = null, Jk.getStructures())));
-      return Gk = Jk._mergeStructures(kk, Gk)
+    function gh() {
+      let hh = kb((() => (Vh = null, th.getStructures())));
+      return Zh = th._mergeStructures(hh, Zh)
     }
-    var zk = Ik,
-      hk = Ik,
-      Dk = Ik,
-      Ek = Ik;
-    let sk = !1;
+    var Fh = Dh,
+      sh = Dh,
+      qh = Dh,
+      zh = Dh;
+    let ch = !1;
 
-    function Ik(kk) {
-      let ek;
-      if (kk < 16 && (ek = mk(kk))) return ek;
-      if (kk > 64 && Xk) return Xk.decode(Sk.subarray(wk, wk += kk));
-      const Ck = wk + kk,
-        Tk = [];
-      for (ek = ""; wk < Ck;) {
-        const kk = Sk[wk++];
-        if (0 === (128 & kk)) Tk.push(kk);
-        else if (192 === (224 & kk)) {
-          const ek = 63 & Sk[wk++];
-          Tk.push((31 & kk) << 6 | ek)
-        } else if (224 === (240 & kk)) {
-          const ek = 63 & Sk[wk++],
-            Ck = 63 & Sk[wk++];
-          Tk.push((31 & kk) << 12 | ek << 6 | Ck)
-        } else if (240 === (248 & kk)) {
-          let ek = (7 & kk) << 18 | (63 & Sk[wk++]) << 12 | (63 & Sk[wk++]) << 6 | 63 & Sk[wk++];
-          ek > 65535 && (ek -= 65536, Tk.push(ek >>> 10 & 1023 | 55296), ek = 56320 | 1023 & ek), Tk.push(ek)
-        } else Tk.push(kk);
-        Tk.length >= 4096 && (ek += Hk.apply(String, Tk), Tk.length = 0)
+    function Dh(hh) {
+      let bh;
+      if (hh < 16 && (bh = Ph(hh))) return bh;
+      if (hh > 64 && xh) return xh.decode(Vh.subarray(Oh, Oh += hh));
+      const Bh = Oh + hh,
+        kh = [];
+      for (bh = ""; Oh < Bh;) {
+        const hh = Vh[Oh++];
+        if (0 === (128 & hh)) kh.push(hh);
+        else if (192 === (224 & hh)) {
+          const bh = 63 & Vh[Oh++];
+          kh.push((31 & hh) << 6 | bh)
+        } else if (224 === (240 & hh)) {
+          const bh = 63 & Vh[Oh++],
+            Bh = 63 & Vh[Oh++];
+          kh.push((31 & hh) << 12 | bh << 6 | Bh)
+        } else if (240 === (248 & hh)) {
+          let bh = (7 & hh) << 18 | (63 & Vh[Oh++]) << 12 | (63 & Vh[Oh++]) << 6 | 63 & Vh[Oh++];
+          bh > 65535 && (bh -= 65536, kh.push(bh >>> 10 & 1023 | 55296), bh = 56320 | 1023 & bh), kh.push(bh)
+        } else kh.push(hh);
+        kh.length >= 4096 && (bh += Gh.apply(String, kh), kh.length = 0)
       }
-      return Tk.length > 0 && (ek += Hk.apply(String, Tk)), ek
+      return kh.length > 0 && (bh += Gh.apply(String, kh)), bh
     }
 
-    function tk(kk) {
-      let ek = new Array(kk);
-      for (let Ck = 0; Ck < kk; Ck++) ek[Ck] = bk();
-      return Jk.freezeData ? Object.freeze(ek) : ek
+    function jh(hh) {
+      let bh = new Array(hh);
+      for (let Bh = 0; Bh < hh; Bh++) bh[Bh] = Jh();
+      return th.freezeData ? Object.freeze(bh) : bh
     }
 
-    function Wk(kk) {
-      if (Jk.mapsAsObjects) {
-        let ek = {};
-        for (let Ck = 0; Ck < kk; Ck++) {
-          let kk = Fk();
-          "__proto__" === kk && (kk = "__proto_"), ek[kk] = bk()
+    function eh(hh) {
+      if (th.mapsAsObjects) {
+        let bh = {};
+        for (let Bh = 0; Bh < hh; Bh++) {
+          let hh = Eh();
+          "__proto__" === hh && (hh = "__proto_"), bh[hh] = Jh()
         }
-        return ek
+        return bh
       } {
-        let ek = new Map;
-        for (let Ck = 0; Ck < kk; Ck++) ek.set(bk(), bk());
-        return ek
+        let bh = new Map;
+        for (let Bh = 0; Bh < hh; Bh++) bh.set(Jh(), Jh());
+        return bh
       }
     }
-    var Hk = String.fromCharCode;
+    var Gh = String.fromCharCode;
 
-    function vk(kk) {
-      let ek = wk,
-        Ck = new Array(kk);
-      for (let Xk = 0; Xk < kk; Xk++) {
-        const kk = Sk[wk++];
-        if ((128 & kk) > 0) return void(wk = ek);
-        Ck[Xk] = kk
+    function yh(hh) {
+      let bh = Oh,
+        Bh = new Array(hh);
+      for (let xh = 0; xh < hh; xh++) {
+        const hh = Vh[Oh++];
+        if ((128 & hh) > 0) return void(Oh = bh);
+        Bh[xh] = hh
       }
-      return Hk.apply(String, Ck)
+      return Gh.apply(String, Bh)
     }
 
-    function mk(kk) {
-      if (kk < 4) {
-        if (kk < 2) {
-          if (0 === kk) return "";
+    function Ph(hh) {
+      if (hh < 4) {
+        if (hh < 2) {
+          if (0 === hh) return "";
           {
-            let kk = Sk[wk++];
-            return (128 & kk) > 1 ? void(wk -= 1) : Hk(kk)
+            let hh = Vh[Oh++];
+            return (128 & hh) > 1 ? void(Oh -= 1) : Gh(hh)
           }
         } {
-          let ek = Sk[wk++],
-            Ck = Sk[wk++];
-          if ((128 & ek) > 0 || (128 & Ck) > 0) return void(wk -= 2);
-          if (kk < 3) return Hk(ek, Ck);
-          let Xk = Sk[wk++];
-          return (128 & Xk) > 0 ? void(wk -= 3) : Hk(ek, Ck, Xk)
+          let bh = Vh[Oh++],
+            Bh = Vh[Oh++];
+          if ((128 & bh) > 0 || (128 & Bh) > 0) return void(Oh -= 2);
+          if (hh < 3) return Gh(bh, Bh);
+          let xh = Vh[Oh++];
+          return (128 & xh) > 0 ? void(Oh -= 3) : Gh(bh, Bh, xh)
         }
       } {
-        let ek = Sk[wk++],
-          Ck = Sk[wk++],
-          Xk = Sk[wk++],
-          Tk = Sk[wk++];
-        if ((128 & ek) > 0 || (128 & Ck) > 0 || (128 & Xk) > 0 || (128 & Tk) > 0) return void(wk -= 4);
-        if (kk < 6) {
-          if (4 === kk) return Hk(ek, Ck, Xk, Tk);
+        let bh = Vh[Oh++],
+          Bh = Vh[Oh++],
+          xh = Vh[Oh++],
+          kh = Vh[Oh++];
+        if ((128 & bh) > 0 || (128 & Bh) > 0 || (128 & xh) > 0 || (128 & kh) > 0) return void(Oh -= 4);
+        if (hh < 6) {
+          if (4 === hh) return Gh(bh, Bh, xh, kh);
           {
-            let kk = Sk[wk++];
-            return (128 & kk) > 0 ? void(wk -= 5) : Hk(ek, Ck, Xk, Tk, kk)
+            let hh = Vh[Oh++];
+            return (128 & hh) > 0 ? void(Oh -= 5) : Gh(bh, Bh, xh, kh, hh)
           }
         }
-        if (kk < 8) {
-          let ik = Sk[wk++],
-            Gk = Sk[wk++];
-          if ((128 & ik) > 0 || (128 & Gk) > 0) return void(wk -= 6);
-          if (kk < 7) return Hk(ek, Ck, Xk, Tk, ik, Gk);
-          let Vk = Sk[wk++];
-          return (128 & Vk) > 0 ? void(wk -= 7) : Hk(ek, Ck, Xk, Tk, ik, Gk, Vk)
+        if (hh < 8) {
+          let vh = Vh[Oh++],
+            Zh = Vh[Oh++];
+          if ((128 & vh) > 0 || (128 & Zh) > 0) return void(Oh -= 6);
+          if (hh < 7) return Gh(bh, Bh, xh, kh, vh, Zh);
+          let Rh = Vh[Oh++];
+          return (128 & Rh) > 0 ? void(Oh -= 7) : Gh(bh, Bh, xh, kh, vh, Zh, Rh)
         } {
-          let ik = Sk[wk++],
-            Gk = Sk[wk++],
-            Vk = Sk[wk++],
-            Yk = Sk[wk++];
-          if ((128 & ik) > 0 || (128 & Gk) > 0 || (128 & Vk) > 0 || (128 & Yk) > 0) return void(wk -= 8);
-          if (kk < 10) {
-            if (8 === kk) return Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk);
+          let vh = Vh[Oh++],
+            Zh = Vh[Oh++],
+            Rh = Vh[Oh++],
+            nh = Vh[Oh++];
+          if ((128 & vh) > 0 || (128 & Zh) > 0 || (128 & Rh) > 0 || (128 & nh) > 0) return void(Oh -= 8);
+          if (hh < 10) {
+            if (8 === hh) return Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh);
             {
-              let kk = Sk[wk++];
-              return (128 & kk) > 0 ? void(wk -= 9) : Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, kk)
+              let hh = Vh[Oh++];
+              return (128 & hh) > 0 ? void(Oh -= 9) : Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, hh)
             }
           }
-          if (kk < 12) {
-            let dk = Sk[wk++],
-              uk = Sk[wk++];
-            if ((128 & dk) > 0 || (128 & uk) > 0) return void(wk -= 10);
-            if (kk < 11) return Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, dk, uk);
-            let Kk = Sk[wk++];
-            return (128 & Kk) > 0 ? void(wk -= 11) : Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, dk, uk, Kk)
+          if (hh < 12) {
+            let oh = Vh[Oh++],
+              Wh = Vh[Oh++];
+            if ((128 & oh) > 0 || (128 & Wh) > 0) return void(Oh -= 10);
+            if (hh < 11) return Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, oh, Wh);
+            let Th = Vh[Oh++];
+            return (128 & Th) > 0 ? void(Oh -= 11) : Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, oh, Wh, Th)
           } {
-            let dk = Sk[wk++],
-              uk = Sk[wk++],
-              Kk = Sk[wk++],
-              Qk = Sk[wk++];
-            if ((128 & dk) > 0 || (128 & uk) > 0 || (128 & Kk) > 0 || (128 & Qk) > 0) return void(wk -= 12);
-            if (kk < 14) {
-              if (12 === kk) return Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, dk, uk, Kk, Qk);
+            let oh = Vh[Oh++],
+              Wh = Vh[Oh++],
+              Th = Vh[Oh++],
+              Hh = Vh[Oh++];
+            if ((128 & oh) > 0 || (128 & Wh) > 0 || (128 & Th) > 0 || (128 & Hh) > 0) return void(Oh -= 12);
+            if (hh < 14) {
+              if (12 === hh) return Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, oh, Wh, Th, Hh);
               {
-                let kk = Sk[wk++];
-                return (128 & kk) > 0 ? void(wk -= 13) : Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, dk, uk, Kk, Qk, kk)
+                let hh = Vh[Oh++];
+                return (128 & hh) > 0 ? void(Oh -= 13) : Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, oh, Wh, Th, Hh, hh)
               }
             } {
-              let Jk = Sk[wk++],
-                Pk = Sk[wk++];
-              if ((128 & Jk) > 0 || (128 & Pk) > 0) return void(wk -= 14);
-              if (kk < 15) return Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, dk, uk, Kk, Qk, Jk, Pk);
-              let xk = Sk[wk++];
-              return (128 & xk) > 0 ? void(wk -= 15) : Hk(ek, Ck, Xk, Tk, ik, Gk, Vk, Yk, dk, uk, Kk, Qk, Jk, Pk, xk)
+              let th = Vh[Oh++],
+                fh = Vh[Oh++];
+              if ((128 & th) > 0 || (128 & fh) > 0) return void(Oh -= 14);
+              if (hh < 15) return Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, oh, Wh, Th, Hh, th, fh);
+              let Xh = Vh[Oh++];
+              return (128 & Xh) > 0 ? void(Oh -= 15) : Gh(bh, Bh, xh, kh, vh, Zh, Rh, nh, oh, Wh, Th, Hh, th, fh, Xh)
             }
           }
         }
       }
     }
 
-    function Ok() {
-      let kk, ek = Sk[wk++];
-      if (ek < 192) kk = ek - 160;
-      else switch (ek) {
+    function rh() {
+      let hh, bh = Vh[Oh++];
+      if (bh < 192) hh = bh - 160;
+      else switch (bh) {
         case 217:
-          kk = Sk[wk++];
+          hh = Vh[Oh++];
           break;
         case 218:
-          kk = uk.getUint16(wk), wk += 2;
+          hh = Wh.getUint16(Oh), Oh += 2;
           break;
         case 219:
-          kk = uk.getUint32(wk), wk += 4;
+          hh = Wh.getUint32(Oh), Oh += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return Ik(kk)
+      return Dh(hh)
     }
 
-    function gk(kk) {
-      return Jk.copyBuffers ? Uint8Array.prototype.slice.call(Sk, wk, wk += kk) : Sk.subarray(wk, wk += kk)
+    function Uh(hh) {
+      return th.copyBuffers ? Uint8Array.prototype.slice.call(Vh, Oh, Oh += hh) : Vh.subarray(Oh, Oh += hh)
     }
 
-    function Nk(kk) {
-      let ek = Sk[wk++];
-      if (ck[ek]) {
-        let Ck;
-        return ck[ek](Sk.subarray(wk, Ck = wk += kk), (kk => {
-          wk = kk;
+    function Ah(hh) {
+      let bh = Vh[Oh++];
+      if (Kh[bh]) {
+        let Bh;
+        return Kh[bh](Vh.subarray(Oh, Bh = Oh += hh), (hh => {
+          Oh = hh;
           try {
-            return bk()
+            return Jh()
           } finally {
-            wk = Ck
+            Oh = Bh
           }
         }))
       }
-      throw new Error("Unknown extension type " + ek)
+      throw new Error("Unknown extension type " + bh)
     }
-    var Bk = new Array(4096);
+    var Mh = new Array(4096);
 
-    function Fk() {
-      let kk = Sk[wk++];
-      if (!(kk >= 160 && kk < 192)) return wk--, ke(bk());
-      if (kk -= 160, xk >= wk) return Vk.slice(wk - Pk, (wk += kk) - Pk);
-      if (!(0 == xk && Tk < 180)) return zk(kk);
-      let ek, Ck = 4095 & (kk << 5 ^ (kk > 1 ? uk.getUint16(wk) : kk > 0 ? Sk[wk] : 0)),
-        Xk = Bk[Ck],
-        ik = wk,
-        Gk = wk + kk - 3,
-        Yk = 0;
-      if (Xk && Xk.bytes == kk) {
-        for (; ik < Gk;) {
-          if (ek = uk.getUint32(ik), ek != Xk[Yk++]) {
-            ik = 1879048192;
+    function Eh() {
+      let hh = Vh[Oh++];
+      if (!(hh >= 160 && hh < 192)) return Oh--, uh(Jh());
+      if (hh -= 160, Xh >= Oh) return Rh.slice(Oh - fh, (Oh += hh) - fh);
+      if (!(0 == Xh && kh < 180)) return Fh(hh);
+      let bh, Bh = 4095 & (hh << 5 ^ (hh > 1 ? Wh.getUint16(Oh) : hh > 0 ? Vh[Oh] : 0)),
+        xh = Mh[Bh],
+        vh = Oh,
+        Zh = Oh + hh - 3,
+        nh = 0;
+      if (xh && xh.bytes == hh) {
+        for (; vh < Zh;) {
+          if (bh = Wh.getUint32(vh), bh != xh[nh++]) {
+            vh = 1879048192;
             break
           }
-          ik += 4
+          vh += 4
         }
-        for (Gk += 3; ik < Gk;)
-          if (ek = Sk[ik++], ek != Xk[Yk++]) {
-            ik = 1879048192;
+        for (Zh += 3; vh < Zh;)
+          if (bh = Vh[vh++], bh != xh[nh++]) {
+            vh = 1879048192;
             break
-          } if (ik === Gk) return wk = ik, Xk.string;
-        Gk -= 3, ik = wk
+          } if (vh === Zh) return Oh = vh, xh.string;
+        Zh -= 3, vh = Oh
       }
-      for (Xk = [], Bk[Ck] = Xk, Xk.bytes = kk; ik < Gk;) ek = uk.getUint32(ik), Xk.push(ek), ik += 4;
-      for (Gk += 3; ik < Gk;) ek = Sk[ik++], Xk.push(ek);
-      let dk = kk < 16 ? mk(kk) : vk(kk);
-      return Xk.string = null != dk ? dk : zk(kk)
+      for (xh = [], Mh[Bh] = xh, xh.bytes = hh; vh < Zh;) bh = Wh.getUint32(vh), xh.push(bh), vh += 4;
+      for (Zh += 3; vh < Zh;) bh = Vh[vh++], xh.push(bh);
+      let oh = hh < 16 ? Ph(hh) : yh(hh);
+      return xh.string = null != oh ? oh : Fh(hh)
     }
 
-    function ke(kk) {
-      if ("string" === typeof kk) return kk;
-      if ("number" === typeof kk || "boolean" === typeof kk || "bigint" === typeof kk) return kk.toString();
-      if (null == kk) return kk + "";
-      if (Jk.allowArraysInMapKeys && Array.isArray(kk) && kk.flat().every((kk => ["string", "number", "boolean", "bigint"].includes(typeof kk)))) return kk.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof kk)
+    function uh(hh) {
+      if ("string" === typeof hh) return hh;
+      if ("number" === typeof hh || "boolean" === typeof hh || "bigint" === typeof hh) return hh.toString();
+      if (null == hh) return hh + "";
+      if (th.allowArraysInMapKeys && Array.isArray(hh) && hh.flat().every((hh => ["string", "number", "boolean", "bigint"].includes(typeof hh)))) return hh.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof hh)
     }
-    const ee = (kk, ek) => {
-      let Ck = bk().map(ke),
-        Xk = kk;
-      void 0 !== ek && (kk = kk < 32 ? -((ek << 5) + kk) : (ek << 5) + kk, Ck.highByte = ek);
-      let Sk = Gk[kk];
-      return Sk && (Sk.isShared || nk) && ((Gk.restoreStructures || (Gk.restoreStructures = []))[kk] = Sk), Gk[kk] = Ck, Ck.read = Mk(Ck, Xk), Ck.read()
+    const hb = (hh, bh) => {
+      let Bh = Jh().map(uh),
+        xh = hh;
+      void 0 !== bh && (hh = hh < 32 ? -((bh << 5) + hh) : (bh << 5) + hh, Bh.highByte = bh);
+      let Vh = Zh[hh];
+      return Vh && (Vh.isShared || Qh) && ((Zh.restoreStructures || (Zh.restoreStructures = []))[hh] = Vh), Zh[hh] = Bh, Bh.read = ah(Bh, xh), Bh.read()
     };
-    ck[0] = () => {}, ck[0].noBuffer = !0, ck[66] = kk => {
-      let ek = kk.length,
-        Ck = BigInt(128 & kk[0] ? kk[0] - 256 : kk[0]);
-      for (let Xk = 1; Xk < ek; Xk++) Ck <<= BigInt(8), Ck += BigInt(kk[Xk]);
-      return Ck
+    Kh[0] = () => {}, Kh[0].noBuffer = !0, Kh[66] = hh => {
+      let bh = hh.length,
+        Bh = BigInt(128 & hh[0] ? hh[0] - 256 : hh[0]);
+      for (let xh = 1; xh < bh; xh++) Bh <<= BigInt(8), Bh += BigInt(hh[xh]);
+      return Bh
     };
-    let Ce = {
+    let bb = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    ck[101] = () => {
-      let kk = bk();
-      return (Ce[kk[0]] || Error)(kk[1], {
-        cause: kk[2]
+    Kh[101] = () => {
+      let hh = Jh();
+      return (bb[hh[0]] || Error)(hh[1], {
+        cause: hh[2]
       })
-    }, ck[105] = kk => {
-      if (!1 === Jk.structuredClone) throw new Error("Structured clone extension is disabled");
-      let ek = uk.getUint32(wk - 4);
-      dk || (dk = new Map);
-      let Ck, Xk = Sk[wk];
-      Ck = Xk >= 144 && Xk < 160 || 220 == Xk || 221 == Xk ? [] : {};
-      let Tk = {
-        target: Ck
+    }, Kh[105] = hh => {
+      if (!1 === th.structuredClone) throw new Error("Structured clone extension is disabled");
+      let bh = Wh.getUint32(Oh - 4);
+      oh || (oh = new Map);
+      let Bh, xh = Vh[Oh];
+      Bh = xh >= 144 && xh < 160 || 220 == xh || 221 == xh ? [] : {};
+      let kh = {
+        target: Bh
       };
-      dk.set(ek, Tk);
-      let ik = bk();
-      return Tk.used ? Object.assign(Ck, ik) : (Tk.target = ik, ik)
-    }, ck[112] = kk => {
-      if (!1 === Jk.structuredClone) throw new Error("Structured clone extension is disabled");
-      let ek = uk.getUint32(wk - 4),
-        Ck = dk.get(ek);
-      return Ck.used = !0, Ck.target
-    }, ck[115] = () => new Set(bk());
-    const Xe = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((kk => kk + "Array"));
-    let Se = "object" === typeof globalThis ? globalThis : window;
-    ck[116] = kk => {
-      let ek = kk[0],
-        Ck = Xe[ek];
-      if (!Ck) {
-        if (16 === ek) {
-          let ek = new ArrayBuffer(kk.length - 1);
-          return new Uint8Array(ek).set(kk.subarray(1)), ek
+      oh.set(bh, kh);
+      let vh = Jh();
+      return kh.used ? Object.assign(Bh, vh) : (kh.target = vh, vh)
+    }, Kh[112] = hh => {
+      if (!1 === th.structuredClone) throw new Error("Structured clone extension is disabled");
+      let bh = Wh.getUint32(Oh - 4),
+        Bh = oh.get(bh);
+      return Bh.used = !0, Bh.target
+    }, Kh[115] = () => new Set(Jh());
+    const Bb = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((hh => hh + "Array"));
+    let xb = "object" === typeof globalThis ? globalThis : window;
+    Kh[116] = hh => {
+      let bh = hh[0],
+        Bh = Bb[bh];
+      if (!Bh) {
+        if (16 === bh) {
+          let bh = new ArrayBuffer(hh.length - 1);
+          return new Uint8Array(bh).set(hh.subarray(1)), bh
         }
-        throw new Error("Could not find typed array for code " + ek)
+        throw new Error("Could not find typed array for code " + bh)
       }
-      return new Se[Ck](Uint8Array.prototype.slice.call(kk, 1).buffer)
-    }, ck[120] = () => {
-      let kk = bk();
-      return new RegExp(kk[0], kk[1])
+      return new xb[Bh](Uint8Array.prototype.slice.call(hh, 1).buffer)
+    }, Kh[120] = () => {
+      let hh = Jh();
+      return new RegExp(hh[0], hh[1])
     };
-    const oe = [];
+    const Vb = [];
 
-    function Te(kk) {
-      pk && pk();
-      let ek = Tk,
-        Ck = wk,
-        Xk = Qk,
-        ik = Pk,
-        ck = xk,
-        Ak = Vk,
-        yk = Kk,
-        Uk = dk,
-        Rk = Yk,
-        lk = new Uint8Array(Sk.slice(0, Tk)),
-        fk = Gk,
-        Zk = Gk.slice(0, Gk.length),
-        ak = Jk,
-        qk = nk,
-        bk = kk();
-      return Tk = ek, wk = Ck, Qk = Xk, Pk = ik, xk = ck, Vk = Ak, Kk = yk, dk = Uk, Yk = Rk, Sk = lk, nk = qk, (Gk = fk).splice(0, Gk.length, ...Zk), Jk = ak, uk = new DataView(Sk.buffer, Sk.byteOffset, Sk.byteLength), bk
+    function kb(hh) {
+      Yh && Yh();
+      let bh = kh,
+        Bh = Oh,
+        xh = Hh,
+        vh = fh,
+        Kh = Xh,
+        mh = Rh,
+        wh = Th,
+        lh = oh,
+        Ch = nh,
+        ih = new Uint8Array(Vh.slice(0, kh)),
+        Lh = Zh,
+        ph = Zh.slice(0, Zh.length),
+        dh = th,
+        Ih = Qh,
+        Jh = hh();
+      return kh = bh, Oh = Bh, Hh = xh, fh = vh, Xh = Kh, Rh = mh, Th = wh, oh = lh, nh = Ch, Vh = ih, Qh = Ih, (Zh = Lh).splice(0, Zh.length, ...ph), th = dh, Wh = new DataView(Vh.buffer, Vh.byteOffset, Vh.byteLength), Jh
     }
 
-    function we() {
-      Sk = null, dk = null, Gk = null
+    function Ob() {
+      Vh = null, oh = null, Zh = null
     }
-    ck[98] = kk => {
-      let ek = (kk[0] << 24) + (kk[1] << 16) + (kk[2] << 8) + kk[3],
-        Ck = wk;
-      return wk += ek - kk.length, Yk = oe, (Yk = [Ok(), Ok()]).position0 = 0, Yk.position1 = 0, Yk.postBundlePosition = wk, wk = Ck, bk()
-    }, ck[255] = kk => 4 == kk.length ? new Date(1e3 * (16777216 * kk[0] + (kk[1] << 16) + (kk[2] << 8) + kk[3])) : 8 == kk.length ? new Date(((kk[0] << 22) + (kk[1] << 14) + (kk[2] << 6) + (kk[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & kk[3]) + 16777216 * kk[4] + (kk[5] << 16) + (kk[6] << 8) + kk[7])) : 12 == kk.length ? new Date(((kk[0] << 24) + (kk[1] << 16) + (kk[2] << 8) + kk[3]) / 1e6 + 1e3 * ((128 & kk[4] ? -281474976710656 : 0) + 1099511627776 * kk[6] + 4294967296 * kk[7] + 16777216 * kk[8] + (kk[9] << 16) + (kk[10] << 8) + kk[11])) : new Date("invalid");
-    const ie = new Array(147);
-    for (let oC = 0; oC < 256; oC++) ie[oC] = +("1e" + Math.floor(45.15 - .30103 * oC));
-    const Ge = Zk;
-    var Ve = new Zk({
+    Kh[98] = hh => {
+      let bh = (hh[0] << 24) + (hh[1] << 16) + (hh[2] << 8) + hh[3],
+        Bh = Oh;
+      return Oh += bh - hh.length, nh = Vb, (nh = [rh(), rh()]).position0 = 0, nh.position1 = 0, nh.postBundlePosition = Oh, Oh = Bh, Jh()
+    }, Kh[255] = hh => 4 == hh.length ? new Date(1e3 * (16777216 * hh[0] + (hh[1] << 16) + (hh[2] << 8) + hh[3])) : 8 == hh.length ? new Date(((hh[0] << 22) + (hh[1] << 14) + (hh[2] << 6) + (hh[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & hh[3]) + 16777216 * hh[4] + (hh[5] << 16) + (hh[6] << 8) + hh[7])) : 12 == hh.length ? new Date(((hh[0] << 24) + (hh[1] << 16) + (hh[2] << 8) + hh[3]) / 1e6 + 1e3 * ((128 & hh[4] ? -281474976710656 : 0) + 1099511627776 * hh[6] + 4294967296 * hh[7] + 16777216 * hh[8] + (hh[9] << 16) + (hh[10] << 8) + hh[11])) : new Date("invalid");
+    const vb = new Array(147);
+    for (let VB = 0; VB < 256; VB++) vb[VB] = +("1e" + Math.floor(45.15 - .30103 * VB));
+    const Zb = ph;
+    var Rb = new ph({
       useRecords: !1
     });
-    const Ye = Ve.unpack,
-      de = Ve.unpackMultiple,
-      ue = Ve.unpack,
-      Ke = {
+    const nb = Rb.unpack,
+      ob = Rb.unpackMultiple,
+      Wb = Rb.unpack,
+      Tb = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let Qe, Je, Pe, xe = new Float32Array(1),
-      ce = new Uint8Array(xe.buffer, 0, 4);
+    let Hb, tb, fb, Xb = new Float32Array(1),
+      Kb = new Uint8Array(Xb.buffer, 0, 4);
 
-    function Ae(kk) {
-      xe[0] = kk;
-      let ek = ie[(127 & ce[3]) << 1 | ce[2] >> 7];
-      return (ek * kk + (kk > 0 ? .5 : -.5) | 0) / ek
+    function mb(hh) {
+      Xb[0] = hh;
+      let bh = vb[(127 & Kb[3]) << 1 | Kb[2] >> 7];
+      return (bh * hh + (hh > 0 ? .5 : -.5) | 0) / bh
     }
     try {
-      Qe = new TextEncoder
-    } catch (SC) {}
-    const ye = "undefined" !== typeof Buffer,
-      Ue = ye ? function(kk) {
-        return Buffer.allocUnsafeSlow(kk)
+      Hb = new TextEncoder
+    } catch (xB) {}
+    const wb = "undefined" !== typeof Buffer,
+      lb = wb ? function(hh) {
+        return Buffer.allocUnsafeSlow(hh)
       } : Uint8Array,
-      Re = ye ? Buffer : Uint8Array,
-      le = ye ? 4294967296 : 2144337920;
-    let pe, ne, fe, Ze, ae, qe = 0,
-      be = null;
-    const re = /[\u0080-\uFFFF]/,
-      Me = Symbol("record-id");
-    class je extends Zk {
-      constructor(kk) {
-        let ek, Ck, Xk, Sk;
-        super(kk), this.offset = 0;
-        let Tk = Re.prototype.utf8Write ? function(kk, ek) {
-            return pe.utf8Write(kk, ek, pe.byteLength - ek)
-          } : !(!Qe || !Qe.encodeInto) && function(kk, ek) {
-            return Qe.encodeInto(kk, pe.subarray(ek)).written
+      Cb = wb ? Buffer : Uint8Array,
+      ib = wb ? 4294967296 : 2144337920;
+    let Yb, Qb, Lb, pb, db, Ib = 0,
+      Jb = null;
+    const Sb = /[\u0080-\uFFFF]/,
+      ab = Symbol("record-id");
+    class Nb extends ph {
+      constructor(hh) {
+        let bh, Bh, xh, Vh;
+        super(hh), this.offset = 0;
+        let kh = Cb.prototype.utf8Write ? function(hh, bh) {
+            return Yb.utf8Write(hh, bh, Yb.byteLength - bh)
+          } : !(!Hb || !Hb.encodeInto) && function(hh, bh) {
+            return Hb.encodeInto(hh, Yb.subarray(bh)).written
           },
-          wk = this;
-        kk || (kk = {});
-        let ik = kk && kk.sequential,
-          Gk = kk.structures || kk.saveStructures,
-          Vk = kk.maxSharedStructures;
-        if (null == Vk && (Vk = Gk ? 32 : 0), Vk > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        kk.structuredClone && void 0 == kk.moreTypes && (this.moreTypes = !0);
-        let Yk = kk.maxOwnStructures;
-        null == Yk && (Yk = Gk ? 32 : 64), this.structures || 0 == kk.useRecords || (this.structures = []);
-        let dk = Vk > 32 || Yk + Vk > 64,
-          uk = Vk + 64,
-          Kk = Vk + Yk + 64;
-        if (Kk > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let Qk = [],
-          Jk = 0,
-          Pk = 0;
-        this.pack = this.encode = function(kk, Tk) {
-          if (pe || (pe = new Ue(8192), fe = pe.dataView || (pe.dataView = new DataView(pe.buffer, 0, 8192)), qe = 0), Ze = pe.length - 10, Ze - qe < 2048 ? (pe = new Ue(pe.length), fe = pe.dataView || (pe.dataView = new DataView(pe.buffer, 0, pe.length)), Ze = pe.length - 10, qe = 0) : qe = qe + 7 & 2147483640, ek = qe, Tk & Fe && (qe += 255 & Tk), Sk = wk.structuredClone ? new Map : null, wk.bundleStrings && "string" !== typeof kk ? (be = [], be.size = 1 / 0) : be = null, Xk = wk.structures, Xk) {
-            Xk.uninitialized && (Xk = wk._mergeStructures(wk.getStructures()));
-            let kk = Xk.sharedLength || 0;
-            if (kk > Vk) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + Xk.sharedLength);
-            if (!Xk.transitions) {
-              Xk.transitions = Object.create(null);
-              for (let ek = 0; ek < kk; ek++) {
-                let kk = Xk[ek];
-                if (!kk) continue;
-                let Ck, Sk = Xk.transitions;
-                for (let ek = 0, Xk = kk.length; ek < Xk; ek++) {
-                  let Xk = kk[ek];
-                  Ck = Sk[Xk], Ck || (Ck = Sk[Xk] = Object.create(null)), Sk = Ck
+          Oh = this;
+        hh || (hh = {});
+        let vh = hh && hh.sequential,
+          Zh = hh.structures || hh.saveStructures,
+          Rh = hh.maxSharedStructures;
+        if (null == Rh && (Rh = Zh ? 32 : 0), Rh > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        hh.structuredClone && void 0 == hh.moreTypes && (this.moreTypes = !0);
+        let nh = hh.maxOwnStructures;
+        null == nh && (nh = Zh ? 32 : 64), this.structures || 0 == hh.useRecords || (this.structures = []);
+        let oh = Rh > 32 || nh + Rh > 64,
+          Wh = Rh + 64,
+          Th = Rh + nh + 64;
+        if (Th > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let Hh = [],
+          th = 0,
+          fh = 0;
+        this.pack = this.encode = function(hh, kh) {
+          if (Yb || (Yb = new lb(8192), Lb = Yb.dataView || (Yb.dataView = new DataView(Yb.buffer, 0, 8192)), Ib = 0), pb = Yb.length - 10, pb - Ib < 2048 ? (Yb = new lb(Yb.length), Lb = Yb.dataView || (Yb.dataView = new DataView(Yb.buffer, 0, Yb.length)), pb = Yb.length - 10, Ib = 0) : Ib = Ib + 7 & 2147483640, bh = Ib, kh & Eb && (Ib += 255 & kh), Vh = Oh.structuredClone ? new Map : null, Oh.bundleStrings && "string" !== typeof hh ? (Jb = [], Jb.size = 1 / 0) : Jb = null, xh = Oh.structures, xh) {
+            xh.uninitialized && (xh = Oh._mergeStructures(Oh.getStructures()));
+            let hh = xh.sharedLength || 0;
+            if (hh > Rh) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + xh.sharedLength);
+            if (!xh.transitions) {
+              xh.transitions = Object.create(null);
+              for (let bh = 0; bh < hh; bh++) {
+                let hh = xh[bh];
+                if (!hh) continue;
+                let Bh, Vh = xh.transitions;
+                for (let bh = 0, xh = hh.length; bh < xh; bh++) {
+                  let xh = hh[bh];
+                  Bh = Vh[xh], Bh || (Bh = Vh[xh] = Object.create(null)), Vh = Bh
                 }
-                Sk[Me] = ek + 64
+                Vh[ab] = bh + 64
               }
-              this.lastNamedStructuresLength = kk
+              this.lastNamedStructuresLength = hh
             }
-            ik || (Xk.nextId = kk + 64)
+            vh || (xh.nextId = hh + 64)
           }
-          let Gk;
-          Ck && (Ck = !1);
+          let Zh;
+          Bh && (Bh = !1);
           try {
-            wk.randomAccessStructure && kk && kk.constructor && kk.constructor === Object ? Zk(kk) : Ak(kk);
-            let Ck = be;
-            if (be && De(ek, Ak, 0), Sk && Sk.idsToInsert) {
-              let kk = Sk.idsToInsert.sort(((kk, ek) => kk.offset > ek.offset ? 1 : -1)),
-                Xk = kk.length,
-                Tk = -1;
-              for (; Ck && Xk > 0;) {
-                let Sk = kk[--Xk].offset + ek;
-                Sk < Ck.stringsPosition + ek && -1 === Tk && (Tk = 0), Sk > Ck.position + ek ? Tk >= 0 && (Tk += 6) : (Tk >= 0 && (fe.setUint32(Ck.position + ek, fe.getUint32(Ck.position + ek) + Tk), Tk = -1), Ck = Ck.previous, Xk++)
+            Oh.randomAccessStructure && hh && hh.constructor && hh.constructor === Object ? ph(hh) : mh(hh);
+            let Bh = Jb;
+            if (Jb && qb(bh, mh, 0), Vh && Vh.idsToInsert) {
+              let hh = Vh.idsToInsert.sort(((hh, bh) => hh.offset > bh.offset ? 1 : -1)),
+                xh = hh.length,
+                kh = -1;
+              for (; Bh && xh > 0;) {
+                let Vh = hh[--xh].offset + bh;
+                Vh < Bh.stringsPosition + bh && -1 === kh && (kh = 0), Vh > Bh.position + bh ? kh >= 0 && (kh += 6) : (kh >= 0 && (Lb.setUint32(Bh.position + bh, Lb.getUint32(Bh.position + bh) + kh), kh = -1), Bh = Bh.previous, xh++)
               }
-              Tk >= 0 && Ck && fe.setUint32(Ck.position + ek, fe.getUint32(Ck.position + ek) + Tk), qe += 6 * kk.length, qe > Ze && pk(qe), wk.offset = qe;
-              let ik = function(kk, ek) {
-                let Ck, Xk = 6 * ek.length,
-                  Sk = kk.length - Xk;
-                for (; Ck = ek.pop();) {
-                  let ek = Ck.offset,
-                    Tk = Ck.id;
-                  kk.copyWithin(ek + Xk, ek, Sk), Xk -= 6;
-                  let wk = ek + Xk;
-                  kk[wk++] = 214, kk[wk++] = 105, kk[wk++] = Tk >> 24, kk[wk++] = Tk >> 16 & 255, kk[wk++] = Tk >> 8 & 255, kk[wk++] = 255 & Tk, Sk = ek
+              kh >= 0 && Bh && Lb.setUint32(Bh.position + bh, Lb.getUint32(Bh.position + bh) + kh), Ib += 6 * hh.length, Ib > pb && Yh(Ib), Oh.offset = Ib;
+              let vh = function(hh, bh) {
+                let Bh, xh = 6 * bh.length,
+                  Vh = hh.length - xh;
+                for (; Bh = bh.pop();) {
+                  let bh = Bh.offset,
+                    kh = Bh.id;
+                  hh.copyWithin(bh + xh, bh, Vh), xh -= 6;
+                  let Oh = bh + xh;
+                  hh[Oh++] = 214, hh[Oh++] = 105, hh[Oh++] = kh >> 24, hh[Oh++] = kh >> 16 & 255, hh[Oh++] = kh >> 8 & 255, hh[Oh++] = 255 & kh, Vh = bh
                 }
-                return kk
-              }(pe.subarray(ek, qe), kk);
-              return Sk = null, ik
+                return hh
+              }(Yb.subarray(bh, Ib), hh);
+              return Vh = null, vh
             }
-            return wk.offset = qe, Tk & Ne ? (pe.start = ek, pe.end = qe, pe) : pe.subarray(ek, qe)
-          } catch (SC) {
-            throw Gk = SC, SC
+            return Oh.offset = Ib, kh & Ab ? (Yb.start = bh, Yb.end = Ib, Yb) : Yb.subarray(bh, Ib)
+          } catch (xB) {
+            throw Zh = xB, xB
           } finally {
-            if (Xk && (xk(), Ck && wk.saveStructures)) {
-              let Ck = Xk.sharedLength || 0,
-                Sk = pe.subarray(ek, qe),
-                ik = se(Xk, wk);
-              if (!Gk) return !1 === wk.saveStructures(ik, ik.isCompatible) ? wk.pack(kk, Tk) : (wk.lastNamedStructuresLength = Ck, pe.length > 1073741824 && (pe = null), Sk)
+            if (xh && (Xh(), Bh && Oh.saveStructures)) {
+              let Bh = xh.sharedLength || 0,
+                Vh = Yb.subarray(bh, Ib),
+                vh = cb(xh, Oh);
+              if (!Zh) return !1 === Oh.saveStructures(vh, vh.isCompatible) ? Oh.pack(hh, kh) : (Oh.lastNamedStructuresLength = Bh, Yb.length > 1073741824 && (Yb = null), Vh)
             }
-            pe.length > 1073741824 && (pe = null), Tk & Be && (qe = ek)
+            Yb.length > 1073741824 && (Yb = null), kh & Mb && (Ib = bh)
           }
         };
-        const xk = () => {
-            Pk < 10 && Pk++;
-            let kk = Xk.sharedLength || 0;
-            if (Xk.length > kk && !ik && (Xk.length = kk), Jk > 1e4) Xk.transitions = null, Pk = 0, Jk = 0, Qk.length > 0 && (Qk = []);
-            else if (Qk.length > 0 && !ik) {
-              for (let kk = 0, ek = Qk.length; kk < ek; kk++) Qk[kk][Me] = 0;
-              Qk = []
+        const Xh = () => {
+            fh < 10 && fh++;
+            let hh = xh.sharedLength || 0;
+            if (xh.length > hh && !vh && (xh.length = hh), th > 1e4) xh.transitions = null, fh = 0, th = 0, Hh.length > 0 && (Hh = []);
+            else if (Hh.length > 0 && !vh) {
+              for (let hh = 0, bh = Hh.length; hh < bh; hh++) Hh[hh][ab] = 0;
+              Hh = []
             }
           },
-          ck = kk => {
-            var ek = kk.length;
-            ek < 16 ? pe[qe++] = 144 | ek : ek < 65536 ? (pe[qe++] = 220, pe[qe++] = ek >> 8, pe[qe++] = 255 & ek) : (pe[qe++] = 221, fe.setUint32(qe, ek), qe += 4);
-            for (let Ck = 0; Ck < ek; Ck++) Ak(kk[Ck])
+          Kh = hh => {
+            var bh = hh.length;
+            bh < 16 ? Yb[Ib++] = 144 | bh : bh < 65536 ? (Yb[Ib++] = 220, Yb[Ib++] = bh >> 8, Yb[Ib++] = 255 & bh) : (Yb[Ib++] = 221, Lb.setUint32(Ib, bh), Ib += 4);
+            for (let Bh = 0; Bh < bh; Bh++) mh(hh[Bh])
           },
-          Ak = kk => {
-            qe > Ze && (pe = pk(qe));
-            var Ck, Xk = typeof kk;
-            if ("string" === Xk) {
-              let Xk, Sk = kk.length;
-              if (be && Sk >= 4 && Sk < 4096) {
-                if ((be.size += Sk) > 21760) {
-                  let kk, Ck, Xk = (be[0] ? 3 * be[0].length + be[1].length : 0) + 10;
-                  qe + Xk > Ze && (pe = pk(qe + Xk)), be.position ? (Ck = be, pe[qe] = 200, qe += 3, pe[qe++] = 98, kk = qe - ek, qe += 4, De(ek, Ak, 0), fe.setUint16(kk + ek - 3, qe - ek - kk)) : (pe[qe++] = 214, pe[qe++] = 98, kk = qe - ek, qe += 4), be = ["", ""], be.previous = Ck, be.size = 0, be.position = kk
+          mh = hh => {
+            Ib > pb && (Yb = Yh(Ib));
+            var Bh, xh = typeof hh;
+            if ("string" === xh) {
+              let xh, Vh = hh.length;
+              if (Jb && Vh >= 4 && Vh < 4096) {
+                if ((Jb.size += Vh) > 21760) {
+                  let hh, Bh, xh = (Jb[0] ? 3 * Jb[0].length + Jb[1].length : 0) + 10;
+                  Ib + xh > pb && (Yb = Yh(Ib + xh)), Jb.position ? (Bh = Jb, Yb[Ib] = 200, Ib += 3, Yb[Ib++] = 98, hh = Ib - bh, Ib += 4, qb(bh, mh, 0), Lb.setUint16(hh + bh - 3, Ib - bh - hh)) : (Yb[Ib++] = 214, Yb[Ib++] = 98, hh = Ib - bh, Ib += 4), Jb = ["", ""], Jb.previous = Bh, Jb.size = 0, Jb.position = hh
                 }
-                let Ck = re.test(kk);
-                return be[Ck ? 0 : 1] += kk, pe[qe++] = 193, void Ak(Ck ? -Sk : Sk)
+                let Bh = Sb.test(hh);
+                return Jb[Bh ? 0 : 1] += hh, Yb[Ib++] = 193, void mh(Bh ? -Vh : Vh)
               }
-              Xk = Sk < 32 ? 1 : Sk < 256 ? 2 : Sk < 65536 ? 3 : 5;
-              let wk = 3 * Sk;
-              if (qe + wk > Ze && (pe = pk(qe + wk)), Sk < 64 || !Tk) {
-                let ek, Tk, wk, ik = qe + Xk;
-                for (ek = 0; ek < Sk; ek++) Tk = kk.charCodeAt(ek), Tk < 128 ? pe[ik++] = Tk : Tk < 2048 ? (pe[ik++] = Tk >> 6 | 192, pe[ik++] = 63 & Tk | 128) : 55296 === (64512 & Tk) && 56320 === (64512 & (wk = kk.charCodeAt(ek + 1))) ? (Tk = 65536 + ((1023 & Tk) << 10) + (1023 & wk), ek++, pe[ik++] = Tk >> 18 | 240, pe[ik++] = Tk >> 12 & 63 | 128, pe[ik++] = Tk >> 6 & 63 | 128, pe[ik++] = 63 & Tk | 128) : (pe[ik++] = Tk >> 12 | 224, pe[ik++] = Tk >> 6 & 63 | 128, pe[ik++] = 63 & Tk | 128);
-                Ck = ik - qe - Xk
-              } else Ck = Tk(kk, qe + Xk);
-              Ck < 32 ? pe[qe++] = 160 | Ck : Ck < 256 ? (Xk < 2 && pe.copyWithin(qe + 2, qe + 1, qe + 1 + Ck), pe[qe++] = 217, pe[qe++] = Ck) : Ck < 65536 ? (Xk < 3 && pe.copyWithin(qe + 3, qe + 2, qe + 2 + Ck), pe[qe++] = 218, pe[qe++] = Ck >> 8, pe[qe++] = 255 & Ck) : (Xk < 5 && pe.copyWithin(qe + 5, qe + 3, qe + 3 + Ck), pe[qe++] = 219, fe.setUint32(qe, Ck), qe += 4), qe += Ck
-            } else if ("number" === Xk)
-              if (kk >>> 0 === kk) kk < 32 || kk < 128 && !1 === this.useRecords || kk < 64 && !this.randomAccessStructure ? pe[qe++] = kk : kk < 256 ? (pe[qe++] = 204, pe[qe++] = kk) : kk < 65536 ? (pe[qe++] = 205, pe[qe++] = kk >> 8, pe[qe++] = 255 & kk) : (pe[qe++] = 206, fe.setUint32(qe, kk), qe += 4);
-              else if ((kk | 0) === kk) kk >= -32 ? pe[qe++] = 256 + kk : kk >= -128 ? (pe[qe++] = 208, pe[qe++] = kk + 256) : kk >= -32768 ? (pe[qe++] = 209, fe.setInt16(qe, kk), qe += 2) : (pe[qe++] = 210, fe.setInt32(qe, kk), qe += 4);
+              xh = Vh < 32 ? 1 : Vh < 256 ? 2 : Vh < 65536 ? 3 : 5;
+              let Oh = 3 * Vh;
+              if (Ib + Oh > pb && (Yb = Yh(Ib + Oh)), Vh < 64 || !kh) {
+                let bh, kh, Oh, vh = Ib + xh;
+                for (bh = 0; bh < Vh; bh++) kh = hh.charCodeAt(bh), kh < 128 ? Yb[vh++] = kh : kh < 2048 ? (Yb[vh++] = kh >> 6 | 192, Yb[vh++] = 63 & kh | 128) : 55296 === (64512 & kh) && 56320 === (64512 & (Oh = hh.charCodeAt(bh + 1))) ? (kh = 65536 + ((1023 & kh) << 10) + (1023 & Oh), bh++, Yb[vh++] = kh >> 18 | 240, Yb[vh++] = kh >> 12 & 63 | 128, Yb[vh++] = kh >> 6 & 63 | 128, Yb[vh++] = 63 & kh | 128) : (Yb[vh++] = kh >> 12 | 224, Yb[vh++] = kh >> 6 & 63 | 128, Yb[vh++] = 63 & kh | 128);
+                Bh = vh - Ib - xh
+              } else Bh = kh(hh, Ib + xh);
+              Bh < 32 ? Yb[Ib++] = 160 | Bh : Bh < 256 ? (xh < 2 && Yb.copyWithin(Ib + 2, Ib + 1, Ib + 1 + Bh), Yb[Ib++] = 217, Yb[Ib++] = Bh) : Bh < 65536 ? (xh < 3 && Yb.copyWithin(Ib + 3, Ib + 2, Ib + 2 + Bh), Yb[Ib++] = 218, Yb[Ib++] = Bh >> 8, Yb[Ib++] = 255 & Bh) : (xh < 5 && Yb.copyWithin(Ib + 5, Ib + 3, Ib + 3 + Bh), Yb[Ib++] = 219, Lb.setUint32(Ib, Bh), Ib += 4), Ib += Bh
+            } else if ("number" === xh)
+              if (hh >>> 0 === hh) hh < 32 || hh < 128 && !1 === this.useRecords || hh < 64 && !this.randomAccessStructure ? Yb[Ib++] = hh : hh < 256 ? (Yb[Ib++] = 204, Yb[Ib++] = hh) : hh < 65536 ? (Yb[Ib++] = 205, Yb[Ib++] = hh >> 8, Yb[Ib++] = 255 & hh) : (Yb[Ib++] = 206, Lb.setUint32(Ib, hh), Ib += 4);
+              else if ((hh | 0) === hh) hh >= -32 ? Yb[Ib++] = 256 + hh : hh >= -128 ? (Yb[Ib++] = 208, Yb[Ib++] = hh + 256) : hh >= -32768 ? (Yb[Ib++] = 209, Lb.setInt16(Ib, hh), Ib += 2) : (Yb[Ib++] = 210, Lb.setInt32(Ib, hh), Ib += 4);
             else {
-              let ek;
-              if ((ek = this.useFloat32) > 0 && kk < 4294967296 && kk >= -2147483648) {
-                let Ck;
-                if (pe[qe++] = 202, fe.setFloat32(qe, kk), ek < 4 || ((Ck = kk * ie[(127 & pe[qe]) << 1 | pe[qe + 1] >> 7]) | 0) === Ck) return void(qe += 4);
-                qe--
+              let bh;
+              if ((bh = this.useFloat32) > 0 && hh < 4294967296 && hh >= -2147483648) {
+                let Bh;
+                if (Yb[Ib++] = 202, Lb.setFloat32(Ib, hh), bh < 4 || ((Bh = hh * vb[(127 & Yb[Ib]) << 1 | Yb[Ib + 1] >> 7]) | 0) === Bh) return void(Ib += 4);
+                Ib--
               }
-              pe[qe++] = 203, fe.setFloat64(qe, kk), qe += 8
-            } else if ("object" === Xk || "function" === Xk)
-              if (kk) {
-                if (Sk) {
-                  let Ck = Sk.get(kk);
-                  if (Ck) {
-                    if (!Ck.id) {
-                      let kk = Sk.idsToInsert || (Sk.idsToInsert = []);
-                      Ck.id = kk.push(Ck)
+              Yb[Ib++] = 203, Lb.setFloat64(Ib, hh), Ib += 8
+            } else if ("object" === xh || "function" === xh)
+              if (hh) {
+                if (Vh) {
+                  let Bh = Vh.get(hh);
+                  if (Bh) {
+                    if (!Bh.id) {
+                      let hh = Vh.idsToInsert || (Vh.idsToInsert = []);
+                      Bh.id = hh.push(Bh)
                     }
-                    return pe[qe++] = 214, pe[qe++] = 112, fe.setUint32(qe, Ck.id), void(qe += 4)
+                    return Yb[Ib++] = 214, Yb[Ib++] = 112, Lb.setUint32(Ib, Bh.id), void(Ib += 4)
                   }
-                  Sk.set(kk, {
-                    offset: qe - ek
+                  Vh.set(hh, {
+                    offset: Ib - bh
                   })
                 }
-                let Tk = kk.constructor;
-                if (Tk === Object) lk(kk);
-                else if (Tk === Array) ck(kk);
-                else if (Tk === Map)
-                  if (this.mapAsEmptyObject) pe[qe++] = 128;
+                let kh = hh.constructor;
+                if (kh === Object) ih(hh);
+                else if (kh === Array) Kh(hh);
+                else if (kh === Map)
+                  if (this.mapAsEmptyObject) Yb[Ib++] = 128;
                   else {
-                    (Ck = kk.size) < 16 ? pe[qe++] = 128 | Ck : Ck < 65536 ? (pe[qe++] = 222, pe[qe++] = Ck >> 8, pe[qe++] = 255 & Ck) : (pe[qe++] = 223, fe.setUint32(qe, Ck), qe += 4);
-                    for (let [ek, Ck] of kk) Ak(ek), Ak(Ck)
+                    (Bh = hh.size) < 16 ? Yb[Ib++] = 128 | Bh : Bh < 65536 ? (Yb[Ib++] = 222, Yb[Ib++] = Bh >> 8, Yb[Ib++] = 255 & Bh) : (Yb[Ib++] = 223, Lb.setUint32(Ib, Bh), Ib += 4);
+                    for (let [bh, Bh] of hh) mh(bh), mh(Bh)
                   }
                 else {
-                  for (let ek = 0, Ck = Je.length; ek < Ck; ek++) {
-                    if (kk instanceof Pe[ek]) {
-                      let Ck = Je[ek];
-                      if (Ck.write) {
-                        Ck.type && (pe[qe++] = 212, pe[qe++] = Ck.type, pe[qe++] = 0);
-                        let ek = Ck.write.call(this, kk);
-                        return void(ek === kk ? Array.isArray(kk) ? ck(kk) : lk(kk) : Ak(ek))
+                  for (let bh = 0, Bh = tb.length; bh < Bh; bh++) {
+                    if (hh instanceof fb[bh]) {
+                      let Bh = tb[bh];
+                      if (Bh.write) {
+                        Bh.type && (Yb[Ib++] = 212, Yb[Ib++] = Bh.type, Yb[Ib++] = 0);
+                        let bh = Bh.write.call(this, hh);
+                        return void(bh === hh ? Array.isArray(hh) ? Kh(hh) : ih(hh) : mh(bh))
                       }
-                      let Xk, Sk = pe,
-                        Tk = fe,
-                        wk = qe;
-                      pe = null;
+                      let xh, Vh = Yb,
+                        kh = Lb,
+                        Oh = Ib;
+                      Yb = null;
                       try {
-                        Xk = Ck.pack.call(this, kk, (kk => (pe = Sk, Sk = null, qe += kk, qe > Ze && pk(qe), {
-                          target: pe,
-                          targetView: fe,
-                          position: qe - kk
-                        })), Ak)
+                        xh = Bh.pack.call(this, hh, (hh => (Yb = Vh, Vh = null, Ib += hh, Ib > pb && Yh(Ib), {
+                          target: Yb,
+                          targetView: Lb,
+                          position: Ib - hh
+                        })), mh)
                       } finally {
-                        Sk && (pe = Sk, fe = Tk, qe = wk, Ze = pe.length - 10)
+                        Vh && (Yb = Vh, Lb = kh, Ib = Oh, pb = Yb.length - 10)
                       }
-                      return void(Xk && (Xk.length + qe > Ze && pk(Xk.length + qe), qe = he(Xk, pe, qe, Ck.type)))
+                      return void(xh && (xh.length + Ib > pb && Yh(xh.length + Ib), Ib = sb(xh, Yb, Ib, Bh.type)))
                     }
                   }
-                  if (Array.isArray(kk)) ck(kk);
+                  if (Array.isArray(hh)) Kh(hh);
                   else {
-                    if (kk.toJSON) {
-                      const ek = kk.toJSON();
-                      if (ek !== kk) return Ak(ek)
+                    if (hh.toJSON) {
+                      const bh = hh.toJSON();
+                      if (bh !== hh) return mh(bh)
                     }
-                    if ("function" === Xk) return Ak(this.writeFunction && this.writeFunction(kk));
-                    lk(kk)
+                    if ("function" === xh) return mh(this.writeFunction && this.writeFunction(hh));
+                    ih(hh)
                   }
                 }
-              } else pe[qe++] = 192;
-            else if ("boolean" === Xk) pe[qe++] = kk ? 195 : 194;
-            else if ("bigint" === Xk) {
-              if (kk < BigInt(1) << BigInt(63) && kk >= -(BigInt(1) << BigInt(63))) pe[qe++] = 211, fe.setBigInt64(qe, kk);
-              else if (kk < BigInt(1) << BigInt(64) && kk > 0) pe[qe++] = 207, fe.setBigUint64(qe, kk);
+              } else Yb[Ib++] = 192;
+            else if ("boolean" === xh) Yb[Ib++] = hh ? 195 : 194;
+            else if ("bigint" === xh) {
+              if (hh < BigInt(1) << BigInt(63) && hh >= -(BigInt(1) << BigInt(63))) Yb[Ib++] = 211, Lb.setBigInt64(Ib, hh);
+              else if (hh < BigInt(1) << BigInt(64) && hh > 0) Yb[Ib++] = 207, Lb.setBigUint64(Ib, hh);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return Ak(kk.toString());
-                  if (this.useBigIntExtension && kk < BigInt(2) ** BigInt(1023) && kk > -(BigInt(2) ** BigInt(1023))) {
-                    pe[qe++] = 199, qe++, pe[qe++] = 66;
-                    let ek, Ck = [];
+                  if (this.largeBigIntToString) return mh(hh.toString());
+                  if (this.useBigIntExtension && hh < BigInt(2) ** BigInt(1023) && hh > -(BigInt(2) ** BigInt(1023))) {
+                    Yb[Ib++] = 199, Ib++, Yb[Ib++] = 66;
+                    let bh, Bh = [];
                     do {
-                      let Xk = kk & BigInt(255);
-                      ek = (Xk & BigInt(128)) === (kk < BigInt(0) ? BigInt(128) : BigInt(0)), Ck.push(Xk), kk >>= BigInt(8)
-                    } while (kk !== BigInt(0) && kk !== BigInt(-1) || !ek);
-                    pe[qe - 2] = Ck.length;
-                    for (let kk = Ck.length; kk > 0;) pe[qe++] = Number(Ck[--kk]);
+                      let xh = hh & BigInt(255);
+                      bh = (xh & BigInt(128)) === (hh < BigInt(0) ? BigInt(128) : BigInt(0)), Bh.push(xh), hh >>= BigInt(8)
+                    } while (hh !== BigInt(0) && hh !== BigInt(-1) || !bh);
+                    Yb[Ib - 2] = Bh.length;
+                    for (let hh = Bh.length; hh > 0;) Yb[Ib++] = Number(Bh[--hh]);
                     return
                   }
-                  throw new RangeError(kk + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(hh + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                pe[qe++] = 203, fe.setFloat64(qe, Number(kk))
+                Yb[Ib++] = 203, Lb.setFloat64(Ib, Number(hh))
               }
-              qe += 8
+              Ib += 8
             } else {
-              if ("undefined" !== Xk) throw new Error("Unknown type: " + Xk);
-              this.encodeUndefinedAsNil ? pe[qe++] = 192 : (pe[qe++] = 212, pe[qe++] = 0, pe[qe++] = 0)
+              if ("undefined" !== xh) throw new Error("Unknown type: " + xh);
+              this.encodeUndefinedAsNil ? Yb[Ib++] = 192 : (Yb[Ib++] = 212, Yb[Ib++] = 0, Yb[Ib++] = 0)
             }
           },
-          yk = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? kk => {
-            let ek;
+          wh = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? hh => {
+            let bh;
             if (this.skipValues) {
-              ek = [];
-              for (let Ck in kk) "function" === typeof kk.hasOwnProperty && !kk.hasOwnProperty(Ck) || this.skipValues.includes(kk[Ck]) || ek.push(Ck)
-            } else ek = Object.keys(kk);
-            let Ck, Xk = ek.length;
-            if (Xk < 16 ? pe[qe++] = 128 | Xk : Xk < 65536 ? (pe[qe++] = 222, pe[qe++] = Xk >> 8, pe[qe++] = 255 & Xk) : (pe[qe++] = 223, fe.setUint32(qe, Xk), qe += 4), this.coercibleKeyAsNumber)
-              for (let Sk = 0; Sk < Xk; Sk++) {
-                Ck = ek[Sk];
-                let Xk = Number(Ck);
-                Ak(isNaN(Xk) ? Ck : Xk), Ak(kk[Ck])
+              bh = [];
+              for (let Bh in hh) "function" === typeof hh.hasOwnProperty && !hh.hasOwnProperty(Bh) || this.skipValues.includes(hh[Bh]) || bh.push(Bh)
+            } else bh = Object.keys(hh);
+            let Bh, xh = bh.length;
+            if (xh < 16 ? Yb[Ib++] = 128 | xh : xh < 65536 ? (Yb[Ib++] = 222, Yb[Ib++] = xh >> 8, Yb[Ib++] = 255 & xh) : (Yb[Ib++] = 223, Lb.setUint32(Ib, xh), Ib += 4), this.coercibleKeyAsNumber)
+              for (let Vh = 0; Vh < xh; Vh++) {
+                Bh = bh[Vh];
+                let xh = Number(Bh);
+                mh(isNaN(xh) ? Bh : xh), mh(hh[Bh])
               } else
-                for (let Sk = 0; Sk < Xk; Sk++) Ak(Ck = ek[Sk]), Ak(kk[Ck])
-          } : kk => {
-            pe[qe++] = 222;
-            let Ck = qe - ek;
-            qe += 2;
-            let Xk = 0;
-            for (let ek in kk)("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(ek)) && (Ak(ek), Ak(kk[ek]), Xk++);
-            if (Xk > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            pe[Ck++ + ek] = Xk >> 8, pe[Ck + ek] = 255 & Xk
+                for (let Vh = 0; Vh < xh; Vh++) mh(Bh = bh[Vh]), mh(hh[Bh])
+          } : hh => {
+            Yb[Ib++] = 222;
+            let Bh = Ib - bh;
+            Ib += 2;
+            let xh = 0;
+            for (let bh in hh)("function" !== typeof hh.hasOwnProperty || hh.hasOwnProperty(bh)) && (mh(bh), mh(hh[bh]), xh++);
+            if (xh > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            Yb[Bh++ + bh] = xh >> 8, Yb[Bh + bh] = 255 & xh
           },
-          Uk = !1 === this.useRecords ? yk : kk.progressiveRecords && !dk ? kk => {
-            let Ck, Sk, Tk = Xk.transitions || (Xk.transitions = Object.create(null)),
-              wk = qe++ - ek;
-            for (let ik in kk)
-              if ("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(ik)) {
-                if (Ck = Tk[ik], Ck) Tk = Ck;
+          lh = !1 === this.useRecords ? wh : hh.progressiveRecords && !oh ? hh => {
+            let Bh, Vh, kh = xh.transitions || (xh.transitions = Object.create(null)),
+              Oh = Ib++ - bh;
+            for (let vh in hh)
+              if ("function" !== typeof hh.hasOwnProperty || hh.hasOwnProperty(vh)) {
+                if (Bh = kh[vh], Bh) kh = Bh;
                 else {
-                  let Gk = Object.keys(kk),
-                    Vk = Tk;
-                  Tk = Xk.transitions;
-                  let Yk = 0;
-                  for (let kk = 0, ek = Gk.length; kk < ek; kk++) {
-                    let ek = Gk[kk];
-                    Ck = Tk[ek], Ck || (Ck = Tk[ek] = Object.create(null), Yk++), Tk = Ck
+                  let Zh = Object.keys(hh),
+                    Rh = kh;
+                  kh = xh.transitions;
+                  let nh = 0;
+                  for (let hh = 0, bh = Zh.length; hh < bh; hh++) {
+                    let bh = Zh[hh];
+                    Bh = kh[bh], Bh || (Bh = kh[bh] = Object.create(null), nh++), kh = Bh
                   }
-                  wk + ek + 1 == qe ? (qe--, nk(Tk, Gk, Yk)) : fk(Tk, Gk, wk, Yk), Sk = !0, Tk = Vk[ik]
+                  Oh + bh + 1 == Ib ? (Ib--, Qh(kh, Zh, nh)) : Lh(kh, Zh, Oh, nh), Vh = !0, kh = Rh[vh]
                 }
-                Ak(kk[ik])
-              } if (!Sk) {
-              let Ck = Tk[Me];
-              Ck ? pe[wk + ek] = Ck : fk(Tk, Object.keys(kk), wk, 0)
+                mh(hh[vh])
+              } if (!Vh) {
+              let Bh = kh[ab];
+              Bh ? Yb[Oh + bh] = Bh : Lh(kh, Object.keys(hh), Oh, 0)
             }
-          } : kk => {
-            let ek, Ck = Xk.transitions || (Xk.transitions = Object.create(null)),
-              Sk = 0;
-            for (let Xk in kk)("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(Xk)) && (ek = Ck[Xk], ek || (ek = Ck[Xk] = Object.create(null), Sk++), Ck = ek);
-            let Tk = Ck[Me];
-            Tk ? Tk >= 96 && dk ? (pe[qe++] = 96 + (31 & (Tk -= 96)), pe[qe++] = Tk >> 5) : pe[qe++] = Tk : nk(Ck, Ck.__keys__ || Object.keys(kk), Sk);
-            for (let Xk in kk)("function" !== typeof kk.hasOwnProperty || kk.hasOwnProperty(Xk)) && Ak(kk[Xk])
+          } : hh => {
+            let bh, Bh = xh.transitions || (xh.transitions = Object.create(null)),
+              Vh = 0;
+            for (let xh in hh)("function" !== typeof hh.hasOwnProperty || hh.hasOwnProperty(xh)) && (bh = Bh[xh], bh || (bh = Bh[xh] = Object.create(null), Vh++), Bh = bh);
+            let kh = Bh[ab];
+            kh ? kh >= 96 && oh ? (Yb[Ib++] = 96 + (31 & (kh -= 96)), Yb[Ib++] = kh >> 5) : Yb[Ib++] = kh : Qh(Bh, Bh.__keys__ || Object.keys(hh), Vh);
+            for (let xh in hh)("function" !== typeof hh.hasOwnProperty || hh.hasOwnProperty(xh)) && mh(hh[xh])
           },
-          Rk = "function" == typeof this.useRecords && this.useRecords,
-          lk = Rk ? kk => {
-            Rk(kk) ? Uk(kk) : yk(kk)
-          } : Uk,
-          pk = kk => {
-            let Ck;
-            if (kk > 16777216) {
-              if (kk - ek > le) throw new Error("Packed buffer would be larger than maximum buffer size");
-              Ck = Math.min(le, 4096 * Math.round(Math.max((kk - ek) * (kk > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else Ck = 1 + (Math.max(kk - ek << 2, pe.length - 1) >> 12) << 12;
-            let Xk = new Ue(Ck);
-            return fe = Xk.dataView || (Xk.dataView = new DataView(Xk.buffer, 0, Ck)), kk = Math.min(kk, pe.length), pe.copy ? pe.copy(Xk, 0, ek, kk) : Xk.set(pe.slice(ek, kk)), qe -= ek, ek = 0, Ze = Xk.length - 10, pe = Xk
+          Ch = "function" == typeof this.useRecords && this.useRecords,
+          ih = Ch ? hh => {
+            Ch(hh) ? lh(hh) : wh(hh)
+          } : lh,
+          Yh = hh => {
+            let Bh;
+            if (hh > 16777216) {
+              if (hh - bh > ib) throw new Error("Packed buffer would be larger than maximum buffer size");
+              Bh = Math.min(ib, 4096 * Math.round(Math.max((hh - bh) * (hh > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else Bh = 1 + (Math.max(hh - bh << 2, Yb.length - 1) >> 12) << 12;
+            let xh = new lb(Bh);
+            return Lb = xh.dataView || (xh.dataView = new DataView(xh.buffer, 0, Bh)), hh = Math.min(hh, Yb.length), Yb.copy ? Yb.copy(xh, 0, bh, hh) : xh.set(Yb.slice(bh, hh)), Ib -= bh, bh = 0, pb = xh.length - 10, Yb = xh
           },
-          nk = (kk, ek, Sk) => {
-            let Tk = Xk.nextId;
-            Tk || (Tk = 64), Tk < uk && this.shouldShareStructure && !this.shouldShareStructure(ek) ? (Tk = Xk.nextOwnId, Tk < Kk || (Tk = uk), Xk.nextOwnId = Tk + 1) : (Tk >= Kk && (Tk = uk), Xk.nextId = Tk + 1);
-            let wk = ek.highByte = Tk >= 96 && dk ? Tk - 96 >> 5 : -1;
-            kk[Me] = Tk, kk.__keys__ = ek, Xk[Tk - 64] = ek, Tk < uk ? (ek.isShared = !0, Xk.sharedLength = Tk - 63, Ck = !0, wk >= 0 ? (pe[qe++] = 96 + (31 & Tk), pe[qe++] = wk) : pe[qe++] = Tk) : (wk >= 0 ? (pe[qe++] = 213, pe[qe++] = 114, pe[qe++] = 96 + (31 & Tk), pe[qe++] = wk) : (pe[qe++] = 212, pe[qe++] = 114, pe[qe++] = Tk), Sk && (Jk += Pk * Sk), Qk.length >= Yk && (Qk.shift()[Me] = 0), Qk.push(kk), Ak(ek))
+          Qh = (hh, bh, Vh) => {
+            let kh = xh.nextId;
+            kh || (kh = 64), kh < Wh && this.shouldShareStructure && !this.shouldShareStructure(bh) ? (kh = xh.nextOwnId, kh < Th || (kh = Wh), xh.nextOwnId = kh + 1) : (kh >= Th && (kh = Wh), xh.nextId = kh + 1);
+            let Oh = bh.highByte = kh >= 96 && oh ? kh - 96 >> 5 : -1;
+            hh[ab] = kh, hh.__keys__ = bh, xh[kh - 64] = bh, kh < Wh ? (bh.isShared = !0, xh.sharedLength = kh - 63, Bh = !0, Oh >= 0 ? (Yb[Ib++] = 96 + (31 & kh), Yb[Ib++] = Oh) : Yb[Ib++] = kh) : (Oh >= 0 ? (Yb[Ib++] = 213, Yb[Ib++] = 114, Yb[Ib++] = 96 + (31 & kh), Yb[Ib++] = Oh) : (Yb[Ib++] = 212, Yb[Ib++] = 114, Yb[Ib++] = kh), Vh && (th += fh * Vh), Hh.length >= nh && (Hh.shift()[ab] = 0), Hh.push(hh), mh(bh))
           },
-          fk = (kk, Ck, Xk, Sk) => {
-            let Tk = pe,
-              wk = qe,
-              ik = Ze,
-              Gk = ek;
-            pe = ne, qe = 0, ek = 0, pe || (ne = pe = new Ue(8192)), Ze = pe.length - 10, nk(kk, Ck, Sk), ne = pe;
-            let Vk = qe;
-            if (pe = Tk, qe = wk, Ze = ik, ek = Gk, Vk > 1) {
-              let kk = qe + Vk - 1;
-              kk > Ze && pk(kk);
-              let Ck = Xk + ek;
-              pe.copyWithin(Ck + Vk, Ck + 1, qe), pe.set(ne.slice(0, Vk), Ck), qe = kk
-            } else pe[Xk + ek] = ne[0]
+          Lh = (hh, Bh, xh, Vh) => {
+            let kh = Yb,
+              Oh = Ib,
+              vh = pb,
+              Zh = bh;
+            Yb = Qb, Ib = 0, bh = 0, Yb || (Qb = Yb = new lb(8192)), pb = Yb.length - 10, Qh(hh, Bh, Vh), Qb = Yb;
+            let Rh = Ib;
+            if (Yb = kh, Ib = Oh, pb = vh, bh = Zh, Rh > 1) {
+              let hh = Ib + Rh - 1;
+              hh > pb && Yh(hh);
+              let Bh = xh + bh;
+              Yb.copyWithin(Bh + Rh, Bh + 1, Ib), Yb.set(Qb.slice(0, Rh), Bh), Ib = hh
+            } else Yb[xh + bh] = Qb[0]
           },
-          Zk = kk => {
-            let Sk = ae(kk, pe, ek, qe, Xk, pk, ((kk, ek, Xk) => {
-              if (Xk) return Ck = !0;
-              qe = ek;
-              let Sk = pe;
-              return Ak(kk), xk(), Sk !== pe ? {
-                position: qe,
-                targetView: fe,
-                target: pe
-              } : qe
+          ph = hh => {
+            let Vh = db(hh, Yb, bh, Ib, xh, Yh, ((hh, bh, xh) => {
+              if (xh) return Bh = !0;
+              Ib = bh;
+              let Vh = Yb;
+              return mh(hh), Xh(), Vh !== Yb ? {
+                position: Ib,
+                targetView: Lb,
+                target: Yb
+              } : Ib
             }), this);
-            if (0 === Sk) return lk(kk);
-            qe = Sk
+            if (0 === Vh) return ih(hh);
+            Ib = Vh
           }
       }
-      useBuffer(kk) {
-        pe = kk, fe = pe.dataView || (pe.dataView = new DataView(pe.buffer, pe.byteOffset, pe.byteLength)), qe = 0
+      useBuffer(hh) {
+        Yb = hh, Lb = Yb.dataView || (Yb.dataView = new DataView(Yb.buffer, Yb.byteOffset, Yb.byteLength)), Ib = 0
       }
-      set position(kk) {
-        qe = kk
+      set position(hh) {
+        Ib = hh
       }
       get position() {
-        return qe
+        return Ib
       }
-      set buffer(kk) {
-        pe = kk
+      set buffer(hh) {
+        Yb = hh
       }
       get buffer() {
-        return pe
+        return Yb
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function Le(kk, ek, Ck, Xk) {
-      let Sk = kk.byteLength;
-      if (Sk + 1 < 256) {
+    function gb(hh, bh, Bh, xh) {
+      let Vh = hh.byteLength;
+      if (Vh + 1 < 256) {
         var {
-          target: Tk,
-          position: wk
-        } = Ck(4 + Sk);
-        Tk[wk++] = 199, Tk[wk++] = Sk + 1
-      } else if (Sk + 1 < 65536) {
+          target: kh,
+          position: Oh
+        } = Bh(4 + Vh);
+        kh[Oh++] = 199, kh[Oh++] = Vh + 1
+      } else if (Vh + 1 < 65536) {
         var {
-          target: Tk,
-          position: wk
-        } = Ck(5 + Sk);
-        Tk[wk++] = 200, Tk[wk++] = Sk + 1 >> 8, Tk[wk++] = Sk + 1 & 255
+          target: kh,
+          position: Oh
+        } = Bh(5 + Vh);
+        kh[Oh++] = 200, kh[Oh++] = Vh + 1 >> 8, kh[Oh++] = Vh + 1 & 255
       } else {
         var {
-          target: Tk,
-          position: wk,
-          targetView: ik
-        } = Ck(7 + Sk);
-        Tk[wk++] = 201, ik.setUint32(wk, Sk + 1), wk += 4
+          target: kh,
+          position: Oh,
+          targetView: vh
+        } = Bh(7 + Vh);
+        kh[Oh++] = 201, vh.setUint32(Oh, Vh + 1), Oh += 4
       }
-      Tk[wk++] = 116, Tk[wk++] = ek, kk.buffer || (kk = new Uint8Array(kk)), Tk.set(new Uint8Array(kk.buffer, kk.byteOffset, kk.byteLength), wk)
+      kh[Oh++] = 116, kh[Oh++] = bh, hh.buffer || (hh = new Uint8Array(hh)), kh.set(new Uint8Array(hh.buffer, hh.byteOffset, hh.byteLength), Oh)
     }
 
-    function ze(kk, ek) {
-      let Ck = kk.byteLength;
-      var Xk, Sk;
-      if (Ck < 256) {
+    function Fb(hh, bh) {
+      let Bh = hh.byteLength;
+      var xh, Vh;
+      if (Bh < 256) {
         var {
-          target: Xk,
-          position: Sk
-        } = ek(Ck + 2);
-        Xk[Sk++] = 196, Xk[Sk++] = Ck
-      } else if (Ck < 65536) {
+          target: xh,
+          position: Vh
+        } = bh(Bh + 2);
+        xh[Vh++] = 196, xh[Vh++] = Bh
+      } else if (Bh < 65536) {
         var {
-          target: Xk,
-          position: Sk
-        } = ek(Ck + 3);
-        Xk[Sk++] = 197, Xk[Sk++] = Ck >> 8, Xk[Sk++] = 255 & Ck
+          target: xh,
+          position: Vh
+        } = bh(Bh + 3);
+        xh[Vh++] = 197, xh[Vh++] = Bh >> 8, xh[Vh++] = 255 & Bh
       } else {
         var {
-          target: Xk,
-          position: Sk,
-          targetView: Tk
-        } = ek(Ck + 5);
-        Xk[Sk++] = 198, Tk.setUint32(Sk, Ck), Sk += 4
+          target: xh,
+          position: Vh,
+          targetView: kh
+        } = bh(Bh + 5);
+        xh[Vh++] = 198, kh.setUint32(Vh, Bh), Vh += 4
       }
-      Xk.set(kk, Sk)
+      xh.set(hh, Vh)
     }
 
-    function he(kk, ek, Ck, Xk) {
-      let Sk = kk.length;
-      switch (Sk) {
+    function sb(hh, bh, Bh, xh) {
+      let Vh = hh.length;
+      switch (Vh) {
         case 1:
-          ek[Ck++] = 212;
+          bh[Bh++] = 212;
           break;
         case 2:
-          ek[Ck++] = 213;
+          bh[Bh++] = 213;
           break;
         case 4:
-          ek[Ck++] = 214;
+          bh[Bh++] = 214;
           break;
         case 8:
-          ek[Ck++] = 215;
+          bh[Bh++] = 215;
           break;
         case 16:
-          ek[Ck++] = 216;
+          bh[Bh++] = 216;
           break;
         default:
-          Sk < 256 ? (ek[Ck++] = 199, ek[Ck++] = Sk) : Sk < 65536 ? (ek[Ck++] = 200, ek[Ck++] = Sk >> 8, ek[Ck++] = 255 & Sk) : (ek[Ck++] = 201, ek[Ck++] = Sk >> 24, ek[Ck++] = Sk >> 16 & 255, ek[Ck++] = Sk >> 8 & 255, ek[Ck++] = 255 & Sk)
+          Vh < 256 ? (bh[Bh++] = 199, bh[Bh++] = Vh) : Vh < 65536 ? (bh[Bh++] = 200, bh[Bh++] = Vh >> 8, bh[Bh++] = 255 & Vh) : (bh[Bh++] = 201, bh[Bh++] = Vh >> 24, bh[Bh++] = Vh >> 16 & 255, bh[Bh++] = Vh >> 8 & 255, bh[Bh++] = 255 & Vh)
       }
-      return ek[Ck++] = Xk, ek.set(kk, Ck), Ck += Sk
+      return bh[Bh++] = xh, bh.set(hh, Bh), Bh += Vh
     }
 
-    function De(kk, ek, Ck) {
-      if (be.length > 0) {
-        fe.setUint32(be.position + kk, qe + Ck - be.position - kk), be.stringsPosition = qe - kk;
-        let Xk = be;
-        be = null, ek(Xk[0]), ek(Xk[1])
+    function qb(hh, bh, Bh) {
+      if (Jb.length > 0) {
+        Lb.setUint32(Jb.position + hh, Ib + Bh - Jb.position - hh), Jb.stringsPosition = Ib - hh;
+        let xh = Jb;
+        Jb = null, bh(xh[0]), bh(xh[1])
       }
     }
 
-    function Ee(kk) {
-      if (kk.Class) {
-        if (!kk.pack && !kk.write) throw new Error("Extension has no pack or write function");
-        if (kk.pack && !kk.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        Pe.unshift(kk.Class), Je.unshift(kk)
-      }! function(kk) {
-        kk.unpack ? ck[kk.type] = kk.unpack : ck[kk.type] = kk
-      }(kk)
+    function zb(hh) {
+      if (hh.Class) {
+        if (!hh.pack && !hh.write) throw new Error("Extension has no pack or write function");
+        if (hh.pack && !hh.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        fb.unshift(hh.Class), tb.unshift(hh)
+      }! function(hh) {
+        hh.unpack ? Kh[hh.type] = hh.unpack : Kh[hh.type] = hh
+      }(hh)
     }
 
-    function se(kk, ek) {
-      return kk.isCompatible = kk => {
-        let Ck = !kk || (ek.lastNamedStructuresLength || 0) === kk.length;
-        return Ck || ek._mergeStructures(kk), Ck
-      }, kk
+    function cb(hh, bh) {
+      return hh.isCompatible = hh => {
+        let Bh = !hh || (bh.lastNamedStructuresLength || 0) === hh.length;
+        return Bh || bh._mergeStructures(hh), Bh
+      }, hh
     }
-    Pe = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, yk], Je = [{
-      pack(kk, ek, Ck) {
-        let Xk = kk.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === kk.getMilliseconds()) && Xk >= 0 && Xk < 4294967296) {
+    fb = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, wh], tb = [{
+      pack(hh, bh, Bh) {
+        let xh = hh.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === hh.getMilliseconds()) && xh >= 0 && xh < 4294967296) {
           let {
-            target: kk,
-            targetView: Ck,
-            position: Sk
-          } = ek(6);
-          kk[Sk++] = 214, kk[Sk++] = 255, Ck.setUint32(Sk, Xk)
-        } else if (Xk > 0 && Xk < 4294967296) {
+            target: hh,
+            targetView: Bh,
+            position: Vh
+          } = bh(6);
+          hh[Vh++] = 214, hh[Vh++] = 255, Bh.setUint32(Vh, xh)
+        } else if (xh > 0 && xh < 4294967296) {
           let {
-            target: Ck,
-            targetView: Sk,
-            position: Tk
-          } = ek(10);
-          Ck[Tk++] = 215, Ck[Tk++] = 255, Sk.setUint32(Tk, 4e6 * kk.getMilliseconds() + (Xk / 1e3 / 4294967296 | 0)), Sk.setUint32(Tk + 4, Xk)
-        } else if (isNaN(Xk)) {
-          if (this.onInvalidDate) return ek(0), Ck(this.onInvalidDate());
+            target: Bh,
+            targetView: Vh,
+            position: kh
+          } = bh(10);
+          Bh[kh++] = 215, Bh[kh++] = 255, Vh.setUint32(kh, 4e6 * hh.getMilliseconds() + (xh / 1e3 / 4294967296 | 0)), Vh.setUint32(kh + 4, xh)
+        } else if (isNaN(xh)) {
+          if (this.onInvalidDate) return bh(0), Bh(this.onInvalidDate());
           let {
-            target: kk,
-            targetView: Xk,
-            position: Sk
-          } = ek(3);
-          kk[Sk++] = 212, kk[Sk++] = 255, kk[Sk++] = 255
+            target: hh,
+            targetView: xh,
+            position: Vh
+          } = bh(3);
+          hh[Vh++] = 212, hh[Vh++] = 255, hh[Vh++] = 255
         } else {
           let {
-            target: Ck,
-            targetView: Sk,
-            position: Tk
-          } = ek(15);
-          Ck[Tk++] = 199, Ck[Tk++] = 12, Ck[Tk++] = 255, Sk.setUint32(Tk, 1e6 * kk.getMilliseconds()), Sk.setBigInt64(Tk + 4, BigInt(Math.floor(Xk)))
+            target: Bh,
+            targetView: Vh,
+            position: kh
+          } = bh(15);
+          Bh[kh++] = 199, Bh[kh++] = 12, Bh[kh++] = 255, Vh.setUint32(kh, 1e6 * hh.getMilliseconds()), Vh.setBigInt64(kh + 4, BigInt(Math.floor(xh)))
         }
       }
     }, {
-      pack(kk, ek, Ck) {
-        if (this.setAsEmptyObject) return ek(0), Ck({});
-        let Xk = Array.from(kk),
+      pack(hh, bh, Bh) {
+        if (this.setAsEmptyObject) return bh(0), Bh({});
+        let xh = Array.from(hh),
           {
-            target: Sk,
-            position: Tk
-          } = ek(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Sk[Tk++] = 212, Sk[Tk++] = 115, Sk[Tk++] = 0), Ck(Xk)
+            target: Vh,
+            position: kh
+          } = bh(this.moreTypes ? 3 : 0);
+        this.moreTypes && (Vh[kh++] = 212, Vh[kh++] = 115, Vh[kh++] = 0), Bh(xh)
       }
     }, {
-      pack(kk, ek, Ck) {
+      pack(hh, bh, Bh) {
         let {
-          target: Xk,
-          position: Sk
-        } = ek(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Xk[Sk++] = 212, Xk[Sk++] = 101, Xk[Sk++] = 0), Ck([kk.name, kk.message, kk.cause])
+          target: xh,
+          position: Vh
+        } = bh(this.moreTypes ? 3 : 0);
+        this.moreTypes && (xh[Vh++] = 212, xh[Vh++] = 101, xh[Vh++] = 0), Bh([hh.name, hh.message, hh.cause])
       }
     }, {
-      pack(kk, ek, Ck) {
+      pack(hh, bh, Bh) {
         let {
-          target: Xk,
-          position: Sk
-        } = ek(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Xk[Sk++] = 212, Xk[Sk++] = 120, Xk[Sk++] = 0), Ck([kk.source, kk.flags])
+          target: xh,
+          position: Vh
+        } = bh(this.moreTypes ? 3 : 0);
+        this.moreTypes && (xh[Vh++] = 212, xh[Vh++] = 120, xh[Vh++] = 0), Bh([hh.source, hh.flags])
       }
     }, {
-      pack(kk, ek) {
-        this.moreTypes ? Le(kk, 16, ek) : ze(ye ? Buffer.from(kk) : new Uint8Array(kk), ek)
+      pack(hh, bh) {
+        this.moreTypes ? gb(hh, 16, bh) : Fb(wb ? Buffer.from(hh) : new Uint8Array(hh), bh)
       }
     }, {
-      pack(kk, ek) {
-        let Ck = kk.constructor;
-        Ck !== Re && this.moreTypes ? Le(kk, Xe.indexOf(Ck.name), ek) : ze(kk, ek)
+      pack(hh, bh) {
+        let Bh = hh.constructor;
+        Bh !== Cb && this.moreTypes ? gb(hh, Bb.indexOf(Bh.name), bh) : Fb(hh, bh)
       }
     }, {
-      pack(kk, ek) {
+      pack(hh, bh) {
         let {
-          target: Ck,
-          position: Xk
-        } = ek(1);
-        Ck[Xk] = 193
+          target: Bh,
+          position: xh
+        } = bh(1);
+        Bh[xh] = 193
       }
     }];
-    let Ie = new je({
+    let Db = new Nb({
       useRecords: !1
     });
-    const te = Ie.pack,
-      We = Ie.pack,
-      He = je,
+    const jb = Db.pack,
+      eb = Db.pack,
+      Gb = Nb,
       {
-        NEVER: ve,
-        ALWAYS: me,
-        DECIMAL_ROUND: Oe,
-        DECIMAL_FIT: ge
-      } = Ke,
-      Ne = 512,
-      Be = 1024,
-      Fe = 2048;
-    const kC = function(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!kk || "object" !== typeof kk) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const Ck = new Zk(ek);
-        let Xk;
-        const Sk = kk => {
-          let ek;
-          Xk && (kk = Buffer.concat([Xk, kk]), Xk = void 0);
+        NEVER: yb,
+        ALWAYS: Pb,
+        DECIMAL_ROUND: rb,
+        DECIMAL_FIT: Ub
+      } = Tb,
+      Ab = 512,
+      Mb = 1024,
+      Eb = 2048;
+    const ub = function(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!hh || "object" !== typeof hh) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const Bh = new ph(bh);
+        let xh;
+        const Vh = hh => {
+          let bh;
+          xh && (hh = Buffer.concat([xh, hh]), xh = void 0);
           try {
-            ek = Ck.unpackMultiple(kk)
-          } catch (Sk) {
-            if (!Sk.incomplete) throw Sk;
-            Xk = kk.slice(Sk.lastPosition), ek = Sk.values
+            bh = Bh.unpackMultiple(hh)
+          } catch (Vh) {
+            if (!Vh.incomplete) throw Vh;
+            xh = hh.slice(Vh.lastPosition), bh = Vh.values
           }
-          return ek
+          return bh
         };
-        return "function" === typeof kk[Symbol.iterator] ? function*() {
-          for (const ek of kk) yield* Sk(ek)
-        }() : "function" === typeof kk[Symbol.asyncIterator] ? async function*() {
-          for await (const ek of kk) yield* Sk(ek)
+        return "function" === typeof hh[Symbol.iterator] ? function*() {
+          for (const bh of hh) yield* Vh(bh)
+        }() : "function" === typeof hh[Symbol.asyncIterator] ? async function*() {
+          for await (const bh of hh) yield* Vh(bh)
         }(): void 0
       },
-      eC = function(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (kk && "object" === typeof kk) {
-          if ("function" === typeof kk[Symbol.iterator]) return function*(kk, ek) {
-            const Ck = new je(ek);
-            for (const Xk of kk) yield Ck.pack(Xk)
-          }(kk, ek);
-          if ("function" === typeof kk.then || "function" === typeof kk[Symbol.asyncIterator]) return async function*(kk, ek) {
-            const Ck = new je(ek);
-            for await (const Xk of kk) yield Ck.pack(Xk)
-          }(kk, ek);
+      hB = function(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (hh && "object" === typeof hh) {
+          if ("function" === typeof hh[Symbol.iterator]) return function*(hh, bh) {
+            const Bh = new Nb(bh);
+            for (const xh of hh) yield Bh.pack(xh)
+          }(hh, bh);
+          if ("function" === typeof hh.then || "function" === typeof hh[Symbol.asyncIterator]) return async function*(hh, bh) {
+            const Bh = new Nb(bh);
+            for await (const xh of hh) yield Bh.pack(xh)
+          }(hh, bh);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      CC = !1,
-      XC = !0
+      bB = !1,
+      BB = !0
   },
-  14178: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      $changes: () => Jk,
-      $childType: () => Pk,
-      $decoder: () => Yk,
-      $deleteByIndex: () => Kk,
-      $encoder: () => Vk,
-      $filter: () => dk,
-      $getByIndex: () => uk,
-      $numFields: () => fk,
-      $refId: () => ik,
-      $track: () => Gk,
-      $values: () => Uk,
-      ArraySchema: () => XX,
-      Callbacks: () => XS,
-      ChangeTree: () => qC,
-      CollectionSchema: () => TX,
-      Decoder: () => OX,
-      Encoder: () => WX,
-      FieldBuilder: () => GX,
-      MapSchema: () => oX,
-      Metadata: () => Oe,
-      OPERATION: () => Sk,
-      Reflection: () => FX,
-      ReflectionField: () => NX,
-      ReflectionType: () => BX,
-      Root: () => bX,
-      Schema: () => aX,
-      SetSchema: () => wX,
-      StateCallbackStrategy: () => CS,
-      StateView: () => zX,
-      StreamSchema: () => iX,
-      TypeContext: () => se,
-      createPool: () => oS,
-      decode: () => Ae,
-      decodeKeyValueOperation: () => NC,
-      decodeSchemaOperation: () => gC,
-      defineCustomTypes: () => le,
-      defineTypes: () => nX,
-      deprecated: () => lX,
-      dumpChanges: () => ZX,
-      encode: () => Ce,
-      encodeArray: () => DC,
-      encodeIndexedEntry: () => zC,
-      encodeKeyValueOperation: () => hC,
-      encodeMapEntry: () => LC,
-      encodeSchemaOperation: () => jC,
-      hd: () => JX,
-      fullStateOnly: () => AX,
-      getDecoderStateCallbacks: () => kS,
-      getEncodeDescriptor: () => eC,
-      getRawChangesCallback: () => eS,
-      isBuilder: () => VX,
-      patchOnly: () => cX,
-      registerType: () => Re,
-      schema: () => fX,
-      t: () => KX,
-      type: () => yX,
-      unreliable: () => xX,
-      view: () => PX
+  14028: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      $changes: () => th,
+      $childType: () => fh,
+      $decoder: () => nh,
+      $deleteByIndex: () => Th,
+      $encoder: () => Rh,
+      $filter: () => oh,
+      $getByIndex: () => Wh,
+      $numFields: () => Lh,
+      $refId: () => vh,
+      $track: () => Zh,
+      $values: () => lh,
+      ArraySchema: () => Bx,
+      Callbacks: () => BV,
+      ChangeTree: () => IB,
+      CollectionSchema: () => kx,
+      Decoder: () => rx,
+      Encoder: () => ex,
+      FieldBuilder: () => Zx,
+      MapSchema: () => Vx,
+      Metadata: () => rb,
+      OPERATION: () => Vh,
+      Reflection: () => Ex,
+      ReflectionField: () => Ax,
+      ReflectionType: () => Mx,
+      Root: () => Jx,
+      Schema: () => dx,
+      SetSchema: () => Ox,
+      StateCallbackStrategy: () => bV,
+      StateView: () => Fx,
+      StreamSchema: () => vx,
+      TypeContext: () => cb,
+      createPool: () => VV,
+      decode: () => mb,
+      decodeKeyValueOperation: () => AB,
+      decodeSchemaOperation: () => UB,
+      defineCustomTypes: () => ib,
+      defineTypes: () => Qx,
+      deprecated: () => ix,
+      dumpChanges: () => px,
+      encode: () => bb,
+      encodeArray: () => qB,
+      encodeIndexedEntry: () => FB,
+      encodeKeyValueOperation: () => sB,
+      encodeMapEntry: () => gB,
+      encodeSchemaOperation: () => NB,
+      yW: () => tx,
+      fullStateOnly: () => mx,
+      getDecoderStateCallbacks: () => ux,
+      getEncodeDescriptor: () => hB,
+      getRawChangesCallback: () => hV,
+      isBuilder: () => Rx,
+      patchOnly: () => Kx,
+      registerType: () => Cb,
+      schema: () => Lx,
+      t: () => Tx,
+      type: () => wx,
+      unreliable: () => Xx,
+      view: () => fx
     });
-    const Xk = 255;
-    var Sk;
+    const xh = 255;
+    var Vh;
 
-    function Tk(kk) {
-      Object.defineProperty(kk, Symbol.metadata, {
+    function kh(hh) {
+      Object.defineProperty(hh, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(kk) {
-      kk[kk.ADD = 128] = "ADD", kk[kk.REPLACE = 0] = "REPLACE", kk[kk.DELETE = 64] = "DELETE", kk[kk.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", kk[kk.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", kk[kk.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", kk[kk.CLEAR = 10] = "CLEAR", kk[kk.REVERSE = 15] = "REVERSE", kk[kk.MOVE = 32] = "MOVE", kk[kk.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", kk[kk.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(Sk || (Sk = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const wk = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(hh) {
+      hh[hh.ADD = 128] = "ADD", hh[hh.REPLACE = 0] = "REPLACE", hh[hh.DELETE = 64] = "DELETE", hh[hh.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", hh[hh.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", hh[hh.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", hh[hh.CLEAR = 10] = "CLEAR", hh[hh.REVERSE = 15] = "REVERSE", hh[hh.MOVE = 32] = "MOVE", hh[hh.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", hh[hh.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(Vh || (Vh = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const Oh = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const kk = "colyseus.symbolRegistry",
-        ek = wk[kk] || (wk[kk] = Object.create(null));
-      Symbol.for = function(kk) {
-        return ek[kk] || (ek[kk] = Symbol(kk))
-      }, Symbol.keyFor = function(kk) {
-        for (const Ck in ek)
-          if (ek[Ck] === kk) return Ck
+      const hh = "colyseus.symbolRegistry",
+        bh = Oh[hh] || (Oh[hh] = Object.create(null));
+      Symbol.for = function(hh) {
+        return bh[hh] || (bh[hh] = Symbol(hh))
+      }, Symbol.keyFor = function(hh) {
+        for (const Bh in bh)
+          if (bh[Bh] === hh) return Bh
       }
     }
-    const ik = Symbol.for("$refId"),
-      Gk = "~track",
-      Vk = "~encoder",
-      Yk = "~decoder",
-      dk = "~filter",
-      uk = "~getByIndex",
-      Kk = "~deleteByIndex",
-      Qk = "~resyncPrune",
-      Jk = Symbol.for("$changes"),
-      Pk = Symbol.for("$childType"),
-      xk = Symbol.for("$proxyTarget"),
-      ck = "~onEncodeEnd",
-      Ak = "~reset",
-      yk = "~onDecodeEnd",
-      Uk = Symbol.for("$values"),
-      Rk = "~builder",
-      lk = "~descriptors",
-      pk = "~__encodeDescriptor",
-      nk = "~encoders",
-      fk = "~__numFields",
-      Zk = "~__refTypeFieldIndexes",
-      ak = "~__viewFieldIndexes",
-      qk = "$__fieldIndexesByViewTag",
-      bk = "~__unreliableFieldIndexes",
-      rk = "~__patchOnlyFieldIndexes",
-      Mk = "~__fullSyncSkipIndexes",
-      jk = "~__fullStateOnlyFieldIndexes",
-      Lk = "~__streamFieldIndexes",
-      zk = "~__streamPriorities";
-    let hk;
+    const vh = Symbol.for("$refId"),
+      Zh = "~track",
+      Rh = "~encoder",
+      nh = "~decoder",
+      oh = "~filter",
+      Wh = "~getByIndex",
+      Th = "~deleteByIndex",
+      Hh = "~resyncPrune",
+      th = Symbol.for("$changes"),
+      fh = Symbol.for("$childType"),
+      Xh = Symbol.for("$proxyTarget"),
+      Kh = "~onEncodeEnd",
+      mh = "~reset",
+      wh = "~onDecodeEnd",
+      lh = Symbol.for("$values"),
+      Ch = "~builder",
+      ih = "~descriptors",
+      Yh = "~__encodeDescriptor",
+      Qh = "~encoders",
+      Lh = "~__numFields",
+      ph = "~__refTypeFieldIndexes",
+      dh = "~__viewFieldIndexes",
+      Ih = "$__fieldIndexesByViewTag",
+      Jh = "~__unreliableFieldIndexes",
+      Sh = "~__patchOnlyFieldIndexes",
+      ah = "~__fullSyncSkipIndexes",
+      Nh = "~__fullStateOnlyFieldIndexes",
+      gh = "~__streamFieldIndexes",
+      Fh = "~__streamPriorities";
+    let sh;
     try {
-      hk = new TextEncoder
-    } catch (TS) {}
-    const Dk = new ArrayBuffer(8),
-      Ek = new Int32Array(Dk),
-      sk = new Float32Array(Dk),
-      Ik = new Float64Array(Dk),
-      tk = new BigInt64Array(Dk),
-      Wk = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(kk, ek) {
-        for (var Ck = 0, Xk = 0, Sk = 0, Tk = kk.length; Sk < Tk; Sk++)(Ck = kk.charCodeAt(Sk)) < 128 ? Xk += 1 : Ck < 2048 ? Xk += 2 : Ck < 55296 || Ck >= 57344 ? Xk += 3 : (Sk++, Xk += 4);
-        return Xk
+      sh = new TextEncoder
+    } catch (kV) {}
+    const qh = new ArrayBuffer(8),
+      zh = new Int32Array(qh),
+      ch = new Float32Array(qh),
+      Dh = new Float64Array(qh),
+      jh = new BigInt64Array(qh),
+      eh = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(hh, bh) {
+        for (var Bh = 0, xh = 0, Vh = 0, kh = hh.length; Vh < kh; Vh++)(Bh = hh.charCodeAt(Vh)) < 128 ? xh += 1 : Bh < 2048 ? xh += 2 : Bh < 55296 || Bh >= 57344 ? xh += 3 : (Vh++, xh += 4);
+        return xh
       };
 
-    function Hk(kk, ek, Ck) {
-      for (var Xk = 0, Sk = 0, Tk = ek.length; Sk < Tk; Sk++)(Xk = ek.charCodeAt(Sk)) < 128 ? kk[Ck.offset++] = Xk : Xk < 2048 ? (kk[Ck.offset] = 192 | Xk >> 6, kk[Ck.offset + 1] = 128 | 63 & Xk, Ck.offset += 2) : Xk < 55296 || Xk >= 57344 ? (kk[Ck.offset] = 224 | Xk >> 12, kk[Ck.offset + 1] = 128 | Xk >> 6 & 63, kk[Ck.offset + 2] = 128 | 63 & Xk, Ck.offset += 3) : (Sk++, Xk = 65536 + ((1023 & Xk) << 10 | 1023 & ek.charCodeAt(Sk)), kk[Ck.offset] = 240 | Xk >> 18, kk[Ck.offset + 1] = 128 | Xk >> 12 & 63, kk[Ck.offset + 2] = 128 | Xk >> 6 & 63, kk[Ck.offset + 3] = 128 | 63 & Xk, Ck.offset += 4)
+    function Gh(hh, bh, Bh) {
+      for (var xh = 0, Vh = 0, kh = bh.length; Vh < kh; Vh++)(xh = bh.charCodeAt(Vh)) < 128 ? hh[Bh.offset++] = xh : xh < 2048 ? (hh[Bh.offset] = 192 | xh >> 6, hh[Bh.offset + 1] = 128 | 63 & xh, Bh.offset += 2) : xh < 55296 || xh >= 57344 ? (hh[Bh.offset] = 224 | xh >> 12, hh[Bh.offset + 1] = 128 | xh >> 6 & 63, hh[Bh.offset + 2] = 128 | 63 & xh, Bh.offset += 3) : (Vh++, xh = 65536 + ((1023 & xh) << 10 | 1023 & bh.charCodeAt(Vh)), hh[Bh.offset] = 240 | xh >> 18, hh[Bh.offset + 1] = 128 | xh >> 12 & 63, hh[Bh.offset + 2] = 128 | xh >> 6 & 63, hh[Bh.offset + 3] = 128 | 63 & xh, Bh.offset += 4)
     }
 
-    function vk(kk, ek, Ck) {
-      kk[Ck.offset++] = 255 & ek
+    function yh(hh, bh, Bh) {
+      hh[Bh.offset++] = 255 & bh
     }
 
-    function mk(kk, ek, Ck) {
-      kk[Ck.offset++] = 255 & ek, kk[Ck.offset++] = ek >> 8 & 255
+    function Ph(hh, bh, Bh) {
+      hh[Bh.offset++] = 255 & bh, hh[Bh.offset++] = bh >> 8 & 255
     }
 
-    function Ok(kk, ek, Ck) {
-      kk[Ck.offset++] = 255 & ek, kk[Ck.offset++] = ek >> 8 & 255
+    function rh(hh, bh, Bh) {
+      hh[Bh.offset++] = 255 & bh, hh[Bh.offset++] = bh >> 8 & 255
     }
 
-    function gk(kk, ek, Ck) {
-      kk[Ck.offset++] = 255 & ek, kk[Ck.offset++] = ek >> 8 & 255, kk[Ck.offset++] = ek >> 16 & 255, kk[Ck.offset++] = ek >> 24 & 255
+    function Uh(hh, bh, Bh) {
+      hh[Bh.offset++] = 255 & bh, hh[Bh.offset++] = bh >> 8 & 255, hh[Bh.offset++] = bh >> 16 & 255, hh[Bh.offset++] = bh >> 24 & 255
     }
 
-    function Nk(kk, ek, Ck) {
-      const Xk = ek >> 24,
-        Sk = ek >> 16,
-        Tk = ek >> 8,
-        wk = ek;
-      kk[Ck.offset++] = 255 & wk, kk[Ck.offset++] = 255 & Tk, kk[Ck.offset++] = 255 & Sk, kk[Ck.offset++] = 255 & Xk
+    function Ah(hh, bh, Bh) {
+      const xh = bh >> 24,
+        Vh = bh >> 16,
+        kh = bh >> 8,
+        Oh = bh;
+      hh[Bh.offset++] = 255 & Oh, hh[Bh.offset++] = 255 & kh, hh[Bh.offset++] = 255 & Vh, hh[Bh.offset++] = 255 & xh
     }
 
-    function Bk(kk, ek, Ck) {
-      const Xk = Math.floor(ek / Math.pow(2, 32));
-      Nk(kk, ek >>> 0, Ck), Nk(kk, Xk, Ck)
+    function Mh(hh, bh, Bh) {
+      const xh = Math.floor(bh / Math.pow(2, 32));
+      Ah(hh, bh >>> 0, Bh), Ah(hh, xh, Bh)
     }
 
-    function Fk(kk, ek, Ck) {
-      const Xk = ek / Math.pow(2, 32) | 0;
-      Nk(kk, ek >>> 0, Ck), Nk(kk, Xk, Ck)
+    function Eh(hh, bh, Bh) {
+      const xh = bh / Math.pow(2, 32) | 0;
+      Ah(hh, bh >>> 0, Bh), Ah(hh, xh, Bh)
     }
 
-    function ke(kk, ek, Ck) {
-      sk[0] = ek, gk(kk, Ek[0], Ck)
+    function uh(hh, bh, Bh) {
+      ch[0] = bh, Uh(hh, zh[0], Bh)
     }
 
-    function ee(kk, ek, Ck) {
-      Ik[0] = ek, gk(kk, Ek[0], Ck), gk(kk, Ek[1], Ck)
+    function hb(hh, bh, Bh) {
+      Dh[0] = bh, Uh(hh, zh[0], Bh), Uh(hh, zh[1], Bh)
     }
-    const Ce = {
-        int8: vk,
-        uint8: function(kk, ek, Ck) {
-          kk[Ck.offset++] = 255 & ek
+    const bb = {
+        int8: yh,
+        uint8: function(hh, bh, Bh) {
+          hh[Bh.offset++] = 255 & bh
         },
-        int16: mk,
-        uint16: Ok,
-        int32: gk,
-        uint32: Nk,
-        int64: Bk,
-        uint64: Fk,
-        bigint64: function(kk, ek, Ck) {
-          tk[0] = BigInt.asIntN(64, ek), gk(kk, Ek[0], Ck), gk(kk, Ek[1], Ck)
+        int16: Ph,
+        uint16: rh,
+        int32: Uh,
+        uint32: Ah,
+        int64: Mh,
+        uint64: Eh,
+        bigint64: function(hh, bh, Bh) {
+          jh[0] = BigInt.asIntN(64, bh), Uh(hh, zh[0], Bh), Uh(hh, zh[1], Bh)
         },
-        biguint64: function(kk, ek, Ck) {
-          tk[0] = BigInt.asIntN(64, ek), gk(kk, Ek[0], Ck), gk(kk, Ek[1], Ck)
+        biguint64: function(hh, bh, Bh) {
+          jh[0] = BigInt.asIntN(64, bh), Uh(hh, zh[0], Bh), Uh(hh, zh[1], Bh)
         },
-        float32: ke,
-        float64: ee,
-        boolean: function(kk, ek, Ck) {
-          kk[Ck.offset++] = ek ? 1 : 0
+        float32: uh,
+        float64: hb,
+        boolean: function(hh, bh, Bh) {
+          hh[Bh.offset++] = bh ? 1 : 0
         },
-        string: function(kk, ek, Ck) {
-          ek || (ek = "");
-          let Xk = Wk(ek, "utf8"),
-            Sk = 0;
-          if (Xk < 32) kk[Ck.offset++] = 160 | Xk, Sk = 1;
-          else if (Xk < 256) kk[Ck.offset++] = 217, kk[Ck.offset++] = Xk, Sk = 2;
-          else if (Xk < 65536) kk[Ck.offset++] = 218, Ok(kk, Xk, Ck), Sk = 3;
+        string: function(hh, bh, Bh) {
+          bh || (bh = "");
+          let xh = eh(bh, "utf8"),
+            Vh = 0;
+          if (xh < 32) hh[Bh.offset++] = 160 | xh, Vh = 1;
+          else if (xh < 256) hh[Bh.offset++] = 217, hh[Bh.offset++] = xh, Vh = 2;
+          else if (xh < 65536) hh[Bh.offset++] = 218, rh(hh, xh, Bh), Vh = 3;
           else {
-            if (!(Xk < 4294967296)) throw new Error("String too long");
-            kk[Ck.offset++] = 219, Nk(kk, Xk, Ck), Sk = 5
+            if (!(xh < 4294967296)) throw new Error("String too long");
+            hh[Bh.offset++] = 219, Ah(hh, xh, Bh), Vh = 5
           }
-          return Hk(kk, ek, Ck), Sk + Xk
+          return Gh(hh, bh, Bh), Vh + xh
         },
-        number: function kk(ek, Ck, Xk) {
-          return isNaN(Ck) ? kk(ek, 0, Xk) : isFinite(Ck) ? Ck !== (0 | Ck) ? Math.abs(Ck) <= 34028235e31 && (sk[0] = Ck, Math.abs(Math.abs(sk[0]) - Math.abs(Ck)) < 1e-4) ? (ek[Xk.offset++] = 202, ke(ek, Ck, Xk), 5) : (ek[Xk.offset++] = 203, ee(ek, Ck, Xk), 9) : Ck >= 0 ? Ck < 128 ? (ek[Xk.offset++] = 255 & Ck, 1) : Ck < 256 ? (ek[Xk.offset++] = 204, ek[Xk.offset++] = 255 & Ck, 2) : Ck < 65536 ? (ek[Xk.offset++] = 205, Ok(ek, Ck, Xk), 3) : Ck < 4294967296 ? (ek[Xk.offset++] = 206, Nk(ek, Ck, Xk), 5) : (ek[Xk.offset++] = 207, Fk(ek, Ck, Xk), 9) : Ck >= -32 ? (ek[Xk.offset++] = 224 | Ck + 32, 1) : Ck >= -128 ? (ek[Xk.offset++] = 208, vk(ek, Ck, Xk), 2) : Ck >= -32768 ? (ek[Xk.offset++] = 209, mk(ek, Ck, Xk), 3) : Ck >= -2147483648 ? (ek[Xk.offset++] = 210, gk(ek, Ck, Xk), 5) : (ek[Xk.offset++] = 211, Bk(ek, Ck, Xk), 9) : kk(ek, Ck > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, Xk)
+        number: function hh(bh, Bh, xh) {
+          return isNaN(Bh) ? hh(bh, 0, xh) : isFinite(Bh) ? Bh !== (0 | Bh) ? Math.abs(Bh) <= 34028235e31 && (ch[0] = Bh, Math.abs(Math.abs(ch[0]) - Math.abs(Bh)) < 1e-4) ? (bh[xh.offset++] = 202, uh(bh, Bh, xh), 5) : (bh[xh.offset++] = 203, hb(bh, Bh, xh), 9) : Bh >= 0 ? Bh < 128 ? (bh[xh.offset++] = 255 & Bh, 1) : Bh < 256 ? (bh[xh.offset++] = 204, bh[xh.offset++] = 255 & Bh, 2) : Bh < 65536 ? (bh[xh.offset++] = 205, rh(bh, Bh, xh), 3) : Bh < 4294967296 ? (bh[xh.offset++] = 206, Ah(bh, Bh, xh), 5) : (bh[xh.offset++] = 207, Eh(bh, Bh, xh), 9) : Bh >= -32 ? (bh[xh.offset++] = 224 | Bh + 32, 1) : Bh >= -128 ? (bh[xh.offset++] = 208, yh(bh, Bh, xh), 2) : Bh >= -32768 ? (bh[xh.offset++] = 209, Ph(bh, Bh, xh), 3) : Bh >= -2147483648 ? (bh[xh.offset++] = 210, Uh(bh, Bh, xh), 5) : (bh[xh.offset++] = 211, Mh(bh, Bh, xh), 9) : hh(bh, Bh > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, xh)
         },
-        utf8Write: Hk,
-        utf8Length: Wk
+        utf8Write: Gh,
+        utf8Length: eh
       },
-      Xe = new ArrayBuffer(8),
-      Se = new Int32Array(Xe),
-      oe = new Float32Array(Xe),
-      Te = new Float64Array(Xe),
-      we = new BigUint64Array(Xe),
-      ie = new BigInt64Array(Xe);
+      Bb = new ArrayBuffer(8),
+      xb = new Int32Array(Bb),
+      Vb = new Float32Array(Bb),
+      kb = new Float64Array(Bb),
+      Ob = new BigUint64Array(Bb),
+      vb = new BigInt64Array(Bb);
 
-    function Ge(kk, ek, Ck) {
-      Ck > kk.length - ek.offset && (Ck = kk.length - ek.offset);
-      for (var Xk = "", Sk = 0, Tk = ek.offset, wk = ek.offset + Ck; Tk < wk; Tk++) {
-        var ik = kk[Tk];
-        if (0 !== (128 & ik))
-          if (192 !== (224 & ik))
-            if (224 !== (240 & ik)) {
-              if (240 !== (248 & ik)) {
-                console.error("decode.utf8Read(): Invalid byte " + ik + " at offset " + Tk + ". Skip to end of string: " + (ek.offset + Ck));
+    function Zb(hh, bh, Bh) {
+      Bh > hh.length - bh.offset && (Bh = hh.length - bh.offset);
+      for (var xh = "", Vh = 0, kh = bh.offset, Oh = bh.offset + Bh; kh < Oh; kh++) {
+        var vh = hh[kh];
+        if (0 !== (128 & vh))
+          if (192 !== (224 & vh))
+            if (224 !== (240 & vh)) {
+              if (240 !== (248 & vh)) {
+                console.error("decode.utf8Read(): Invalid byte " + vh + " at offset " + kh + ". Skip to end of string: " + (bh.offset + Bh));
                 break
-              }(Sk = (7 & ik) << 18 | (63 & kk[++Tk]) << 12 | (63 & kk[++Tk]) << 6 | 63 & kk[++Tk]) >= 65536 ? (Sk -= 65536, Xk += String.fromCharCode(55296 + (Sk >>> 10), 56320 + (1023 & Sk))) : Xk += String.fromCharCode(Sk)
-            } else Xk += String.fromCharCode((15 & ik) << 12 | (63 & kk[++Tk]) << 6 | 63 & kk[++Tk]);
-        else Xk += String.fromCharCode((31 & ik) << 6 | 63 & kk[++Tk]);
-        else Xk += String.fromCharCode(ik)
+              }(Vh = (7 & vh) << 18 | (63 & hh[++kh]) << 12 | (63 & hh[++kh]) << 6 | 63 & hh[++kh]) >= 65536 ? (Vh -= 65536, xh += String.fromCharCode(55296 + (Vh >>> 10), 56320 + (1023 & Vh))) : xh += String.fromCharCode(Vh)
+            } else xh += String.fromCharCode((15 & vh) << 12 | (63 & hh[++kh]) << 6 | 63 & hh[++kh]);
+        else xh += String.fromCharCode((31 & vh) << 6 | 63 & hh[++kh]);
+        else xh += String.fromCharCode(vh)
       }
-      return ek.offset += Ck, Xk
+      return bh.offset += Bh, xh
     }
 
-    function Ve(kk, ek) {
-      return Ye(kk, ek) << 24 >> 24
+    function Rb(hh, bh) {
+      return nb(hh, bh) << 24 >> 24
     }
 
-    function Ye(kk, ek) {
-      return kk[ek.offset++]
+    function nb(hh, bh) {
+      return hh[bh.offset++]
     }
 
-    function de(kk, ek) {
-      return ue(kk, ek) << 16 >> 16
+    function ob(hh, bh) {
+      return Wb(hh, bh) << 16 >> 16
     }
 
-    function ue(kk, ek) {
-      return kk[ek.offset++] | kk[ek.offset++] << 8
+    function Wb(hh, bh) {
+      return hh[bh.offset++] | hh[bh.offset++] << 8
     }
 
-    function Ke(kk, ek) {
-      return kk[ek.offset++] | kk[ek.offset++] << 8 | kk[ek.offset++] << 16 | kk[ek.offset++] << 24
+    function Tb(hh, bh) {
+      return hh[bh.offset++] | hh[bh.offset++] << 8 | hh[bh.offset++] << 16 | hh[bh.offset++] << 24
     }
 
-    function Qe(kk, ek) {
-      return Ke(kk, ek) >>> 0
+    function Hb(hh, bh) {
+      return Tb(hh, bh) >>> 0
     }
 
-    function Je(kk, ek) {
-      return Se[0] = Ke(kk, ek), oe[0]
+    function tb(hh, bh) {
+      return xb[0] = Tb(hh, bh), Vb[0]
     }
 
-    function Pe(kk, ek) {
-      return Se[0] = Ke(kk, ek), Se[1] = Ke(kk, ek), Te[0]
+    function fb(hh, bh) {
+      return xb[0] = Tb(hh, bh), xb[1] = Tb(hh, bh), kb[0]
     }
 
-    function xe(kk, ek) {
-      const Ck = Qe(kk, ek);
-      return Ke(kk, ek) * Math.pow(2, 32) + Ck
+    function Xb(hh, bh) {
+      const Bh = Hb(hh, bh);
+      return Tb(hh, bh) * Math.pow(2, 32) + Bh
     }
 
-    function ce(kk, ek) {
-      const Ck = Qe(kk, ek);
-      return Qe(kk, ek) * Math.pow(2, 32) + Ck
+    function Kb(hh, bh) {
+      const Bh = Hb(hh, bh);
+      return Hb(hh, bh) * Math.pow(2, 32) + Bh
     }
-    const Ae = {
-        utf8Read: Ge,
-        int8: Ve,
-        uint8: Ye,
-        int16: de,
-        uint16: ue,
-        int32: Ke,
-        uint32: Qe,
-        float32: Je,
-        float64: Pe,
-        int64: xe,
-        uint64: ce,
-        bigint64: function(kk, ek) {
-          return Se[0] = Ke(kk, ek), Se[1] = Ke(kk, ek), ie[0]
+    const mb = {
+        utf8Read: Zb,
+        int8: Rb,
+        uint8: nb,
+        int16: ob,
+        uint16: Wb,
+        int32: Tb,
+        uint32: Hb,
+        float32: tb,
+        float64: fb,
+        int64: Xb,
+        uint64: Kb,
+        bigint64: function(hh, bh) {
+          return xb[0] = Tb(hh, bh), xb[1] = Tb(hh, bh), vb[0]
         },
-        biguint64: function(kk, ek) {
-          return Se[0] = Ke(kk, ek), Se[1] = Ke(kk, ek), we[0]
+        biguint64: function(hh, bh) {
+          return xb[0] = Tb(hh, bh), xb[1] = Tb(hh, bh), Ob[0]
         },
-        boolean: function(kk, ek) {
-          return Ye(kk, ek) > 0
+        boolean: function(hh, bh) {
+          return nb(hh, bh) > 0
         },
-        string: function(kk, ek) {
-          const Ck = kk[ek.offset++];
-          let Xk;
-          return Ck < 192 ? Xk = 31 & Ck : 217 === Ck ? Xk = Ye(kk, ek) : 218 === Ck ? Xk = ue(kk, ek) : 219 === Ck && (Xk = Qe(kk, ek)), Ge(kk, ek, Xk)
+        string: function(hh, bh) {
+          const Bh = hh[bh.offset++];
+          let xh;
+          return Bh < 192 ? xh = 31 & Bh : 217 === Bh ? xh = nb(hh, bh) : 218 === Bh ? xh = Wb(hh, bh) : 219 === Bh && (xh = Hb(hh, bh)), Zb(hh, bh, xh)
         },
-        number: function(kk, ek) {
-          const Ck = kk[ek.offset++];
-          return Ck < 128 ? Ck : 202 === Ck ? Je(kk, ek) : 203 === Ck ? Pe(kk, ek) : 204 === Ck ? Ye(kk, ek) : 205 === Ck ? ue(kk, ek) : 206 === Ck ? Qe(kk, ek) : 207 === Ck ? ce(kk, ek) : 208 === Ck ? Ve(kk, ek) : 209 === Ck ? de(kk, ek) : 210 === Ck ? Ke(kk, ek) : 211 === Ck ? xe(kk, ek) : Ck > 223 ? -1 * (255 - Ck + 1) : void 0
+        number: function(hh, bh) {
+          const Bh = hh[bh.offset++];
+          return Bh < 128 ? Bh : 202 === Bh ? tb(hh, bh) : 203 === Bh ? fb(hh, bh) : 204 === Bh ? nb(hh, bh) : 205 === Bh ? Wb(hh, bh) : 206 === Bh ? Hb(hh, bh) : 207 === Bh ? Kb(hh, bh) : 208 === Bh ? Rb(hh, bh) : 209 === Bh ? ob(hh, bh) : 210 === Bh ? Tb(hh, bh) : 211 === Bh ? Xb(hh, bh) : Bh > 223 ? -1 * (255 - Bh + 1) : void 0
         },
-        stringCheck: function(kk, ek) {
-          const Ck = kk[ek.offset];
-          return Ck < 192 && Ck > 160 || 217 === Ck || 218 === Ck || 219 === Ck
+        stringCheck: function(hh, bh) {
+          const Bh = hh[bh.offset];
+          return Bh < 192 && Bh > 160 || 217 === Bh || 218 === Bh || 219 === Bh
         }
       },
-      ye = {},
-      Ue = new Map;
+      wb = {},
+      lb = new Map;
 
-    function Re(kk, ek) {
-      ek.constructor && (Object.prototype.hasOwnProperty.call(ek, "constructor") && null == ek.constructor[Symbol.metadata] && Tk(ek.constructor), Ue.set(ek.constructor, kk), ye[kk] = ek), ek.encode && (Ce[kk] = ek.encode), ek.decode && (Ae[kk] = ek.decode)
+    function Cb(hh, bh) {
+      bh.constructor && (Object.prototype.hasOwnProperty.call(bh, "constructor") && null == bh.constructor[Symbol.metadata] && kh(bh.constructor), lb.set(bh.constructor, hh), wb[hh] = bh), bh.encode && (bb[hh] = bh.encode), bh.decode && (mb[hh] = bh.decode)
     }
 
-    function le(kk) {
-      for (const ek in kk) Re(ek, kk[ek]);
-      return kk => yX(kk)
+    function ib(hh) {
+      for (const bh in hh) Cb(bh, hh[bh]);
+      return hh => wx(hh)
     }
-    const pe = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const Yb = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function ne() {
+    function Qb() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2450,160 +2450,160 @@ export const modules = {
       }
     }
 
-    function fe(kk) {
-      return kk._stream ??= ne()
+    function Lb(hh) {
+      return hh._stream ??= Qb()
     }
 
-    function Ze(kk, ek, Ck) {
-      0 === ek.activeViews.size && fe(kk).broadcastPending.add(Ck)
+    function pb(hh, bh, Bh) {
+      0 === bh.activeViews.size && Lb(hh).broadcastPending.add(Bh)
     }
 
-    function ae(kk, ek, Ck, Xk) {
-      const Tk = kk._stream;
-      if (void 0 === Tk) return !0;
-      let wk = !1;
-      return Tk.broadcastPending.delete(Xk) ? wk = !0 : Tk.sentBroadcast.delete(Xk) && Tk.broadcastDeletes.add(Xk), ek.forEachActiveView((kk => {
-        const ek = Tk.pendingByView.get(kk.id);
-        if (ek?.has(Xk)) return ek.delete(Xk), void(wk = !0);
-        const ik = Tk.sentByView.get(kk.id);
-        if (ik?.has(Xk)) {
-          ik.delete(Xk);
-          let ek = kk.changes.get(Ck);
-          void 0 === ek && (ek = new Map, kk.changes.set(Ck, ek)), ek.set(Xk, Sk.DELETE)
+    function db(hh, bh, Bh, xh) {
+      const kh = hh._stream;
+      if (void 0 === kh) return !0;
+      let Oh = !1;
+      return kh.broadcastPending.delete(xh) ? Oh = !0 : kh.sentBroadcast.delete(xh) && kh.broadcastDeletes.add(xh), bh.forEachActiveView((hh => {
+        const bh = kh.pendingByView.get(hh.id);
+        if (bh?.has(xh)) return bh.delete(xh), void(Oh = !0);
+        const vh = kh.sentByView.get(hh.id);
+        if (vh?.has(xh)) {
+          vh.delete(xh);
+          let bh = hh.changes.get(Bh);
+          void 0 === bh && (bh = new Map, hh.changes.set(Bh, bh)), bh.set(xh, Vh.DELETE)
         }
-      })), wk
+      })), Oh
     }
 
-    function qe(kk, ek) {
-      const Ck = kk._stream?.pendingByView;
-      if (void 0 === Ck) return !1;
-      for (const [Xk, Sk] of Ck)
-        if (Sk.size > 0 && void 0 !== ek.activeViews.get(Xk)?.deref()) return !0;
+    function Ib(hh, bh) {
+      const Bh = hh._stream?.pendingByView;
+      if (void 0 === Bh) return !1;
+      for (const [xh, Vh] of Bh)
+        if (Vh.size > 0 && void 0 !== bh.activeViews.get(xh)?.deref()) return !0;
       return !1
     }
 
-    function be(kk) {
-      const ek = kk._stream;
-      return void 0 !== ek && (ek.broadcastPending.size > 0 || ek.broadcastDeletes.size > 0)
+    function Jb(hh) {
+      const bh = hh._stream;
+      return void 0 !== bh && (bh.broadcastPending.size > 0 || bh.broadcastDeletes.size > 0)
     }
 
-    function re(kk, ek, Ck) {
-      const Xk = fe(kk);
-      let Sk = Xk.pendingByView.get(ek);
-      void 0 === Sk && (Sk = new Set, Xk.pendingByView.set(ek, Sk)), Sk.add(Ck)
+    function Sb(hh, bh, Bh) {
+      const xh = Lb(hh);
+      let Vh = xh.pendingByView.get(bh);
+      void 0 === Vh && (Vh = new Set, xh.pendingByView.set(bh, Vh)), Vh.add(Bh)
     }
 
-    function Me(kk, ek) {
-      const Ck = kk._stream;
-      void 0 !== Ck && (Ck.pendingByView.delete(ek), Ck.sentByView.delete(ek), Ck.priorityByView?.delete(ek))
+    function ab(hh, bh) {
+      const Bh = hh._stream;
+      void 0 !== Bh && (Bh.pendingByView.delete(bh), Bh.sentByView.delete(bh), Bh.priorityByView?.delete(bh))
     }
-    const je = {
+    const Nb = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function Le(kk) {
-      if (null == kk || "object" !== typeof kk) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function gb(hh) {
+      if (null == hh || "object" !== typeof hh) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: ek,
-        max: Ck
-      } = kk;
-      if ("number" !== typeof ek || "number" !== typeof Ck || !(Ck > ek) || !Number.isFinite(ek) || !Number.isFinite(Ck)) throw new Error(`t.quantized(): require finite min < max (got min=${ek}, max=${Ck}).`);
-      const Xk = kk.bits ?? 16;
-      if (8 !== Xk && 16 !== Xk && 32 !== Xk) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${Xk}).`);
-      const Sk = kk.mode ?? "clamp";
-      if ("clamp" !== Sk && "wrap" !== Sk) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(Sk)}).`);
-      const Tk = "wrap" === Sk,
-        wk = Math.pow(2, Xk);
+        min: bh,
+        max: Bh
+      } = hh;
+      if ("number" !== typeof bh || "number" !== typeof Bh || !(Bh > bh) || !Number.isFinite(bh) || !Number.isFinite(Bh)) throw new Error(`t.quantized(): require finite min < max (got min=${bh}, max=${Bh}).`);
+      const xh = hh.bits ?? 16;
+      if (8 !== xh && 16 !== xh && 32 !== xh) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${xh}).`);
+      const Vh = hh.mode ?? "clamp";
+      if ("clamp" !== Vh && "wrap" !== Vh) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(Vh)}).`);
+      const kh = "wrap" === Vh,
+        Oh = Math.pow(2, xh);
       return {
-        min: ek,
-        max: Ck,
-        bits: Xk,
-        wrap: Tk,
-        wire: je[Xk],
-        range: Ck - ek,
-        span: Tk ? wk : ek === -Ck ? wk - 2 : wk - 1
+        min: bh,
+        max: Bh,
+        bits: xh,
+        wrap: kh,
+        wire: Nb[xh],
+        range: Bh - bh,
+        span: kh ? Oh : bh === -Bh ? Oh - 2 : Oh - 1
       }
     }
 
-    function ze(kk) {
-      return null !== kk && "object" === typeof kk && void 0 !== kk.quantized
+    function Fb(hh) {
+      return null !== hh && "object" === typeof hh && void 0 !== hh.quantized
     }
 
-    function he(kk, ek) {
-      if (kk.wrap) {
-        if (!Number.isFinite(ek)) return 0;
-        const Ck = kk.range;
-        let Xk = (ek - kk.min) % Ck;
-        Xk < 0 && (Xk += Ck);
-        const Sk = kk.span;
-        return Math.floor(Xk / Ck * Sk + .5) % Sk
+    function sb(hh, bh) {
+      if (hh.wrap) {
+        if (!Number.isFinite(bh)) return 0;
+        const Bh = hh.range;
+        let xh = (bh - hh.min) % Bh;
+        xh < 0 && (xh += Bh);
+        const Vh = hh.span;
+        return Math.floor(xh / Bh * Vh + .5) % Vh
       }
-      if (ek !== ek) return 0;
-      const Ck = ek < kk.min ? kk.min : ek > kk.max ? kk.max : ek;
-      return Math.floor((Ck - kk.min) / kk.range * kk.span + .5)
+      if (bh !== bh) return 0;
+      const Bh = bh < hh.min ? hh.min : bh > hh.max ? hh.max : bh;
+      return Math.floor((Bh - hh.min) / hh.range * hh.span + .5)
     }
 
-    function De(kk, ek) {
-      return kk.min + ek / kk.span * kk.range
+    function qb(hh, bh) {
+      return hh.min + bh / hh.span * hh.range
     }
 
-    function Ee(kk) {
-      const ek = Ce[kk.wire];
-      return (Ck, Xk, Sk) => ek(Ck, he(kk, Xk), Sk)
+    function zb(hh) {
+      const bh = bb[hh.wire];
+      return (Bh, xh, Vh) => bh(Bh, sb(hh, xh), Vh)
     }
-    class se {
+    class cb {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(kk) {
-        const ek = Object.getPrototypeOf(kk);
-        if (ek !== aX) {
-          let Ck = se.inheritedTypes.get(ek);
-          Ck || (Ck = new Set, se.inheritedTypes.set(ek, Ck)), Ck.add(kk)
+      static register(hh) {
+        const bh = Object.getPrototypeOf(hh);
+        if (bh !== dx) {
+          let Bh = cb.inheritedTypes.get(bh);
+          Bh || (Bh = new Set, cb.inheritedTypes.set(bh, Bh)), Bh.add(hh)
         }
       }
-      static cache(kk) {
-        let ek = se.cachedContexts.get(kk);
-        return ek || (ek = new se(kk), se.cachedContexts.set(kk, ek)), ek
+      static cache(hh) {
+        let bh = cb.cachedContexts.get(hh);
+        return bh || (bh = new cb(hh), cb.cachedContexts.set(hh, bh)), bh
       }
-      constructor(kk) {
-        kk && this.discoverTypes(kk)
+      constructor(hh) {
+        hh && this.discoverTypes(hh)
       }
-      has(kk) {
-        return this.schemas.has(kk)
+      has(hh) {
+        return this.schemas.has(hh)
       }
-      get(kk) {
-        return this.types[kk]
+      get(hh) {
+        return this.types[hh]
       }
-      add(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(kk) && (this.types[ek] = kk, null == kk[Symbol.metadata] && Oe.initialize(kk), this.schemas.set(kk, ek), !0)
+      add(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(hh) && (this.types[bh] = hh, null == hh[Symbol.metadata] && rb.initialize(hh), this.schemas.set(hh, bh), !0)
       }
-      getTypeId(kk) {
-        return this.schemas.get(kk)
+      getTypeId(hh) {
+        return this.schemas.get(hh)
       }
-      discoverTypes(kk) {
-        if (!this.add(kk)) return;
-        se.inheritedTypes.get(kk)?.forEach((kk => {
-          this.discoverTypes(kk)
+      discoverTypes(hh) {
+        if (!this.add(hh)) return;
+        cb.inheritedTypes.get(hh)?.forEach((hh => {
+          this.discoverTypes(hh)
         }));
-        let ek = kk;
+        let bh = hh;
         for (;
-          (ek = Object.getPrototypeOf(ek)) && ek !== aX && ek !== Function.prototype;) this.discoverTypes(ek);
-        const Ck = kk[Symbol.metadata];
-        (Ck[ak] || Ck[Lk]) && (this.hasFilters = !0);
-        for (const Xk in Ck) {
-          const kk = Ck[Xk].type;
-          if ("string" !== typeof kk && !ze(kk))
-            if ("function" === typeof kk) this.discoverTypes(kk);
+          (bh = Object.getPrototypeOf(bh)) && bh !== dx && bh !== Function.prototype;) this.discoverTypes(bh);
+        const Bh = hh[Symbol.metadata];
+        (Bh[dh] || Bh[gh]) && (this.hasFilters = !0);
+        for (const xh in Bh) {
+          const hh = Bh[xh].type;
+          if ("string" !== typeof hh && !Fb(hh))
+            if ("function" === typeof hh) this.discoverTypes(hh);
             else {
-              const ek = Object.values(kk)[0];
-              if ("string" === typeof ek) continue;
-              this.discoverTypes(ek)
+              const bh = Object.values(hh)[0];
+              if ("string" === typeof bh) continue;
+              this.discoverTypes(bh)
             }
         }
       }
@@ -2612,303 +2612,303 @@ export const modules = {
       }
     }
 
-    function Ie(kk) {
-      const ek = We(kk);
-      return ek ? {
-        complexTypeKlass: ye[ek],
-        childType: kk[ek]
+    function Db(hh) {
+      const bh = eb(hh);
+      return bh ? {
+        complexTypeKlass: wb[bh],
+        childType: hh[bh]
       } : {
         complexTypeKlass: !1,
-        childType: kk
+        childType: hh
       }
     }
 
-    function te(kk, ek) {
-      const Ck = He(kk),
-        Xk = We(Ck),
-        Sk = Xk && We(Ck[Xk]);
-      if (Sk) throw new Error(`${ek?`${ek}: `:""}@colyseus/schema: nested collections are not supported ("${Xk}" of "${Sk}"). Collections can only hold primitive types or Schema classes, wrap the inner ${Sk} in a Schema class.`);
-      return Ck
+    function jb(hh, bh) {
+      const Bh = Gb(hh),
+        xh = eb(Bh),
+        Vh = xh && eb(Bh[xh]);
+      if (Vh) throw new Error(`${bh?`${bh}: `:""}@colyseus/schema: nested collections are not supported ("${xh}" of "${Vh}"). Collections can only hold primitive types or Schema classes, wrap the inner ${Vh} in a Schema class.`);
+      return Bh
     }
 
-    function We(kk) {
-      return "object" === typeof kk && null !== kk ? Object.keys(kk).find((kk => void 0 !== ye[kk])) : void 0
+    function eb(hh) {
+      return "object" === typeof hh && null !== hh ? Object.keys(hh).find((hh => void 0 !== wb[hh])) : void 0
     }
 
-    function He(kk) {
-      if ("object" !== typeof kk || null === kk) return kk;
-      if (Array.isArray(kk)) return {
-        array: He(kk[0])
+    function Gb(hh) {
+      if ("object" !== typeof hh || null === hh) return hh;
+      if (Array.isArray(hh)) return {
+        array: Gb(hh[0])
       };
-      const ek = function(kk) {
-        const ek = Object.keys(kk),
-          Ck = ek.filter((kk => /\d+/.test(kk)));
-        if (Ck.length > 0 && Ck.length === ek.length / 2 && kk[kk[Ck[0]]] == Ck[0]) return "number";
-        if (ek.length > 0 && ek.every((ek => kk[ek] === ek))) return "string"
-      }(kk);
-      if (ek) return ek;
-      if (ze(kk)) return "string" === typeof kk.quantized.wire ? kk : {
-        quantized: Le(kk.quantized)
+      const bh = function(hh) {
+        const bh = Object.keys(hh),
+          Bh = bh.filter((hh => /\d+/.test(hh)));
+        if (Bh.length > 0 && Bh.length === bh.length / 2 && hh[hh[Bh[0]]] == Bh[0]) return "number";
+        if (bh.length > 0 && bh.every((bh => hh[bh] === bh))) return "string"
+      }(hh);
+      if (bh) return bh;
+      if (Fb(hh)) return "string" === typeof hh.quantized.wire ? hh : {
+        quantized: gb(hh.quantized)
       };
-      if (void 0 !== kk.type) return He(kk.type);
-      const Ck = We(kk);
-      return Ck && (kk[Ck] = He(kk[Ck])), kk
+      if (void 0 !== hh.type) return Gb(hh.type);
+      const Bh = eb(hh);
+      return Bh && (hh[Bh] = Gb(hh[Bh])), hh
     }
-    const ve = [Zk, bk, rk, Mk, jk, Lk, nk];
+    const yb = [ph, Jh, Sh, ah, Nh, gh, Qh];
 
-    function me(kk, ek, Ck) {
-      kk[ek] || Object.defineProperty(kk, ek, {
+    function Pb(hh, bh, Bh) {
+      hh[bh] || Object.defineProperty(hh, bh, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), kk[ek].push(Ck)
+      }), hh[bh].push(Bh)
     }
-    const Oe = {
-        addField(kk, ek, Ck, Xk, Sk) {
-          if (ek >= 63) throw new Error(`Can't define field '${Ck}'.\nSchema instances may only have up to 63 fields.`);
-          kk[ek] = Object.assign(kk[ek] || {}, {
-            type: Xk,
-            index: ek,
-            name: Ck
-          }), Object.defineProperty(kk, lk, {
-            value: kk[lk] || {},
+    const rb = {
+        addField(hh, bh, Bh, xh, Vh) {
+          if (bh >= 63) throw new Error(`Can't define field '${Bh}'.\nSchema instances may only have up to 63 fields.`);
+          hh[bh] = Object.assign(hh[bh] || {}, {
+            type: xh,
+            index: bh,
+            name: Bh
+          }), Object.defineProperty(hh, ih, {
+            value: hh[ih] || {},
             enumerable: !1,
             configurable: !0
-          }), kk[lk][Ck] = Sk || {
+          }), hh[ih][Bh] = Vh || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(kk, fk, {
-            value: ek,
+          }, Object.defineProperty(hh, Lh, {
+            value: bh,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(kk, Ck, {
-            value: ek,
+          }), Object.defineProperty(hh, Bh, {
+            value: bh,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof kk[ek].type || ze(kk[ek].type) || (void 0 === kk[Zk] && Object.defineProperty(kk, Zk, {
+          }), "string" === typeof hh[bh].type || Fb(hh[bh].type) || (void 0 === hh[ph] && Object.defineProperty(hh, ph, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), kk[Zk].push(ek));
-          const Tk = kk[ek].type;
-          if (Tk && "object" === typeof Tk && void 0 !== Tk.stream) {
-            if (void 0 !== Tk.array) throw new Error(pe);
-            kk[ek].stream = !0, kk[Lk] || Object.defineProperty(kk, Lk, {
+          }), hh[ph].push(bh));
+          const kh = hh[bh].type;
+          if (kh && "object" === typeof kh && void 0 !== kh.stream) {
+            if (void 0 !== kh.array) throw new Error(Yb);
+            hh[bh].stream = !0, hh[gh] || Object.defineProperty(hh, gh, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), kk[Lk].includes(ek) || kk[Lk].push(ek);
-            const Sk = Xk?.priority;
-            "function" === typeof Sk && Oe.setStreamPriority(kk, Ck, Sk)
+            }), hh[gh].includes(bh) || hh[gh].push(bh);
+            const Vh = xh?.priority;
+            "function" === typeof Vh && rb.setStreamPriority(hh, Bh, Vh)
           }
         },
-        setTag(kk, ek, Ck) {
-          const Xk = kk[ek];
-          if (kk[Xk].tag = Ck, kk[ak] || (Object.defineProperty(kk, ak, {
+        setTag(hh, bh, Bh) {
+          const xh = hh[bh];
+          if (hh[xh].tag = Bh, hh[dh] || (Object.defineProperty(hh, dh, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(kk, qk, {
+            }), Object.defineProperty(hh, Ih, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), kk[ak].push(Xk), Ck < 0) kk[qk][Ck] || (kk[qk][Ck] = []), kk[qk][Ck].push(Xk);
+            })), hh[dh].push(xh), Bh < 0) hh[Ih][Bh] || (hh[Ih][Bh] = []), hh[Ih][Bh].push(xh);
           else
-            for (let Sk = Ck; Sk > 0; Sk &= Sk - 1) {
-              const ek = Sk & -Sk;
-              kk[qk][ek] || (kk[qk][ek] = []), kk[qk][ek].push(Xk)
+            for (let Vh = Bh; Vh > 0; Vh &= Vh - 1) {
+              const bh = Vh & -Vh;
+              hh[Ih][bh] || (hh[Ih][bh] = []), hh[Ih][bh].push(xh)
             }
         },
-        setUnreliable(kk, ek) {
-          const Ck = kk[ek];
-          if ("string" !== typeof kk[Ck].type) throw new Error(`@unreliable cannot be applied to ref-type field "${ek}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          kk[Ck].unreliable = !0, kk[bk] || Object.defineProperty(kk, bk, {
+        setUnreliable(hh, bh) {
+          const Bh = hh[bh];
+          if ("string" !== typeof hh[Bh].type) throw new Error(`@unreliable cannot be applied to ref-type field "${bh}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          hh[Bh].unreliable = !0, hh[Jh] || Object.defineProperty(hh, Jh, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), kk[bk].push(Ck)
+          }), hh[Jh].push(Bh)
         },
-        setPatchOnly(kk, ek) {
-          const Ck = kk[ek];
-          if (kk[Ck].fullStateOnly) throw new Error(`field "${ek}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          kk[Ck].patchOnly = !0, me(kk, rk, Ck), me(kk, Mk, Ck)
+        setPatchOnly(hh, bh) {
+          const Bh = hh[bh];
+          if (hh[Bh].fullStateOnly) throw new Error(`field "${bh}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          hh[Bh].patchOnly = !0, Pb(hh, Sh, Bh), Pb(hh, ah, Bh)
         },
-        setDeprecated(kk, ek) {
-          const Ck = kk[ek];
-          kk[Ck].deprecated = !0, me(kk, Mk, Ck), Object.defineProperty(kk, Ck, {
-            value: kk[Ck],
+        setDeprecated(hh, bh) {
+          const Bh = hh[bh];
+          hh[Bh].deprecated = !0, Pb(hh, ah, Bh), Object.defineProperty(hh, Bh, {
+            value: hh[Bh],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(kk, ek) {
-          const Ck = kk[ek];
-          if (kk[Ck].patchOnly) throw new Error(`field "${ek}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          kk[Ck].fullStateOnly = !0, me(kk, jk, Ck)
+        setFullStateOnly(hh, bh) {
+          const Bh = hh[bh];
+          if (hh[Bh].patchOnly) throw new Error(`field "${bh}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          hh[Bh].fullStateOnly = !0, Pb(hh, Nh, Bh)
         },
-        setStream(kk, ek) {
-          const Ck = kk[ek];
-          kk[Ck].stream = !0, kk[Lk] || Object.defineProperty(kk, Lk, {
+        setStream(hh, bh) {
+          const Bh = hh[bh];
+          hh[Bh].stream = !0, hh[gh] || Object.defineProperty(hh, gh, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), kk[Lk].push(Ck)
+          }), hh[gh].push(Bh)
         },
-        setStreamPriority(kk, ek, Ck) {
-          const Xk = kk[ek];
-          kk[zk] || Object.defineProperty(kk, zk, {
+        setStreamPriority(hh, bh, Bh) {
+          const xh = hh[bh];
+          hh[Fh] || Object.defineProperty(hh, Fh, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), kk[zk][Xk] = Ck
+          }), hh[Fh][xh] = Bh
         },
-        getStreamPriority: (kk, ek) => kk?.[zk]?.[ek],
-        defineField(kk, ek, Ck, Xk, Sk) {
-          const Tk = te(Sk, `${kk.name}.${Xk}`),
+        getStreamPriority: (hh, bh) => hh?.[Fh]?.[bh],
+        defineField(hh, bh, Bh, xh, Vh) {
+          const kh = jb(Vh, `${hh.name}.${xh}`),
             {
-              complexTypeKlass: wk,
-              childType: ik
-            } = Ie(Tk);
-          Oe.addField(ek, Ck, Xk, Tk, RX(Xk, Ck, ik, wk)), ek[lk][Xk] && Object.defineProperty(kk.prototype, Xk, ek[lk][Xk]), ("string" === typeof Tk || ze(Tk)) && (ek[nk] || Object.defineProperty(ek, nk, {
+              complexTypeKlass: Oh,
+              childType: vh
+            } = Db(kh);
+          rb.addField(bh, Bh, xh, kh, Cx(xh, Bh, vh, Oh)), bh[ih][xh] && Object.defineProperty(hh.prototype, xh, bh[ih][xh]), ("string" === typeof kh || Fb(kh)) && (bh[Qh] || Object.defineProperty(bh, Qh, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), ek[nk][Ck] = "string" === typeof Tk ? Ce[Tk] : Ee(Tk.quantized))
+          }), bh[Qh][Bh] = "string" === typeof kh ? bb[kh] : zb(kh.quantized))
         },
-        setFields(kk, ek) {
-          const Ck = kk.prototype.constructor;
-          se.register(Ck);
-          const Xk = Object.getPrototypeOf(Ck),
-            Sk = Xk && Xk[Symbol.metadata],
-            Tk = Oe.initialize(Ck);
-          Ck[Gk] || (Ck[Gk] = aX[Gk]), Ck[Vk] || (Ck[Vk] = aX[Vk]), Ck[Yk] || (Ck[Yk] = aX[Yk]), Ck.prototype.toJSON || (Ck.prototype.toJSON = aX.prototype.toJSON);
-          let wk = Tk[fk] ?? (Sk && Sk[fk]) ?? -1;
-          wk++, Tk[nk] || Object.defineProperty(Tk, nk, {
-            value: Sk?.[nk] ? [...Sk[nk]] : [],
+        setFields(hh, bh) {
+          const Bh = hh.prototype.constructor;
+          cb.register(Bh);
+          const xh = Object.getPrototypeOf(Bh),
+            Vh = xh && xh[Symbol.metadata],
+            kh = rb.initialize(Bh);
+          Bh[Zh] || (Bh[Zh] = dx[Zh]), Bh[Rh] || (Bh[Rh] = dx[Rh]), Bh[nh] || (Bh[nh] = dx[nh]), Bh.prototype.toJSON || (Bh.prototype.toJSON = dx.prototype.toJSON);
+          let Oh = kh[Lh] ?? (Vh && Vh[Lh]) ?? -1;
+          Oh++, kh[Qh] || Object.defineProperty(kh, Qh, {
+            value: Vh?.[Qh] ? [...Vh[Qh]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const ik in ek) {
-            if (void 0 !== Tk[ik]) throw new Error(`@colyseus/schema: Duplicate '${ik}' definition on '${Ck.name||"(anonymous)"}'.`);
-            Oe.defineField(Ck, Tk, wk, ik, ek[ik]), wk++
+          for (const vh in bh) {
+            if (void 0 !== kh[vh]) throw new Error(`@colyseus/schema: Duplicate '${vh}' definition on '${Bh.name||"(anonymous)"}'.`);
+            rb.defineField(Bh, kh, Oh, vh, bh[vh]), Oh++
           }
-          return kk
+          return hh
         },
-        isDeprecated: (kk, ek) => !0 === kk[ek].deprecated,
-        initialize(kk) {
-          const ek = Object.getPrototypeOf(kk),
-            Ck = ek[Symbol.metadata];
-          let Xk = kk[Symbol.metadata] ?? Object.create(null);
-          if (ek !== aX && Xk === Ck && (Xk = Object.create(null), Ck)) {
-            Object.setPrototypeOf(Xk, Ck), Object.defineProperty(Xk, fk, {
-              value: Ck[fk],
+        isDeprecated: (hh, bh) => !0 === hh[bh].deprecated,
+        initialize(hh) {
+          const bh = Object.getPrototypeOf(hh),
+            Bh = bh[Symbol.metadata];
+          let xh = hh[Symbol.metadata] ?? Object.create(null);
+          if (bh !== dx && xh === Bh && (xh = Object.create(null), Bh)) {
+            Object.setPrototypeOf(xh, Bh), Object.defineProperty(xh, Lh, {
+              value: Bh[Lh],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== Ck[ak] && (Object.defineProperty(Xk, ak, {
-              value: [...Ck[ak]],
+            }), void 0 !== Bh[dh] && (Object.defineProperty(xh, dh, {
+              value: [...Bh[dh]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(Xk, qk, {
+            }), Object.defineProperty(xh, Ih, {
               value: {
-                ...Ck[qk]
+                ...Bh[Ih]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const kk of ve) {
-              const ek = Ck[kk];
-              void 0 !== ek && Object.defineProperty(Xk, kk, {
-                value: [...ek],
+            for (const hh of yb) {
+              const bh = Bh[hh];
+              void 0 !== bh && Object.defineProperty(xh, hh, {
+                value: [...bh],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(Xk, lk, {
+            Object.defineProperty(xh, ih, {
               value: {
-                ...Ck[lk]
+                ...Bh[ih]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(kk, Symbol.metadata, {
-            value: Xk,
+          return Object.defineProperty(hh, Symbol.metadata, {
+            value: xh,
             writable: !1,
             configurable: !0
-          }), Xk
+          }), xh
         },
-        isValidInstance: kk => kk.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(kk.constructor[Symbol.metadata], fk),
-        getFields(kk) {
-          const ek = kk[Symbol.metadata],
-            Ck = {};
-          for (let Xk = 0; Xk <= ek[fk]; Xk++) Ck[ek[Xk].name] = ek[Xk].type;
-          return Ck
+        isValidInstance: hh => hh.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(hh.constructor[Symbol.metadata], Lh),
+        getFields(hh) {
+          const bh = hh[Symbol.metadata],
+            Bh = {};
+          for (let xh = 0; xh <= bh[Lh]; xh++) Bh[bh[xh].name] = bh[xh].type;
+          return Bh
         },
-        hasViewTagAtIndex: (kk, ek) => kk?.[ak]?.includes(ek),
-        hasUnreliableAtIndex: (kk, ek) => kk?.[bk]?.includes(ek),
-        hasPatchOnlyAtIndex: (kk, ek) => kk?.[rk]?.includes(ek),
-        hasFullStateOnlyAtIndex: (kk, ek) => kk?.[jk]?.includes(ek),
-        hasStreamAtIndex: (kk, ek) => kk?.[Lk]?.includes(ek)
+        hasViewTagAtIndex: (hh, bh) => hh?.[dh]?.includes(bh),
+        hasUnreliableAtIndex: (hh, bh) => hh?.[Jh]?.includes(bh),
+        hasPatchOnlyAtIndex: (hh, bh) => hh?.[Sh]?.includes(bh),
+        hasFullStateOnlyAtIndex: (hh, bh) => hh?.[Nh]?.includes(bh),
+        hasStreamAtIndex: (hh, bh) => hh?.[gh]?.includes(bh)
       },
-      ge = (kk, ek, Ck) => kk(ek, Ck);
-    class Ne {
+      Ub = (hh, bh, Bh) => hh(bh, Bh);
+    class Ab {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(kk) {
-        this.ops = new Uint8Array(Math.max(kk + 1, 1))
+      constructor(hh) {
+        this.ops = new Uint8Array(Math.max(hh + 1, 1))
       }
-      record(kk, ek) {
-        const Ck = this.ops[kk];
-        0 === Ck ? this.ops[kk] = ek : (Ck === Sk.DELETE || Ck === Sk.ADD && ek === Sk.DELETE_AND_ADD) && (this.ops[kk] = Sk.DELETE_AND_ADD), kk < 32 ? this.dirtyLow |= 1 << kk : this.dirtyHigh |= 1 << kk - 32
+      record(hh, bh) {
+        const Bh = this.ops[hh];
+        0 === Bh ? this.ops[hh] = bh : (Bh === Vh.DELETE || Bh === Vh.ADD && bh === Vh.DELETE_AND_ADD) && (this.ops[hh] = Vh.DELETE_AND_ADD), hh < 32 ? this.dirtyLow |= 1 << hh : this.dirtyHigh |= 1 << hh - 32
       }
-      recordDelete(kk, ek) {
-        this.ops[kk] = ek, kk < 32 ? this.dirtyLow |= 1 << kk : this.dirtyHigh |= 1 << kk - 32
+      recordDelete(hh, bh) {
+        this.ops[hh] = bh, hh < 32 ? this.dirtyLow |= 1 << hh : this.dirtyHigh |= 1 << hh - 32
       }
-      recordRaw(kk, ek) {
-        this.record(kk, ek)
+      recordRaw(hh, bh) {
+        this.record(hh, bh)
       }
-      operationAt(kk) {
-        const ek = this.ops[kk];
-        return 0 === ek ? void 0 : ek
+      operationAt(hh) {
+        const bh = this.ops[hh];
+        return 0 === bh ? void 0 : bh
       }
-      setOperationAt(kk, ek) {
-        this.ops[kk] = ek
+      setOperationAt(hh, bh) {
+        this.ops[hh] = bh
       }
-      forEach(kk) {
-        this.forEachWithCtx(kk, ge)
+      forEach(hh) {
+        this.forEachWithCtx(hh, Ub)
       }
-      forEachWithCtx(kk, ek) {
-        let Ck = this.dirtyLow,
-          Xk = this.dirtyHigh;
-        const Sk = this.ops;
-        for (; 0 !== Ck;) {
-          const Xk = Ck & -Ck,
-            Tk = 31 - Math.clz32(Xk);
-          Ck ^= Xk, ek(kk, Tk, Sk[Tk])
+      forEachWithCtx(hh, bh) {
+        let Bh = this.dirtyLow,
+          xh = this.dirtyHigh;
+        const Vh = this.ops;
+        for (; 0 !== Bh;) {
+          const xh = Bh & -Bh,
+            kh = 31 - Math.clz32(xh);
+          Bh ^= xh, bh(hh, kh, Vh[kh])
         }
-        for (; 0 !== Xk;) {
-          const Ck = Xk & -Xk,
-            Tk = 31 - Math.clz32(Ck) + 32;
-          Xk ^= Ck, ek(kk, Tk, Sk[Tk])
+        for (; 0 !== xh;) {
+          const Bh = xh & -xh,
+            kh = 31 - Math.clz32(Bh) + 32;
+          xh ^= Bh, bh(hh, kh, Vh[kh])
         }
       }
       size() {
-        return Fe(this.dirtyLow) + Fe(this.dirtyHigh)
+        return Eb(this.dirtyLow) + Eb(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2917,359 +2917,359 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class Be {
-      qL = new Map;
+    class Mb {
+      mN = new Map;
       pureOps = [];
-      record(kk, ek) {
-        const Ck = this.qL.get(kk);
-        void 0 === Ck ? this.qL.set(kk, ek) : (Ck === Sk.DELETE || Ck === Sk.ADD && ek === Sk.DELETE_AND_ADD) && this.qL.set(kk, Sk.DELETE_AND_ADD)
+      record(hh, bh) {
+        const Bh = this.mN.get(hh);
+        void 0 === Bh ? this.mN.set(hh, bh) : (Bh === Vh.DELETE || Bh === Vh.ADD && bh === Vh.DELETE_AND_ADD) && this.mN.set(hh, Vh.DELETE_AND_ADD)
       }
-      recordDelete(kk, ek) {
-        this.qL.set(kk, ek)
+      recordDelete(hh, bh) {
+        this.mN.set(hh, bh)
       }
-      recordRaw(kk, ek) {
-        this.qL.set(kk, ek)
+      recordRaw(hh, bh) {
+        this.mN.set(hh, bh)
       }
-      recordPure(kk) {
-        this.pureOps.push([this.qL.size, kk])
+      recordPure(hh) {
+        this.pureOps.push([this.mN.size, hh])
       }
-      operationAt(kk) {
-        return this.qL.get(kk)
+      operationAt(hh) {
+        return this.mN.get(hh)
       }
-      setOperationAt(kk, ek) {
-        this.qL.has(kk) && this.qL.set(kk, ek)
+      setOperationAt(hh, bh) {
+        this.mN.has(hh) && this.mN.set(hh, bh)
       }
-      forEach(kk) {
-        this.forEachWithCtx(kk, ge)
+      forEach(hh) {
+        this.forEachWithCtx(hh, Ub)
       }
-      forEachWithCtx(kk, ek) {
-        const Ck = this.pureOps;
-        if (Ck.length > 0) {
-          let Xk = 0,
-            Sk = 0;
-          for (const [Tk, wk] of this.qL) {
-            for (; Xk < Ck.length && Ck[Xk][0] <= Sk;) {
-              const Sk = Ck[Xk++][1];
-              ek(kk, -Sk, Sk)
+      forEachWithCtx(hh, bh) {
+        const Bh = this.pureOps;
+        if (Bh.length > 0) {
+          let xh = 0,
+            Vh = 0;
+          for (const [kh, Oh] of this.mN) {
+            for (; xh < Bh.length && Bh[xh][0] <= Vh;) {
+              const Vh = Bh[xh++][1];
+              bh(hh, -Vh, Vh)
             }
-            ek(kk, Tk, wk), Sk++
+            bh(hh, kh, Oh), Vh++
           }
-          for (; Xk < Ck.length;) {
-            const Sk = Ck[Xk++][1];
-            ek(kk, -Sk, Sk)
+          for (; xh < Bh.length;) {
+            const Vh = Bh[xh++][1];
+            bh(hh, -Vh, Vh)
           }
         } else
-          for (const [Xk, Sk] of this.qL) ek(kk, Xk, Sk)
+          for (const [xh, Vh] of this.mN) bh(hh, xh, Vh)
       }
       size() {
-        return this.qL.size + this.pureOps.length
+        return this.mN.size + this.pureOps.length
       }
       has() {
-        return this.qL.size > 0 || this.pureOps.length > 0
+        return this.mN.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.qL.clear(), this.pureOps.length = 0
+        this.mN.clear(), this.pureOps.length = 0
       }
-      shift(kk) {
-        const ek = new Map;
-        for (const [Ck, Xk] of this.qL) ek.set(Ck + kk, Xk);
-        this.qL = ek
+      shift(hh) {
+        const bh = new Map;
+        for (const [Bh, xh] of this.mN) bh.set(Bh + hh, xh);
+        this.mN = bh
       }
     }
 
-    function Fe(kk) {
-      return 16843009 * ((kk = (858993459 & (kk -= kk >>> 1 & 1431655765)) + (kk >>> 2 & 858993459)) + (kk >>> 4) & 252645135) >>> 24
+    function Eb(hh) {
+      return 16843009 * ((hh = (858993459 & (hh -= hh >>> 1 & 1431655765)) + (hh >>> 2 & 858993459)) + (hh >>> 4) & 252645135) >>> 24
     }
 
-    function kC(kk) {
-      if (void 0 === kk) return 0;
-      let ek = 0;
-      for (let Ck = 0, Xk = kk.length; Ck < Xk; Ck++) {
-        const Xk = kk[Ck];
-        Xk < 32 && (ek |= 1 << Xk)
+    function ub(hh) {
+      if (void 0 === hh) return 0;
+      let bh = 0;
+      for (let Bh = 0, xh = hh.length; Bh < xh; Bh++) {
+        const xh = hh[Bh];
+        xh < 32 && (bh |= 1 << xh)
       }
-      return ek
+      return bh
     }
 
-    function eC(kk) {
-      const ek = kk.constructor;
-      if (Object.prototype.hasOwnProperty.call(ek, pk)) return ek[pk];
-      const Ck = ek[Symbol.metadata],
-        Xk = Oe.isValidInstance(kk),
-        Sk = (Ck?.[ak]?.length ?? 0) > 0,
-        Tk = function(kk) {
-          const ek = [],
-            Ck = [],
-            Xk = [],
-            Sk = [],
-            Tk = kk?.[fk];
-          if (void 0 === Tk) return {
-            names: ek,
-            types: Ck,
-            tags: Xk,
-            encoders: Sk
+    function hB(hh) {
+      const bh = hh.constructor;
+      if (Object.prototype.hasOwnProperty.call(bh, Yh)) return bh[Yh];
+      const Bh = bh[Symbol.metadata],
+        xh = rb.isValidInstance(hh),
+        Vh = (Bh?.[dh]?.length ?? 0) > 0,
+        kh = function(hh) {
+          const bh = [],
+            Bh = [],
+            xh = [],
+            Vh = [],
+            kh = hh?.[Lh];
+          if (void 0 === kh) return {
+            names: bh,
+            types: Bh,
+            tags: xh,
+            encoders: Vh
           };
-          const wk = kk[nk];
-          for (let ik = 0; ik <= Tk; ik++) {
-            const Tk = kk[ik];
-            void 0 !== Tk ? (ek[ik] = Tk.name, Ck[ik] = Tk.type, Xk[ik] = Tk.tag, Sk[ik] = wk?.[ik]) : (ek[ik] = void 0, Ck[ik] = void 0, Xk[ik] = void 0, Sk[ik] = void 0)
+          const Oh = hh[Qh];
+          for (let vh = 0; vh <= kh; vh++) {
+            const kh = hh[vh];
+            void 0 !== kh ? (bh[vh] = kh.name, Bh[vh] = kh.type, xh[vh] = kh.tag, Vh[vh] = Oh?.[vh]) : (bh[vh] = void 0, Bh[vh] = void 0, xh[vh] = void 0, Vh[vh] = void 0)
           }
           return {
-            names: ek,
-            types: Ck,
-            tags: Xk,
-            encoders: Sk
+            names: bh,
+            types: Bh,
+            tags: xh,
+            encoders: Vh
           }
-        }(Ck),
-        wk = Xk && !Sk ? void 0 : ek[dk],
-        ik = {
-          encoder: ek[Vk],
-          filter: wk,
-          metadata: Ck,
-          isSchema: Xk,
-          filterBitmask: Xk ? kC(Ck?.[ak]) : 0,
-          hasAnyFullStateOnly: (Ck?.[jk]?.length ?? 0) > 0,
-          hasAnyUnreliable: (Ck?.[bk]?.length ?? 0) > 0,
-          hasAnyStream: (Ck?.[Lk]?.length ?? 0) > 0,
-          hasAnyView: Sk,
-          fullStateOnlyBitmask: kC(Ck?.[jk]),
-          unreliableBitmask: kC(Ck?.[bk]),
-          streamBitmask: kC(Ck?.[Lk]),
-          names: Tk.names,
-          types: Tk.types,
-          tags: Tk.tags,
-          encoders: Tk.encoders
+        }(Bh),
+        Oh = xh && !Vh ? void 0 : bh[oh],
+        vh = {
+          encoder: bh[Rh],
+          filter: Oh,
+          metadata: Bh,
+          isSchema: xh,
+          filterBitmask: xh ? ub(Bh?.[dh]) : 0,
+          hasAnyFullStateOnly: (Bh?.[Nh]?.length ?? 0) > 0,
+          hasAnyUnreliable: (Bh?.[Jh]?.length ?? 0) > 0,
+          hasAnyStream: (Bh?.[gh]?.length ?? 0) > 0,
+          hasAnyView: Vh,
+          fullStateOnlyBitmask: ub(Bh?.[Nh]),
+          unreliableBitmask: ub(Bh?.[Jh]),
+          streamBitmask: ub(Bh?.[gh]),
+          names: kh.names,
+          types: kh.types,
+          tags: kh.tags,
+          encoders: kh.encoders
         };
-      return Object.defineProperty(ek, pk, {
-        value: ik,
+      return Object.defineProperty(bh, Yh, {
+        value: vh,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), ik
+      }), vh
     }
 
-    function CC(kk, ek) {
-      if (void 0 !== kk.parentRef && ek(kk.parentRef, kk._parentIndex)) return !0;
-      for (let Ck = kk.extraParents; void 0 !== Ck; Ck = Ck.next)
-        if (ek(Ck.ref, Ck.index)) return !0;
+    function bB(hh, bh) {
+      if (void 0 !== hh.parentRef && bh(hh.parentRef, hh._parentIndex)) return !0;
+      for (let Bh = hh.extraParents; void 0 !== Bh; Bh = Bh.next)
+        if (bh(Bh.ref, Bh.index)) return !0;
       return !1
     }
-    const XC = (kk, ek) => {
-        kk.isFieldUnreliable(ek) ? kk.ensureUnreliableRecorder().record(ek, Sk.ADD) : kk.record(ek, Sk.ADD)
+    const BB = (hh, bh) => {
+        hh.isFieldUnreliable(bh) ? hh.ensureUnreliableRecorder().record(bh, Vh.ADD) : hh.record(bh, Vh.ADD)
       },
-      SC = (kk, ek) => kk(ek);
+      xB = (hh, bh) => hh(bh);
 
-    function oC(kk, ek, Ck) {
-      const Xk = kk.refTarget;
-      if (void 0 !== Xk[Pk]) {
-        if (kk.isPatchOnly) return;
-        if (Array.isArray(Xk.items)) {
-          const kk = Xk.items;
-          for (let Xk = 0, Sk = kk.length; Xk < Sk; Xk++) void 0 !== kk[Xk] && Ck(ek, Xk)
-        } else if (void 0 !== Xk.journal)
-          for (const [kk, Sk] of Xk.journal.keyByIndex) Xk.$items.has(Sk) && Ck(ek, kk);
-        else if (void 0 !== Xk.$items)
-          for (const kk of Xk.$items.keys()) Ck(ek, kk)
+    function VB(hh, bh, Bh) {
+      const xh = hh.refTarget;
+      if (void 0 !== xh[fh]) {
+        if (hh.isPatchOnly) return;
+        if (Array.isArray(xh.items)) {
+          const hh = xh.items;
+          for (let xh = 0, Vh = hh.length; xh < Vh; xh++) void 0 !== hh[xh] && Bh(bh, xh)
+        } else if (void 0 !== xh.journal)
+          for (const [hh, Vh] of xh.journal.keyByIndex) xh.$items.has(Vh) && Bh(bh, hh);
+        else if (void 0 !== xh.$items)
+          for (const hh of xh.$items.keys()) Bh(bh, hh)
       } else {
-        const Sk = kk.metadata;
-        if (!Sk) return;
-        const Tk = Sk[fk] ?? -1,
-          wk = Sk[Mk],
-          ik = kk.encDescriptor.names;
-        for (let kk = 0; kk <= Tk; kk++) {
-          const Sk = ik[kk];
-          if (void 0 === Sk) continue;
-          if (wk && wk.includes(kk)) continue;
-          const Tk = Xk[Sk];
-          void 0 !== Tk && null !== Tk && Ck(ek, kk)
+        const Vh = hh.metadata;
+        if (!Vh) return;
+        const kh = Vh[Lh] ?? -1,
+          Oh = Vh[ah],
+          vh = hh.encDescriptor.names;
+        for (let hh = 0; hh <= kh; hh++) {
+          const Vh = vh[hh];
+          if (void 0 === Vh) continue;
+          if (Oh && Oh.includes(hh)) continue;
+          const kh = xh[Vh];
+          void 0 !== kh && null !== kh && Bh(bh, hh)
         }
       }
     }
 
-    function TC(kk, ek, Ck, Xk) {
-      ! function(kk, ek, Ck) {
-        if (!ek) return;
-        const Xk = ek[Jk],
-          Sk = !Xk._isSchema;
-        let Tk;
-        Sk ? (ek = Xk.parent, Ck = Xk.parentIndex, Tk = ek?.[Jk].metadata) : Tk = Xk.metadata;
-        const wk = (Tk?.[rk]?.includes(Ck) ? pC : 0) | (Tk?.[jk]?.includes(Ck) ? nC : 0),
-          ik = Xk.flags & aC | wk,
-          Gk = kk.flags;
-        kk.flags = Gk | ik;
-        ik & ~Gk & nC && (kk.reset(), kk.unreliableRecorder?.reset());
-        const Vk = kk.root?.types;
-        if (!Vk?.hasFilters) return;
-        const Yk = Tk?.[ak]?.includes(Ck) ?? !1,
-          dk = Tk?.[Lk]?.includes(Ck) ?? !1,
-          uk = Xk.isFiltered || Yk || dk;
-        if (kk.isFiltered = uk, dk && !Sk) {
-          kk.isStreamCollection = !0;
-          const ek = fe(kk.ref);
-          if (void 0 === ek.priority) {
-            const kk = Oe.getStreamPriority(Tk, Ck);
-            void 0 !== kk && (ek.priority = kk)
+    function kB(hh, bh, Bh, xh) {
+      ! function(hh, bh, Bh) {
+        if (!bh) return;
+        const xh = bh[th],
+          Vh = !xh._isSchema;
+        let kh;
+        Vh ? (bh = xh.parent, Bh = xh.parentIndex, kh = bh?.[th].metadata) : kh = xh.metadata;
+        const Oh = (kh?.[Sh]?.includes(Bh) ? YB : 0) | (kh?.[Nh]?.includes(Bh) ? QB : 0),
+          vh = xh.flags & dB | Oh,
+          Zh = hh.flags;
+        hh.flags = Zh | vh;
+        vh & ~Zh & QB && (hh.reset(), hh.unreliableRecorder?.reset());
+        const Rh = hh.root?.types;
+        if (!Rh?.hasFilters) return;
+        const nh = kh?.[dh]?.includes(Bh) ?? !1,
+          oh = kh?.[gh]?.includes(Bh) ?? !1,
+          Wh = xh.isFiltered || nh || oh;
+        if (hh.isFiltered = Wh, oh && !Vh) {
+          hh.isStreamCollection = !0;
+          const bh = Lb(hh.ref);
+          if (void 0 === bh.priority) {
+            const hh = rb.getStreamPriority(kh, Bh);
+            void 0 !== hh && (bh.priority = hh)
           }
-          kk.root?.registerStream(kk.ref)
+          hh.root?.registerStream(hh.ref)
         }
-        if (uk) {
-          const ek = iC(kk);
-          kk.isVisibilitySharedWithParent = Xk.isFiltered && ek && !dk && (!Yk || Sk && Tk[Ck].tag !== QX)
+        if (Wh) {
+          const bh = vB(hh);
+          hh.isVisibilitySharedWithParent = xh.isFiltered && bh && !oh && (!nh || Vh && kh[Bh].tag !== Hx)
         }
-      }(kk, ek, Ck), kk.isFullStateOnly || (kk.has() && kk.root?.enqueueChangeTree(kk), kk.unreliableRecorder?.has() && kk.root?.enqueueUnreliable(kk), kk.has() || kk.unreliableRecorder?.has() || kk.root?.enqueueChangeTree(kk))
+      }(hh, bh, Bh), hh.isFullStateOnly || (hh.has() && hh.root?.enqueueChangeTree(hh), hh.unreliableRecorder?.has() && hh.root?.enqueueUnreliable(hh), hh.has() || hh.unreliableRecorder?.has() || hh.root?.enqueueChangeTree(hh))
     }
 
-    function wC(kk) {
-      const ek = kk.pendingFilterRefresh;
-      for (let Ck = 0; Ck < ek.length; Ck++) {
-        const kk = ek[Ck];
-        0 !== (kk.flags & ZC) && GC(kk)
+    function OB(hh) {
+      const bh = hh.pendingFilterRefresh;
+      for (let Bh = 0; Bh < bh.length; Bh++) {
+        const hh = bh[Bh];
+        0 !== (hh.flags & pB) && ZB(hh)
       }
-      ek.length = 0
+      bh.length = 0
     }
 
-    function iC(kk) {
-      return kk._isSchema || "string" !== typeof kk.refTarget[Pk]
+    function vB(hh) {
+      return hh._isSchema || "string" !== typeof hh.refTarget[fh]
     }
 
-    function GC(kk) {
-      kk.flags &= ~ZC;
-      const ek = kk.root;
-      if (void 0 === ek || void 0 === kk.parentRef) return;
-      const Ck = iC(kk);
-      let Xk = KC(kk, kk.parentRef, kk._parentIndex, Ck);
-      for (let Tk = kk.extraParents; void 0 !== Tk && Xk !== uC; Tk = Tk.next) Xk |= KC(kk, Tk.ref, Tk.index, Ck);
-      if (0 === Xk) return;
-      kk.isVisibilitySharedWithParent = 0 !== (Xk & dC);
-      const Sk = 0 === (Xk & YC);
-      Sk !== kk.isFiltered && (kk.isFiltered = Sk, Sk || kk.isFullStateOnly || (kk.forEachLiveWithCtx(kk, XC), kk.has() && ek.enqueueChangeTree(kk), kk.unreliableRecorder?.has() && ek.enqueueUnreliable(kk)), kk.forEachChildWithCtx(kk, QC))
+    function ZB(hh) {
+      hh.flags &= ~pB;
+      const bh = hh.root;
+      if (void 0 === bh || void 0 === hh.parentRef) return;
+      const Bh = vB(hh);
+      let xh = TB(hh, hh.parentRef, hh._parentIndex, Bh);
+      for (let kh = hh.extraParents; void 0 !== kh && xh !== WB; kh = kh.next) xh |= TB(hh, kh.ref, kh.index, Bh);
+      if (0 === xh) return;
+      hh.isVisibilitySharedWithParent = 0 !== (xh & oB);
+      const Vh = 0 === (xh & nB);
+      Vh !== hh.isFiltered && (hh.isFiltered = Vh, Vh || hh.isFullStateOnly || (hh.forEachLiveWithCtx(hh, BB), hh.has() && bh.enqueueChangeTree(hh), hh.unreliableRecorder?.has() && bh.enqueueUnreliable(hh)), hh.forEachChildWithCtx(hh, HB))
     }
-    const VC = 1,
-      YC = 2,
-      dC = 4,
-      uC = VC | YC | dC;
+    const RB = 1,
+      nB = 2,
+      oB = 4,
+      WB = RB | nB | oB;
 
-    function KC(kk, ek, Ck, Xk) {
-      const Sk = ek[Jk];
-      if (Sk.root !== kk.root || ! function(kk, ek, Ck) {
-          const Xk = ek.refTarget;
-          if (ek.isArray) {
-            const ek = Xk.items,
-              Sk = ek[Ck];
-            if (void 0 !== Sk && Sk[Jk] === kk) return !0;
-            for (let Ck = 0, Xk = ek.length; Ck < Xk; Ck++) {
-              const Xk = ek[Ck];
-              if (void 0 !== Xk && Xk[Jk] === kk) return !0
+    function TB(hh, bh, Bh, xh) {
+      const Vh = bh[th];
+      if (Vh.root !== hh.root || ! function(hh, bh, Bh) {
+          const xh = bh.refTarget;
+          if (bh.isArray) {
+            const bh = xh.items,
+              Vh = bh[Bh];
+            if (void 0 !== Vh && Vh[th] === hh) return !0;
+            for (let Bh = 0, xh = bh.length; Bh < xh; Bh++) {
+              const xh = bh[Bh];
+              if (void 0 !== xh && xh[th] === hh) return !0
             }
             return !1
           }
-          const Sk = ek.getValue(Ck);
-          return void 0 !== Sk && Sk[Jk] === kk
-        }(kk, Sk, Ck)) return 0;
-      Sk.flags & ZC && GC(Sk);
-      let Tk = VC;
-      if (Sk._isSchema) {
-        void 0 !== Sk.encDescriptor.tags[Ck] || Sk.isFieldStream(Ck) || (Sk.isFiltered ? Xk && (Tk |= dC) : Tk |= YC)
-      } else if (Sk.isFiltered) {
-        if (Xk && !Sk.isStreamCollection) {
-          const kk = Sk.parent?.[Jk];
-          (kk?._isSchema ? kk.encDescriptor.tags[Sk.parentIndex] : void 0) !== QX && (Tk |= dC)
+          const Vh = bh.getValue(Bh);
+          return void 0 !== Vh && Vh[th] === hh
+        }(hh, Vh, Bh)) return 0;
+      Vh.flags & pB && ZB(Vh);
+      let kh = RB;
+      if (Vh._isSchema) {
+        void 0 !== Vh.encDescriptor.tags[Bh] || Vh.isFieldStream(Bh) || (Vh.isFiltered ? xh && (kh |= oB) : kh |= nB)
+      } else if (Vh.isFiltered) {
+        if (xh && !Vh.isStreamCollection) {
+          const hh = Vh.parent?.[th];
+          (hh?._isSchema ? hh.encDescriptor.tags[Vh.parentIndex] : void 0) !== Hx && (kh |= oB)
         }
-      } else Tk |= YC;
-      return Tk
+      } else kh |= nB;
+      return kh
     }
-    const QC = (kk, ek, Ck) => {
-      GC(ek)
+    const HB = (hh, bh, Bh) => {
+      ZB(bh)
     };
 
-    function JC(kk, ek, Ck, Xk) {
-      if (kk.addParent(ek, Xk), !Ck) return;
-      const Sk = Ck.add(kk);
-      Ck !== kk.root && (kk.root = Ck, TC(kk, ek, Xk));
-      const Tk = ek?.[Jk];
-      if (void 0 !== Tk && void 0 !== Tk.subscribedViews && void 0 !== ek[Pk] && function(kk, ek, Ck, Xk) {
-          const Sk = kk.subscribedViews;
-          if (void 0 === Sk) return;
-          const Tk = kk.isStreamCollection,
-            wk = Tk ? kk.ref : void 0,
-            ik = Tk ? void 0 : Ck[Jk];
-          for (let Gk = 0, Vk = Sk.length; Gk < Vk; Gk++) {
-            let kk = Sk[Gk];
-            for (; 0 !== kk;) {
-              const Ck = kk & -kk;
-              kk ^= Ck;
-              const Vk = 32 * Gk + (31 - Math.clz32(Ck)),
-                Yk = Xk.activeViews.get(Vk),
-                dk = Yk?.deref();
-              void 0 !== dk ? Tk ? re(wk, Vk, ek) : void 0 !== ik && dk.markVisible(ik) : Sk[Gk] &= ~Ck
+    function tB(hh, bh, Bh, xh) {
+      if (hh.addParent(bh, xh), !Bh) return;
+      const Vh = Bh.add(hh);
+      Bh !== hh.root && (hh.root = Bh, kB(hh, bh, xh));
+      const kh = bh?.[th];
+      if (void 0 !== kh && void 0 !== kh.subscribedViews && void 0 !== bh[fh] && function(hh, bh, Bh, xh) {
+          const Vh = hh.subscribedViews;
+          if (void 0 === Vh) return;
+          const kh = hh.isStreamCollection,
+            Oh = kh ? hh.ref : void 0,
+            vh = kh ? void 0 : Bh[th];
+          for (let Zh = 0, Rh = Vh.length; Zh < Rh; Zh++) {
+            let hh = Vh[Zh];
+            for (; 0 !== hh;) {
+              const Bh = hh & -hh;
+              hh ^= Bh;
+              const Rh = 32 * Zh + (31 - Math.clz32(Bh)),
+                nh = xh.activeViews.get(Rh),
+                oh = nh?.deref();
+              void 0 !== oh ? kh ? Sb(Oh, Rh, bh) : void 0 !== vh && oh.markVisible(vh) : Vh[Zh] &= ~Bh
             }
           }
-        }(Tk, Xk, kk.ref, Ck), Sk) {
-        let ek = AC[yC];
-        void 0 === ek && (ek = {
+        }(kh, xh, hh.ref, Bh), Vh) {
+        let bh = mB[wB];
+        void 0 === bh && (bh = {
           parentRef: void 0,
           root: void 0
-        }, AC[yC] = ek), ek.parentRef = kk.ref, ek.root = Ck, yC++, xC(kk, ek, UC), yC--
+        }, mB[wB] = bh), bh.parentRef = hh.ref, bh.root = Bh, wB++, XB(hh, bh, lB), wB--
       }
     }
 
-    function PC(kk, ek, Ck) {
-      kk(ek, Ck)
+    function fB(hh, bh, Bh) {
+      hh(bh, Bh)
     }
 
-    function xC(kk, ek, Ck) {
-      const Xk = kk.refTarget;
-      if (Xk[Pk]) {
-        if ("string" !== typeof Xk[Pk]) {
-          const kk = Xk.items;
-          if (void 0 !== kk)
-            for (let Xk = 0, Sk = kk.length; Xk < Sk; Xk++) {
-              const Sk = kk[Xk];
-              Sk && Ck(ek, Sk[Jk], Xk)
+    function XB(hh, bh, Bh) {
+      const xh = hh.refTarget;
+      if (xh[fh]) {
+        if ("string" !== typeof xh[fh]) {
+          const hh = xh.items;
+          if (void 0 !== hh)
+            for (let xh = 0, Vh = hh.length; xh < Vh; xh++) {
+              const Vh = hh[xh];
+              Vh && Bh(bh, Vh[th], xh)
             } else {
-              const kk = Xk.$items,
-                Sk = Xk._collectionIndexes;
-              for (const Xk of kk.keys()) {
-                const Tk = kk.get(Xk);
-                Tk && Ck(ek, Tk[Jk], Sk?.[Xk] ?? Xk)
+              const hh = xh.$items,
+                Vh = xh._collectionIndexes;
+              for (const xh of hh.keys()) {
+                const kh = hh.get(xh);
+                kh && Bh(bh, kh[th], Vh?.[xh] ?? xh)
               }
             }
         }
       } else {
-        const Sk = kk.metadata,
-          Tk = Sk?.[Zk];
-        if (!Tk) return;
-        const wk = kk.encDescriptor.names;
-        for (let kk = 0, ik = Tk.length; kk < ik; kk++) {
-          const Sk = Tk[kk],
-            ik = Xk[wk[Sk]];
-          ik && Ck(ek, ik[Jk], Sk)
+        const Vh = hh.metadata,
+          kh = Vh?.[ph];
+        if (!kh) return;
+        const Oh = hh.encDescriptor.names;
+        for (let hh = 0, vh = kh.length; hh < vh; hh++) {
+          const Vh = kh[hh],
+            vh = xh[Oh[Vh]];
+          vh && Bh(bh, vh[th], Vh)
         }
       }
     }
 
-    function cC(kk, ek, Ck) {
-      ek.root !== kk ? ek.setRoot(kk) : kk.add(ek)
+    function KB(hh, bh, Bh) {
+      bh.root !== hh ? bh.setRoot(hh) : hh.add(bh)
     }
-    const AC = [];
-    let yC = 0;
+    const mB = [];
+    let wB = 0;
 
-    function UC(kk, ek, Ck) {
-      if (ek.root === kk.root) return kk.root.add(ek), void kk.root.moveNextToParent(ek);
-      ek.setParent(kk.parentRef, kk.root, Ck)
+    function lB(hh, bh, Bh) {
+      if (bh.root === hh.root) return hh.root.add(bh), void hh.root.moveNextToParent(bh);
+      bh.setParent(hh.parentRef, hh.root, Bh)
     }
 
-    function RC(kk, ek, Ck) {
-      const Xk = (3 & Ck) << 3;
-      return Ck < 4 ? kk >>> Xk & 255 : ek >>> Xk & 255
+    function CB(hh, bh, Bh) {
+      const xh = (3 & Bh) << 3;
+      return Bh < 4 ? hh >>> xh & 255 : bh >>> xh & 255
     }
-    const lC = (kk, ek, Ck) => kk(ek, Ck);
-    const pC = 16,
-      nC = 32,
-      fC = 128,
-      ZC = 256,
-      aC = pC | nC;
-    class qC {
+    const iB = (hh, bh, Bh) => hh(bh, Bh);
+    const YB = 16,
+      QB = 32,
+      LB = 128,
+      pB = 256,
+      dB = YB | QB;
+    class IB {
       ref;
       refTarget;
       get isArray() {
@@ -3302,183 +3302,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(kk) {
-        this.flags = kk ? 1 | this.flags : -2 & this.flags
+      set isFiltered(hh) {
+        this.flags = hh ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(kk) {
-        this.flags = kk ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(hh) {
+        this.flags = hh ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(kk) {
-        this.flags = kk ? 4 | this.flags : -5 & this.flags
+      set isNew(hh) {
+        this.flags = hh ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(kk) {
-        this.flags = kk ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(hh) {
+        this.flags = hh ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & pC)
+        return 0 !== (this.flags & YB)
       }
-      set isPatchOnly(kk) {
-        this.flags = kk ? this.flags | pC : this.flags & ~pC
+      set isPatchOnly(hh) {
+        this.flags = hh ? this.flags | YB : this.flags & ~YB
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & nC)
+        return 0 !== (this.flags & QB)
       }
-      set isFullStateOnly(kk) {
-        this.flags = kk ? this.flags | nC : this.flags & ~nC
+      set isFullStateOnly(hh) {
+        this.flags = hh ? this.flags | QB : this.flags & ~QB
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(kk) {
-        this.flags = kk ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(hh) {
+        this.flags = hh ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & fC)
+        return 0 !== (this.flags & LB)
       }
-      set needsRestage(kk) {
-        this.flags = kk ? this.flags | fC : -129 & this.flags
+      set needsRestage(hh) {
+        this.flags = hh ? this.flags | LB : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new Ne(this.metadata?.[fk] ?? 0) : new Be), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new Ab(this.metadata?.[Lh] ?? 0) : new Mb), this.unreliableRecorder
       }
-      isFieldUnreliable(kk) {
-        const ek = this.encDescriptor;
-        return !!ek.hasAnyUnreliable && (kk < 32 ? 0 !== (ek.unreliableBitmask & 1 << kk) : Oe.hasUnreliableAtIndex(this.metadata, kk))
+      isFieldUnreliable(hh) {
+        const bh = this.encDescriptor;
+        return !!bh.hasAnyUnreliable && (hh < 32 ? 0 !== (bh.unreliableBitmask & 1 << hh) : rb.hasUnreliableAtIndex(this.metadata, hh))
       }
-      isFieldFullStateOnly(kk) {
+      isFieldFullStateOnly(hh) {
         if (this.isFullStateOnly) return !0;
-        const ek = this.encDescriptor;
-        return !!ek.hasAnyFullStateOnly && (kk < 32 ? 0 !== (ek.fullStateOnlyBitmask & 1 << kk) : Oe.hasFullStateOnlyAtIndex(this.metadata, kk))
+        const bh = this.encDescriptor;
+        return !!bh.hasAnyFullStateOnly && (hh < 32 ? 0 !== (bh.fullStateOnlyBitmask & 1 << hh) : rb.hasFullStateOnlyAtIndex(this.metadata, hh))
       }
-      isFieldStream(kk) {
-        const ek = this.encDescriptor;
-        return !!ek.hasAnyStream && (kk < 32 ? 0 !== (ek.streamBitmask & 1 << kk) : Oe.hasStreamAtIndex(this.metadata, kk))
+      isFieldStream(hh) {
+        const bh = this.encDescriptor;
+        return !!bh.hasAnyStream && (hh < 32 ? 0 !== (bh.streamBitmask & 1 << hh) : rb.hasStreamAtIndex(this.metadata, hh))
       }
-      constructor(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
-        this.ref = kk, this.refTarget = ek;
-        const Ck = eC(kk);
-        this.encDescriptor = Ck, this.metadata = Ck.metadata;
-        const Xk = Ck.isSchema;
-        if (this._isSchema = Xk, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, Xk) {
-          const kk = this.metadata?.[fk] ?? 0;
-          kk > 7 && (this.ops = new Uint8Array(kk + 1))
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hh;
+        this.ref = hh, this.refTarget = bh;
+        const Bh = hB(hh);
+        this.encDescriptor = Bh, this.metadata = Bh.metadata;
+        const xh = Bh.isSchema;
+        if (this._isSchema = xh, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, xh) {
+          const hh = this.metadata?.[Lh] ?? 0;
+          hh > 7 && (this.ops = new Uint8Array(hh + 1))
         } else this.collDirty = new Map
       }
-      _opAt(kk) {
-        const ek = this.ops;
-        if (void 0 !== ek) return ek[kk];
-        const Ck = (3 & kk) << 3;
-        return kk < 4 ? this.opsLow >>> Ck & 255 : this.opsHigh >>> Ck & 255
+      _opAt(hh) {
+        const bh = this.ops;
+        if (void 0 !== bh) return bh[hh];
+        const Bh = (3 & hh) << 3;
+        return hh < 4 ? this.opsLow >>> Bh & 255 : this.opsHigh >>> Bh & 255
       }
-      _opPut(kk, ek) {
-        const Ck = this.ops;
-        if (void 0 !== Ck) return void(Ck[kk] = ek);
-        const Xk = (3 & kk) << 3,
-          Sk = ~(255 << Xk);
-        kk < 4 ? this.opsLow = this.opsLow & Sk | ek << Xk : this.opsHigh = this.opsHigh & Sk | ek << Xk
+      _opPut(hh, bh) {
+        const Bh = this.ops;
+        if (void 0 !== Bh) return void(Bh[hh] = bh);
+        const xh = (3 & hh) << 3,
+          Vh = ~(255 << xh);
+        hh < 4 ? this.opsLow = this.opsLow & Vh | bh << xh : this.opsHigh = this.opsHigh & Vh | bh << xh
       }
-      _markDirty(kk) {
-        kk < 32 ? this.dirtyLow |= 1 << kk : this.dirtyHigh |= 1 << kk - 32
+      _markDirty(hh) {
+        hh < 32 ? this.dirtyLow |= 1 << hh : this.dirtyHigh |= 1 << hh - 32
       }
-      record(kk, ek) {
+      record(hh, bh) {
         if (this._isSchema) {
-          const Ck = this._opAt(kk);
-          0 === Ck ? this._opPut(kk, ek) : (Ck === Sk.DELETE || Ck === Sk.ADD && ek === Sk.DELETE_AND_ADD) && this._opPut(kk, Sk.DELETE_AND_ADD), this._markDirty(kk)
+          const Bh = this._opAt(hh);
+          0 === Bh ? this._opPut(hh, bh) : (Bh === Vh.DELETE || Bh === Vh.ADD && bh === Vh.DELETE_AND_ADD) && this._opPut(hh, Vh.DELETE_AND_ADD), this._markDirty(hh)
         } else {
-          const Ck = this.collDirty,
-            Xk = Ck.get(kk);
-          let Tk;
-          Tk = void 0 === Xk ? ek : Xk === Sk.DELETE || Xk === Sk.ADD && ek === Sk.DELETE_AND_ADD ? Sk.DELETE_AND_ADD : Xk, Ck.set(kk, Tk)
+          const Bh = this.collDirty,
+            xh = Bh.get(hh);
+          let kh;
+          kh = void 0 === xh ? bh : xh === Vh.DELETE || xh === Vh.ADD && bh === Vh.DELETE_AND_ADD ? Vh.DELETE_AND_ADD : xh, Bh.set(hh, kh)
         }
       }
-      recordDelete(kk, ek) {
-        this._isSchema ? (this._opPut(kk, ek), this._markDirty(kk)) : this.collDirty.set(kk, ek)
+      recordDelete(hh, bh) {
+        this._isSchema ? (this._opPut(hh, bh), this._markDirty(hh)) : this.collDirty.set(hh, bh)
       }
-      recordRaw(kk, ek) {
-        this._isSchema ? (this._opPut(kk, ek), this._markDirty(kk)) : this.collDirty.set(kk, ek)
+      recordRaw(hh, bh) {
+        this._isSchema ? (this._opPut(hh, bh), this._markDirty(hh)) : this.collDirty.set(hh, bh)
       }
-      recordPure(kk) {
+      recordPure(hh) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, kk])
+        (this.collPureOps ??= []).push([this.collDirty.size, hh])
       }
-      operationAt(kk) {
+      operationAt(hh) {
         if (this._isSchema) {
-          const ek = this._opAt(kk);
-          return 0 === ek ? void 0 : ek
+          const bh = this._opAt(hh);
+          return 0 === bh ? void 0 : bh
         }
-        return this.collDirty.get(kk)
+        return this.collDirty.get(hh)
       }
-      setOperationAt(kk, ek) {
-        if (this._isSchema) this._opPut(kk, ek);
+      setOperationAt(hh, bh) {
+        if (this._isSchema) this._opPut(hh, bh);
         else {
-          const Ck = this.collDirty;
-          Ck.has(kk) && Ck.set(kk, ek)
+          const Bh = this.collDirty;
+          Bh.has(hh) && Bh.set(hh, bh)
         }
       }
-      forEach(kk) {
-        this.forEachWithCtx(kk, lC)
+      forEach(hh) {
+        this.forEachWithCtx(hh, iB)
       }
-      forEachWithCtx(kk, ek) {
+      forEachWithCtx(hh, bh) {
         if (this._isSchema) {
-          let Ck = this.dirtyLow,
-            Xk = this.dirtyHigh;
-          const Sk = this.ops;
-          if (void 0 !== Sk) {
-            for (; 0 !== Ck;) {
-              const Xk = Ck & -Ck,
-                Tk = 31 - Math.clz32(Xk);
-              Ck ^= Xk, ek(kk, Tk, Sk[Tk])
+          let Bh = this.dirtyLow,
+            xh = this.dirtyHigh;
+          const Vh = this.ops;
+          if (void 0 !== Vh) {
+            for (; 0 !== Bh;) {
+              const xh = Bh & -Bh,
+                kh = 31 - Math.clz32(xh);
+              Bh ^= xh, bh(hh, kh, Vh[kh])
             }
-            for (; 0 !== Xk;) {
-              const Ck = Xk & -Xk,
-                Tk = 31 - Math.clz32(Ck) + 32;
-              Xk ^= Ck, ek(kk, Tk, Sk[Tk])
+            for (; 0 !== xh;) {
+              const Bh = xh & -xh,
+                kh = 31 - Math.clz32(Bh) + 32;
+              xh ^= Bh, bh(hh, kh, Vh[kh])
             }
           } else {
-            const Xk = this.opsLow,
-              Sk = this.opsHigh;
-            for (; 0 !== Ck;) {
-              const Tk = Ck & -Ck,
-                wk = 31 - Math.clz32(Tk);
-              Ck ^= Tk, ek(kk, wk, RC(Xk, Sk, wk))
+            const xh = this.opsLow,
+              Vh = this.opsHigh;
+            for (; 0 !== Bh;) {
+              const kh = Bh & -Bh,
+                Oh = 31 - Math.clz32(kh);
+              Bh ^= kh, bh(hh, Oh, CB(xh, Vh, Oh))
             }
           }
           return
         }
-        const Ck = this.collDirty,
-          Xk = this.collPureOps;
-        if (void 0 !== Xk && Xk.length > 0) {
-          let Sk = 0,
-            Tk = 0;
-          for (const [wk, ik] of Ck) {
-            for (; Sk < Xk.length && Xk[Sk][0] <= Tk;) {
-              const Ck = Xk[Sk++][1];
-              ek(kk, -Ck, Ck)
+        const Bh = this.collDirty,
+          xh = this.collPureOps;
+        if (void 0 !== xh && xh.length > 0) {
+          let Vh = 0,
+            kh = 0;
+          for (const [Oh, vh] of Bh) {
+            for (; Vh < xh.length && xh[Vh][0] <= kh;) {
+              const Bh = xh[Vh++][1];
+              bh(hh, -Bh, Bh)
             }
-            ek(kk, wk, ik), Tk++
+            bh(hh, Oh, vh), kh++
           }
-          for (; Sk < Xk.length;) {
-            const Ck = Xk[Sk++][1];
-            ek(kk, -Ck, Ck)
+          for (; Vh < xh.length;) {
+            const Bh = xh[Vh++][1];
+            bh(hh, -Bh, Bh)
           }
         } else
-          for (const [Sk, Tk] of Ck) ek(kk, Sk, Tk)
+          for (const [Vh, kh] of Bh) bh(hh, Vh, kh)
       }
       size() {
-        return this._isSchema ? Fe(this.dirtyLow) + Fe(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? Eb(this.dirtyLow) + Eb(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3491,81 +3491,81 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(kk, ek) {
+      insertAt(hh, bh) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const Ck = this.collDirty,
-          Xk = new Map,
-          Tk = !this.paused && !this.isFullStateOnly;
-        if (kk > 0)
-          for (const [Sk, wk] of Ck) Sk < kk && Xk.set(Sk, wk);
-        if (Tk)
-          for (let wk = 0; wk < ek; wk++) Xk.set(kk + wk, Sk.ADD);
-        for (const [Sk, wk] of Ck) Sk >= kk && Xk.set(Sk + ek, wk);
-        this.collDirty = Xk, Tk && this.root?.enqueueChangeTree(this)
+        const Bh = this.collDirty,
+          xh = new Map,
+          kh = !this.paused && !this.isFullStateOnly;
+        if (hh > 0)
+          for (const [Vh, Oh] of Bh) Vh < hh && xh.set(Vh, Oh);
+        if (kh)
+          for (let Oh = 0; Oh < bh; Oh++) xh.set(hh + Oh, Vh.ADD);
+        for (const [Vh, Oh] of Bh) Vh >= hh && xh.set(Vh + bh, Oh);
+        this.collDirty = xh, kh && this.root?.enqueueChangeTree(this)
       }
-      removeAt(kk, ek) {
+      removeAt(hh, bh) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const Ck = this.collDirty,
-          Xk = kk + ek;
-        let Sk = !1;
-        for (const wk of Ck.keys())
-          if (wk >= Xk) {
-            Sk = !0;
+        const Bh = this.collDirty,
+          xh = hh + bh;
+        let Vh = !1;
+        for (const Oh of Bh.keys())
+          if (Oh >= xh) {
+            Vh = !0;
             break
-          } if (!Sk) {
-          for (let ek = kk; ek < Xk; ek++) Ck.delete(ek);
+          } if (!Vh) {
+          for (let bh = hh; bh < xh; bh++) Bh.delete(bh);
           return
         }
-        const Tk = new Map;
-        for (const [wk, ik] of Ck) wk < kk ? Tk.set(wk, ik) : wk >= Xk && Tk.set(wk - ek, ik);
-        this.collDirty = Tk
+        const kh = new Map;
+        for (const [Oh, vh] of Bh) Oh < hh ? kh.set(Oh, vh) : Oh >= xh && kh.set(Oh - bh, vh);
+        this.collDirty = kh
       }
-      unshift(kk) {
-        this.insertAt(0, kk)
+      unshift(hh) {
+        this.insertAt(0, hh)
       }
-      setRoot(kk) {
-        ! function(kk, ek) {
-          kk.root = ek;
-          const Ck = ek.add(kk);
-          TC(kk, kk.parent, kk.parentIndex), Ck && xC(kk, ek, cC)
-        }(this, kk)
+      setRoot(hh) {
+        ! function(hh, bh) {
+          hh.root = bh;
+          const Bh = bh.add(hh);
+          kB(hh, hh.parent, hh.parentIndex), Bh && XB(hh, bh, KB)
+        }(this, hh)
       }
-      setParent(kk, ek, Ck) {
-        JC(this, kk, ek, Ck)
+      setParent(hh, bh, Bh) {
+        tB(this, hh, bh, Bh)
       }
-      forEachChild(kk) {
-        xC(this, kk, PC)
+      forEachChild(hh) {
+        XB(this, hh, fB)
       }
-      forEachChildWithCtx(kk, ek) {
-        xC(this, kk, ek)
+      forEachChildWithCtx(hh, bh) {
+        XB(this, hh, bh)
       }
-      forEachLive(kk) {
-        oC(this, kk, SC)
+      forEachLive(hh) {
+        VB(this, hh, xB)
       }
-      forEachLiveWithCtx(kk, ek) {
-        oC(this, kk, ek)
+      forEachLiveWithCtx(hh, bh) {
+        VB(this, hh, bh)
       }
-      operation(kk) {
-        this.paused || this.isFullStateOnly || (this.recordPure(kk), this.root?.enqueueChangeTree(this))
+      operation(hh) {
+        this.paused || this.isFullStateOnly || (this.recordPure(hh), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(kk, ek, Ck) {
-        if (!this.paused && !this.isFieldFullStateOnly(kk)) {
-          if (this.isFieldUnreliable(kk) && !this.isNew) {
-            const Xk = this.ensureUnreliableRecorder();
-            return Ck ? Xk.recordRaw(kk, ek) : Xk.record(kk, ek), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(hh, bh, Bh) {
+        if (!this.paused && !this.isFieldFullStateOnly(hh)) {
+          if (this.isFieldUnreliable(hh) && !this.isNew) {
+            const xh = this.ensureUnreliableRecorder();
+            return Bh ? xh.recordRaw(hh, bh) : xh.record(hh, bh), void this.root?.enqueueUnreliable(this)
           }
-          Ck ? this.recordRaw(kk, ek) : this.record(kk, ek), this.root?.enqueueChangeTree(this)
+          Bh ? this.recordRaw(hh, bh) : this.record(hh, bh), this.root?.enqueueChangeTree(this)
         }
       }
-      change(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sk.ADD;
-        this._routeAndRecord(kk, ek, !1)
+      change(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vh.ADD;
+        this._routeAndRecord(hh, bh, !1)
       }
-      indexedOperation(kk, ek) {
-        this._routeAndRecord(kk, ek, !0)
+      indexedOperation(hh, bh) {
+        this._routeAndRecord(hh, bh, !0)
       }
-      getChange(kk) {
-        return this.operationAt(kk)
+      getChange(hh) {
+        return this.operationAt(hh)
       }
       pause() {
         this.paused = !0
@@ -3573,60 +3573,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(kk) {
-        const ek = this.paused;
+      untracked(hh) {
+        const bh = this.paused;
         this.paused = !0;
         try {
-          return kk()
+          return hh()
         } finally {
-          this.paused = ek
+          this.paused = bh
         }
       }
-      markDirty(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sk.ADD;
-        const Ck = this.paused;
+      markDirty(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vh.ADD;
+        const Bh = this.paused;
         this.paused = !1;
         try {
-          this.change(kk, ek)
+          this.change(hh, bh)
         } finally {
-          this.paused = Ck
+          this.paused = Bh
         }
       }
-      getValue(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[uk](kk, ek)
+      getValue(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[Wh](hh, bh)
       }
-      delete(kk, ek) {
-        if (void 0 === kk) {
+      delete(hh, bh) {
+        if (void 0 === hh) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${kk}'`)
-          } catch (TS) {
-            console.warn(TS)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${hh}'`)
+          } catch (kV) {
+            console.warn(kV)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(kk)) return this.getValue(kk);
-        const Ck = this.isFieldUnreliable(kk) && !this.isNew;
-        Ck ? this.ensureUnreliableRecorder().recordDelete(kk, ek ?? Sk.DELETE) : this.recordDelete(kk, ek ?? Sk.DELETE);
-        const Xk = this.getValue(kk);
-        return Xk && Xk[Jk] && this.root?.remove(Xk[Jk]), Ck ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), Xk
+        if (this.paused || this.isFieldFullStateOnly(hh)) return this.getValue(hh);
+        const Bh = this.isFieldUnreliable(hh) && !this.isNew;
+        Bh ? this.ensureUnreliableRecorder().recordDelete(hh, bh ?? Vh.DELETE) : this.recordDelete(hh, bh ?? Vh.DELETE);
+        const xh = this.getValue(hh);
+        return xh && xh[th] && this.root?.remove(xh[th]), Bh ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), xh
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[ck]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[Kh]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[ck]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[Kh]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[ck]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[Kh]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const kk = kk => {
-          if (kk < 0) return;
-          const ek = this.getValue(kk);
-          ek && ek[Jk] && ek[Jk].discardAll()
+        const hh = hh => {
+          if (hh < 0) return;
+          const bh = this.getValue(hh);
+          bh && bh[th] && bh[th].discardAll()
         };
-        this.forEach(kk), this.unreliableRecorder?.forEach(kk), this.discard()
+        this.forEach(hh), this.unreliableRecorder?.forEach(hh), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3637,89 +3637,89 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(kk, ek) {
-        ! function(kk, ek, Ck) {
-          if (kk.parentRef) {
-            if (kk.parentRef[Jk] === ek[Jk]) return void(kk._parentIndex = Ck);
-            if (CC(kk, ((kk, Ck) => kk[Jk] === ek[Jk]))) return void(kk._parentIndex = Ck)
+      addParent(hh, bh) {
+        ! function(hh, bh, Bh) {
+          if (hh.parentRef) {
+            if (hh.parentRef[th] === bh[th]) return void(hh._parentIndex = Bh);
+            if (bB(hh, ((hh, Bh) => hh[th] === bh[th]))) return void(hh._parentIndex = Bh)
           }
-          void 0 === kk.parentRef ? (kk.parentRef = ek, kk._parentIndex = Ck) : (kk.extraParents = {
-            ref: kk.parentRef,
-            index: kk._parentIndex,
-            next: kk.extraParents
-          }, kk.parentRef = ek, kk._parentIndex = Ck)
-        }(this, kk, ek)
+          void 0 === hh.parentRef ? (hh.parentRef = bh, hh._parentIndex = Bh) : (hh.extraParents = {
+            ref: hh.parentRef,
+            index: hh._parentIndex,
+            next: hh.extraParents
+          }, hh.parentRef = bh, hh._parentIndex = Bh)
+        }(this, hh, bh)
       }
-      setParentIndex(kk, ek) {
-        ! function(kk, ek, Ck) {
-          if (void 0 !== kk.extraParents)
-            if (kk.parentRef[Jk] !== ek[Jk]) {
-              for (let Xk = kk.extraParents; void 0 !== Xk; Xk = Xk.next)
-                if (Xk.ref[Jk] === ek[Jk]) return void(Xk.index = Ck)
-            } else kk._parentIndex = Ck;
-          else kk._parentIndex = Ck
-        }(this, kk, ek)
+      setParentIndex(hh, bh) {
+        ! function(hh, bh, Bh) {
+          if (void 0 !== hh.extraParents)
+            if (hh.parentRef[th] !== bh[th]) {
+              for (let xh = hh.extraParents; void 0 !== xh; xh = xh.next)
+                if (xh.ref[th] === bh[th]) return void(xh.index = Bh)
+            } else hh._parentIndex = Bh;
+          else hh._parentIndex = Bh
+        }(this, hh, bh)
       }
       removeParent() {
-        return function(kk, ek) {
-          if (kk.parentRef && kk.parentRef[Jk] === ek[Jk]) return kk.extraParents ? (kk.parentRef = kk.extraParents.ref, kk._parentIndex = kk.extraParents.index, kk.extraParents = kk.extraParents.next) : (kk.parentRef = void 0, kk._parentIndex = void 0), !0;
-          let Ck = kk.extraParents,
-            Xk = null;
-          for (; Ck;) {
-            if (Ck.ref[Jk] === ek[Jk]) return Xk ? Xk.next = Ck.next : kk.extraParents = Ck.next, !0;
-            Xk = Ck, Ck = Ck.next
+        return function(hh, bh) {
+          if (hh.parentRef && hh.parentRef[th] === bh[th]) return hh.extraParents ? (hh.parentRef = hh.extraParents.ref, hh._parentIndex = hh.extraParents.index, hh.extraParents = hh.extraParents.next) : (hh.parentRef = void 0, hh._parentIndex = void 0), !0;
+          let Bh = hh.extraParents,
+            xh = null;
+          for (; Bh;) {
+            if (Bh.ref[th] === bh[th]) return xh ? xh.next = Bh.next : hh.extraParents = Bh.next, !0;
+            xh = Bh, Bh = Bh.next
           }
-          return void 0 === kk.parentRef
+          return void 0 === hh.parentRef
         }(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(kk) {
-        return function(kk, ek) {
-          if (void 0 !== kk.parentRef && ek(kk.parentRef, kk._parentIndex)) return {
-            ref: kk.parentRef,
-            index: kk._parentIndex
+      findParent(hh) {
+        return function(hh, bh) {
+          if (void 0 !== hh.parentRef && bh(hh.parentRef, hh._parentIndex)) return {
+            ref: hh.parentRef,
+            index: hh._parentIndex
           };
-          for (let Ck = kk.extraParents; void 0 !== Ck; Ck = Ck.next)
-            if (ek(Ck.ref, Ck.index)) return {
-              ref: Ck.ref,
-              index: Ck.index
+          for (let Bh = hh.extraParents; void 0 !== Bh; Bh = Bh.next)
+            if (bh(Bh.ref, Bh.index)) return {
+              ref: Bh.ref,
+              index: Bh.index
             }
-        }(this, kk)
+        }(this, hh)
       }
-      hasParent(kk) {
-        return CC(this, kk)
+      hasParent(hh) {
+        return bB(this, hh)
       }
-      indexInParent(kk) {
-        return function(kk, ek) {
-          if (kk.parentRef && kk.parentRef[Jk] === ek[Jk]) return kk._parentIndex;
-          for (let Ck = kk.extraParents; void 0 !== Ck; Ck = Ck.next)
-            if (Ck.ref[Jk] === ek[Jk]) return Ck.index
-        }(this, kk)
+      indexInParent(hh) {
+        return function(hh, bh) {
+          if (hh.parentRef && hh.parentRef[th] === bh[th]) return hh._parentIndex;
+          for (let Bh = hh.extraParents; void 0 !== Bh; Bh = Bh.next)
+            if (Bh.ref[th] === bh[th]) return Bh.index
+        }(this, hh)
       }
       getAllParents() {
-        return function(kk) {
-          const ek = [];
-          kk.parentRef && ek.push({
-            ref: kk.parentRef,
-            index: kk._parentIndex
+        return function(hh) {
+          const bh = [];
+          hh.parentRef && bh.push({
+            ref: hh.parentRef,
+            index: hh._parentIndex
           });
-          let Ck = kk.extraParents;
-          for (; Ck;) ek.push({
-            ref: Ck.ref,
-            index: Ck.index
-          }), Ck = Ck.next;
-          return ek
+          let Bh = hh.extraParents;
+          for (; Bh;) bh.push({
+            ref: Bh.ref,
+            index: Bh.index
+          }), Bh = Bh.next;
+          return bh
         }(this)
       }
     }
-    class bC {
+    class JB {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(kk) {
-        this.ref = kk
+      constructor(hh) {
+        this.ref = hh
       }
       change() {}
       delete() {}
@@ -3738,606 +3738,606 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(kk) {
-        return kk()
+      untracked(hh) {
+        return hh()
       }
       markDirty() {}
-      forEachChild(kk) {
-        const ek = this.ref;
-        if (ek[Pk]) {
-          if ("string" !== typeof ek[Pk])
-            for (const [Ck, Xk] of ek.entries()) Xk && kk(Xk[Jk], ek._collectionIndexes?.[Ck] ?? Ck);
+      forEachChild(hh) {
+        const bh = this.ref;
+        if (bh[fh]) {
+          if ("string" !== typeof bh[fh])
+            for (const [Bh, xh] of bh.entries()) xh && hh(xh[th], bh._collectionIndexes?.[Bh] ?? Bh);
           return
         }
-        const Ck = ek.constructor,
-          Xk = Ck?.[Symbol.metadata];
-        if (!Xk) return;
-        const Sk = Xk[Zk] ?? [];
-        for (let Tk = 0; Tk < Sk.length; Tk++) {
-          const Ck = Sk[Tk],
-            wk = ek[Xk[Ck].name];
-          wk && kk(wk[Jk], Ck)
+        const Bh = bh.constructor,
+          xh = Bh?.[Symbol.metadata];
+        if (!xh) return;
+        const Vh = xh[ph] ?? [];
+        for (let kh = 0; kh < Vh.length; kh++) {
+          const Bh = Vh[kh],
+            Oh = bh[xh[Bh].name];
+          Oh && hh(Oh[th], Bh)
         }
       }
-      forEachChildWithCtx(kk, ek) {
-        this.forEachChild(((Ck, Xk) => ek(kk, Ck, Xk)))
+      forEachChildWithCtx(hh, bh) {
+        this.forEachChild(((Bh, xh) => bh(hh, Bh, xh)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function rC(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk;
-      var Ck;
-      Object.defineProperty(kk, Jk, {
-        value: (Ck = ek, new bC(Ck)),
+    function SB(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hh;
+      var Bh;
+      Object.defineProperty(hh, th, {
+        value: (Bh = bh, new JB(Bh)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function MC(kk, ek, Ck, Xk, Tk, wk, Gk) {
-      void 0 !== Gk ? Gk(ek, Xk, wk) : "string" === typeof Ck ? Ce[Ck]?.(ek, Xk, wk) : null != Ck[Symbol.metadata] ? (Ce.number(ek, Xk[ik], wk), (Tk & Sk.ADD) === Sk.ADD && kk.tryEncodeTypeId(ek, Ck, Xk.constructor, wk)) : Ce.number(ek, Xk[ik], wk)
+    function aB(hh, bh, Bh, xh, kh, Oh, Zh) {
+      void 0 !== Zh ? Zh(bh, xh, Oh) : "string" === typeof Bh ? bb[Bh]?.(bh, xh, Oh) : null != Bh[Symbol.metadata] ? (bb.number(bh, xh[vh], Oh), (kh & Vh.ADD) === Vh.ADD && hh.tryEncodeTypeId(bh, Bh, xh.constructor, Oh)) : bb.number(bh, xh[vh], Oh)
     }
-    const jC = function(kk, ek, Ck, Xk, Tk, wk, ik, Gk) {
-        if (ek[wk.offset++] = 255 & (Xk | Tk), Tk === Sk.DELETE) return;
-        const Vk = Ck.encDescriptor,
-          Yk = Ck.ref,
-          dk = Yk[Uk][Xk] ?? Yk[Vk.names[Xk]];
-        MC(kk, ek, Vk.types[Xk], dk, Tk, wk, Vk.encoders[Xk])
+    const NB = function(hh, bh, Bh, xh, kh, Oh, vh, Zh) {
+        if (bh[Oh.offset++] = 255 & (xh | kh), kh === Vh.DELETE) return;
+        const Rh = Bh.encDescriptor,
+          nh = Bh.ref,
+          oh = nh[lh][xh] ?? nh[Rh.names[xh]];
+        aB(hh, bh, Rh.types[xh], oh, kh, Oh, Rh.encoders[xh])
       },
-      LC = function(kk, ek, Ck, Xk, Tk, wk) {
-        if (ek[wk.offset++] = 255 & Tk, Ce.number(ek, Xk, wk), Tk === Sk.DELETE) return;
-        const ik = Ck.ref;
-        if ((Tk & Sk.ADD) === Sk.ADD) {
-          const kk = ik.$indexes.get(Xk);
-          Ce.string(ek, kk, wk)
+      gB = function(hh, bh, Bh, xh, kh, Oh) {
+        if (bh[Oh.offset++] = 255 & kh, bb.number(bh, xh, Oh), kh === Vh.DELETE) return;
+        const vh = Bh.ref;
+        if ((kh & Vh.ADD) === Vh.ADD) {
+          const hh = vh.$indexes.get(xh);
+          bb.string(bh, hh, Oh)
         }
-        MC(kk, ek, ik[Pk], ik[uk](Xk), Tk, wk)
+        aB(hh, bh, vh[fh], vh[Wh](xh), kh, Oh)
       },
-      zC = function(kk, ek, Ck, Xk, Tk, wk) {
-        if (ek[wk.offset++] = 255 & Tk, Ce.number(ek, Xk, wk), Tk === Sk.DELETE) return;
-        const ik = Ck.ref;
-        MC(kk, ek, ik[Pk], ik[uk](Xk), Tk, wk)
+      FB = function(hh, bh, Bh, xh, kh, Oh) {
+        if (bh[Oh.offset++] = 255 & kh, bb.number(bh, xh, Oh), kh === Vh.DELETE) return;
+        const vh = Bh.ref;
+        aB(hh, bh, vh[fh], vh[Wh](xh), kh, Oh)
       },
-      hC = function(kk, ek, Ck, Xk, Tk, wk) {
-        const ik = Ck.ref;
-        (Tk & Sk.ADD) === Sk.ADD && "function" === typeof ik.set ? LC(kk, ek, Ck, Xk, Tk, wk) : zC(kk, ek, Ck, Xk, Tk, wk)
+      sB = function(hh, bh, Bh, xh, kh, Oh) {
+        const vh = Bh.ref;
+        (kh & Vh.ADD) === Vh.ADD && "function" === typeof vh.set ? gB(hh, bh, Bh, xh, kh, Oh) : FB(hh, bh, Bh, xh, kh, Oh)
       },
-      DC = function(kk, ek, Ck, Xk, Tk, wk, Gk, Vk) {
-        const Yk = Ck.refTarget,
-          dk = Yk[Pk],
-          Kk = "string" !== typeof dk;
-        let Qk;
-        if (Vk && Ck.isFiltered && Kk) {
-          const kk = Yk.tmpItems[Xk];
-          if (!kk) return;
-          if (Qk = kk[ik], Tk === Sk.DELETE) Tk = Sk.DELETE_BY_REFID;
-          else if ((Tk & Sk.ADD) === Sk.ADD) Tk = Sk.ADD_BY_REFID;
-          else if ((Tk & Sk.MOVE) === Sk.MOVE) return
-        } else if (Tk === Sk.DELETE && Kk) {
-          const kk = Yk.tmpItems[Xk];
-          if (!kk) return;
-          Qk = kk[ik], Tk = Sk.DELETE_BY_REFID
-        } else Qk = Xk;
-        if (ek[wk.offset++] = 255 & Tk, Ce.number(ek, Qk, wk), Tk === Sk.DELETE || Tk === Sk.DELETE_BY_REFID) return;
-        MC(kk, ek, dk, Yk[uk](Xk, Gk), Tk, wk)
+      qB = function(hh, bh, Bh, xh, kh, Oh, Zh, Rh) {
+        const nh = Bh.refTarget,
+          oh = nh[fh],
+          Th = "string" !== typeof oh;
+        let Hh;
+        if (Rh && Bh.isFiltered && Th) {
+          const hh = nh.tmpItems[xh];
+          if (!hh) return;
+          if (Hh = hh[vh], kh === Vh.DELETE) kh = Vh.DELETE_BY_REFID;
+          else if ((kh & Vh.ADD) === Vh.ADD) kh = Vh.ADD_BY_REFID;
+          else if ((kh & Vh.MOVE) === Vh.MOVE) return
+        } else if (kh === Vh.DELETE && Th) {
+          const hh = nh.tmpItems[xh];
+          if (!hh) return;
+          Hh = hh[vh], kh = Vh.DELETE_BY_REFID
+        } else Hh = xh;
+        if (bh[Oh.offset++] = 255 & kh, bb.number(bh, Hh, Oh), kh === Vh.DELETE || kh === Vh.DELETE_BY_REFID) return;
+        aB(hh, bh, oh, nh[Wh](xh, Zh), kh, Oh)
       };
 
-    function EC(kk, ek, Ck, Xk, Tk, wk, Gk) {
-      const Vk = kk.resyncVisited;
-      let Yk = Vk.get(kk.currentRefId);
-      if (void 0 === Yk && Vk.set(kk.currentRefId, Yk = new Set), Yk.add(Xk), void 0 !== Tk && Ck === Sk.ADD && Tk !== wk) {
-        const Ck = Tk[ik];
-        void 0 !== Ck && (kk.root.removeRef(Ck), Gk?.push({
-          ref: ek,
-          refId: kk.currentRefId,
-          op: Sk.DELETE,
-          dynamicIndex: Xk,
+    function zB(hh, bh, Bh, xh, kh, Oh, Zh) {
+      const Rh = hh.resyncVisited;
+      let nh = Rh.get(hh.currentRefId);
+      if (void 0 === nh && Rh.set(hh.currentRefId, nh = new Set), nh.add(xh), void 0 !== kh && Bh === Vh.ADD && kh !== Oh) {
+        const Bh = kh[vh];
+        void 0 !== Bh && (hh.root.removeRef(Bh), Zh?.push({
+          ref: bh,
+          refId: hh.currentRefId,
+          op: Vh.DELETE,
+          dynamicIndex: xh,
           value: void 0,
-          previousValue: Tk
+          previousValue: kh
         }))
       }
     }
 
-    function sC(kk, ek, Ck, Xk) {
-      const Sk = ek[ik];
-      if (void 0 === Sk || Ck.has(Sk)) return;
-      Ck.add(Sk);
-      const Tk = ek.constructor[Symbol.metadata],
-        wk = Tk?.[Zk];
-      if (void 0 === wk) return;
-      const Gk = Tk[rk];
-      for (let ik = 0; ik < wk.length; ik++) {
-        const Sk = wk[ik];
-        if (void 0 !== Gk && Gk.includes(Sk)) continue;
-        const Vk = Tk[Sk],
-          Yk = ek[Vk.name];
-        Yk && (aX.is(Vk.type) ? sC(kk, Yk, Ck, Xk) : IC(kk, Yk, Ck, Xk))
+    function cB(hh, bh, Bh, xh) {
+      const Vh = bh[vh];
+      if (void 0 === Vh || Bh.has(Vh)) return;
+      Bh.add(Vh);
+      const kh = bh.constructor[Symbol.metadata],
+        Oh = kh?.[ph];
+      if (void 0 === Oh) return;
+      const Zh = kh[Sh];
+      for (let vh = 0; vh < Oh.length; vh++) {
+        const Vh = Oh[vh];
+        if (void 0 !== Zh && Zh.includes(Vh)) continue;
+        const Rh = kh[Vh],
+          nh = bh[Rh.name];
+        nh && (dx.is(Rh.type) ? cB(hh, nh, Bh, xh) : DB(hh, nh, Bh, xh))
       }
     }
 
-    function IC(kk, ek, Ck, Xk) {
-      const Tk = ek[xk] ?? ek,
-        wk = Tk[ik];
-      if (void 0 === wk || Ck.has(wk)) return;
-      Ck.add(wk);
-      const Gk = kk.resyncVisited.get(wk);
-      if (void 0 === Gk) return;
-      const Vk = kk.root;
-      Tk[Qk](Gk, ((kk, Ck) => {
-        Xk?.push({
-          ref: ek,
-          refId: wk,
-          op: Sk.DELETE,
-          dynamicIndex: Ck,
+    function DB(hh, bh, Bh, xh) {
+      const kh = bh[Xh] ?? bh,
+        Oh = kh[vh];
+      if (void 0 === Oh || Bh.has(Oh)) return;
+      Bh.add(Oh);
+      const Zh = hh.resyncVisited.get(Oh);
+      if (void 0 === Zh) return;
+      const Rh = hh.root;
+      kh[Hh](Zh, ((hh, Bh) => {
+        xh?.push({
+          ref: bh,
+          refId: Oh,
+          op: Vh.DELETE,
+          dynamicIndex: Bh,
           value: void 0,
-          previousValue: kk
+          previousValue: hh
         });
-        const Tk = kk?.[ik];
-        void 0 !== Tk && Vk.removeRef(Tk)
-      }), (ek => {
-        aX.isSchema(ek) && sC(kk, ek, Ck, Xk)
+        const kh = hh?.[vh];
+        void 0 !== kh && Rh.removeRef(kh)
+      }), (bh => {
+        dx.isSchema(bh) && cB(hh, bh, Bh, xh)
       }))
     }
-    const tC = 1,
-      WC = 2,
-      HC = 3,
-      vC = 4,
-      mC = 5;
+    const jB = 1,
+      eB = 2,
+      GB = 3,
+      yB = 4,
+      PB = 5;
 
-    function OC(kk, ek, Ck, Xk, Tk, wk, Gk, Vk, Yk) {
-      const dk = kk.root;
-      let uk;
-      if ((ek & Sk.DELETE) === Sk.DELETE) {
-        const kk = Tk?.[ik];
-        void 0 !== kk && dk.removeRef(kk), ek !== Sk.DELETE_AND_ADD && Ck[Kk](Xk), uk = void 0
+    function rB(hh, bh, Bh, xh, kh, Oh, Zh, Rh, nh) {
+      const oh = hh.root;
+      let Wh;
+      if ((bh & Vh.DELETE) === Vh.DELETE) {
+        const hh = kh?.[vh];
+        void 0 !== hh && oh.removeRef(hh), bh !== Vh.DELETE_AND_ADD && Bh[Th](xh), Wh = void 0
       }
-      if (ek === Sk.DELETE);
-      else if ("string" === typeof wk) uk = Ae[wk](Gk, Vk);
-      else if (ze(wk)) uk = function(kk, ek, Ck) {
-        return De(kk, (0, Ae[kk.wire])(ek, Ck))
-      }(wk.quantized, Gk, Vk);
-      else if (aX.is(wk)) {
-        const Ck = Ae.number(Gk, Vk);
-        if (uk = dk.refs.get(Ck), (ek & Sk.ADD) === Sk.ADD) {
-          const Xk = kk.getInstanceType(Gk, Vk, wk);
-          uk || (uk = kk.createInstanceOfType(Xk)), dk.addRef(Ck, uk, uk !== Tk || ek === Sk.DELETE_AND_ADD && uk === Tk)
+      if (bh === Vh.DELETE);
+      else if ("string" === typeof Oh) Wh = mb[Oh](Zh, Rh);
+      else if (Fb(Oh)) Wh = function(hh, bh, Bh) {
+        return qb(hh, (0, mb[hh.wire])(bh, Bh))
+      }(Oh.quantized, Zh, Rh);
+      else if (dx.is(Oh)) {
+        const Bh = mb.number(Zh, Rh);
+        if (Wh = oh.refs.get(Bh), (bh & Vh.ADD) === Vh.ADD) {
+          const xh = hh.getInstanceType(Zh, Rh, Oh);
+          Wh || (Wh = hh.createInstanceOfType(xh)), oh.addRef(Bh, Wh, Wh !== kh || bh === Vh.DELETE_AND_ADD && Wh === kh)
         }
       } else {
-        const Ck = (Qk = Object.keys(wk)[0], ye[Qk]),
-          Xk = Ae.number(Gk, Vk);
-        null !== kk.resyncVisited && function(kk, ek) {
-          const Ck = kk.resyncVisited;
-          Ck.has(ek) || Ck.set(ek, new Set)
-        }(kk, Xk);
-        const Kk = dk.refs.has(Xk) ? Tk || dk.refs.get(Xk) : Ck.constructor.initializeForDecoder();
-        if (uk = Kk.clone(!0), uk[Pk] = Object.values(wk)[0], Tk) {
-          let kk = Tk[ik];
-          if (void 0 !== kk && Xk !== kk) {
-            (ek & Sk.DELETE) !== Sk.DELETE && dk.removeRef(kk);
-            const Ck = Tk.entries();
-            let Xk;
+        const Bh = (Hh = Object.keys(Oh)[0], wb[Hh]),
+          xh = mb.number(Zh, Rh);
+        null !== hh.resyncVisited && function(hh, bh) {
+          const Bh = hh.resyncVisited;
+          Bh.has(bh) || Bh.set(bh, new Set)
+        }(hh, xh);
+        const Th = oh.refs.has(xh) ? kh || oh.refs.get(xh) : Bh.constructor.initializeForDecoder();
+        if (Wh = Th.clone(!0), Wh[fh] = Object.values(Oh)[0], kh) {
+          let hh = kh[vh];
+          if (void 0 !== hh && xh !== hh) {
+            (bh & Vh.DELETE) !== Vh.DELETE && oh.removeRef(hh);
+            const Bh = kh.entries();
+            let xh;
             for (;
-              (Xk = Ck.next()) && !Xk.done;) {
-              const [ek, Ck] = Xk.value;
-              "object" === typeof Ck && (kk = Ck[ik]), Yk?.push({
-                ref: Tk,
-                refId: kk,
-                op: Sk.DELETE,
-                field: ek,
+              (xh = Bh.next()) && !xh.done;) {
+              const [bh, Bh] = xh.value;
+              "object" === typeof Bh && (hh = Bh[vh]), nh?.push({
+                ref: kh,
+                refId: hh,
+                op: Vh.DELETE,
+                field: bh,
                 value: void 0,
-                previousValue: Ck
+                previousValue: Bh
               })
             }
           }
         }
-        dk.addRef(Xk, uk, Kk !== Tk || ek === Sk.DELETE_AND_ADD && Kk === Tk)
+        oh.addRef(xh, Wh, Th !== kh || bh === Vh.DELETE_AND_ADD && Th === kh)
       }
-      var Qk;
-      return uk
+      var Hh;
+      return Wh
     }
-    const gC = function(kk, ek, Ck, Xk, Sk) {
-        const Tk = ek[Ck.offset++],
-          wk = Xk.constructor[Symbol.metadata],
-          ik = Tk >> 6 << 6,
-          Gk = Tk % (ik || 255),
-          Vk = wk[Gk];
-        if (void 0 === Vk) return console.warn("@colyseus/schema: field not defined at", {
-          index: Gk,
-          ref: Xk.constructor.name,
-          metadata: wk
+    const UB = function(hh, bh, Bh, xh, Vh) {
+        const kh = bh[Bh.offset++],
+          Oh = xh.constructor[Symbol.metadata],
+          vh = kh >> 6 << 6,
+          Zh = kh % (vh || 255),
+          Rh = Oh[Zh];
+        if (void 0 === Rh) return console.warn("@colyseus/schema: field not defined at", {
+          index: Zh,
+          ref: xh.constructor.name,
+          metadata: Oh
         }), -1;
-        const Yk = !0 === Vk.deprecated,
-          dk = Yk ? void 0 : Xk[uk](Gk),
-          Kk = OC(kk, ik, Xk, Gk, dk, Vk.type, ek, Ck, Sk);
-        Yk || (null !== Kk && void 0 !== Kk && (Xk[Vk.name] = Kk), dk !== Kk && Sk?.push({
-          ref: Xk,
-          refId: kk.currentRefId,
-          op: ik,
-          field: Vk.name,
-          value: Kk,
-          previousValue: dk
+        const nh = !0 === Rh.deprecated,
+          oh = nh ? void 0 : xh[Wh](Zh),
+          Th = rB(hh, vh, xh, Zh, oh, Rh.type, bh, Bh, Vh);
+        nh || (null !== Th && void 0 !== Th && (xh[Rh.name] = Th), oh !== Th && Vh?.push({
+          ref: xh,
+          refId: hh.currentRefId,
+          op: vh,
+          field: Rh.name,
+          value: Th,
+          previousValue: oh
         }))
       },
-      NC = function(kk, ek, Ck, Xk, Tk) {
-        const wk = Xk[xk] ?? Xk,
-          ik = ek[Ck.offset++];
-        if (ik === Sk.CLEAR) return kk.removeChildRefs(wk, Tk), void wk.clear();
-        const Gk = Ae.number(ek, Ck),
-          Vk = wk[Pk],
-          Yk = wk.constructor.COLLECTION_KIND;
-        let dk;
-        (ik & Sk.ADD) === Sk.ADD ? Yk === tC ? (dk = Ae.string(ek, Ck), wk.setIndex(Gk, dk)) : dk = Gk : dk = wk.getIndex(Gk);
-        const Kk = wk[uk](Gk),
-          Qk = OC(kk, ik, Xk, Gk, Kk, Vk, ek, Ck, Tk);
-        if (null !== kk.resyncVisited && EC(kk, Xk, ik, dk, Kk, Qk, Tk), null !== Qk && void 0 !== Qk) switch (Yk) {
-          case tC:
-            wk.$items.set(dk, Qk);
+      AB = function(hh, bh, Bh, xh, kh) {
+        const Oh = xh[Xh] ?? xh,
+          vh = bh[Bh.offset++];
+        if (vh === Vh.CLEAR) return hh.removeChildRefs(Oh, kh), void Oh.clear();
+        const Zh = mb.number(bh, Bh),
+          Rh = Oh[fh],
+          nh = Oh.constructor.COLLECTION_KIND;
+        let oh;
+        (vh & Vh.ADD) === Vh.ADD ? nh === jB ? (oh = mb.string(bh, Bh), Oh.setIndex(Zh, oh)) : oh = Zh : oh = Oh.getIndex(Zh);
+        const Th = Oh[Wh](Zh),
+          Hh = rB(hh, vh, xh, Zh, Th, Rh, bh, Bh, kh);
+        if (null !== hh.resyncVisited && zB(hh, xh, vh, oh, Th, Hh, kh), null !== Hh && void 0 !== Hh) switch (nh) {
+          case jB:
+            Oh.$items.set(oh, Hh);
             break;
-          case WC:
-            wk.$setAt(Gk, Qk, null !== kk.resyncVisited && ik === Sk.ADD ? Sk.REPLACE : ik);
+          case eB:
+            Oh.$setAt(Zh, Hh, null !== hh.resyncVisited && vh === Vh.ADD ? Vh.REPLACE : vh);
             break;
-          case HC:
-          case vC:
-          case mC:
-            wk.$items.has(Gk) || (wk.$items.set(Gk, Qk), "number" === typeof wk.$refId && Gk >= wk.$refId && (wk.$refId = Gk + 1));
+          case GB:
+          case yB:
+          case PB:
+            Oh.$items.has(Zh) || (Oh.$items.set(Zh, Hh), "number" === typeof Oh.$refId && Zh >= Oh.$refId && (Oh.$refId = Zh + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${wk.constructor?.name} \u2014 item at index ${Gk} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${Oh.constructor?.name} \u2014 item at index ${Zh} was not stored.`)
         }
-        Kk !== Qk && Tk?.push({
-          ref: Xk,
-          refId: kk.currentRefId,
-          op: ik,
-          dynamicIndex: dk,
-          value: Qk,
-          previousValue: Kk
+        Th !== Hh && kh?.push({
+          ref: xh,
+          refId: hh.currentRefId,
+          op: vh,
+          dynamicIndex: oh,
+          value: Hh,
+          previousValue: Th
         })
       },
-      BC = function(kk, ek, Ck, Xk, Tk) {
-        const wk = Xk[xk] ?? Xk;
-        let ik, Gk = ek[Ck.offset++];
-        if (Gk === Sk.CLEAR) return kk.removeChildRefs(wk, Tk), void wk.clear();
-        if (Gk === Sk.REVERSE) return void wk.items.reverse();
-        if (Gk === Sk.DELETE_BY_REFID) {
-          const Gk = Ae.number(ek, Ck),
-            Vk = kk.root.refs.get(Gk);
-          if (void 0 === Vk) return;
-          if (kk.root.removeRef(Gk), ik = wk.findIndex((kk => kk === Vk)), -1 === ik) return;
-          return wk[Kk](ik), void Tk?.push({
-            ref: Xk,
-            refId: kk.currentRefId,
-            op: Sk.DELETE,
-            dynamicIndex: ik,
+      MB = function(hh, bh, Bh, xh, kh) {
+        const Oh = xh[Xh] ?? xh;
+        let vh, Zh = bh[Bh.offset++];
+        if (Zh === Vh.CLEAR) return hh.removeChildRefs(Oh, kh), void Oh.clear();
+        if (Zh === Vh.REVERSE) return void Oh.items.reverse();
+        if (Zh === Vh.DELETE_BY_REFID) {
+          const Zh = mb.number(bh, Bh),
+            Rh = hh.root.refs.get(Zh);
+          if (void 0 === Rh) return;
+          if (hh.root.removeRef(Zh), vh = Oh.findIndex((hh => hh === Rh)), -1 === vh) return;
+          return Oh[Th](vh), void kh?.push({
+            ref: xh,
+            refId: hh.currentRefId,
+            op: Vh.DELETE,
+            dynamicIndex: vh,
             value: void 0,
-            previousValue: Vk
+            previousValue: Rh
           })
         }
-        if (Gk === Sk.ADD_BY_REFID) {
-          const Xk = Ae.number(ek, Ck),
-            Sk = kk.root.refs.get(Xk);
-          Sk && (ik = wk.findIndex((kk => kk === Sk))), -1 !== ik && void 0 !== ik || (ik = wk.length)
-        } else ik = Ae.number(ek, Ck);
-        const Vk = wk[Pk];
-        let Yk = ik;
-        const dk = wk.items[ik],
-          uk = OC(kk, Gk, Xk, ik, dk, Vk, ek, Ck, Tk);
-        null !== kk.resyncVisited && EC(kk, Xk, Gk, ik, dk, uk, Tk), null !== uk && void 0 !== uk && uk !== dk && wk.$setAt(ik, uk, null !== kk.resyncVisited && Gk === Sk.ADD ? Sk.REPLACE : Gk), dk !== uk && Tk?.push({
-          ref: Xk,
-          refId: kk.currentRefId,
-          op: Gk,
-          dynamicIndex: Yk,
-          value: uk,
-          previousValue: dk
+        if (Zh === Vh.ADD_BY_REFID) {
+          const xh = mb.number(bh, Bh),
+            Vh = hh.root.refs.get(xh);
+          Vh && (vh = Oh.findIndex((hh => hh === Vh))), -1 !== vh && void 0 !== vh || (vh = Oh.length)
+        } else vh = mb.number(bh, Bh);
+        const Rh = Oh[fh];
+        let nh = vh;
+        const oh = Oh.items[vh],
+          Wh = rB(hh, Zh, xh, vh, oh, Rh, bh, Bh, kh);
+        null !== hh.resyncVisited && zB(hh, xh, Zh, vh, oh, Wh, kh), null !== Wh && void 0 !== Wh && Wh !== oh && Oh.$setAt(vh, Wh, null !== hh.resyncVisited && Zh === Vh.ADD ? Vh.REPLACE : Zh), oh !== Wh && kh?.push({
+          ref: xh,
+          refId: hh.currentRefId,
+          op: Zh,
+          dynamicIndex: nh,
+          value: Wh,
+          previousValue: oh
         })
       };
-    class FC extends Error {}
+    class EB extends Error {}
 
-    function kX(kk, ek, Ck, Xk) {
-      if (!(kk instanceof ek)) throw new FC(`a '${ek.name}' was expected, but '${kk&&kk.constructor.name}' was provided in ${Ck.constructor.name}#${Xk}`)
+    function uB(hh, bh, Bh, xh) {
+      if (!(hh instanceof bh)) throw new EB(`a '${bh.name}' was expected, but '${hh&&hh.constructor.name}' was provided in ${Bh.constructor.name}#${xh}`)
     }
-    const eX = (kk, ek) => {
-        const Ck = kk.toString(),
-          Xk = ek.toString();
-        return Ck < Xk ? -1 : Ck > Xk ? 1 : 0
+    const hx = (hh, bh) => {
+        const Bh = hh.toString(),
+          xh = bh.toString();
+        return Bh < xh ? -1 : Bh > xh ? 1 : 0
       },
-      CX = {
-        get: (kk, ek) => "symbol" === typeof ek || isNaN(ek) ? Reflect.get(kk, ek) : kk.items[ek],
-        set: (kk, ek, Ck) => {
-          if ("symbol" !== typeof ek && !isNaN(ek)) {
-            if (void 0 === Ck || null === Ck) kk.$deleteAt(ek);
+      bx = {
+        get: (hh, bh) => "symbol" === typeof bh || isNaN(bh) ? Reflect.get(hh, bh) : hh.items[bh],
+        set: (hh, bh, Bh) => {
+          if ("symbol" !== typeof bh && !isNaN(bh)) {
+            if (void 0 === Bh || null === Bh) hh.$deleteAt(bh);
             else {
-              let Xk;
-              if (Ck[Jk]) {
-                kX(Ck, kk[Pk], kk, ek);
-                const Tk = kk.items[ek];
-                kk.isMovingItems ? (Xk = kk.$wireIndex(Number(ek)), void 0 !== Tk ? Ck[Jk].isNew ? kk[Jk].indexedOperation(Xk, Sk.MOVE_AND_ADD) : (kk[Jk].getChange(Xk) & Sk.DELETE) === Sk.DELETE ? kk[Jk].indexedOperation(Xk, Sk.DELETE_AND_MOVE) : kk[Jk].indexedOperation(Xk, Sk.MOVE) : Ck[Jk].isNew && kk[Jk].indexedOperation(Xk, Sk.ADD), Ck[Jk].setParent(kk, kk[Jk].root, Xk)) : Xk = kk.$changeAt(Number(ek), Ck), void 0 !== Tk && Tk[Jk].root?.remove(Tk[Jk])
-              } else Xk = kk.$changeAt(Number(ek), Ck);
-              kk.items[ek] = Ck, void 0 !== Xk && (kk.tmpItems[Xk] = Ck)
+              let xh;
+              if (Bh[th]) {
+                uB(Bh, hh[fh], hh, bh);
+                const kh = hh.items[bh];
+                hh.isMovingItems ? (xh = hh.$wireIndex(Number(bh)), void 0 !== kh ? Bh[th].isNew ? hh[th].indexedOperation(xh, Vh.MOVE_AND_ADD) : (hh[th].getChange(xh) & Vh.DELETE) === Vh.DELETE ? hh[th].indexedOperation(xh, Vh.DELETE_AND_MOVE) : hh[th].indexedOperation(xh, Vh.MOVE) : Bh[th].isNew && hh[th].indexedOperation(xh, Vh.ADD), Bh[th].setParent(hh, hh[th].root, xh)) : xh = hh.$changeAt(Number(bh), Bh), void 0 !== kh && kh[th].root?.remove(kh[th])
+              } else xh = hh.$changeAt(Number(bh), Bh);
+              hh.items[bh] = Bh, void 0 !== xh && (hh.tmpItems[xh] = Bh)
             }
             return !0
           }
-          return Reflect.set(kk, ek, Ck)
+          return Reflect.set(hh, bh, Bh)
         },
-        deleteProperty: (kk, ek) => ("number" === typeof ek ? kk.$deleteAt(ek) : delete kk[ek], !0),
-        has: (kk, ek) => "symbol" === typeof ek || isNaN(Number(ek)) ? Reflect.has(kk, ek) : Reflect.has(kk.items, ek)
+        deleteProperty: (hh, bh) => ("number" === typeof bh ? hh.$deleteAt(bh) : delete hh[bh], !0),
+        has: (hh, bh) => "symbol" === typeof bh || isNaN(Number(bh)) ? Reflect.has(hh, bh) : Reflect.has(hh.items, bh)
       };
-    class XX {
-      [Jk];
-      [ik];
-      [xk];
-      [Pk];
+    class Bx {
+      [th];
+      [vh];
+      [Xh];
+      [fh];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[Vk] = DC;
-      static[Yk] = BC;
-      static COLLECTION_KIND = WC;
-      static[dk](kk, ek, Ck) {
-        if (!Ck) return !0;
-        const Xk = kk[xk] ?? kk;
-        return "string" === typeof Xk[Pk] || Ck.isChangeTreeVisible(Xk.tmpItems[ek]?.[Jk])
+      static[Rh] = qB;
+      static[nh] = MB;
+      static COLLECTION_KIND = eB;
+      static[oh](hh, bh, Bh) {
+        if (!Bh) return !0;
+        const xh = hh[Xh] ?? hh;
+        return "string" === typeof xh[fh] || Bh.isChangeTreeVisible(xh.tmpItems[bh]?.[th])
       }
-      static is(kk) {
-        return Array.isArray(kk) || void 0 !== kk.array
+      static is(hh) {
+        return Array.isArray(hh) || void 0 !== hh.array
       }
-      static from(kk) {
-        return new XX(...Array.from(kk))
+      static from(hh) {
+        return new Bx(...Array.from(hh))
       }
       constructor() {
-        this[Pk] = void 0, this[xk] = this;
-        const kk = new Proxy(this, CX);
-        return Object.defineProperty(this, Jk, {
-          value: new qC(kk, this),
+        this[fh] = void 0, this[Xh] = this;
+        const hh = new Proxy(this, bx);
+        return Object.defineProperty(this, th, {
+          value: new IB(hh, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), kk
+        }), arguments.length > 0 && this.push(...arguments), hh
       }
       static initializeForDecoder() {
-        const kk = Object.create(XX.prototype);
-        kk.items = [], kk.isMovingItems = !1, kk._needsCompaction = !1, kk[Pk] = void 0, kk[xk] = kk;
-        const ek = new Proxy(kk, CX);
-        return rC(kk, ek), ek
+        const hh = Object.create(Bx.prototype);
+        hh.items = [], hh.isMovingItems = !1, hh._needsCompaction = !1, hh[fh] = void 0, hh[Xh] = hh;
+        const bh = new Proxy(hh, bx);
+        return SB(hh, bh), bh
       }
-      set length(kk) {
-        0 === kk ? this.clear() : kk < this.items.length ? this.splice(kk, this.length - kk) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(hh) {
+        0 === hh ? this.clear() : hh < this.items.length ? this.splice(hh, this.length - hh) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[Jk].pause()
+        this[th].pause()
       }
       resumeTracking() {
-        this[Jk].resume()
+        this[th].resume()
       }
-      untracked(kk) {
-        return this[Jk].untracked(kk)
+      untracked(hh) {
+        return this[th].untracked(hh)
       }
       get isTrackingPaused() {
-        return this[Jk].paused
+        return this[th].paused
       }
       push() {
-        const kk = this[xk],
-          ek = kk.items,
-          Ck = kk.tmpItems,
-          Xk = kk[Jk],
-          Tk = kk[Pk];
-        let wk = Ck.length;
-        for (let ik = 0, Gk = arguments.length; ik < Gk; ik++, wk++) {
-          const Gk = ik < 0 || arguments.length <= ik ? void 0 : arguments[ik];
-          if (void 0 === Gk || null === Gk) return;
-          "object" === typeof Gk && Tk && kX(Gk, Tk, kk, ik), Xk.indexedOperation(wk, Sk.ADD), ek.push(Gk), Ck.push(Gk), Gk[Jk]?.setParent(this, Xk.root, wk)
+        const hh = this[Xh],
+          bh = hh.items,
+          Bh = hh.tmpItems,
+          xh = hh[th],
+          kh = hh[fh];
+        let Oh = Bh.length;
+        for (let vh = 0, Zh = arguments.length; vh < Zh; vh++, Oh++) {
+          const Zh = vh < 0 || arguments.length <= vh ? void 0 : arguments[vh];
+          if (void 0 === Zh || null === Zh) return;
+          "object" === typeof Zh && kh && uB(Zh, kh, hh, vh), xh.indexedOperation(Oh, Vh.ADD), bh.push(Zh), Bh.push(Zh), Zh[th]?.setParent(this, xh.root, Oh)
         }
-        return wk
+        return Oh
       }
       pop() {
-        const kk = this[xk],
-          ek = kk.tmpItems,
-          Ck = kk.deletedIndexes;
-        let Xk = -1;
-        for (let Tk = ek.length - 1; Tk >= 0; Tk--)
-          if (!0 !== Ck[Tk]) {
-            Xk = Tk;
+        const hh = this[Xh],
+          bh = hh.tmpItems,
+          Bh = hh.deletedIndexes;
+        let xh = -1;
+        for (let kh = bh.length - 1; kh >= 0; kh--)
+          if (!0 !== Bh[kh]) {
+            xh = kh;
             break
-          } if (Xk < 0) return;
-        const Sk = kk.$isUnsentAdd(Xk);
-        return kk[Jk].delete(Xk), Sk ? kk.$cancelAdd(Xk) : Ck[Xk] = !0, kk.items.pop()
+          } if (xh < 0) return;
+        const Vh = hh.$isUnsentAdd(xh);
+        return hh[th].delete(xh), Vh ? hh.$cancelAdd(xh) : Bh[xh] = !0, hh.items.pop()
       }
-      at(kk) {
-        return kk < 0 && (kk += this.length), this.items[kk]
+      at(hh) {
+        return hh < 0 && (hh += this.length), this.items[hh]
       }
-      $wireIndex(kk) {
-        const ek = this.deletedIndexes;
-        if (0 === ek.length) return kk;
-        const Ck = this.tmpItems;
-        let Xk = 0;
-        for (let Sk = 0; Sk < Ck.length; Sk++)
-          if (!0 !== ek[Sk]) {
-            if (Xk === kk) return Sk;
-            Xk++
-          } return Ck.length + (kk - Xk)
+      $wireIndex(hh) {
+        const bh = this.deletedIndexes;
+        if (0 === bh.length) return hh;
+        const Bh = this.tmpItems;
+        let xh = 0;
+        for (let Vh = 0; Vh < Bh.length; Vh++)
+          if (!0 !== bh[Vh]) {
+            if (xh === hh) return Vh;
+            xh++
+          } return Bh.length + (hh - xh)
       }
-      $isUnsentAdd(kk) {
-        const ek = this[Jk];
-        return 0 === (576 & ek.flags) && !ek.paused && "string" !== typeof this[Pk] && ek.operationAt(kk) === Sk.ADD
+      $isUnsentAdd(hh) {
+        const bh = this[th];
+        return 0 === (576 & bh.flags) && !bh.paused && "string" !== typeof this[fh] && bh.operationAt(hh) === Vh.ADD
       }
-      $cancelAdd(kk) {
-        let ek = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const Ck = this[Jk],
-          Xk = this.tmpItems[kk];
-        this.tmpItems.splice(kk, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(kk, 1), Ck.removeAt(kk, 1);
-        const Sk = Xk?.[Jk];
-        void 0 !== Sk && void 0 === Sk.root && Sk.removeParent(this), ek && this.$reindexChildren(kk)
+      $cancelAdd(hh) {
+        let bh = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const Bh = this[th],
+          xh = this.tmpItems[hh];
+        this.tmpItems.splice(hh, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(hh, 1), Bh.removeAt(hh, 1);
+        const Vh = xh?.[th];
+        void 0 !== Vh && void 0 === Vh.root && Vh.removeParent(this), bh && this.$reindexChildren(hh)
       }
-      $reindexChildren(kk, ek) {
-        if (!this[Jk].hasFilteredFields) return;
-        if ("string" === typeof this[Pk]) return;
-        const Ck = this.tmpItems,
-          Xk = Ck.length;
-        if (void 0 !== ek)
-          for (; kk < Xk && Ck[kk] === ek[kk];) kk++;
-        for (let Sk = kk; Sk < Xk; Sk++) Ck[Sk]?.[Jk]?.setParentIndex(this, Sk)
+      $reindexChildren(hh, bh) {
+        if (!this[th].hasFilteredFields) return;
+        if ("string" === typeof this[fh]) return;
+        const Bh = this.tmpItems,
+          xh = Bh.length;
+        if (void 0 !== bh)
+          for (; hh < xh && Bh[hh] === bh[hh];) hh++;
+        for (let Vh = hh; Vh < xh; Vh++) Bh[Vh]?.[th]?.setParentIndex(this, Vh)
       }
-      $changeAt(kk, ek) {
-        if (void 0 === ek || null === ek) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[kk] === ek) return;
-        const Ck = void 0 !== this.items[kk] ? "object" === typeof ek ? Sk.DELETE_AND_ADD : Sk.REPLACE : Sk.ADD,
-          Xk = this.$wireIndex(kk),
-          Tk = this[Jk];
-        return Tk.change(Xk, Ck), ek[Jk]?.setParent(this, Tk.root, Xk), Xk
+      $changeAt(hh, bh) {
+        if (void 0 === bh || null === bh) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[hh] === bh) return;
+        const Bh = void 0 !== this.items[hh] ? "object" === typeof bh ? Vh.DELETE_AND_ADD : Vh.REPLACE : Vh.ADD,
+          xh = this.$wireIndex(hh),
+          kh = this[th];
+        return kh.change(xh, Bh), bh[th]?.setParent(this, kh.root, xh), xh
       }
-      $deleteAt(kk, ek) {
-        this[Jk].delete(this.$wireIndex(kk), ek)
+      $deleteAt(hh, bh) {
+        this[th].delete(this.$wireIndex(hh), bh)
       }
-      $setAt(kk, ek, Ck) {
-        Ck === Sk.ADD && void 0 !== this.items[kk] ? this.items.splice(kk, 0, ek) : Ck === Sk.DELETE_AND_MOVE ? (this.items.splice(kk, 1), this.items[kk] = ek) : (kk > this.items.length && (this._needsCompaction = !0), this.items[kk] = ek)
+      $setAt(hh, bh, Bh) {
+        Bh === Vh.ADD && void 0 !== this.items[hh] ? this.items.splice(hh, 0, bh) : Bh === Vh.DELETE_AND_MOVE ? (this.items.splice(hh, 1), this.items[hh] = bh) : (hh > this.items.length && (this._needsCompaction = !0), this.items[hh] = bh)
       }
       clear() {
-        const kk = this[xk];
-        if (0 === kk.items.length) return;
-        const ek = kk[Jk];
-        ek.forEachChild(((kk, Ck) => {
-          ek.root?.remove(kk)
-        })), ek.discard(), ek.operation(Sk.CLEAR), kk.items.length = 0, kk.tmpItems.length = 0
-      } [Ak]() {
-        const kk = this[xk] ?? this,
-          ek = kk[Jk];
-        if (ek.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const Ck = kk.items;
-        for (let Xk = 0; Xk < Ck.length; Xk++) Ck[Xk]?.[Ak]?.();
-        kk.items.length = 0, kk.tmpItems.length = 0, kk.deletedIndexes.length = 0, ek.recycle(), kk[ik] = void 0
+        const hh = this[Xh];
+        if (0 === hh.items.length) return;
+        const bh = hh[th];
+        bh.forEachChild(((hh, Bh) => {
+          bh.root?.remove(hh)
+        })), bh.discard(), bh.operation(Vh.CLEAR), hh.items.length = 0, hh.tmpItems.length = 0
+      } [mh]() {
+        const hh = this[Xh] ?? this,
+          bh = hh[th];
+        if (bh.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const Bh = hh.items;
+        for (let xh = 0; xh < Bh.length; xh++) Bh[xh]?.[mh]?.();
+        hh.items.length = 0, hh.tmpItems.length = 0, hh.deletedIndexes.length = 0, bh.recycle(), hh[vh] = void 0
       }
       concat() {
-        return new XX(...this.items.concat(...arguments))
+        return new Bx(...this.items.concat(...arguments))
       }
-      join(kk) {
-        return this.items.join(kk)
+      join(hh) {
+        return this.items.join(hh)
       }
       reverse() {
-        const kk = this[xk],
-          ek = kk[Jk];
-        if (ek.has() || kk.deletedIndexes.length > 0) {
-          const ek = kk.items.slice().reverse();
-          return this.clear(), this.push(...ek), this
+        const hh = this[Xh],
+          bh = hh[th];
+        if (bh.has() || hh.deletedIndexes.length > 0) {
+          const bh = hh.items.slice().reverse();
+          return this.clear(), this.push(...bh), this
         }
-        return ek.operation(Sk.REVERSE), kk.items.reverse(), kk.tmpItems.reverse(), kk.$reindexChildren(0), this
+        return bh.operation(Vh.REVERSE), hh.items.reverse(), hh.tmpItems.reverse(), hh.$reindexChildren(0), this
       }
       shift() {
-        const kk = this[xk],
-          ek = kk.items;
-        if (0 === ek.length) return;
-        const Ck = kk[Jk],
-          Xk = kk.deletedIndexes;
-        let Tk = 0;
-        for (; !0 === Xk[Tk];) Tk++;
-        const wk = kk.$isUnsentAdd(Tk);
-        return Ck.delete(Tk, Sk.DELETE), wk ? kk.$cancelAdd(Tk) : Xk[Tk] = !0, ek.shift()
+        const hh = this[Xh],
+          bh = hh.items;
+        if (0 === bh.length) return;
+        const Bh = hh[th],
+          xh = hh.deletedIndexes;
+        let kh = 0;
+        for (; !0 === xh[kh];) kh++;
+        const Oh = hh.$isUnsentAdd(kh);
+        return Bh.delete(kh, Vh.DELETE), Oh ? hh.$cancelAdd(kh) : xh[kh] = !0, bh.shift()
       }
-      slice(kk, ek) {
-        const Ck = new XX;
-        return Ck.push(...this.items.slice(kk, ek)), Ck
+      slice(hh, bh) {
+        const Bh = new Bx;
+        return Bh.push(...this.items.slice(hh, bh)), Bh
       }
       sort() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eX;
-        const ek = this[xk];
-        ek.isMovingItems = !0;
-        const Ck = ek[Jk];
-        return ek.items.sort(kk).forEach(((kk, ek) => Ck.change(ek, Sk.REPLACE))), ek.tmpItems.sort(kk), ek.$reindexChildren(0), ek.isMovingItems = !1, this
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : hx;
+        const bh = this[Xh];
+        bh.isMovingItems = !0;
+        const Bh = bh[th];
+        return bh.items.sort(hh).forEach(((hh, bh) => Bh.change(bh, Vh.REPLACE))), bh.tmpItems.sort(hh), bh.$reindexChildren(0), bh.isMovingItems = !1, this
       }
-      splice(kk, ek) {
-        const Ck = this[xk],
-          Xk = Ck[Jk],
-          Tk = Ck.items,
-          wk = Ck.tmpItems,
-          ik = Ck.deletedIndexes,
-          Gk = Tk.length,
-          Vk = wk.length;
-        for (var Yk = arguments.length, dk = new Array(Yk > 2 ? Yk - 2 : 0), uk = 2; uk < Yk; uk++) dk[uk - 2] = arguments[uk];
-        const Kk = dk.length,
-          Qk = [];
-        for (let Sk = 0; Sk < Vk; Sk++) !0 !== ik[Sk] && Qk.push(Sk);
-        let Pk;
-        if (Gk > kk) {
-          void 0 === ek && (ek = Gk - kk);
-          for (let Tk = kk; Tk < kk + ek; Tk++) {
-            const kk = Qk[Tk],
-              ek = Ck.$isUnsentAdd(kk);
-            Xk.delete(kk, Sk.DELETE), ek ? (Pk ??= []).push(kk) : ik[kk] = !0
+      splice(hh, bh) {
+        const Bh = this[Xh],
+          xh = Bh[th],
+          kh = Bh.items,
+          Oh = Bh.tmpItems,
+          vh = Bh.deletedIndexes,
+          Zh = kh.length,
+          Rh = Oh.length;
+        for (var nh = arguments.length, oh = new Array(nh > 2 ? nh - 2 : 0), Wh = 2; Wh < nh; Wh++) oh[Wh - 2] = arguments[Wh];
+        const Th = oh.length,
+          Hh = [];
+        for (let Vh = 0; Vh < Rh; Vh++) !0 !== vh[Vh] && Hh.push(Vh);
+        let fh;
+        if (Zh > hh) {
+          void 0 === bh && (bh = Zh - hh);
+          for (let kh = hh; kh < hh + bh; kh++) {
+            const hh = Hh[kh],
+              bh = Bh.$isUnsentAdd(hh);
+            xh.delete(hh, Vh.DELETE), bh ? (fh ??= []).push(hh) : vh[hh] = !0
           }
-        } else ek = 0;
-        if (Kk > 0) {
-          const Tk = Qk[kk] ?? Gk,
-            Vk = Math.min(Kk, ek);
-          for (let kk = 0; kk < Vk; kk++) {
-            const ek = Tk + kk;
-            let Ck;
-            const Gk = void 0 !== Pk ? Pk.indexOf(ek) : -1; - 1 !== Gk ? (Pk.splice(Gk, 1), Ck = Sk.ADD) : Ck = ik[ek] ? Sk.DELETE_AND_ADD : Sk.ADD, Xk.indexedOperation(ek, Ck), wk[ek] = dk[kk], ik[ek] = !1, dk[kk][Jk]?.setParent(this, Xk.root, ek)
+        } else bh = 0;
+        if (Th > 0) {
+          const kh = Hh[hh] ?? Zh,
+            Rh = Math.min(Th, bh);
+          for (let hh = 0; hh < Rh; hh++) {
+            const bh = kh + hh;
+            let Bh;
+            const Zh = void 0 !== fh ? fh.indexOf(bh) : -1; - 1 !== Zh ? (fh.splice(Zh, 1), Bh = Vh.ADD) : Bh = vh[bh] ? Vh.DELETE_AND_ADD : Vh.ADD, xh.indexedOperation(bh, Bh), Oh[bh] = oh[hh], vh[bh] = !1, oh[hh][th]?.setParent(this, xh.root, bh)
           }
-          const Yk = Kk - Vk;
-          if (Yk > 0) {
-            const kk = Tk + Vk;
-            Xk.insertAt(kk, Yk);
-            for (let ek = 0; ek < Yk; ek++) dk[Vk + ek][Jk]?.setParent(this, Xk.root, kk + ek);
-            ik.length > 0 && ik.splice(kk, 0, ...new Array(Yk).fill(!1)), wk.splice(kk, 0, ...dk.slice(Vk)), Ck.$reindexChildren(kk + Yk)
+          const nh = Th - Rh;
+          if (nh > 0) {
+            const hh = kh + Rh;
+            xh.insertAt(hh, nh);
+            for (let bh = 0; bh < nh; bh++) oh[Rh + bh][th]?.setParent(this, xh.root, hh + bh);
+            vh.length > 0 && vh.splice(hh, 0, ...new Array(nh).fill(!1)), Oh.splice(hh, 0, ...oh.slice(Rh)), Bh.$reindexChildren(hh + nh)
           }
         }
-        if (void 0 !== Pk && Pk.length > 0) {
-          for (let kk = Pk.length - 1; kk >= 0; kk--) Ck.$cancelAdd(Pk[kk], !1);
-          Ck.$reindexChildren(Pk[0])
+        if (void 0 !== fh && fh.length > 0) {
+          for (let hh = fh.length - 1; hh >= 0; hh--) Bh.$cancelAdd(fh[hh], !1);
+          Bh.$reindexChildren(fh[0])
         }
-        return Xk.root?.enqueueChangeTree(Xk), Tk.splice(kk, ek, ...dk)
+        return xh.root?.enqueueChangeTree(xh), kh.splice(hh, bh, ...oh)
       }
       unshift() {
-        const kk = this[xk],
-          ek = kk[Jk];
-        ek.unshift(arguments.length);
-        for (let Xk = 0; Xk < arguments.length; Xk++)(Xk < 0 || arguments.length <= Xk ? void 0 : arguments[Xk])?.[Jk]?.setParent(this, ek.root, Xk);
-        const Ck = kk.deletedIndexes;
-        return Ck.length > 0 && Ck.unshift(...new Array(arguments.length).fill(!1)), kk.tmpItems.unshift(...arguments), kk.$reindexChildren(arguments.length), kk.items.unshift(...arguments)
+        const hh = this[Xh],
+          bh = hh[th];
+        bh.unshift(arguments.length);
+        for (let xh = 0; xh < arguments.length; xh++)(xh < 0 || arguments.length <= xh ? void 0 : arguments[xh])?.[th]?.setParent(this, bh.root, xh);
+        const Bh = hh.deletedIndexes;
+        return Bh.length > 0 && Bh.unshift(...new Array(arguments.length).fill(!1)), hh.tmpItems.unshift(...arguments), hh.$reindexChildren(arguments.length), hh.items.unshift(...arguments)
       }
-      indexOf(kk, ek) {
-        return this.items.indexOf(kk, ek)
+      indexOf(hh, bh) {
+        return this.items.indexOf(hh, bh)
       }
-      lastIndexOf(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(kk, ek)
+      lastIndexOf(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(hh, bh)
       }
-      every(kk, ek) {
-        return this.items.every(kk, ek)
+      every(hh, bh) {
+        return this.items.every(hh, bh)
       }
-      some(kk, ek) {
-        return this.items.some(kk, ek)
+      some(hh, bh) {
+        return this.items.some(hh, bh)
       }
-      forEach(kk, ek) {
-        return this.items.forEach(kk, ek)
+      forEach(hh, bh) {
+        return this.items.forEach(hh, bh)
       }
-      map(kk, ek) {
-        return this.items.map(kk, ek)
+      map(hh, bh) {
+        return this.items.map(hh, bh)
       }
-      filter(kk, ek) {
-        return this.items.filter(kk, ek)
+      filter(hh, bh) {
+        return this.items.filter(hh, bh)
       }
-      reduce(kk, ek) {
+      reduce(hh, bh) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(kk, ek) {
+      reduceRight(hh, bh) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(kk, ek) {
-        return this.items.find(kk, ek)
+      find(hh, bh) {
+        return this.items.find(hh, bh)
       }
-      findIndex(kk, ek) {
-        return this.items.findIndex(kk, ek)
+      findIndex(hh, bh) {
+        return this.items.findIndex(hh, bh)
       }
-      fill(kk, ek, Ck) {
+      fill(hh, bh, Bh) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(kk, ek, Ck) {
+      copyWithin(hh, bh, Bh) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4349,7 +4349,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return XX
+        return Bx
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4360,118 +4360,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(kk, ek) {
-        return this.items.includes(kk, ek)
+      includes(hh, bh) {
+        return this.items.includes(hh, bh)
       }
-      flatMap(kk, ek) {
+      flatMap(hh, bh) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(kk) {
+      flat(hh) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var kk = arguments.length, ek = new Array(kk), Ck = 0; Ck < kk; Ck++) ek[Ck] = arguments[Ck];
+        for (var hh = arguments.length, bh = new Array(hh), Bh = 0; Bh < hh; Bh++) bh[Bh] = arguments[Bh];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(kk, ek) {
-        const Ck = this.items.slice();
-        return kk < 0 && (kk += this.length), Ck[kk] = ek, new XX(...Ck)
+      with(hh, bh) {
+        const Bh = this.items.slice();
+        return hh < 0 && (hh += this.length), Bh[hh] = bh, new Bx(...Bh)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(kk) {
-        return this.items.slice().sort(kk)
+      toSorted(hh) {
+        return this.items.slice().sort(hh)
       }
-      toSpliced(kk, ek) {
-        for (var Ck = arguments.length, Xk = new Array(Ck > 2 ? Ck - 2 : 0), Sk = 2; Sk < Ck; Sk++) Xk[Sk - 2] = arguments[Sk];
-        const Tk = this.items.slice();
-        return Tk.splice.apply(Tk, arguments), Tk
+      toSpliced(hh, bh) {
+        for (var Bh = arguments.length, xh = new Array(Bh > 2 ? Bh - 2 : 0), Vh = 2; Vh < Bh; Vh++) xh[Vh - 2] = arguments[Vh];
+        const kh = this.items.slice();
+        return kh.splice.apply(kh, arguments), kh
       }
       shuffle() {
-        return this.move((kk => {
-          let ek = this.items.length;
-          for (; 0 != ek;) {
-            let kk = Math.floor(Math.random() * ek);
-            ek--, [this[ek], this[kk]] = [this[kk], this[ek]]
+        return this.move((hh => {
+          let bh = this.items.length;
+          for (; 0 != bh;) {
+            let hh = Math.floor(Math.random() * bh);
+            bh--, [this[bh], this[hh]] = [this[hh], this[bh]]
           }
         }))
       }
-      move(kk) {
-        return this.isMovingItems = !0, kk(this), this.isMovingItems = !1, this
-      } [uk](kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ck = this[xk] ?? this;
-        return ek || Ck.deletedIndexes[kk] ? Ck.items[kk] : Ck.tmpItems[kk] || Ck.items[kk]
-      } [Kk](kk) {
-        const ek = this[xk] ?? this;
-        ek.items[kk] = void 0, ek._needsCompaction = !0
-      } [ck]() {
-        const kk = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, kk), this.deletedIndexes.length = 0)
-      } [yk]() {
-        const kk = this[xk] ?? this;
-        kk._needsCompaction && (kk._needsCompaction = !1, kk.items = kk.items.filter((kk => void 0 !== kk)))
-      } [Qk](kk, ek, Ck) {
-        const Xk = this[xk] ?? this,
-          Sk = Xk.items;
-        let Tk = !1;
-        for (let wk = 0; wk < Sk.length; wk++) {
-          const ik = Sk[wk];
-          kk.has(wk) ? Ck(ik) : (Tk = !0, ek(ik, wk), Xk[Kk](wk))
+      move(hh) {
+        return this.isMovingItems = !0, hh(this), this.isMovingItems = !1, this
+      } [Wh](hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Bh = this[Xh] ?? this;
+        return bh || Bh.deletedIndexes[hh] ? Bh.items[hh] : Bh.tmpItems[hh] || Bh.items[hh]
+      } [Th](hh) {
+        const bh = this[Xh] ?? this;
+        bh.items[hh] = void 0, bh._needsCompaction = !0
+      } [Kh]() {
+        const hh = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, hh), this.deletedIndexes.length = 0)
+      } [wh]() {
+        const hh = this[Xh] ?? this;
+        hh._needsCompaction && (hh._needsCompaction = !1, hh.items = hh.items.filter((hh => void 0 !== hh)))
+      } [Hh](hh, bh, Bh) {
+        const xh = this[Xh] ?? this,
+          Vh = xh.items;
+        let kh = !1;
+        for (let Oh = 0; Oh < Vh.length; Oh++) {
+          const vh = Vh[Oh];
+          hh.has(Oh) ? Bh(vh) : (kh = !0, bh(vh, Oh), xh[Th](Oh))
         }
-        Tk && Xk[yk]()
+        kh && xh[wh]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((kk => "function" === typeof kk.toJSON ? kk.toJSON() : kk))
+        return this.toArray().map((hh => "function" === typeof hh.toJSON ? hh.toJSON() : hh))
       }
-      clone(kk) {
-        let ek;
-        return kk ? (ek = new XX, ek.push(...this.items)) : ek = new XX(...this.map((kk => kk[Jk] ? kk.clone() : kk))), ek
+      clone(hh) {
+        let bh;
+        return hh ? (bh = new Bx, bh.push(...this.items)) : bh = new Bx(...this.map((hh => hh[th] ? hh.clone() : hh))), bh
       }
     }
-    Re("array", {
-      constructor: XX
+    Cb("array", {
+      constructor: Bx
     });
-    class SX {
+    class xx {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(kk) {
-        const ek = this.indexByKey[kk];
-        return void 0 === ek ? void 0 : ek
+      indexOf(hh) {
+        const bh = this.indexByKey[hh];
+        return void 0 === bh ? void 0 : bh
       }
-      assign(kk) {
-        const ek = this.nextIndex++;
-        return this.indexByKey[kk] = ek, this.keyByIndex.set(ek, kk), ek
+      assign(hh) {
+        const bh = this.nextIndex++;
+        return this.indexByKey[hh] = bh, this.keyByIndex.set(bh, hh), bh
       }
-      snapshot(kk, ek) {
-        (this.snapshots ??= new Map).set(kk, ek)
+      snapshot(hh, bh) {
+        (this.snapshots ??= new Map).set(hh, bh)
       }
-      forgetSnapshot(kk) {
-        this.snapshots?.delete(kk)
+      forgetSnapshot(hh) {
+        this.snapshots?.delete(hh)
       }
-      snapshotAt(kk) {
-        return this.snapshots?.get(kk)
+      snapshotAt(hh) {
+        return this.snapshots?.get(hh)
       }
-      setIndex(kk, ek) {
-        this.keyByIndex.set(kk, ek), this.indexByKey[ek] = kk
+      setIndex(hh, bh) {
+        this.keyByIndex.set(hh, bh), this.indexByKey[bh] = hh
       }
-      keyOf(kk) {
-        return this.keyByIndex.get(kk)
+      keyOf(hh) {
+        return this.keyByIndex.get(hh)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [kk] of this.snapshots) {
-            const ek = this.keyByIndex.get(kk);
-            void 0 !== ek && (delete this.indexByKey[ek], this.keyByIndex.delete(kk))
+          for (const [hh] of this.snapshots) {
+            const bh = this.keyByIndex.get(hh);
+            void 0 !== bh && (delete this.indexByKey[bh], this.keyByIndex.delete(hh))
           }
           this.snapshots.clear()
         }
@@ -4480,25 +4480,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class oX {
-      [Jk];
-      [ik];
+    class Vx {
+      [th];
+      [vh];
       childType;
-      [Pk];
+      [fh];
       $items = new Map;
-      journal = new SX;
+      journal = new xx;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= ne()).maxPerTick = kk
+      set maxPerTick(hh) {
+        (this._stream ??= Qb()).maxPerTick = hh
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= ne()).priority = kk
+      set priority(hh) {
+        (this._stream ??= Qb()).priority = hh
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4506,30 +4506,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[Vk] = LC;
-      static[Yk] = NC;
-      static COLLECTION_KIND = tC;
-      static[dk](kk, ek, Ck) {
-        if (!Ck || "string" === typeof kk[Pk]) return !0;
-        const Xk = kk[uk](ek) ?? kk.journal.snapshotAt(ek);
-        return Ck.isChangeTreeVisible(Xk[Jk])
+      static[Rh] = gB;
+      static[nh] = AB;
+      static COLLECTION_KIND = jB;
+      static[oh](hh, bh, Bh) {
+        if (!Bh || "string" === typeof hh[fh]) return !0;
+        const xh = hh[Wh](bh) ?? hh.journal.snapshotAt(bh);
+        return Bh.isChangeTreeVisible(xh[th])
       }
-      static is(kk) {
-        return void 0 !== kk.map
+      static is(hh) {
+        return void 0 !== hh.map
       }
-      constructor(kk) {
-        if (Object.defineProperty(this, Jk, {
-            value: new qC(this),
+      constructor(hh) {
+        if (Object.defineProperty(this, th, {
+            value: new IB(this),
             enumerable: !1,
             writable: !0
-          }), this[Pk] = void 0, kk)
-          if (kk instanceof Map || kk instanceof oX) kk.forEach(((kk, ek) => this.set(ek, kk)));
+          }), this[fh] = void 0, hh)
+          if (hh instanceof Map || hh instanceof Vx) hh.forEach(((hh, bh) => this.set(bh, hh)));
           else
-            for (const ek in kk) this.set(ek, kk[ek])
+            for (const bh in hh) this.set(bh, hh[bh])
       }
       static initializeForDecoder() {
-        const kk = Object.create(oX.prototype);
-        return kk.$items = new Map, kk.journal = new SX, kk[Pk] = void 0, rC(kk), kk
+        const hh = Object.create(Vx.prototype);
+        return hh.$items = new Map, hh.journal = new xx, hh[fh] = void 0, SB(hh), hh
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4537,61 +4537,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return oX
+        return Vx
       }
-      set(kk, ek) {
-        if (void 0 === ek || null === ek) throw new Error(`MapSchema#set('${kk}', ${ek}): trying to set ${ek} value on '${kk}'.`);
-        "object" === typeof ek && this[Pk] && kX(ek, this[Pk], this, kk), kk = kk.toString();
-        const Ck = this[Jk],
-          Xk = void 0 !== ek[Jk],
-          Tk = this.journal;
-        let wk, ik = Tk.indexOf(kk);
-        if (void 0 !== ik) {
-          wk = Sk.REPLACE;
-          const Ck = this.$items.get(kk);
-          if (Ck === ek) return;
-          Xk && (wk = Sk.DELETE_AND_ADD, void 0 !== Ck && Ck[Jk].root?.remove(Ck[Jk])), void 0 !== Tk.snapshotAt(ik) && Tk.forgetSnapshot(ik)
-        } else ik = Tk.assign(kk), wk = Sk.ADD;
-        return this.$items.set(kk, ek), wk === Sk.ADD && Ck.isStreamCollection ? void 0 !== Ck.root && Ze(this, Ck.root, ik) : Ck.change(ik, wk), Xk && ek[Jk].setParent(this, Ck.root, ik), this
+      set(hh, bh) {
+        if (void 0 === bh || null === bh) throw new Error(`MapSchema#set('${hh}', ${bh}): trying to set ${bh} value on '${hh}'.`);
+        "object" === typeof bh && this[fh] && uB(bh, this[fh], this, hh), hh = hh.toString();
+        const Bh = this[th],
+          xh = void 0 !== bh[th],
+          kh = this.journal;
+        let Oh, vh = kh.indexOf(hh);
+        if (void 0 !== vh) {
+          Oh = Vh.REPLACE;
+          const Bh = this.$items.get(hh);
+          if (Bh === bh) return;
+          xh && (Oh = Vh.DELETE_AND_ADD, void 0 !== Bh && Bh[th].root?.remove(Bh[th])), void 0 !== kh.snapshotAt(vh) && kh.forgetSnapshot(vh)
+        } else vh = kh.assign(hh), Oh = Vh.ADD;
+        return this.$items.set(hh, bh), Oh === Vh.ADD && Bh.isStreamCollection ? void 0 !== Bh.root && pb(this, Bh.root, vh) : Bh.change(vh, Oh), xh && bh[th].setParent(this, Bh.root, vh), this
       }
-      get(kk) {
-        return this.$items.get(kk)
+      get(hh) {
+        return this.$items.get(hh)
       }
-      getOrInsert(kk, ek) {
-        return this.$items.has(kk) ? this.$items.get(kk) : (this.set(kk, ek), ek)
+      getOrInsert(hh, bh) {
+        return this.$items.has(hh) ? this.$items.get(hh) : (this.set(hh, bh), bh)
       }
-      getOrInsertComputed(kk, ek) {
-        if (this.$items.has(kk)) return this.$items.get(kk);
-        const Ck = ek(kk);
-        return this.set(kk, Ck), Ck
+      getOrInsertComputed(hh, bh) {
+        if (this.$items.has(hh)) return this.$items.get(hh);
+        const Bh = bh(hh);
+        return this.set(hh, Bh), Bh
       }
-      delete(kk) {
-        if (!this.$items.has(kk)) return !1;
-        const ek = this.journal.indexOf(kk),
-          Ck = this.$items.get(kk),
-          Xk = this[Jk];
-        if (Xk.isStreamCollection) {
-          const Sk = Xk.root;
-          let Tk = !1;
-          return void 0 !== Sk && (Tk = ae(this, Sk, this[ik], ek)), void 0 !== Ck?.[Jk] && Sk?.remove(Ck[Jk]), this.$items.delete(kk), Tk || this.journal.snapshot(ek, Ck), !0
+      delete(hh) {
+        if (!this.$items.has(hh)) return !1;
+        const bh = this.journal.indexOf(hh),
+          Bh = this.$items.get(hh),
+          xh = this[th];
+        if (xh.isStreamCollection) {
+          const Vh = xh.root;
+          let kh = !1;
+          return void 0 !== Vh && (kh = db(this, Vh, this[vh], bh)), void 0 !== Bh?.[th] && Vh?.remove(Bh[th]), this.$items.delete(hh), kh || this.journal.snapshot(bh, Bh), !0
         }
-        return this.journal.snapshot(ek, Ck), Xk.delete(ek), this.$items.delete(kk)
+        return this.journal.snapshot(bh, Bh), xh.delete(bh), this.$items.delete(hh)
       }
       clear() {
-        const kk = this[Jk];
-        kk.discard(), kk.forEachChild(((ek, Ck) => {
-          kk.root?.remove(ek)
-        })), this.journal.reset(), this.$items.clear(), kk.operation(Sk.CLEAR)
-      } [Ak]() {
-        const kk = this[Jk];
-        if (kk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((kk => kk?.[Ak]?.())), this.$items.clear(), this.journal.reset(), kk.recycle(), this[ik] = void 0
+        const hh = this[th];
+        hh.discard(), hh.forEachChild(((bh, Bh) => {
+          hh.root?.remove(bh)
+        })), this.journal.reset(), this.$items.clear(), hh.operation(Vh.CLEAR)
+      } [mh]() {
+        const hh = this[th];
+        if (hh.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((hh => hh?.[mh]?.())), this.$items.clear(), this.journal.reset(), hh.recycle(), this[vh] = void 0
       }
-      has(kk) {
-        return this.$items.has(kk)
+      has(hh) {
+        return this.$items.has(hh)
       }
-      forEach(kk) {
-        this.$items.forEach(kk)
+      forEach(hh) {
+        this.$items.forEach(hh)
       }
       entries() {
         return this.$items.entries()
@@ -4606,69 +4606,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Jk].pause()
+        this[th].pause()
       }
       resumeTracking() {
-        this[Jk].resume()
+        this[th].resume()
       }
-      untracked(kk) {
-        return this[Jk].untracked(kk)
+      untracked(hh) {
+        return this[th].untracked(hh)
       }
       get isTrackingPaused() {
-        return this[Jk].paused
+        return this[th].paused
       }
-      setIndex(kk, ek) {
-        this.journal.setIndex(kk, ek)
+      setIndex(hh, bh) {
+        this.journal.setIndex(hh, bh)
       }
-      getIndex(kk) {
-        return this.journal.keyOf(kk)
-      } [uk](kk) {
-        const ek = this.journal.keyOf(kk);
-        return void 0 !== ek ? this.$items.get(ek) : void 0
-      } [Kk](kk) {
-        const ek = this.journal.keyOf(kk);
-        void 0 !== ek && (this.$items.delete(ek), this.journal.keyByIndex.delete(kk))
-      } [Qk](kk, ek, Ck) {
-        let Xk = null;
-        if (this.$items.forEach(((Sk, Tk) => {
-            kk.has(Tk) ? Ck(Sk) : ((Xk ??= new Set).add(Tk), ek(Sk, Tk))
-          })), null !== Xk) {
-          Xk.forEach((kk => {
-            this.$items.delete(kk), delete this.journal.indexByKey[kk]
+      getIndex(hh) {
+        return this.journal.keyOf(hh)
+      } [Wh](hh) {
+        const bh = this.journal.keyOf(hh);
+        return void 0 !== bh ? this.$items.get(bh) : void 0
+      } [Th](hh) {
+        const bh = this.journal.keyOf(hh);
+        void 0 !== bh && (this.$items.delete(bh), this.journal.keyByIndex.delete(hh))
+      } [Hh](hh, bh, Bh) {
+        let xh = null;
+        if (this.$items.forEach(((Vh, kh) => {
+            hh.has(kh) ? Bh(Vh) : ((xh ??= new Set).add(kh), bh(Vh, kh))
+          })), null !== xh) {
+          xh.forEach((hh => {
+            this.$items.delete(hh), delete this.journal.indexByKey[hh]
           }));
-          const kk = [];
-          this.journal.keyByIndex.forEach(((ek, Ck) => {
-            Xk.has(ek) && kk.push(Ck)
+          const hh = [];
+          this.journal.keyByIndex.forEach(((bh, Bh) => {
+            xh.has(bh) && hh.push(Bh)
           }));
-          for (let ek = 0; ek < kk.length; ek++) this.journal.keyByIndex.delete(kk[ek])
+          for (let bh = 0; bh < hh.length; bh++) this.journal.keyByIndex.delete(hh[bh])
         }
-      } [ck]() {
+      } [Kh]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(kk) {
-        Me(this, kk)
+      _dropView(hh) {
+        ab(this, hh)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (kk => {
-          let [ek, Ck] = kk;
-          return [ek, "function" === typeof Ck.toJSON ? Ck.toJSON() : Ck]
+        return Object.fromEntries(Array.from(this, (hh => {
+          let [bh, Bh] = hh;
+          return [bh, "function" === typeof Bh.toJSON ? Bh.toJSON() : Bh]
         })))
       }
-      clone(kk) {
-        let ek;
-        return kk ? ek = Object.assign(new oX, this) : (ek = new oX, this.forEach(((kk, Ck) => {
-          kk[Jk] ? ek.set(Ck, kk.clone()) : ek.set(Ck, kk)
-        }))), ek
+      clone(hh) {
+        let bh;
+        return hh ? bh = Object.assign(new Vx, this) : (bh = new Vx, this.forEach(((hh, Bh) => {
+          hh[th] ? bh.set(Bh, hh.clone()) : bh.set(Bh, hh)
+        }))), bh
       }
     }
-    Re("map", {
-      constructor: oX
+    Cb("map", {
+      constructor: Vx
     });
-    class TX {
-      [Jk];
-      [ik];
-      [Pk];
+    class kx {
+      [th];
+      [vh];
+      [fh];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4676,79 +4676,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= ne()).maxPerTick = kk
+      set maxPerTick(hh) {
+        (this._stream ??= Qb()).maxPerTick = hh
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= ne()).priority = kk
+      set priority(hh) {
+        (this._stream ??= Qb()).priority = hh
       }
-      static[Vk] = zC;
-      static[Yk] = NC;
-      static COLLECTION_KIND = vC;
-      static[dk](kk, ek, Ck) {
-        return !Ck || "string" === typeof kk[Pk] || Ck.isChangeTreeVisible((kk[uk](ek) ?? kk.deletedItems[ek])[Jk])
+      static[Rh] = FB;
+      static[nh] = AB;
+      static COLLECTION_KIND = yB;
+      static[oh](hh, bh, Bh) {
+        return !Bh || "string" === typeof hh[fh] || Bh.isChangeTreeVisible((hh[Wh](bh) ?? hh.deletedItems[bh])[th])
       }
-      static is(kk) {
-        return void 0 !== kk.collection
+      static is(hh) {
+        return void 0 !== hh.collection
       }
-      constructor(kk) {
-        Object.defineProperty(this, Jk, {
-          value: new qC(this),
+      constructor(hh) {
+        Object.defineProperty(this, th, {
+          value: new IB(this),
           enumerable: !1,
           writable: !0
-        }), this[Pk] = void 0, kk && kk.forEach((kk => this.add(kk)))
+        }), this[fh] = void 0, hh && hh.forEach((hh => this.add(hh)))
       }
       static initializeForDecoder() {
-        const kk = Object.create(TX.prototype);
-        return kk.$items = new Map, kk.deletedItems = {}, kk.$refId = 0, kk[Pk] = void 0, rC(kk), kk
+        const hh = Object.create(kx.prototype);
+        return hh.$items = new Map, hh.deletedItems = {}, hh.$refId = 0, hh[fh] = void 0, SB(hh), hh
       }
-      add(kk) {
-        const ek = this.$refId++,
-          Ck = this[Jk];
-        return this.$items.set(ek, kk), Ck.isStreamCollection ? void 0 !== Ck.root && Ze(this, Ck.root, ek) : Ck.change(ek), void 0 !== kk[Jk] && kk[Jk].setParent(this, Ck.root, ek), ek
+      add(hh) {
+        const bh = this.$refId++,
+          Bh = this[th];
+        return this.$items.set(bh, hh), Bh.isStreamCollection ? void 0 !== Bh.root && pb(this, Bh.root, bh) : Bh.change(bh), void 0 !== hh[th] && hh[th].setParent(this, Bh.root, bh), bh
       }
-      at(kk) {
-        const ek = Array.from(this.$items.keys())[kk];
-        return this.$items.get(ek)
+      at(hh) {
+        const bh = Array.from(this.$items.keys())[hh];
+        return this.$items.get(bh)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(kk) {
-        const ek = this.$items.entries();
-        let Ck, Xk;
+      delete(hh) {
+        const bh = this.$items.entries();
+        let Bh, xh;
         for (;
-          (Xk = ek.next()) && !Xk.done;)
-          if (kk === Xk.value[1]) {
-            Ck = Xk.value[0];
+          (xh = bh.next()) && !xh.done;)
+          if (hh === xh.value[1]) {
+            Bh = xh.value[0];
             break
-          } if (void 0 === Ck) return !1;
-        const Sk = this[Jk];
-        if (Sk.isStreamCollection) {
-          const kk = Sk.root,
-            ek = this.$items.get(Ck);
-          return void 0 !== kk && ae(this, kk, this[ik], Ck), void 0 !== ek?.[Jk] && kk?.remove(ek[Jk]), this.deletedItems[Ck] = ek, this.$items.delete(Ck)
+          } if (void 0 === Bh) return !1;
+        const Vh = this[th];
+        if (Vh.isStreamCollection) {
+          const hh = Vh.root,
+            bh = this.$items.get(Bh);
+          return void 0 !== hh && db(this, hh, this[vh], Bh), void 0 !== bh?.[th] && hh?.remove(bh[th]), this.deletedItems[Bh] = bh, this.$items.delete(Bh)
         }
-        return this.deletedItems[Ck] = Sk.delete(Ck), this.$items.delete(Ck)
+        return this.deletedItems[Bh] = Vh.delete(Bh), this.$items.delete(Bh)
       }
       clear() {
-        const kk = this[Jk];
-        kk.discard(), kk.forEachChild(((ek, Ck) => {
-          kk.root?.remove(ek)
-        })), this.$items.clear(), kk.operation(Sk.CLEAR)
-      } [Ak]() {
-        const kk = this[Jk];
-        if (kk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((kk => kk?.[Ak]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, kk.recycle(), this[ik] = void 0
+        const hh = this[th];
+        hh.discard(), hh.forEachChild(((bh, Bh) => {
+          hh.root?.remove(bh)
+        })), this.$items.clear(), hh.operation(Vh.CLEAR)
+      } [mh]() {
+        const hh = this[th];
+        if (hh.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((hh => hh?.[mh]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, hh.recycle(), this[vh] = void 0
       }
-      has(kk) {
-        return Array.from(this.$items.values()).some((ek => ek === kk))
+      has(hh) {
+        return Array.from(this.$items.values()).some((bh => bh === hh))
       }
-      forEach(kk) {
-        this.$items.forEach(((ek, Ck, Xk) => kk(ek, Ck, this)))
+      forEach(hh) {
+        this.$items.forEach(((bh, Bh, xh) => hh(bh, Bh, this)))
       }
       values() {
         return this.$items.values()
@@ -4757,62 +4757,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Jk].pause()
+        this[th].pause()
       }
       resumeTracking() {
-        this[Jk].resume()
+        this[th].resume()
       }
-      untracked(kk) {
-        return this[Jk].untracked(kk)
+      untracked(hh) {
+        return this[th].untracked(hh)
       }
       get isTrackingPaused() {
-        return this[Jk].paused
+        return this[th].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(kk, ek) {}
-      getIndex(kk) {
-        return kk
-      } [uk](kk) {
-        return this.$items.get(kk)
-      } [Kk](kk) {
-        this.$items.delete(kk)
-      } [Qk](kk, ek, Ck) {
-        let Xk = null;
-        if (this.$items.forEach(((Sk, Tk) => {
-            kk.has(Tk) ? Ck(Sk) : ((Xk ??= []).push(Tk), ek(Sk, Tk))
-          })), null !== Xk)
-          for (let Sk = 0; Sk < Xk.length; Sk++) this[Kk](Xk[Sk])
-      } [ck]() {
-        for (const kk in this.deletedItems) delete this.deletedItems[kk]
+      setIndex(hh, bh) {}
+      getIndex(hh) {
+        return hh
+      } [Wh](hh) {
+        return this.$items.get(hh)
+      } [Th](hh) {
+        this.$items.delete(hh)
+      } [Hh](hh, bh, Bh) {
+        let xh = null;
+        if (this.$items.forEach(((Vh, kh) => {
+            hh.has(kh) ? Bh(Vh) : ((xh ??= []).push(kh), bh(Vh, kh))
+          })), null !== xh)
+          for (let Vh = 0; Vh < xh.length; Vh++) this[Th](xh[Vh])
+      } [Kh]() {
+        for (const hh in this.deletedItems) delete this.deletedItems[hh]
       }
-      _dropView(kk) {
-        Me(this, kk)
+      _dropView(hh) {
+        ab(this, hh)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const kk = [];
-        return this.forEach(((ek, Ck) => {
-          kk.push("function" === typeof ek.toJSON ? ek.toJSON() : ek)
-        })), kk
+        const hh = [];
+        return this.forEach(((bh, Bh) => {
+          hh.push("function" === typeof bh.toJSON ? bh.toJSON() : bh)
+        })), hh
       }
-      clone(kk) {
-        let ek;
-        return kk ? ek = Object.assign(new TX, this) : (ek = new TX, this.forEach((kk => {
-          kk[Jk] ? ek.add(kk.clone()) : ek.add(kk)
-        }))), ek
+      clone(hh) {
+        let bh;
+        return hh ? bh = Object.assign(new kx, this) : (bh = new kx, this.forEach((hh => {
+          hh[th] ? bh.add(hh.clone()) : bh.add(hh)
+        }))), bh
       }
     }
-    Re("collection", {
-      constructor: TX
+    Cb("collection", {
+      constructor: kx
     });
-    class wX {
-      [Jk];
-      [ik];
-      [Pk];
+    class Ox {
+      [th];
+      [vh];
+      [fh];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4820,81 +4820,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= ne()).maxPerTick = kk
+      set maxPerTick(hh) {
+        (this._stream ??= Qb()).maxPerTick = hh
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= ne()).priority = kk
+      set priority(hh) {
+        (this._stream ??= Qb()).priority = hh
       }
-      static[Vk] = zC;
-      static[Yk] = NC;
-      static COLLECTION_KIND = HC;
-      static[dk](kk, ek, Ck) {
-        return !Ck || "string" === typeof kk[Pk] || Ck.isVisible((kk[uk](ek) ?? kk.deletedItems[ek])[Jk])
+      static[Rh] = FB;
+      static[nh] = AB;
+      static COLLECTION_KIND = GB;
+      static[oh](hh, bh, Bh) {
+        return !Bh || "string" === typeof hh[fh] || Bh.isVisible((hh[Wh](bh) ?? hh.deletedItems[bh])[th])
       }
-      static is(kk) {
-        return void 0 !== kk.set
+      static is(hh) {
+        return void 0 !== hh.set
       }
-      constructor(kk) {
-        Object.defineProperty(this, Jk, {
-          value: new qC(this),
+      constructor(hh) {
+        Object.defineProperty(this, th, {
+          value: new IB(this),
           enumerable: !1,
           writable: !0
-        }), this[Pk] = void 0, kk && kk.forEach((kk => this.add(kk)))
+        }), this[fh] = void 0, hh && hh.forEach((hh => this.add(hh)))
       }
       static initializeForDecoder() {
-        const kk = Object.create(wX.prototype);
-        return kk.$items = new Map, kk.deletedItems = {}, kk.$refId = 0, kk[Pk] = void 0, rC(kk), kk
+        const hh = Object.create(Ox.prototype);
+        return hh.$items = new Map, hh.deletedItems = {}, hh.$refId = 0, hh[fh] = void 0, SB(hh), hh
       }
-      add(kk) {
-        if (this.has(kk)) return !1;
-        const ek = this.$refId++,
-          Ck = this[Jk];
-        return this.$items.set(ek, kk), Ck.isStreamCollection ? void 0 !== Ck.root && Ze(this, Ck.root, ek) : Ck.change(ek, Sk.ADD), void 0 !== kk[Jk] && kk[Jk].setParent(this, Ck.root, ek), ek
+      add(hh) {
+        if (this.has(hh)) return !1;
+        const bh = this.$refId++,
+          Bh = this[th];
+        return this.$items.set(bh, hh), Bh.isStreamCollection ? void 0 !== Bh.root && pb(this, Bh.root, bh) : Bh.change(bh, Vh.ADD), void 0 !== hh[th] && hh[th].setParent(this, Bh.root, bh), bh
       }
       entries() {
         return this.$items.entries()
       }
-      delete(kk) {
-        const ek = this.$items.entries();
-        let Ck, Xk;
+      delete(hh) {
+        const bh = this.$items.entries();
+        let Bh, xh;
         for (;
-          (Xk = ek.next()) && !Xk.done;)
-          if (kk === Xk.value[1]) {
-            Ck = Xk.value[0];
+          (xh = bh.next()) && !xh.done;)
+          if (hh === xh.value[1]) {
+            Bh = xh.value[0];
             break
-          } if (void 0 === Ck) return !1;
-        const Sk = this[Jk];
-        if (Sk.isStreamCollection) {
-          const kk = Sk.root,
-            ek = this.$items.get(Ck);
-          return void 0 !== kk && ae(this, kk, this[ik], Ck), void 0 !== ek?.[Jk] && kk?.remove(ek[Jk]), this.deletedItems[Ck] = ek, this.$items.delete(Ck)
+          } if (void 0 === Bh) return !1;
+        const Vh = this[th];
+        if (Vh.isStreamCollection) {
+          const hh = Vh.root,
+            bh = this.$items.get(Bh);
+          return void 0 !== hh && db(this, hh, this[vh], Bh), void 0 !== bh?.[th] && hh?.remove(bh[th]), this.deletedItems[Bh] = bh, this.$items.delete(Bh)
         }
-        return this.deletedItems[Ck] = Sk.delete(Ck), this.$items.delete(Ck)
+        return this.deletedItems[Bh] = Vh.delete(Bh), this.$items.delete(Bh)
       }
       clear() {
-        const kk = this[Jk];
-        kk.discard(), this.$items.clear(), kk.operation(Sk.CLEAR)
-      } [Ak]() {
-        const kk = this[Jk];
-        if (kk.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((kk => kk?.[Ak]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, kk.recycle(), this[ik] = void 0
+        const hh = this[th];
+        hh.discard(), this.$items.clear(), hh.operation(Vh.CLEAR)
+      } [mh]() {
+        const hh = this[th];
+        if (hh.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((hh => hh?.[mh]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, hh.recycle(), this[vh] = void 0
       }
-      has(kk) {
-        const ek = this.$items.values();
-        let Ck, Xk = !1;
+      has(hh) {
+        const bh = this.$items.values();
+        let Bh, xh = !1;
         for (;
-          (Ck = ek.next()) && !Ck.done;)
-          if (kk === Ck.value) {
-            Xk = !0;
+          (Bh = bh.next()) && !Bh.done;)
+          if (hh === Bh.value) {
+            xh = !0;
             break
-          } return Xk
+          } return xh
       }
-      forEach(kk) {
-        this.$items.forEach(((ek, Ck, Xk) => kk(ek, Ck, this)))
+      forEach(hh) {
+        this.$items.forEach(((bh, Bh, xh) => hh(bh, Bh, this)))
       }
       values() {
         return this.$items.values()
@@ -4903,62 +4903,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Jk].pause()
+        this[th].pause()
       }
       resumeTracking() {
-        this[Jk].resume()
+        this[th].resume()
       }
-      untracked(kk) {
-        return this[Jk].untracked(kk)
+      untracked(hh) {
+        return this[th].untracked(hh)
       }
       get isTrackingPaused() {
-        return this[Jk].paused
+        return this[th].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(kk, ek) {}
-      getIndex(kk) {
-        return kk
-      } [uk](kk) {
-        return this.$items.get(kk)
-      } [Kk](kk) {
-        this.$items.delete(kk)
-      } [Qk](kk, ek, Ck) {
-        let Xk = null;
-        if (this.$items.forEach(((Sk, Tk) => {
-            kk.has(Tk) ? Ck(Sk) : ((Xk ??= []).push(Tk), ek(Sk, Tk))
-          })), null !== Xk)
-          for (let Sk = 0; Sk < Xk.length; Sk++) this[Kk](Xk[Sk])
-      } [ck]() {
-        for (const kk in this.deletedItems) delete this.deletedItems[kk]
+      setIndex(hh, bh) {}
+      getIndex(hh) {
+        return hh
+      } [Wh](hh) {
+        return this.$items.get(hh)
+      } [Th](hh) {
+        this.$items.delete(hh)
+      } [Hh](hh, bh, Bh) {
+        let xh = null;
+        if (this.$items.forEach(((Vh, kh) => {
+            hh.has(kh) ? Bh(Vh) : ((xh ??= []).push(kh), bh(Vh, kh))
+          })), null !== xh)
+          for (let Vh = 0; Vh < xh.length; Vh++) this[Th](xh[Vh])
+      } [Kh]() {
+        for (const hh in this.deletedItems) delete this.deletedItems[hh]
       }
-      _dropView(kk) {
-        Me(this, kk)
+      _dropView(hh) {
+        ab(this, hh)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const kk = [];
-        return this.forEach(((ek, Ck) => {
-          kk.push("function" === typeof ek.toJSON ? ek.toJSON() : ek)
-        })), kk
+        const hh = [];
+        return this.forEach(((bh, Bh) => {
+          hh.push("function" === typeof bh.toJSON ? bh.toJSON() : bh)
+        })), hh
       }
-      clone(kk) {
-        let ek;
-        return kk ? ek = Object.assign(new wX, this) : (ek = new wX, this.forEach((kk => {
-          kk[Jk] ? ek.add(kk.clone()) : ek.add(kk)
-        }))), ek
+      clone(hh) {
+        let bh;
+        return hh ? bh = Object.assign(new Ox, this) : (bh = new Ox, this.forEach((hh => {
+          hh[th] ? bh.add(hh.clone()) : bh.add(hh)
+        }))), bh
       }
     }
-    Re("set", {
-      constructor: wX
+    Cb("set", {
+      constructor: Ox
     });
-    class iX {
-      [Jk];
-      [ik];
-      [Pk];
+    class vx {
+      [th];
+      [vh];
+      [fh];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -4966,81 +4966,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(kk) {
-        (this._stream ??= ne()).maxPerTick = kk
+      set maxPerTick(hh) {
+        (this._stream ??= Qb()).maxPerTick = hh
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(kk) {
-        (this._stream ??= ne()).priority = kk
+      set priority(hh) {
+        (this._stream ??= Qb()).priority = hh
       }
       static $isStream = !0;
-      static[Vk] = zC;
-      static[Yk] = NC;
-      static COLLECTION_KIND = mC;
-      static[dk](kk, ek, Ck) {
-        if (!Ck) return !0;
-        const Xk = kk[uk](ek);
-        return void 0 !== Xk && Ck.isVisible(Xk[Jk])
+      static[Rh] = FB;
+      static[nh] = AB;
+      static COLLECTION_KIND = PB;
+      static[oh](hh, bh, Bh) {
+        if (!Bh) return !0;
+        const xh = hh[Wh](bh);
+        return void 0 !== xh && Bh.isVisible(xh[th])
       }
-      static is(kk) {
-        return kk && void 0 !== kk.stream
+      static is(hh) {
+        return hh && void 0 !== hh.stream
       }
       constructor() {
-        Object.defineProperty(this, Jk, {
-          value: new qC(this),
+        Object.defineProperty(this, th, {
+          value: new IB(this),
           enumerable: !1,
           writable: !0
-        }), this[Pk] = void 0
+        }), this[fh] = void 0
       }
       static initializeForDecoder() {
-        const kk = Object.create(iX.prototype);
-        return kk.$items = new Map, kk.$nextPosition = 0, kk._itemIndex = new Map, kk[Pk] = void 0, rC(kk), kk
+        const hh = Object.create(vx.prototype);
+        return hh.$items = new Map, hh.$nextPosition = 0, hh._itemIndex = new Map, hh[fh] = void 0, SB(hh), hh
       }
-      add(kk) {
-        if (this._itemIndex.has(kk)) return -1;
-        const ek = this.$nextPosition++;
-        this.$items.set(ek, kk), this._itemIndex.set(kk, ek);
-        const Ck = this[Jk].root;
-        return void 0 !== kk[Jk] && kk[Jk].setParent(this, Ck, ek), void 0 !== Ck && Ze(this, Ck, ek), ek
+      add(hh) {
+        if (this._itemIndex.has(hh)) return -1;
+        const bh = this.$nextPosition++;
+        this.$items.set(bh, hh), this._itemIndex.set(hh, bh);
+        const Bh = this[th].root;
+        return void 0 !== hh[th] && hh[th].setParent(this, Bh, bh), void 0 !== Bh && pb(this, Bh, bh), bh
       }
-      remove(kk) {
-        const ek = this._itemIndex.get(kk);
-        if (void 0 === ek) return !1;
-        this._itemIndex.delete(kk), this.$items.delete(ek);
-        const Ck = this[Jk].root;
-        return void 0 !== Ck && (ae(this, Ck, this[ik], ek), void 0 !== kk[Jk] && Ck.remove(kk[Jk])), !0
+      remove(hh) {
+        const bh = this._itemIndex.get(hh);
+        if (void 0 === bh) return !1;
+        this._itemIndex.delete(hh), this.$items.delete(bh);
+        const Bh = this[th].root;
+        return void 0 !== Bh && (db(this, Bh, this[vh], bh), void 0 !== hh[th] && Bh.remove(hh[th])), !0
       }
-      has(kk) {
-        return this._itemIndex.has(kk)
+      has(hh) {
+        return this._itemIndex.has(hh)
       }
       clear() {
-        const kk = this[Jk].root;
-        if (void 0 !== kk) {
-          ! function(kk, ek, Ck) {
-            const Xk = kk._stream;
-            if (void 0 !== Xk) {
-              Xk.broadcastPending.clear();
-              for (const kk of Xk.sentBroadcast) Xk.broadcastDeletes.add(kk);
-              Xk.sentBroadcast.clear(), ek.forEachActiveView((kk => {
-                Xk.pendingByView.get(kk.id)?.clear();
-                const ek = Xk.sentByView.get(kk.id);
-                if (void 0 !== ek && ek.size > 0) {
-                  let Xk = kk.changes.get(Ck);
-                  void 0 === Xk && (Xk = new Map, kk.changes.set(Ck, Xk));
-                  for (const kk of ek) Xk.set(kk, Sk.DELETE);
-                  ek.clear()
+        const hh = this[th].root;
+        if (void 0 !== hh) {
+          ! function(hh, bh, Bh) {
+            const xh = hh._stream;
+            if (void 0 !== xh) {
+              xh.broadcastPending.clear();
+              for (const hh of xh.sentBroadcast) xh.broadcastDeletes.add(hh);
+              xh.sentBroadcast.clear(), bh.forEachActiveView((hh => {
+                xh.pendingByView.get(hh.id)?.clear();
+                const bh = xh.sentByView.get(hh.id);
+                if (void 0 !== bh && bh.size > 0) {
+                  let xh = hh.changes.get(Bh);
+                  void 0 === xh && (xh = new Map, hh.changes.set(Bh, xh));
+                  for (const hh of bh) xh.set(hh, Vh.DELETE);
+                  bh.clear()
                 }
               }))
             }
-          }(this, kk, this[ik]);
-          for (const ek of this.$items.values()) void 0 !== ek[Jk] && kk.remove(ek[Jk])
+          }(this, hh, this[vh]);
+          for (const bh of this.$items.values()) void 0 !== bh[th] && hh.remove(bh[th])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(kk) {
-        for (const [ek, Ck] of this.$items) kk(Ck, ek, this)
+      forEach(hh) {
+        for (const [bh, Bh] of this.$items) hh(Bh, bh, this)
       }
       values() {
         return this.$items.values()
@@ -5056,43 +5056,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(kk, ek) {}
-      getIndex(kk) {
-        return kk
-      } [uk](kk) {
-        return this.$items.get(kk)
-      } [Kk](kk) {
-        const ek = this.$items.get(kk);
-        void 0 !== ek && (this._itemIndex.delete(ek), this.$items.delete(kk))
-      } [Qk]() {} [ck]() {}
+      setIndex(hh, bh) {}
+      getIndex(hh) {
+        return hh
+      } [Wh](hh) {
+        return this.$items.get(hh)
+      } [Th](hh) {
+        const bh = this.$items.get(hh);
+        void 0 !== bh && (this._itemIndex.delete(bh), this.$items.delete(hh))
+      } [Hh]() {} [Kh]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const kk = [];
-        return this.forEach((ek => {
-          kk.push("function" === typeof ek?.toJSON ? ek.toJSON() : ek)
-        })), kk
+        const hh = [];
+        return this.forEach((bh => {
+          hh.push("function" === typeof bh?.toJSON ? bh.toJSON() : bh)
+        })), hh
       }
-      clone(kk) {
-        if (kk) {
-          return Object.assign(new iX, this)
+      clone(hh) {
+        if (hh) {
+          return Object.assign(new vx, this)
         }
-        const ek = new iX;
-        return ek.maxPerTick = this.maxPerTick, this.forEach((kk => {
-          ek.add("function" === typeof kk?.clone ? kk.clone() : kk)
-        })), ek
+        const bh = new vx;
+        return bh.maxPerTick = this.maxPerTick, this.forEach((hh => {
+          bh.add("function" === typeof hh?.clone ? hh.clone() : hh)
+        })), bh
       }
-      _dropView(kk) {
-        Me(this, kk)
+      _dropView(hh) {
+        ab(this, hh)
       }
       _unregister() {}
     }
-    Re("stream", {
-      constructor: iX
+    Cb("stream", {
+      constructor: vx
     });
-    class GX {
-      [Rk] = !0;
+    class Zx {
+      [Ch] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5106,14 +5106,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(kk) {
-        this._type = kk
+      constructor(hh) {
+        this._type = hh
       }
-      default (kk) {
-        return this._default = kk, this._hasDefault = !0, this
+      default (hh) {
+        return this._default = hh, this._hasDefault = !0, this
       }
-      view(kk) {
-        return this._view = kk ?? -1, this
+      view(hh) {
+        return this._view = hh ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5128,16 +5128,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const kk = this._type;
-        if (kk && "object" === typeof kk && void 0 !== kk.array) throw new Error(pe);
+        const hh = this._type;
+        if (hh && "object" === typeof hh && void 0 !== hh.array) throw new Error(Yb);
         return this._stream = !0, this
       }
-      priority(kk) {
-        return this._streamPriority = kk, this
+      priority(hh) {
+        return this._streamPriority = hh, this
       }
       deprecated() {
-        let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = kk, this
+        let hh = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = hh, this
       }
       optional() {
         return this._optional = !0, this
@@ -5161,135 +5161,135 @@ export const modules = {
       }
     }
 
-    function VX(kk) {
-      return null != kk && !0 === kk[Rk]
+    function Rx(hh) {
+      return null != hh && !0 === hh[Ch]
     }
 
-    function YX(kk) {
-      return () => new GX(kk)
+    function nx(hh) {
+      return () => new Zx(hh)
     }
 
-    function dX(kk) {
-      if (VX(kk)) {
-        const ek = kk._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof ek?`use the type name instead: t.array("${ek}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function ox(hh) {
+      if (Rx(hh)) {
+        const bh = hh._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof bh?`use the type name instead: t.array("${bh}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return kk
+      return hh
     }
 
-    function uX(kk) {
-      return new GX({
-        quantized: Le(kk)
+    function Wx(hh) {
+      return new Zx({
+        quantized: gb(hh)
       })
     }
-    const KX = Object.freeze({
-        string: YX("string"),
-        number: YX("number"),
-        boolean: YX("boolean"),
-        int8: YX("int8"),
-        uint8: YX("uint8"),
-        int16: YX("int16"),
-        uint16: YX("uint16"),
-        int32: YX("int32"),
-        uint32: YX("uint32"),
-        int64: YX("int64"),
-        uint64: YX("uint64"),
-        float32: YX("float32"),
-        float64: YX("float64"),
-        bigint64: YX("bigint64"),
-        biguint64: YX("biguint64"),
-        ref: kk => new GX(kk),
-        array: kk => new GX({
-          array: dX(kk)
+    const Tx = Object.freeze({
+        string: nx("string"),
+        number: nx("number"),
+        boolean: nx("boolean"),
+        int8: nx("int8"),
+        uint8: nx("uint8"),
+        int16: nx("int16"),
+        uint16: nx("uint16"),
+        int32: nx("int32"),
+        uint32: nx("uint32"),
+        int64: nx("int64"),
+        uint64: nx("uint64"),
+        float32: nx("float32"),
+        float64: nx("float64"),
+        bigint64: nx("bigint64"),
+        biguint64: nx("biguint64"),
+        ref: hh => new Zx(hh),
+        array: hh => new Zx({
+          array: ox(hh)
         }),
-        map: kk => new GX({
-          map: dX(kk)
+        map: hh => new Zx({
+          map: ox(hh)
         }),
-        set: kk => new GX({
-          set: dX(kk)
+        set: hh => new Zx({
+          set: ox(hh)
         }),
-        collection: kk => new GX({
-          collection: dX(kk)
+        collection: hh => new Zx({
+          collection: ox(hh)
         }),
-        stream: kk => {
-          const ek = new GX({
-            stream: dX(kk)
+        stream: hh => {
+          const bh = new Zx({
+            stream: ox(hh)
           });
-          return ek._stream = !0, ek
+          return bh._stream = !0, bh
         },
-        quantized: uX,
-        angle: kk => uX({
+        quantized: Wx,
+        angle: hh => Wx({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: kk?.bits ?? 16
+          bits: hh?.bits ?? 16
         })
       }),
-      QX = -1;
+      Hx = -1;
 
-    function JX(kk) {
-      return se.register(kk), kk
+    function tx(hh) {
+      return cb.register(hh), hh
     }
 
-    function PX() {
-      let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : QX;
-      return function(ek, Ck) {
-        const Xk = Oe.initialize(ek.constructor);
-        Oe.setTag(Xk, Ck, kk)
+    function fx() {
+      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Hx;
+      return function(bh, Bh) {
+        const xh = rb.initialize(bh.constructor);
+        rb.setTag(xh, Bh, hh)
       }
     }
 
-    function xX(kk, ek) {
-      const Ck = Oe.initialize(kk.constructor);
-      Oe.setUnreliable(Ck, ek)
+    function Xx(hh, bh) {
+      const Bh = rb.initialize(hh.constructor);
+      rb.setUnreliable(Bh, bh)
     }
 
-    function cX(kk, ek) {
-      const Ck = Oe.initialize(kk.constructor);
-      Oe.setPatchOnly(Ck, ek)
+    function Kx(hh, bh) {
+      const Bh = rb.initialize(hh.constructor);
+      rb.setPatchOnly(Bh, bh)
     }
 
-    function AX(kk, ek) {
-      const Ck = Oe.initialize(kk.constructor);
-      Oe.setFullStateOnly(Ck, ek)
+    function mx(hh, bh) {
+      const Bh = rb.initialize(hh.constructor);
+      rb.setFullStateOnly(Bh, bh)
     }
 
-    function yX(kk, ek) {
-      return function(Ck, Xk) {
-        const Sk = Ck.constructor;
-        if (!kk) throw new Error(`${Sk.name}: @type() reference provided for "${Xk}" is undefined. Make sure you don't have any circular dependencies.`);
-        kk = te(kk, `${Sk.name}.${Xk}`), se.register(Sk);
-        const Tk = Object.getPrototypeOf(Sk)[Symbol.metadata],
-          wk = Oe.initialize(Sk);
-        let ik = wk[Xk];
-        if (void 0 !== wk[ik]) {
-          if (wk[ik].deprecated) return;
-          if (void 0 !== wk[ik].type) {
-            const kk = new Error(`@colyseus/schema: Duplicate '${Xk}' definition on '${Sk.name}'.\nCheck @type() annotation`);
-            throw new Error(`${kk.message} ${kk.stack.split("\n")[4].trim()}`)
+    function wx(hh, bh) {
+      return function(Bh, xh) {
+        const Vh = Bh.constructor;
+        if (!hh) throw new Error(`${Vh.name}: @type() reference provided for "${xh}" is undefined. Make sure you don't have any circular dependencies.`);
+        hh = jb(hh, `${Vh.name}.${xh}`), cb.register(Vh);
+        const kh = Object.getPrototypeOf(Vh)[Symbol.metadata],
+          Oh = rb.initialize(Vh);
+        let vh = Oh[xh];
+        if (void 0 !== Oh[vh]) {
+          if (Oh[vh].deprecated) return;
+          if (void 0 !== Oh[vh].type) {
+            const hh = new Error(`@colyseus/schema: Duplicate '${xh}' definition on '${Vh.name}'.\nCheck @type() annotation`);
+            throw new Error(`${hh.message} ${hh.stack.split("\n")[4].trim()}`)
           }
-        } else ik = wk[fk] ?? (Tk && Tk[fk]) ?? -1, ik++;
-        if (ek && ek.manual) Oe.addField(wk, ik, Xk, kk, {
+        } else vh = Oh[Lh] ?? (kh && kh[Lh]) ?? -1, vh++;
+        if (bh && bh.manual) rb.addField(Oh, vh, xh, hh, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: ek,
-            childType: Ck
-          } = Ie(kk);
-          Oe.addField(wk, ik, Xk, kk, RX(Xk, ik, Ck, ek))
+            complexTypeKlass: bh,
+            childType: Bh
+          } = Db(hh);
+          rb.addField(Oh, vh, xh, hh, Cx(xh, vh, Bh, bh))
         }
-        wk[lk][Xk] && Object.defineProperty(Ck, Xk, wk[lk][Xk]), ("string" === typeof kk || ze(kk)) && (wk[nk] || Object.defineProperty(wk, nk, {
+        Oh[ih][xh] && Object.defineProperty(Bh, xh, Oh[ih][xh]), ("string" === typeof hh || Fb(hh)) && (Oh[Qh] || Object.defineProperty(Oh, Qh, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), wk[nk][ik] = "string" === typeof kk ? Ce[kk] : Ee(kk.quantized))
+        }), Oh[Qh][vh] = "string" === typeof hh ? bb[hh] : zb(hh.quantized))
       }
     }
-    const UX = {
+    const lx = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5307,432 +5307,432 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function RX(kk, ek, Ck, Xk) {
-      let Tk;
-      return Tk = Xk ? function(kk, ek, Ck, Xk) {
-        const Tk = Xk.constructor === XX,
-          wk = Xk.constructor === oX;
-        return function(kk) {
-          const Xk = this[Uk],
-            ik = Xk[ek];
-          if (kk !== ik) {
-            if (void 0 !== kk && null !== kk) {
-              if (!Tk || kk instanceof XX)
-                if (!wk || kk instanceof oX) kk[Pk] = Ck;
+    function Cx(hh, bh, Bh, xh) {
+      let kh;
+      return kh = xh ? function(hh, bh, Bh, xh) {
+        const kh = xh.constructor === Bx,
+          Oh = xh.constructor === Vx;
+        return function(hh) {
+          const xh = this[lh],
+            vh = xh[bh];
+          if (hh !== vh) {
+            if (void 0 !== hh && null !== hh) {
+              if (!kh || hh instanceof Bx)
+                if (!Oh || hh instanceof Vx) hh[fh] = Bh;
                 else {
-                  const ek = new oX;
-                  if (ek[Pk] = Ck, kk instanceof Map) kk.forEach(((kk, Ck) => ek.set(Ck, kk)));
+                  const bh = new Vx;
+                  if (bh[fh] = Bh, hh instanceof Map) hh.forEach(((hh, Bh) => bh.set(Bh, hh)));
                   else
-                    for (const Ck in kk) ek.set(Ck, kk[Ck]);
-                  kk = ek
+                    for (const Bh in hh) bh.set(Bh, hh[Bh]);
+                  hh = bh
                 }
               else {
-                const ek = new XX;
-                ek[Pk] = Ck, ek.push(...kk), kk = ek
+                const bh = new Bx;
+                bh[fh] = Bh, bh.push(...hh), hh = bh
               }
-              const Xk = this[Jk],
-                Vk = this.constructor;
-              void 0 !== ik && null !== ik && ik[Jk] ? (Xk.root?.remove(ik[Jk]), Vk[Gk](Xk, ek, Sk.DELETE_AND_ADD)) : Vk[Gk](Xk, ek, Sk.ADD), kk[Jk]?.setParent(this, Xk.root, ek)
-            } else void 0 !== ik && null !== ik && this[Jk].delete(ek);
-            Xk[ek] = kk
+              const xh = this[th],
+                Rh = this.constructor;
+              void 0 !== vh && null !== vh && vh[th] ? (xh.root?.remove(vh[th]), Rh[Zh](xh, bh, Vh.DELETE_AND_ADD)) : Rh[Zh](xh, bh, Vh.ADD), hh[th]?.setParent(this, xh.root, bh)
+            } else void 0 !== vh && null !== vh && this[th].delete(bh);
+            xh[bh] = hh
           }
         }
-      }(0, ek, Ck, Xk) : "string" === typeof Ck ? function(kk, ek, Ck) {
-        const Xk = UX[Ck],
-          Tk = "string" === Ck,
-          wk = "boolean" === Ck;
-        return function(Ck) {
-          const ik = this[Uk],
-            Vk = ik[ek];
-          if (Ck !== Vk) {
-            if (void 0 !== Ck && null !== Ck) {
-              if (!wk && void 0 !== Xk && typeof Ck !== Xk && (!Tk || null !== Ck)) {
-                const ek = Ck && Ck.constructor ? ` (${Ck.constructor.name})` : "";
-                throw new FC(`a '${Xk}' was expected, but '${JSON.stringify(Ck)}'${ek} was provided in ${this.constructor.name}#${kk}`)
+      }(0, bh, Bh, xh) : "string" === typeof Bh ? function(hh, bh, Bh) {
+        const xh = lx[Bh],
+          kh = "string" === Bh,
+          Oh = "boolean" === Bh;
+        return function(Bh) {
+          const vh = this[lh],
+            Rh = vh[bh];
+          if (Bh !== Rh) {
+            if (void 0 !== Bh && null !== Bh) {
+              if (!Oh && void 0 !== xh && typeof Bh !== xh && (!kh || null !== Bh)) {
+                const bh = Bh && Bh.constructor ? ` (${Bh.constructor.name})` : "";
+                throw new EB(`a '${xh}' was expected, but '${JSON.stringify(Bh)}'${bh} was provided in ${this.constructor.name}#${hh}`)
               }
-              this.constructor[Gk](this[Jk], ek, Sk.ADD)
-            } else void 0 !== Vk && null !== Vk && this[Jk].delete(ek);
-            ik[ek] = Ck
+              this.constructor[Zh](this[th], bh, Vh.ADD)
+            } else void 0 !== Rh && null !== Rh && this[th].delete(bh);
+            vh[bh] = Bh
           }
         }
-      }(kk, ek, Ck) : ze(Ck) ? function(kk, ek, Ck) {
-        return function(Xk) {
-          const Tk = this[Uk],
-            wk = Tk[ek];
-          if (void 0 !== Xk && null !== Xk) {
-            if ("number" !== typeof Xk) throw new FC(`a 'number' was expected, but '${JSON.stringify(Xk)}' was provided in ${this.constructor.name}#${kk}`);
-            if ((Xk = De(Ck, he(Ck, Xk))) === wk) return;
-            this.constructor[Gk](this[Jk], ek, Sk.ADD)
+      }(hh, bh, Bh) : Fb(Bh) ? function(hh, bh, Bh) {
+        return function(xh) {
+          const kh = this[lh],
+            Oh = kh[bh];
+          if (void 0 !== xh && null !== xh) {
+            if ("number" !== typeof xh) throw new EB(`a 'number' was expected, but '${JSON.stringify(xh)}' was provided in ${this.constructor.name}#${hh}`);
+            if ((xh = qb(Bh, sb(Bh, xh))) === Oh) return;
+            this.constructor[Zh](this[th], bh, Vh.ADD)
           } else {
-            if (Xk === wk) return;
-            void 0 !== wk && null !== wk && this[Jk].delete(ek)
+            if (xh === Oh) return;
+            void 0 !== Oh && null !== Oh && this[th].delete(bh)
           }
-          Tk[ek] = Xk
+          kh[bh] = xh
         }
-      }(kk, ek, Ck.quantized) : function(kk, ek, Ck) {
-        return function(Xk) {
-          const Tk = this[Uk],
-            wk = Tk[ek];
-          if (Xk !== wk) {
-            if (void 0 !== Xk && null !== Xk) {
-              kX(Xk, Ck, this, kk);
-              const Tk = this[Jk],
-                ik = this.constructor;
-              void 0 !== wk && null !== wk && wk[Jk] ? (Tk.root?.remove(wk[Jk]), ik[Gk](Tk, ek, Sk.DELETE_AND_ADD)) : ik[Gk](Tk, ek, Sk.ADD), Xk[Jk]?.setParent(this, Tk.root, ek)
-            } else void 0 !== wk && null !== wk && this[Jk].delete(ek);
-            Tk[ek] = Xk
+      }(hh, bh, Bh.quantized) : function(hh, bh, Bh) {
+        return function(xh) {
+          const kh = this[lh],
+            Oh = kh[bh];
+          if (xh !== Oh) {
+            if (void 0 !== xh && null !== xh) {
+              uB(xh, Bh, this, hh);
+              const kh = this[th],
+                vh = this.constructor;
+              void 0 !== Oh && null !== Oh && Oh[th] ? (kh.root?.remove(Oh[th]), vh[Zh](kh, bh, Vh.DELETE_AND_ADD)) : vh[Zh](kh, bh, Vh.ADD), xh[th]?.setParent(this, kh.root, bh)
+            } else void 0 !== Oh && null !== Oh && this[th].delete(bh);
+            kh[bh] = xh
           }
         }
-      }(kk, ek, Ck), {
+      }(hh, bh, Bh), {
         get: function() {
-          return this[Uk][ek]
+          return this[lh][bh]
         },
-        set: Tk,
+        set: kh,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function lX() {
-      let kk = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(ek, Ck) {
-        const Xk = Oe.initialize(ek.constructor);
-        Oe.setDeprecated(Xk, Ck), kk && (Xk[lk] ??= {}, Xk[lk][Ck] = {
+    function ix() {
+      let hh = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(bh, Bh) {
+        const xh = rb.initialize(bh.constructor);
+        rb.setDeprecated(xh, Bh), hh && (xh[ih] ??= {}, xh[ih][Bh] = {
           get: function() {
-            throw new Error(`${Ck} is deprecated.`)
+            throw new Error(`${Bh} is deprecated.`)
           },
-          set: function(kk) {},
+          set: function(hh) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(ek, Ck, Xk[lk][Ck]))
+        }, Object.defineProperty(bh, Bh, xh[ih][Bh]))
       }
     }
-    let pX = !1;
+    let Yx = !1;
 
-    function nX(kk, ek, Ck) {
-      pX || (pX = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let Xk in ek) yX(ek[Xk], Ck)(kk.prototype, Xk);
-      return kk
+    function Qx(hh, bh, Bh) {
+      Yx || (Yx = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let xh in bh) wx(bh[xh], Bh)(hh.prototype, xh);
+      return hh
     }
 
-    function fX(kk, ek) {
-      let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aX;
-      if (null == kk || "object" !== typeof kk) throw new Error(`schema(): first argument must be a fields object (got ${typeof kk}).`);
-      const Xk = {},
-        Sk = {},
-        Tk = {},
-        wk = {},
-        ik = (kk, ek) => {
-          if (ek.hasDefault)((kk, ek) => {
-            "function" === typeof ek ? wk[kk] = ek : ek && "function" === typeof ek.clone ? wk[kk] = () => ek.clone() : Tk[kk] = ek
-          })(kk, ek.default);
-          else if (!ek.optional) {
-            const Ck = function(kk) {
-              if (kk && "object" === typeof kk) {
-                if (void 0 !== kk.array) return () => new XX;
-                if (void 0 !== kk.map) return () => new oX;
-                if (void 0 !== kk.set) return () => new wX;
-                if (void 0 !== kk.collection) return () => new TX;
-                if (void 0 !== kk.stream) return () => new iX
-              } else if ("function" === typeof kk && aX.is(kk) && (!kk.prototype.initialize || 0 === kk.prototype.initialize.length)) return () => new kk
-            }(ek.type);
-            Ck && (wk[kk] = Ck)
+    function Lx(hh, bh) {
+      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dx;
+      if (null == hh || "object" !== typeof hh) throw new Error(`schema(): first argument must be a fields object (got ${typeof hh}).`);
+      const xh = {},
+        Vh = {},
+        kh = {},
+        Oh = {},
+        vh = (hh, bh) => {
+          if (bh.hasDefault)((hh, bh) => {
+            "function" === typeof bh ? Oh[hh] = bh : bh && "function" === typeof bh.clone ? Oh[hh] = () => bh.clone() : kh[hh] = bh
+          })(hh, bh.default);
+          else if (!bh.optional) {
+            const Bh = function(hh) {
+              if (hh && "object" === typeof hh) {
+                if (void 0 !== hh.array) return () => new Bx;
+                if (void 0 !== hh.map) return () => new Vx;
+                if (void 0 !== hh.set) return () => new Ox;
+                if (void 0 !== hh.collection) return () => new kx;
+                if (void 0 !== hh.stream) return () => new vx
+              } else if ("function" === typeof hh && dx.is(hh) && (!hh.prototype.initialize || 0 === hh.prototype.initialize.length)) return () => new hh
+            }(bh.type);
+            Bh && (Oh[hh] = Bh)
           }
         },
-        Gk = {},
-        Vk = [],
-        Yk = [],
-        dk = {},
-        uk = [],
-        Kk = [],
-        Qk = {},
-        Jk = [];
-      for (const Uk in kk) {
-        const Ck = kk[Uk],
-          Tk = `schema(${ek?`'${ek}'`:""}): field '${Uk}'`;
-        if (VX(Ck)) {
-          const kk = Ck.toDefinition();
-          if (kk.noSync) {
-            if (void 0 !== kk.view || kk.unreliable || kk.patchOnly || kk.fullStateOnly || kk.stream) throw new Error(`${Tk} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            ik(Uk, kk);
+        Zh = {},
+        Rh = [],
+        nh = [],
+        oh = {},
+        Wh = [],
+        Th = [],
+        Hh = {},
+        th = [];
+      for (const lh in hh) {
+        const Bh = hh[lh],
+          kh = `schema(${bh?`'${bh}'`:""}): field '${lh}'`;
+        if (Rx(Bh)) {
+          const hh = Bh.toDefinition();
+          if (hh.noSync) {
+            if (void 0 !== hh.view || hh.unreliable || hh.patchOnly || hh.fullStateOnly || hh.stream) throw new Error(`${kh} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            vh(lh, hh);
             continue
           }
-          if (kk.patchOnly && kk.fullStateOnly) throw new Error(`${Tk} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const ek = te(kk.type, Tk);
-          if ("function" === typeof ek && !aX.is(ek)) throw new Error(`${Tk} is a synced ref to non-Schema class '${ek.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          Xk[Uk] = ek, void 0 !== kk.view && (Gk[Uk] = kk.view), kk.unreliable && Vk.push(Uk), kk.patchOnly && Yk.push(Uk), kk.deprecated && (dk[Uk] = kk.deprecatedThrows), kk.fullStateOnly && uk.push(Uk), kk.stream && Kk.push(Uk), void 0 !== kk.streamPriority && (Qk[Uk] = kk.streamPriority), kk.optional && Jk.push(Uk), ik(Uk, kk)
+          if (hh.patchOnly && hh.fullStateOnly) throw new Error(`${kh} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const bh = jb(hh.type, kh);
+          if ("function" === typeof bh && !dx.is(bh)) throw new Error(`${kh} is a synced ref to non-Schema class '${bh.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          xh[lh] = bh, void 0 !== hh.view && (Zh[lh] = hh.view), hh.unreliable && Rh.push(lh), hh.patchOnly && nh.push(lh), hh.deprecated && (oh[lh] = hh.deprecatedThrows), hh.fullStateOnly && Wh.push(lh), hh.stream && Th.push(lh), void 0 !== hh.streamPriority && (Hh[lh] = hh.streamPriority), hh.optional && th.push(lh), vh(lh, hh)
         } else {
-          if ("function" !== typeof Ck) throw new Error(`${Tk} must be a t.* builder, Schema subclass, or method (got ${typeof Ck}).`);
-          aX.is(Ck) ? (Xk[Uk] = Ck, Ck.prototype.initialize && 0 !== Ck.prototype.initialize.length || (wk[Uk] = () => new Ck)) : Sk[Uk] = Ck
+          if ("function" !== typeof Bh) throw new Error(`${kh} must be a t.* builder, Schema subclass, or method (got ${typeof Bh}).`);
+          dx.is(Bh) ? (xh[lh] = Bh, Bh.prototype.initialize && 0 !== Bh.prototype.initialize.length || (Oh[lh] = () => new Bh)) : Vh[lh] = Bh
         }
       }
-      const Pk = kk => {
-          for (const ek in Tk) kk[ek] = Tk[ek];
-          for (const ek in wk) kk[ek] = wk[ek]()
+      const fh = hh => {
+          for (const bh in kh) hh[bh] = kh[bh];
+          for (const bh in Oh) hh[bh] = Oh[bh]()
         },
-        xk = () => {
-          const kk = {};
-          return Pk(kk), kk
+        Xh = () => {
+          const hh = {};
+          return fh(hh), hh
         },
-        ck = "function" === typeof Sk.initialize,
-        Ak = Sk.initialize ?? Ck._initialize,
-        yk = class extends Ck {
+        Kh = "function" === typeof Vh.initialize,
+        mh = Vh.initialize ?? Bh._initialize,
+        wh = class extends Bh {
           constructor() {
-            for (var kk = arguments.length, ek = new Array(kk), Ck = 0; Ck < kk; Ck++) ek[Ck] = arguments[Ck];
-            const Sk = ek[0];
-            void 0 === Sk ? (super(), Pk(this)) : super(Object.assign(xk(), ck ? (kk => {
-              const ek = Object.keys(Xk),
-                Ck = {};
-              for (const Xk in kk) ek.includes(Xk) || (Ck[Xk] = kk[Xk]);
-              return Ck
-            })(Sk) : Sk)), Ak && new.target === yk && Ak.apply(this, ek)
+            for (var hh = arguments.length, bh = new Array(hh), Bh = 0; Bh < hh; Bh++) bh[Bh] = arguments[Bh];
+            const Vh = bh[0];
+            void 0 === Vh ? (super(), fh(this)) : super(Object.assign(Xh(), Kh ? (hh => {
+              const bh = Object.keys(xh),
+                Bh = {};
+              for (const xh in hh) bh.includes(xh) || (Bh[xh] = hh[xh]);
+              return Bh
+            })(Vh) : Vh)), mh && new.target === wh && mh.apply(this, bh)
           }
         };
-      ek && Object.defineProperty(yk, "name", {
-        value: ek
-      }), Oe.setFields(yk, Xk), yk._getDefaultValues = xk, yk._initialize = Ak, Object.assign(yk.prototype, Sk);
-      for (const Uk in Gk) PX(Gk[Uk])(yk.prototype, Uk);
-      for (const Uk of Vk) xX(yk.prototype, Uk);
-      for (const Uk of Yk) cX(yk.prototype, Uk);
-      for (const Uk in dk) lX(dk[Uk])(yk.prototype, Uk);
-      if (uk.length > 0 || Kk.length > 0) {
-        const kk = yk[Symbol.metadata];
-        for (const ek of uk) Oe.setFullStateOnly(kk, ek);
-        for (const ek of Kk) Oe.setStream(kk, ek);
-        for (const ek in Qk) Oe.setStreamPriority(kk, ek, Qk[ek])
+      bh && Object.defineProperty(wh, "name", {
+        value: bh
+      }), rb.setFields(wh, xh), wh._getDefaultValues = Xh, wh._initialize = mh, Object.assign(wh.prototype, Vh);
+      for (const lh in Zh) fx(Zh[lh])(wh.prototype, lh);
+      for (const lh of Rh) Xx(wh.prototype, lh);
+      for (const lh of nh) Kx(wh.prototype, lh);
+      for (const lh in oh) ix(oh[lh])(wh.prototype, lh);
+      if (Wh.length > 0 || Th.length > 0) {
+        const hh = wh[Symbol.metadata];
+        for (const bh of Wh) rb.setFullStateOnly(hh, bh);
+        for (const bh of Th) rb.setStream(hh, bh);
+        for (const bh in Hh) rb.setStreamPriority(hh, bh, Hh[bh])
       }
-      if (Jk.length > 0) {
-        const kk = yk[Symbol.metadata];
-        for (const ek of Jk) kk[kk[ek]].optional = !0
+      if (th.length > 0) {
+        const hh = wh[Symbol.metadata];
+        for (const bh of th) hh[hh[bh]].optional = !0
       }
-      return yk.extend = (kk, ek) => fX(kk, ek, yk), yk
+      return wh.extend = (hh, bh) => Lx(hh, bh, wh), wh
     }
 
-    function ZX(kk) {
-      const ek = kk[Jk].root,
-        Ck = {
+    function px(hh) {
+      const bh = hh[th].root,
+        Bh = {
           ops: {},
           refs: []
         };
-      let Xk = ek.changes.next;
-      for (; Xk;) {
-        const kk = Xk.changeTree;
-        void 0 !== kk ? (Ck.refs.push(`refId#${kk.ref[ik]}`), kk.forEach(((kk, ek) => {
-          if (kk < 0 || !ek) return;
-          const Xk = Sk[ek];
-          Ck.ops[Xk] || (Ck.ops[Xk] = 0), Ck.ops[Xk]++
-        })), Xk = Xk.next) : Xk = Xk.next
+      let xh = bh.changes.next;
+      for (; xh;) {
+        const hh = xh.changeTree;
+        void 0 !== hh ? (Bh.refs.push(`refId#${hh.ref[vh]}`), hh.forEach(((hh, bh) => {
+          if (hh < 0 || !bh) return;
+          const xh = Vh[bh];
+          Bh.ops[xh] || (Bh.ops[xh] = 0), Bh.ops[xh]++
+        })), xh = xh.next) : xh = xh.next
       }
-      return Ck
+      return Bh
     }
-    class aX {
-      static[Vk] = jC;
-      static[Yk] = gC;
-      [ik];
-      [Uk];
-      static initialize(kk) {
-        Object.defineProperty(kk, Jk, {
-          value: new qC(kk),
+    class dx {
+      static[Rh] = NB;
+      static[nh] = UB;
+      [vh];
+      [lh];
+      static initialize(hh) {
+        Object.defineProperty(hh, th, {
+          value: new IB(hh),
           enumerable: !1,
           writable: !0
-        }), kk[Uk] = []
+        }), hh[lh] = []
       }
       static initializeForDecoder() {
-        const kk = Object.create(this.prototype);
-        return rC(kk), kk[Uk] = [], kk
+        const hh = Object.create(this.prototype);
+        return SB(hh), hh[lh] = [], hh
       }
-      static reset(kk) {
-        const ek = kk?.[Jk];
-        if (void 0 === ek || "function" !== typeof ek.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== ek.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${kk.constructor.name}) with multiple parents.`);
-        kk[Ak]()
-      } [Ak]() {
-        const kk = this.constructor[Symbol.metadata],
-          ek = kk?.[Zk] ?? [],
-          Ck = this[Uk];
-        for (let Xk = 0; Xk < ek.length; Xk++) {
-          const kk = Ck[ek[Xk]];
-          kk?.[Ak]?.()
+      static reset(hh) {
+        const bh = hh?.[th];
+        if (void 0 === bh || "function" !== typeof bh.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== bh.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${hh.constructor.name}) with multiple parents.`);
+        hh[mh]()
+      } [mh]() {
+        const hh = this.constructor[Symbol.metadata],
+          bh = hh?.[ph] ?? [],
+          Bh = this[lh];
+        for (let xh = 0; xh < bh.length; xh++) {
+          const hh = Bh[bh[xh]];
+          hh?.[mh]?.()
         }
-        this[Jk].recycle(), this[ik] = void 0
+        this[th].recycle(), this[vh] = void 0
       }
-      static is(kk) {
-        const ek = kk[Symbol.metadata];
-        return "object" === typeof ek && null !== ek
+      static is(hh) {
+        const bh = hh[Symbol.metadata];
+        return "object" === typeof bh && null !== bh
       }
-      static isSchema(kk) {
-        return "function" === typeof kk?.assign
+      static isSchema(hh) {
+        return "function" === typeof hh?.assign
       }
-      static[Gk](kk, ek) {
-        let Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Sk.ADD;
-        kk.change(ek, Ck)
+      static[Zh](hh, bh) {
+        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Vh.ADD;
+        hh.change(bh, Bh)
       }
-      static[dk](kk, ek, Ck) {
-        const Xk = kk.constructor[Symbol.metadata],
-          Sk = Xk[ek]?.tag;
-        return void 0 === Ck ? void 0 === Sk : void 0 === Sk || (Sk === QX ? Ck.isChangeTreeVisible(kk[Jk]) : Ck.hasTagOnTree(kk[Jk], Sk))
+      static[oh](hh, bh, Bh) {
+        const xh = hh.constructor[Symbol.metadata],
+          Vh = xh[bh]?.tag;
+        return void 0 === Bh ? void 0 === Vh : void 0 === Vh || (Vh === Hx ? Bh.isChangeTreeVisible(hh[th]) : Bh.hasTagOnTree(hh[th], Vh))
       }
-      constructor(kk) {
-        aX.initialize(this), kk && aX.assignProps(this, kk)
+      constructor(hh) {
+        dx.initialize(this), hh && dx.assignProps(this, hh)
       }
-      assign(kk) {
-        return aX.assignProps(this, kk), this
+      assign(hh) {
+        return dx.assignProps(this, hh), this
       }
-      static assignProps(kk, ek) {
-        const Ck = kk.constructor[Symbol.metadata];
-        if (Ck && void 0 !== Ck[fk])
-          for (let Sk = 0; Sk <= Ck[fk]; Sk++) {
-            const Xk = Ck[Sk];
-            if (!Xk) continue;
-            const Tk = ek[Xk.name];
-            void 0 !== Tk && (kk[Xk.name] = Tk)
+      static assignProps(hh, bh) {
+        const Bh = hh.constructor[Symbol.metadata];
+        if (Bh && void 0 !== Bh[Lh])
+          for (let Vh = 0; Vh <= Bh[Lh]; Vh++) {
+            const xh = Bh[Vh];
+            if (!xh) continue;
+            const kh = bh[xh.name];
+            void 0 !== kh && (hh[xh.name] = kh)
           }
-        const Xk = Object.keys(ek);
-        for (let Sk = 0; Sk < Xk.length; Sk++) {
-          const Tk = Xk[Sk];
-          Ck && void 0 !== Ck[Tk] || (kk[Tk] = ek[Tk])
+        const xh = Object.keys(bh);
+        for (let Vh = 0; Vh < xh.length; Vh++) {
+          const kh = xh[Vh];
+          Bh && void 0 !== Bh[kh] || (hh[kh] = bh[kh])
         }
       }
-      restore(kk) {
-        const ek = this.constructor[Symbol.metadata];
-        for (const Ck in ek) {
-          const Xk = ek[Ck],
-            Sk = Xk.name,
-            Tk = Xk.type,
-            wk = kk[Sk];
-          if (void 0 !== wk && null !== wk)
-            if ("string" === typeof Tk) this[Sk] = wk;
-            else if (aX.is(Tk)) {
-            const kk = new Tk;
-            kk.restore(wk), this[Sk] = kk
-          } else if ("object" === typeof Tk) {
-            const kk = Object.keys(Tk)[0],
-              ek = Tk[kk];
-            if ("map" === kk) {
-              const kk = this[Sk];
-              for (const Ck in wk)
-                if (aX.is(ek)) {
-                  const Xk = new ek;
-                  Xk.restore(wk[Ck]), kk.set(Ck, Xk)
-                } else kk.set(Ck, wk[Ck])
-            } else if ("array" === kk) {
-              const kk = this[Sk];
-              for (let Ck = 0; Ck < wk.length; Ck++)
-                if (aX.is(ek)) {
-                  const Xk = new ek;
-                  Xk.restore(wk[Ck]), kk.push(Xk)
-                } else kk.push(wk[Ck])
+      restore(hh) {
+        const bh = this.constructor[Symbol.metadata];
+        for (const Bh in bh) {
+          const xh = bh[Bh],
+            Vh = xh.name,
+            kh = xh.type,
+            Oh = hh[Vh];
+          if (void 0 !== Oh && null !== Oh)
+            if ("string" === typeof kh) this[Vh] = Oh;
+            else if (dx.is(kh)) {
+            const hh = new kh;
+            hh.restore(Oh), this[Vh] = hh
+          } else if ("object" === typeof kh) {
+            const hh = Object.keys(kh)[0],
+              bh = kh[hh];
+            if ("map" === hh) {
+              const hh = this[Vh];
+              for (const Bh in Oh)
+                if (dx.is(bh)) {
+                  const xh = new bh;
+                  xh.restore(Oh[Bh]), hh.set(Bh, xh)
+                } else hh.set(Bh, Oh[Bh])
+            } else if ("array" === hh) {
+              const hh = this[Vh];
+              for (let Bh = 0; Bh < Oh.length; Bh++)
+                if (dx.is(bh)) {
+                  const xh = new bh;
+                  xh.restore(Oh[Bh]), hh.push(xh)
+                } else hh.push(Oh[Bh])
             }
           }
         }
         return this
       }
-      setDirty(kk, ek) {
-        const Ck = this.constructor[Symbol.metadata];
-        this[Jk].change(Ck[Ck[kk]].index, ek)
+      setDirty(hh, bh) {
+        const Bh = this.constructor[Symbol.metadata];
+        this[th].change(Bh[Bh[hh]].index, bh)
       }
       pauseTracking() {
-        this[Jk].pause()
+        this[th].pause()
       }
       resumeTracking() {
-        this[Jk].resume()
+        this[th].resume()
       }
-      untracked(kk) {
-        return this[Jk].untracked(kk)
+      untracked(hh) {
+        return this[th].untracked(hh)
       }
       get isTrackingPaused() {
-        return this[Jk].paused
+        return this[th].paused
       }
       clone() {
-        const kk = Object.create(this.constructor.prototype);
-        aX.initialize(kk);
-        const ek = this.constructor[Symbol.metadata];
-        for (const Ck in ek) {
-          const Xk = ek[Ck].name;
-          "object" === typeof this[Xk] && "function" === typeof this[Xk]?.clone ? kk[Xk] = this[Xk].clone() : kk[Xk] = this[Xk]
+        const hh = Object.create(this.constructor.prototype);
+        dx.initialize(hh);
+        const bh = this.constructor[Symbol.metadata];
+        for (const Bh in bh) {
+          const xh = bh[Bh].name;
+          "object" === typeof this[xh] && "function" === typeof this[xh]?.clone ? hh[xh] = this[xh].clone() : hh[xh] = this[xh]
         }
-        return kk
+        return hh
       }
       toJSON() {
-        const kk = {},
-          ek = this.constructor[Symbol.metadata];
-        for (const Ck in ek) {
-          const Xk = ek[Ck],
-            Sk = Xk.name;
-          Xk.deprecated || null === this[Sk] || "undefined" === typeof this[Sk] || (kk[Sk] = "function" === typeof this[Sk].toJSON ? this[Sk].toJSON() : this[Sk])
+        const hh = {},
+          bh = this.constructor[Symbol.metadata];
+        for (const Bh in bh) {
+          const xh = bh[Bh],
+            Vh = xh.name;
+          xh.deprecated || null === this[Vh] || "undefined" === typeof this[Vh] || (hh[Vh] = "function" === typeof this[Vh].toJSON ? this[Vh].toJSON() : this[Vh])
         }
-        return kk
+        return hh
       }
       discardAllChanges() {
-        this[Jk].discardAll()
-      } [uk](kk) {
-        return this[this.constructor[Symbol.metadata][kk].name]
-      } [Kk](kk) {
-        this[this.constructor[Symbol.metadata][kk].name] = void 0
+        this[th].discardAll()
+      } [Wh](hh) {
+        return this[this.constructor[Symbol.metadata][hh].name]
+      } [Th](hh) {
+        this[this.constructor[Symbol.metadata][hh].name] = void 0
       }
-      static debugRefIds(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Xk = arguments.length > 3 ? arguments[3] : void 0,
-          Sk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const Tk = ek ? ` - ${JSON.stringify(kk.toJSON())}` : "",
-          wk = kk[Jk],
-          Gk = kk[ik],
-          Vk = Xk ? Xk.root.refCount[Gk] : wk.refCount,
-          Yk = Vk > 1 ? ` [\xd7${Vk}]` : "";
-        let dk = `${function(kk){return new Array(kk).fill(0).map(((ek,Ck)=>Ck===kk-1?"\u2514\u2500 ":"   ")).join("")}(Ck)}${Sk}${kk.constructor.name} (refId: ${Gk})${Yk}${Tk}\n`;
-        return wk.forEachChild(((Sk, Tk) => {
-          let wk = Tk;
-          "number" === typeof Tk && kk.$indexes && (wk = kk.$indexes.get(Tk) ?? Tk);
-          const ik = void 0 !== kk.forEach && void 0 !== wk ? `["${wk}"]: ` : "";
-          dk += this.debugRefIds(Sk.ref, ek, Ck + 1, Xk, ik)
-        })), dk
+      static debugRefIds(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          xh = arguments.length > 3 ? arguments[3] : void 0,
+          Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const kh = bh ? ` - ${JSON.stringify(hh.toJSON())}` : "",
+          Oh = hh[th],
+          Zh = hh[vh],
+          Rh = xh ? xh.root.refCount[Zh] : Oh.refCount,
+          nh = Rh > 1 ? ` [\xd7${Rh}]` : "";
+        let oh = `${function(hh){return new Array(hh).fill(0).map(((bh,Bh)=>Bh===hh-1?"\u2514\u2500 ":"   ")).join("")}(Bh)}${Vh}${hh.constructor.name} (refId: ${Zh})${nh}${kh}\n`;
+        return Oh.forEachChild(((Vh, kh) => {
+          let Oh = kh;
+          "number" === typeof kh && hh.$indexes && (Oh = hh.$indexes.get(kh) ?? kh);
+          const vh = void 0 !== hh.forEach && void 0 !== Oh ? `["${Oh}"]: ` : "";
+          oh += this.debugRefIds(Vh.ref, bh, Bh + 1, xh, vh)
+        })), oh
       }
-      static debugRefIdEncodingOrder(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const Ck = [],
-          Xk = kk[Jk];
-        if ("changes" === ek) {
-          let kk = Xk.root.changes?.next;
-          for (; kk;) kk.changeTree && Ck.push(kk.changeTree.ref[ik]), kk = kk.next;
-          return Ck
+      static debugRefIdEncodingOrder(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const Bh = [],
+          xh = hh[th];
+        if ("changes" === bh) {
+          let hh = xh.root.changes?.next;
+          for (; hh;) hh.changeTree && Bh.push(hh.changeTree.ref[vh]), hh = hh.next;
+          return Bh
         }
-        const Sk = "allFilteredChanges" === ek,
-          Tk = new Set,
-          wk = kk => {
-            Tk.has(kk) || (Tk.add(kk), kk.isFiltered === Sk && Ck.push(kk.ref[ik]), kk.forEachChild(((kk, ek) => wk(kk))))
+        const Vh = "allFilteredChanges" === bh,
+          kh = new Set,
+          Oh = hh => {
+            kh.has(hh) || (kh.add(hh), hh.isFiltered === Vh && Bh.push(hh.ref[vh]), hh.forEachChild(((hh, bh) => Oh(hh))))
           };
-        return wk(Xk), Ck
+        return Oh(xh), Bh
       }
-      static debugRefIdsFromDecoder(kk) {
-        return this.debugRefIds(kk.state, !1, 0, kk)
+      static debugRefIdsFromDecoder(hh) {
+        return this.debugRefIds(hh.state, !1, 0, hh)
       }
-      static debugChanges(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Ck = kk[Jk],
-          Xk = ek ? "allChanges" : "changes";
-        let Tk = `${kk.constructor.name} (${kk[ik]}) -> .${Xk}:\n`;
-        return ek ? Ck.forEachLive((kk => {
-          Tk += `- [${kk}]: ADD (${JSON.stringify(Ck.getValue(Number(kk),!0))})\n`
-        })) : Ck.forEach(((kk, ek) => {
-          kk < 0 || !ek || (Tk += `- [${kk}]: ${Sk[ek]} (${JSON.stringify(Ck.getValue(Number(kk),!1))})\n`)
-        })), Tk
+      static debugChanges(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Bh = hh[th],
+          xh = bh ? "allChanges" : "changes";
+        let kh = `${hh.constructor.name} (${hh[vh]}) -> .${xh}:\n`;
+        return bh ? Bh.forEachLive((hh => {
+          kh += `- [${hh}]: ADD (${JSON.stringify(Bh.getValue(Number(hh),!0))})\n`
+        })) : Bh.forEach(((hh, bh) => {
+          hh < 0 || !bh || (kh += `- [${hh}]: ${Vh[bh]} (${JSON.stringify(Bh.getValue(Number(hh),!1))})\n`)
+        })), kh
       }
     }
-    Tk(aX);
-    const qX = {
+    kh(dx);
+    const Ix = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class bX {
+    class Jx {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const kk = {};
-        for (const ek in this.changeTrees) kk[ek] = this.changeTrees[ek].refCount;
-        return kk
+        const hh = {};
+        for (const bh in this.changeTrees) hh[bh] = this.changeTrees[bh].refCount;
+        return hh
       }
       changes = {
         next: void 0,
@@ -5745,8 +5745,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(kk) {
-        this.types.hasFilters && (kk.flags & ZC || (kk.flags |= ZC, this.pendingFilterRefresh.push(kk)))
+      enqueueFilterRefresh(hh) {
+        this.types.hasFilters && (hh.flags & pB || (hh.flags |= pB, this.pendingFilterRefresh.push(hh)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5754,144 +5754,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(kk) {
-        this._freeViewIds.push(kk)
+      releaseViewId(hh) {
+        this._freeViewIds.push(hh)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(kk) {
-        this.activeViews.set(kk.id, new WeakRef(kk))
+      registerView(hh) {
+        this.activeViews.set(hh.id, new WeakRef(hh))
       }
-      unregisterView(kk) {
-        this.activeViews.delete(kk.id);
-        const ek = kk.id;
-        for (const Ck of this.streamTrees) Ck._dropView(ek)
+      unregisterView(hh) {
+        this.activeViews.delete(hh.id);
+        const bh = hh.id;
+        for (const Bh of this.streamTrees) Bh._dropView(bh)
       }
-      forEachActiveView(kk) {
-        for (const [ek, Ck] of this.activeViews) {
-          const Xk = Ck.deref();
-          if (void 0 !== Xk) kk(Xk);
+      forEachActiveView(hh) {
+        for (const [bh, Bh] of this.activeViews) {
+          const xh = Bh.deref();
+          if (void 0 !== xh) hh(xh);
           else {
-            this.activeViews.delete(ek);
-            for (const kk of this.streamTrees) kk._dropView(ek)
+            this.activeViews.delete(bh);
+            for (const hh of this.streamTrees) hh._dropView(bh)
           }
         }
       }
-      registerStream(kk) {
-        this.streamTrees.add(kk)
+      registerStream(hh) {
+        this.streamTrees.add(hh)
       }
-      unregisterStream(kk) {
-        this.streamTrees.delete(kk)
+      unregisterStream(hh) {
+        this.streamTrees.delete(hh)
       }
-      constructor(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = kk, this.nextUniqueId = ek
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = hh, this.nextUniqueId = bh
       }
-      add(kk) {
-        const ek = kk.ref;
-        void 0 === ek[ik] && (qX.value = this.nextUniqueId++, Object.defineProperty(ek, ik, qX));
-        const Ck = ek[ik],
-          Xk = void 0 === this.changeTrees[Ck];
-        Xk && (this.changeTrees[Ck] = kk), kk.needsRestage && (kk.needsRestage = !1, kk.forEachLiveWithCtx(kk, XC));
-        const Sk = Xk ? 0 : kk.refCount;
-        return kk.refCount = Sk + 1, Sk > 0 && this.enqueueFilterRefresh(kk), Xk
+      add(hh) {
+        const bh = hh.ref;
+        void 0 === bh[vh] && (Ix.value = this.nextUniqueId++, Object.defineProperty(bh, vh, Ix));
+        const Bh = bh[vh],
+          xh = void 0 === this.changeTrees[Bh];
+        xh && (this.changeTrees[Bh] = hh), hh.needsRestage && (hh.needsRestage = !1, hh.forEachLiveWithCtx(hh, BB));
+        const Vh = xh ? 0 : hh.refCount;
+        return hh.refCount = Vh + 1, Vh > 0 && this.enqueueFilterRefresh(hh), xh
       }
-      remove(kk) {
-        const ek = kk.refCount - 1;
-        if (ek <= 0) {
-          if (kk.root = void 0, delete this.changeTrees[kk.ref[ik]], kk.isStreamCollection) {
-            const ek = kk.ref;
-            ek._unregister?.(), this.unregisterStream(ek)
+      remove(hh) {
+        const bh = hh.refCount - 1;
+        if (bh <= 0) {
+          if (hh.root = void 0, delete this.changeTrees[hh.ref[vh]], hh.isStreamCollection) {
+            const bh = hh.ref;
+            bh._unregister?.(), this.unregisterStream(bh)
           }
-          this.removeFromQueue(kk), this.removeFromUnreliableQueue(kk), kk.refCount = 0, kk.needsRestage = !0, kk.forEachChild(((ek, Ck) => {
-            ek.removeParent(kk.ref) && (void 0 === ek.parentRef || ek.refCount > 0 ? this.remove(ek) : this.moveNextToParent(ek))
+          this.removeFromQueue(hh), this.removeFromUnreliableQueue(hh), hh.refCount = 0, hh.needsRestage = !0, hh.forEachChild(((bh, Bh) => {
+            bh.removeParent(hh.ref) && (void 0 === bh.parentRef || bh.refCount > 0 ? this.remove(bh) : this.moveNextToParent(bh))
           }))
-        } else kk.refCount = ek, this.enqueueFilterRefresh(kk), this.recursivelyMoveNextToParent(kk);
-        return ek
+        } else hh.refCount = bh, this.enqueueFilterRefresh(hh), this.recursivelyMoveNextToParent(hh);
+        return bh
       }
-      recursivelyMoveNextToParent(kk) {
-        this.moveNextToParent(kk), kk.forEachChild(((kk, ek) => this.recursivelyMoveNextToParent(kk)))
+      recursivelyMoveNextToParent(hh) {
+        this.moveNextToParent(hh), hh.forEachChild(((hh, bh) => this.recursivelyMoveNextToParent(hh)))
       }
-      moveNextToParent(kk) {
-        kk.changesNode && this._moveNextToParentInList(this.changes, kk, kk.changesNode, "changesNode"), kk.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, kk, kk.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(hh) {
+        hh.changesNode && this._moveNextToParentInList(this.changes, hh, hh.changesNode, "changesNode"), hh.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, hh, hh.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(kk, ek, Ck, Xk) {
-        const Sk = ek.parent;
-        if (!Sk || !Sk[Jk]) return;
-        const Tk = Sk[Jk][Xk];
-        Tk && Tk !== Ck && (Ck.position > Tk.position || (Ck.prev ? Ck.prev.next = Ck.next : kk.next = Ck.next, Ck.next ? Ck.next.prev = Ck.prev : kk.tail = Ck.prev, Ck.prev = kk.tail, Ck.next = void 0, kk.tail.next = Ck, kk.tail = Ck, Ck.position = kk.nextPosition++))
+      _moveNextToParentInList(hh, bh, Bh, xh) {
+        const Vh = bh.parent;
+        if (!Vh || !Vh[th]) return;
+        const kh = Vh[th][xh];
+        kh && kh !== Bh && (Bh.position > kh.position || (Bh.prev ? Bh.prev.next = Bh.next : hh.next = Bh.next, Bh.next ? Bh.next.prev = Bh.prev : hh.tail = Bh.prev, Bh.prev = hh.tail, Bh.next = void 0, hh.tail.next = Bh, hh.tail = Bh, Bh.position = hh.nextPosition++))
       }
-      enqueueChangeTree(kk) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk.changesNode) || (kk.changesNode = this._appendToList(this.changes, kk))
+      enqueueChangeTree(hh) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hh.changesNode) || (hh.changesNode = this._appendToList(this.changes, hh))
       }
-      enqueueUnreliable(kk) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kk.unreliableChangesNode) || (kk.unreliableChangesNode = this._appendToList(this.unreliableChanges, kk))
+      enqueueUnreliable(hh) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hh.unreliableChangesNode) || (hh.unreliableChangesNode = this._appendToList(this.unreliableChanges, hh))
       }
-      _appendToList(kk, ek) {
-        const Ck = this._nodePool;
-        let Xk;
-        return Ck.length > 0 ? (Xk = Ck.pop(), Xk.changeTree = ek, Xk.next = void 0, Xk.prev = void 0) : Xk = {
-          changeTree: ek,
+      _appendToList(hh, bh) {
+        const Bh = this._nodePool;
+        let xh;
+        return Bh.length > 0 ? (xh = Bh.pop(), xh.changeTree = bh, xh.next = void 0, xh.prev = void 0) : xh = {
+          changeTree: bh,
           next: void 0,
           prev: void 0,
           position: 0
-        }, kk.next ? (Xk.prev = kk.tail, kk.tail.next = Xk, kk.tail = Xk) : (kk.nextPosition = 0, kk.next = Xk, kk.tail = Xk), Xk.position = kk.nextPosition++, Xk
+        }, hh.next ? (xh.prev = hh.tail, hh.tail.next = xh, hh.tail = xh) : (hh.nextPosition = 0, hh.next = xh, hh.tail = xh), xh.position = hh.nextPosition++, xh
       }
-      releaseNode(kk) {
-        kk.changeTree = void 0, kk.prev = void 0, kk.next = void 0, this._nodePool.push(kk)
+      releaseNode(hh) {
+        hh.changeTree = void 0, hh.prev = void 0, hh.next = void 0, this._nodePool.push(hh)
       }
-      removeFromQueue(kk) {
-        return this._removeNode(this.changes, kk, kk.changesNode, "changesNode")
+      removeFromQueue(hh) {
+        return this._removeNode(this.changes, hh, hh.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(kk) {
-        return this._removeNode(this.unreliableChanges, kk, kk.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(hh) {
+        return this._removeNode(this.unreliableChanges, hh, hh.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(kk, ek, Ck, Xk) {
-        return !(!Ck || Ck.changeTree !== ek) && (Ck.prev ? Ck.prev.next = Ck.next : kk.next = Ck.next, Ck.next ? Ck.next.prev = Ck.prev : kk.tail = Ck.prev, ek[Xk] = void 0, this.releaseNode(Ck), !0)
+      _removeNode(hh, bh, Bh, xh) {
+        return !(!Bh || Bh.changeTree !== bh) && (Bh.prev ? Bh.prev.next = Bh.next : hh.next = Bh.next, Bh.next ? Bh.next.prev = Bh.prev : hh.tail = Bh.prev, bh[xh] = void 0, this.releaseNode(Bh), !0)
       }
     }
 
-    function rX(kk, ek) {
-      if (-1 === ek || ek >= kk.length) return !1;
-      const Ck = kk.length - 1;
-      for (let Xk = ek; Xk < Ck; Xk++) kk[Xk] = kk[Xk + 1];
-      return kk.length = Ck, !0
+    function Sx(hh, bh) {
+      if (-1 === bh || bh >= hh.length) return !1;
+      const Bh = hh.length - 1;
+      for (let xh = bh; xh < Bh; xh++) hh[xh] = hh[xh + 1];
+      return hh.length = Bh, !0
     }
 
-    function MX(kk, ek, Ck) {
-      const Xk = ~Ck,
-        Sk = kk.changeTrees;
-      for (const Tk in Sk) {
-        const kk = Sk[Tk],
-          Ck = kk.visibleViews;
-        void 0 !== Ck && ek < Ck.length && (Ck[ek] &= Xk);
-        const wk = kk.subscribedViews;
-        void 0 !== wk && ek < wk.length && (wk[ek] &= Xk);
-        const ik = kk.tagViews;
-        void 0 !== ik && ik.forEach((kk => {
-          ek < kk.length && (kk[ek] &= Xk)
+    function ax(hh, bh, Bh) {
+      const xh = ~Bh,
+        Vh = hh.changeTrees;
+      for (const kh in Vh) {
+        const hh = Vh[kh],
+          Bh = hh.visibleViews;
+        void 0 !== Bh && bh < Bh.length && (Bh[bh] &= xh);
+        const Oh = hh.subscribedViews;
+        void 0 !== Oh && bh < Oh.length && (Oh[bh] &= xh);
+        const vh = hh.tagViews;
+        void 0 !== vh && vh.forEach((hh => {
+          bh < hh.length && (hh[bh] &= xh)
         }))
       }
     }
-    const jX = new FinalizationRegistry((kk => {
+    const Nx = new FinalizationRegistry((hh => {
       let {
-        root: ek,
-        id: Ck,
-        slot: Xk,
-        bit: Sk
-      } = kk;
-      MX(ek, Xk, Sk), ek.activeViews.delete(Ck);
-      for (const Tk of ek.streamTrees) Tk._dropView(Ck);
-      ek.releaseViewId(Ck)
+        root: bh,
+        id: Bh,
+        slot: xh,
+        bit: Vh
+      } = hh;
+      ax(bh, xh, Vh), bh.activeViews.delete(Bh);
+      for (const kh of bh.streamTrees) kh._dropView(Bh);
+      bh.releaseViewId(Bh)
     }));
 
-    function LX(kk) {
-      if (void 0 === kk) return "undefined";
-      if (null === kk) return "null";
-      const ek = typeof kk;
-      return "string" === ek ? JSON.stringify(kk.length > 30 ? `${kk.slice(0,30)}\u2026` : kk) : "object" !== ek && "function" !== ek ? `${ek} ${String(kk)}` : Array.isArray(kk) ? `Array(${kk.length})` : kk.constructor?.name ?? "Object"
+    function gx(hh) {
+      if (void 0 === hh) return "undefined";
+      if (null === hh) return "null";
+      const bh = typeof hh;
+      return "string" === bh ? JSON.stringify(hh.length > 30 ? `${hh.slice(0,30)}\u2026` : hh) : "object" !== bh && "function" !== bh ? `${bh} ${String(hh)}` : Array.isArray(hh) ? `Array(${hh.length})` : hh.constructor?.name ?? "Object"
     }
-    class zX {
+    class Fx {
       iterable;
       items;
       id = -1;
@@ -5900,385 +5900,385 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = kk, kk && (this.items = [])
+        let hh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = hh, hh && (this.items = [])
       }
-      _bindRoot(kk) {
-        void 0 === this._root && (this._root = kk, this.id = kk.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), kk.registerView(this), jX.register(this, {
-          root: kk,
+      _bindRoot(hh) {
+        void 0 === this._root && (this._root = hh, this.id = hh.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), hh.registerView(this), Nx.register(this, {
+          root: hh,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), MX(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), jX.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), ax(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), Nx.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(kk) {
-        const ek = kk.visibleViews,
-          Ck = this._slot;
-        return void 0 !== ek && Ck < ek.length && 0 !== (ek[Ck] & this._bit)
+      isVisible(hh) {
+        const bh = hh.visibleViews,
+          Bh = this._slot;
+        return void 0 !== bh && Bh < bh.length && 0 !== (bh[Bh] & this._bit)
       }
-      markVisible(kk) {
-        const ek = this._slot;
-        let Ck = kk.visibleViews;
-        for (void 0 === Ck && (Ck = kk.visibleViews = []); Ck.length <= ek;) Ck.push(0);
-        Ck[ek] |= this._bit
+      markVisible(hh) {
+        const bh = this._slot;
+        let Bh = hh.visibleViews;
+        for (void 0 === Bh && (Bh = hh.visibleViews = []); Bh.length <= bh;) Bh.push(0);
+        Bh[bh] |= this._bit
       }
-      unmarkVisible(kk) {
-        const ek = kk.visibleViews;
-        if (void 0 === ek) return;
-        const Ck = this._slot;
-        Ck < ek.length && (ek[Ck] &= ~this._bit)
+      unmarkVisible(hh) {
+        const bh = hh.visibleViews;
+        if (void 0 === bh) return;
+        const Bh = this._slot;
+        Bh < bh.length && (bh[Bh] &= ~this._bit)
       }
-      isSubscribed(kk) {
-        const ek = kk.subscribedViews,
-          Ck = this._slot;
-        return void 0 !== ek && Ck < ek.length && 0 !== (ek[Ck] & this._bit)
+      isSubscribed(hh) {
+        const bh = hh.subscribedViews,
+          Bh = this._slot;
+        return void 0 !== bh && Bh < bh.length && 0 !== (bh[Bh] & this._bit)
       }
-      _setSubscribed(kk) {
-        const ek = this._slot;
-        let Ck = kk.subscribedViews;
-        for (void 0 === Ck && (Ck = kk.subscribedViews = []); Ck.length <= ek;) Ck.push(0);
-        Ck[ek] |= this._bit
+      _setSubscribed(hh) {
+        const bh = this._slot;
+        let Bh = hh.subscribedViews;
+        for (void 0 === Bh && (Bh = hh.subscribedViews = []); Bh.length <= bh;) Bh.push(0);
+        Bh[bh] |= this._bit
       }
-      _clearSubscribed(kk) {
-        const ek = kk.subscribedViews;
-        if (void 0 === ek) return;
-        const Ck = this._slot;
-        Ck < ek.length && (ek[Ck] &= ~this._bit)
+      _clearSubscribed(hh) {
+        const bh = hh.subscribedViews;
+        if (void 0 === bh) return;
+        const Bh = this._slot;
+        Bh < bh.length && (bh[Bh] &= ~this._bit)
       }
-      hasTagOnTree(kk, ek) {
-        const Ck = kk.tagViews;
-        if (void 0 === Ck) return !1;
-        const Xk = this._slot,
-          Sk = this._bit;
-        for (let Tk = ek; 0 !== Tk; Tk &= Tk - 1) {
-          const kk = Ck.get(Tk & -Tk);
-          if (void 0 !== kk && Xk < kk.length && 0 !== (kk[Xk] & Sk)) return !0
+      hasTagOnTree(hh, bh) {
+        const Bh = hh.tagViews;
+        if (void 0 === Bh) return !1;
+        const xh = this._slot,
+          Vh = this._bit;
+        for (let kh = bh; 0 !== kh; kh &= kh - 1) {
+          const hh = Bh.get(kh & -kh);
+          if (void 0 !== hh && xh < hh.length && 0 !== (hh[xh] & Vh)) return !0
         }
         return !1
       }
-      addTag(kk, ek) {
-        if (ek === QX) return;
-        let Ck = kk.tagViews;
-        void 0 === Ck && (Ck = kk.tagViews = new Map);
-        const Xk = this._slot,
-          Sk = this._bit;
-        for (let Tk = ek; Tk > 0; Tk &= Tk - 1) {
-          const kk = Tk & -Tk;
-          let ek = Ck.get(kk);
-          for (void 0 === ek && (ek = [], Ck.set(kk, ek)); ek.length <= Xk;) ek.push(0);
-          ek[Xk] |= Sk
+      addTag(hh, bh) {
+        if (bh === Hx) return;
+        let Bh = hh.tagViews;
+        void 0 === Bh && (Bh = hh.tagViews = new Map);
+        const xh = this._slot,
+          Vh = this._bit;
+        for (let kh = bh; kh > 0; kh &= kh - 1) {
+          const hh = kh & -kh;
+          let bh = Bh.get(hh);
+          for (void 0 === bh && (bh = [], Bh.set(hh, bh)); bh.length <= xh;) bh.push(0);
+          bh[xh] |= Vh
         }
       }
-      removeTag(kk, ek) {
-        if (ek === QX) return;
-        const Ck = kk.tagViews;
-        if (void 0 === Ck) return;
-        const Xk = this._slot,
-          Sk = ~this._bit;
-        for (let Tk = ek; Tk > 0; Tk &= Tk - 1) {
-          const kk = Ck.get(Tk & -Tk);
-          void 0 !== kk && Xk < kk.length && (kk[Xk] &= Sk)
+      removeTag(hh, bh) {
+        if (bh === Hx) return;
+        const Bh = hh.tagViews;
+        if (void 0 === Bh) return;
+        const xh = this._slot,
+          Vh = ~this._bit;
+        for (let kh = bh; kh > 0; kh &= kh - 1) {
+          const hh = Bh.get(kh & -kh);
+          void 0 !== hh && xh < hh.length && (hh[xh] &= Vh)
         }
       }
-      removeAllTagsOnTree(kk) {
-        const ek = kk.tagViews;
-        if (void 0 === ek) return;
-        const Ck = this._slot,
-          Xk = ~this._bit;
-        ek.forEach((kk => {
-          Ck < kk.length && (kk[Ck] &= Xk)
+      removeAllTagsOnTree(hh) {
+        const bh = hh.tagViews;
+        if (void 0 === bh) return;
+        const Bh = this._slot,
+          xh = ~this._bit;
+        bh.forEach((hh => {
+          Bh < hh.length && (hh[Bh] &= xh)
         }))
       }
-      add(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QX,
-          Ck = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(kk, ek, Ck, !1)
+      add(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hx,
+          Bh = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(hh, bh, Bh, !1)
       }
-      _addImmediate(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QX;
-        this._add(kk, ek, !0, !0)
+      _addImmediate(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hx;
+        this._add(hh, bh, !0, !0)
       }
-      _add(kk, ek, Ck, Xk) {
-        const Tk = kk?.[Jk];
-        if (!Tk) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${LX(kk)}`), !1;
-        const wk = Tk.parent;
-        if (!wk && 0 !== kk[ik]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${Tk.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== Tk.root && this._bindRoot(Tk.root);
-        const Gk = wk?.[Jk];
-        if (!Xk && Gk?.isStreamCollection) return re(wk, this.id, Tk.parentIndex), !0;
-        const Vk = kk.constructor[Symbol.metadata],
-          Yk = this.isVisible(Tk);
-        if (!this.iterable || !Ck || Yk && -1 !== this.items.indexOf(kk) || this.items.push(kk), this.markVisible(Tk), Ck && wk && this.addParentOf(Tk, ek), !Xk && Tk.isStreamCollection) return !0;
-        if (ek === QX && Tk.isNew) return this._markSubtreeVisible(Tk, ek), !1;
-        let dk = this.changes.get(kk[ik]);
-        void 0 === dk && (dk = new Map, this.changes.set(kk[ik], dk));
-        let uk = !1;
-        const Kk = Tk.encDescriptor.tags;
-        if (Tk.forEachChild(((kk, Ck) => {
-            const Xk = Kk[Ck];
-            if (void 0 !== Xk) {
-              if (!(Xk === QX || ek !== QX && 0 !== (Xk & ek))) return
+      _add(hh, bh, Bh, xh) {
+        const kh = hh?.[th];
+        if (!kh) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${gx(hh)}`), !1;
+        const Oh = kh.parent;
+        if (!Oh && 0 !== hh[vh]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${kh.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== kh.root && this._bindRoot(kh.root);
+        const Zh = Oh?.[th];
+        if (!xh && Zh?.isStreamCollection) return Sb(Oh, this.id, kh.parentIndex), !0;
+        const Rh = hh.constructor[Symbol.metadata],
+          nh = this.isVisible(kh);
+        if (!this.iterable || !Bh || nh && -1 !== this.items.indexOf(hh) || this.items.push(hh), this.markVisible(kh), Bh && Oh && this.addParentOf(kh, bh), !xh && kh.isStreamCollection) return !0;
+        if (bh === Hx && kh.isNew) return this._markSubtreeVisible(kh, bh), !1;
+        let oh = this.changes.get(hh[vh]);
+        void 0 === oh && (oh = new Map, this.changes.set(hh[vh], oh));
+        let Wh = !1;
+        const Th = kh.encDescriptor.tags;
+        if (kh.forEachChild(((hh, Bh) => {
+            const xh = Th[Bh];
+            if (void 0 !== xh) {
+              if (!(xh === Hx || bh !== Hx && 0 !== (xh & bh))) return
             }
-            this.add(kk.ref, ek, !1) && (uk = !0)
-          })), ek !== QX) {
-          this.addTag(Tk, ek);
-          const kk = Vk?.[qk];
-          if (void 0 !== kk)
-            for (let Ck = ek; Ck > 0; Ck &= Ck - 1) kk[Ck & -Ck]?.forEach((kk => {
-              Tk.getChange(kk) !== Sk.DELETE && dk.set(kk, Sk.ADD)
+            this.add(hh.ref, bh, !1) && (Wh = !0)
+          })), bh !== Hx) {
+          this.addTag(kh, bh);
+          const hh = Rh?.[Ih];
+          if (void 0 !== hh)
+            for (let Bh = bh; Bh > 0; Bh &= Bh - 1) hh[Bh & -Bh]?.forEach((hh => {
+              kh.getChange(hh) !== Vh.DELETE && oh.set(hh, Vh.ADD)
             }))
         }
-        if ((ek === QX || !Yk) && (!Tk.isNew || uk))
-          if (Tk.isArray && "string" !== typeof Tk.refTarget[Pk]) Tk.refTarget.items.length > 0 && (dk.set(-1, Sk.ADD), uk = !0);
+        if ((bh === Hx || !nh) && (!kh.isNew || Wh))
+          if (kh.isArray && "string" !== typeof kh.refTarget[fh]) kh.refTarget.items.length > 0 && (oh.set(-1, Vh.ADD), Wh = !0);
           else {
-            const kk = Tk.encDescriptor.tags;
-            Tk.forEachLive((Ck => {
-              const Xk = kk[Ck];
-              (void 0 === Xk || Xk === QX || ek !== QX && 0 !== (Xk & ek)) && (dk.set(Ck, Sk.ADD), uk = !0)
+            const hh = kh.encDescriptor.tags;
+            kh.forEachLive((Bh => {
+              const xh = hh[Bh];
+              (void 0 === xh || xh === Hx || bh !== Hx && 0 !== (xh & bh)) && (oh.set(Bh, Vh.ADD), Wh = !0)
             }))
-          } return uk
+          } return Wh
       }
-      _markSubtreeVisible(kk, ek) {
-        const Ck = kk.encDescriptor.tags;
-        kk.forEachChild(((kk, Xk) => {
-          const Sk = Ck[Xk];
-          if (void 0 !== Sk) {
-            if (!(Sk === QX || ek !== QX && 0 !== (Sk & ek))) return
+      _markSubtreeVisible(hh, bh) {
+        const Bh = hh.encDescriptor.tags;
+        hh.forEachChild(((hh, xh) => {
+          const Vh = Bh[xh];
+          if (void 0 !== Vh) {
+            if (!(Vh === Hx || bh !== Hx && 0 !== (Vh & bh))) return
           }
-          kk.isNew ? (this.markVisible(kk), this._markSubtreeVisible(kk, ek)) : this._add(kk.ref, ek, !1, !1)
+          hh.isNew ? (this.markVisible(hh), this._markSubtreeVisible(hh, bh)) : this._add(hh.ref, bh, !1, !1)
         }))
       }
-      addParentOf(kk, ek) {
-        const Ck = kk.parent[Jk],
-          Xk = kk.parentIndex;
-        this.isVisible(Ck) || this.markVisible(Ck);
-        const Tk = Ck.parent?.[Jk];
-        if (Tk && this.addParentOf(Ck, ek), Ck.hasFilteredFields && Ck.getChange(Xk) !== Sk.DELETE) {
-          let Tk = this.changes.get(Ck.ref[ik]);
-          void 0 === Tk && (Tk = new Map, this.changes.set(Ck.ref[ik], Tk));
-          const wk = Ck.encDescriptor.tags[Xk];
-          void 0 !== wk && wk !== QX && 0 !== (wk & ek) && this.addTag(Ck, ek), Tk.set(Ck.isArray ? kk : Xk, Sk.ADD)
+      addParentOf(hh, bh) {
+        const Bh = hh.parent[th],
+          xh = hh.parentIndex;
+        this.isVisible(Bh) || this.markVisible(Bh);
+        const kh = Bh.parent?.[th];
+        if (kh && this.addParentOf(Bh, bh), Bh.hasFilteredFields && Bh.getChange(xh) !== Vh.DELETE) {
+          let kh = this.changes.get(Bh.ref[vh]);
+          void 0 === kh && (kh = new Map, this.changes.set(Bh.ref[vh], kh));
+          const Oh = Bh.encDescriptor.tags[xh];
+          void 0 !== Oh && Oh !== Hx && 0 !== (Oh & bh) && this.addTag(Bh, bh), kh.set(Bh.isArray ? hh : xh, Vh.ADD)
         }
       }
-      _touchAncestorsOf(kk) {
-        let ek = kk.parent?.[Jk];
-        if (void 0 === ek) return;
-        const Ck = [];
-        for (; void 0 !== ek;) {
-          if (ek.hasFilteredFields) {
-            const kk = ek.ref[ik];
-            if (this.changes.has(kk)) break;
-            Ck.push(ek)
+      _touchAncestorsOf(hh) {
+        let bh = hh.parent?.[th];
+        if (void 0 === bh) return;
+        const Bh = [];
+        for (; void 0 !== bh;) {
+          if (bh.hasFilteredFields) {
+            const hh = bh.ref[vh];
+            if (this.changes.has(hh)) break;
+            Bh.push(bh)
           }
-          ek = ek.parent?.[Jk]
+          bh = bh.parent?.[th]
         }
-        for (let Xk = Ck.length - 1; Xk >= 0; Xk--) this.changes.set(Ck[Xk].ref[ik], new Map)
+        for (let xh = Bh.length - 1; xh >= 0; xh--) this.changes.set(Bh[xh].ref[vh], new Map)
       }
-      remove(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QX,
-          Ck = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Xk = kk?.[Jk];
-        if (!Xk) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${LX(kk)}`), this;
-        const Tk = Xk.parent?.[Jk];
-        if (Tk?.isStreamCollection) return this.unmarkVisible(Xk), this.iterable && !Ck && rX(this.items, this.items.indexOf(kk)),
-          function(kk, ek, Ck, Xk, Tk) {
-            const wk = kk._stream;
-            if (void 0 === wk) return !1;
-            const ik = wk.pendingByView.get(ek);
-            if (ik?.has(Xk)) return ik.delete(Xk), !1;
-            const Gk = wk.sentByView.get(ek);
-            if (Gk?.has(Xk)) {
-              Gk.delete(Xk);
-              let kk = Tk.get(Ck);
-              return void 0 === kk && (kk = new Map, Tk.set(Ck, kk)), kk.set(Xk, Sk.DELETE), !0
+      remove(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hx,
+          Bh = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const xh = hh?.[th];
+        if (!xh) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${gx(hh)}`), this;
+        const kh = xh.parent?.[th];
+        if (kh?.isStreamCollection) return this.unmarkVisible(xh), this.iterable && !Bh && Sx(this.items, this.items.indexOf(hh)),
+          function(hh, bh, Bh, xh, kh) {
+            const Oh = hh._stream;
+            if (void 0 === Oh) return !1;
+            const vh = Oh.pendingByView.get(bh);
+            if (vh?.has(xh)) return vh.delete(xh), !1;
+            const Zh = Oh.sentByView.get(bh);
+            if (Zh?.has(xh)) {
+              Zh.delete(xh);
+              let hh = kh.get(Bh);
+              return void 0 === hh && (hh = new Map, kh.set(Bh, hh)), hh.set(xh, Vh.DELETE), !0
             }
-          }(Xk.parent, this.id, Xk.parent[ik], Xk.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(Xk), this;
-        if (Xk.isStreamCollection) {
-          this.unmarkVisible(Xk), this.iterable && !Ck && rX(this.items, this.items.indexOf(kk));
-          const ek = Xk.ref,
-            Tk = ek._stream;
-          if (void 0 !== Tk) {
-            Tk.pendingByView.get(this.id)?.clear();
-            const kk = Tk.sentByView.get(this.id);
-            if (void 0 !== kk && kk.size > 0) {
-              const Ck = ek[ik];
-              let Xk = this.changes.get(Ck);
-              void 0 === Xk && (Xk = new Map, this.changes.set(Ck, Xk));
-              for (const ek of kk) Xk.set(ek, Sk.DELETE);
-              kk.clear()
+          }(xh.parent, this.id, xh.parent[vh], xh.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(xh), this;
+        if (xh.isStreamCollection) {
+          this.unmarkVisible(xh), this.iterable && !Bh && Sx(this.items, this.items.indexOf(hh));
+          const bh = xh.ref,
+            kh = bh._stream;
+          if (void 0 !== kh) {
+            kh.pendingByView.get(this.id)?.clear();
+            const hh = kh.sentByView.get(this.id);
+            if (void 0 !== hh && hh.size > 0) {
+              const Bh = bh[vh];
+              let xh = this.changes.get(Bh);
+              void 0 === xh && (xh = new Map, this.changes.set(Bh, xh));
+              for (const bh of hh) xh.set(bh, Vh.DELETE);
+              hh.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(Xk), this.iterable && !Ck && rX(this.items, this.items.indexOf(kk));
-        const wk = Xk.ref,
-          Gk = wk.constructor[Symbol.metadata],
-          Vk = wk[ik];
-        this._touchAncestorsOf(Xk);
-        let Yk = this.changes.get(Vk);
-        if (void 0 === Yk && (Yk = new Map, this.changes.set(Vk, Yk)), ek === QX) {
-          const kk = Xk.parent;
-          if (kk && !Oe.isValidInstance(kk) && Xk.isFiltered) {
-            const ek = Tk.isArray ? Xk : Xk.parentIndex,
-              Ck = kk[ik];
-            let wk = this.changes.get(Ck);
-            void 0 === wk ? (wk = new Map, this.changes.set(Ck, wk)) : wk.get(ek) === Sk.ADD && this._dropPendingEntries(Xk), wk.set(ek, Sk.DELETE), this._recursiveDeleteVisibleChangeTree(Xk)
-          } else Gk?.[ak]?.forEach((kk => this._removeViewField(Xk, Yk, kk)))
+        this.unmarkVisible(xh), this.iterable && !Bh && Sx(this.items, this.items.indexOf(hh));
+        const Oh = xh.ref,
+          Zh = Oh.constructor[Symbol.metadata],
+          Rh = Oh[vh];
+        this._touchAncestorsOf(xh);
+        let nh = this.changes.get(Rh);
+        if (void 0 === nh && (nh = new Map, this.changes.set(Rh, nh)), bh === Hx) {
+          const hh = xh.parent;
+          if (hh && !rb.isValidInstance(hh) && xh.isFiltered) {
+            const bh = kh.isArray ? xh : xh.parentIndex,
+              Bh = hh[vh];
+            let Oh = this.changes.get(Bh);
+            void 0 === Oh ? (Oh = new Map, this.changes.set(Bh, Oh)) : Oh.get(bh) === Vh.ADD && this._dropPendingEntries(xh), Oh.set(bh, Vh.DELETE), this._recursiveDeleteVisibleChangeTree(xh)
+          } else Zh?.[dh]?.forEach((hh => this._removeViewField(xh, nh, hh)))
         } else {
-          const kk = Gk?.[qk];
-          if (void 0 !== kk)
-            for (let Ck = ek; Ck > 0; Ck &= Ck - 1) kk[Ck & -Ck]?.forEach((kk => this._removeViewField(Xk, Yk, kk)))
+          const hh = Zh?.[Ih];
+          if (void 0 !== hh)
+            for (let Bh = bh; Bh > 0; Bh &= Bh - 1) hh[Bh & -Bh]?.forEach((hh => this._removeViewField(xh, nh, hh)))
         }
-        return void 0 === ek ? this.removeAllTagsOnTree(Xk) : this.removeTag(Xk, ek), this
+        return void 0 === bh ? this.removeAllTagsOnTree(xh) : this.removeTag(xh, bh), this
       }
-      has(kk) {
-        return this.isVisible(kk[Jk])
+      has(hh) {
+        return this.isVisible(hh[th])
       }
-      hasTag(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QX;
-        return this.hasTagOnTree(kk[Jk], ek)
+      hasTag(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hx;
+        return this.hasTagOnTree(hh[th], bh)
       }
-      subscribe(kk, ek) {
-        const Ck = kk?.[Jk];
-        if (!Ck) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${LX(kk)}`), this;
-        if (void 0 === this._root && void 0 !== Ck.root && this._bindRoot(Ck.root), void 0 !== ek)
-          if (Ck.isStreamCollection) {
-            const Ck = fe(kk);
-            null === ek ? Ck.priorityByView?.delete(this.id) : (Ck.priorityByView ??= new Map).set(this.id, ek)
+      subscribe(hh, bh) {
+        const Bh = hh?.[th];
+        if (!Bh) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${gx(hh)}`), this;
+        if (void 0 === this._root && void 0 !== Bh.root && this._bindRoot(Bh.root), void 0 !== bh)
+          if (Bh.isStreamCollection) {
+            const Bh = Lb(hh);
+            null === bh ? Bh.priorityByView?.delete(this.id) : (Bh.priorityByView ??= new Map).set(this.id, bh)
           } else {
-            const ek = kk?.constructor?.name ?? "collection",
-              Xk = Ck.parent;
-            if (void 0 === Xk) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${ek} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const bh = hh?.constructor?.name ?? "collection",
+              xh = Bh.parent;
+            if (void 0 === xh) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${bh} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const kk = Xk?.constructor?.[Symbol.metadata]?.[Ck.parentIndex]?.name,
-                Sk = kk ? `${Xk.constructor.name}#${kk}` : ek;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${Sk} is a ${ek}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const hh = xh?.constructor?.[Symbol.metadata]?.[Bh.parentIndex]?.name,
+                Vh = hh ? `${xh.constructor.name}#${hh}` : bh;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${Vh} is a ${bh}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(Ck)) return this;
-        const Xk = void 0 !== Ck.parent && !this.isVisible(Ck);
-        if (Xk ? (this.addParentOf(Ck, QX), this._add(kk, QX, !1, !1)) : this.markVisible(Ck), this._setSubscribed(Ck), Ck.isStreamCollection) {
-          const ek = kk;
-          Ck.forEachChild(((kk, Ck) => {
-            re(ek, this.id, Ck)
+          } if (this.isSubscribed(Bh)) return this;
+        const xh = void 0 !== Bh.parent && !this.isVisible(Bh);
+        if (xh ? (this.addParentOf(Bh, Hx), this._add(hh, Hx, !1, !1)) : this.markVisible(Bh), this._setSubscribed(Bh), Bh.isStreamCollection) {
+          const bh = hh;
+          Bh.forEachChild(((hh, Bh) => {
+            Sb(bh, this.id, Bh)
           }))
-        } else Xk || Ck.forEachChild((kk => {
-          this.markVisible(kk)
+        } else xh || Bh.forEachChild((hh => {
+          this.markVisible(hh)
         }));
         return this
       }
-      unsubscribe(kk) {
-        const ek = kk?.[Jk];
-        if (!ek) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${LX(kk)}`), this;
-        if (!this.isSubscribed(ek)) return this;
-        this._clearSubscribed(ek);
-        const Ck = ek.ref[ik];
-        if (ek.isStreamCollection) {
-          const ek = kk._stream;
-          if (void 0 !== ek) {
-            ek.pendingByView.get(this.id)?.clear();
-            const kk = ek.sentByView.get(this.id);
-            if (void 0 !== kk && kk.size > 0) {
-              let ek = this.changes.get(Ck);
-              void 0 === ek && (ek = new Map, this.changes.set(Ck, ek));
-              for (const Ck of kk) ek.set(Ck, Sk.DELETE);
-              kk.clear()
+      unsubscribe(hh) {
+        const bh = hh?.[th];
+        if (!bh) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${gx(hh)}`), this;
+        if (!this.isSubscribed(bh)) return this;
+        this._clearSubscribed(bh);
+        const Bh = bh.ref[vh];
+        if (bh.isStreamCollection) {
+          const bh = hh._stream;
+          if (void 0 !== bh) {
+            bh.pendingByView.get(this.id)?.clear();
+            const hh = bh.sentByView.get(this.id);
+            if (void 0 !== hh && hh.size > 0) {
+              let bh = this.changes.get(Bh);
+              void 0 === bh && (bh = new Map, this.changes.set(Bh, bh));
+              for (const Bh of hh) bh.set(Bh, Vh.DELETE);
+              hh.clear()
             }
           }
         } else {
-          const kk = ek.isArray;
-          let Xk = this.changes.get(Ck);
-          ek.forEachChild(((ek, Tk) => {
-            void 0 === Xk && (Xk = new Map, this.changes.set(Ck, Xk)), Xk.set(kk ? ek : Tk, Sk.DELETE), this.unmarkVisible(ek)
+          const hh = bh.isArray;
+          let xh = this.changes.get(Bh);
+          bh.forEachChild(((bh, kh) => {
+            void 0 === xh && (xh = new Map, this.changes.set(Bh, xh)), xh.set(hh ? bh : kh, Vh.DELETE), this.unmarkVisible(bh)
           }))
         }
-        return this.unmarkVisible(ek), this
+        return this.unmarkVisible(bh), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let kk = 0, ek = this.items.length; kk < ek; kk++) this.remove(this.items[kk], QX, !0);
+        for (let hh = 0, bh = this.items.length; hh < bh; hh++) this.remove(this.items[hh], Hx, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(kk) {
-        let ek = this.isVisible(kk);
-        if (!ek && kk.isVisibilitySharedWithParent)
-          if (this.isVisible(kk.parent[Jk])) this.markVisible(kk), ek = !0;
+      isChangeTreeVisible(hh) {
+        let bh = this.isVisible(hh);
+        if (!bh && hh.isVisibilitySharedWithParent)
+          if (this.isVisible(hh.parent[th])) this.markVisible(hh), bh = !0;
           else
-            for (let Ck = kk.extraParents; void 0 !== Ck; Ck = Ck.next) {
-              const Xk = Ck.ref[Jk];
-              if (Xk.isFiltered && this.isVisible(Xk)) {
-                this.markVisible(kk), ek = !0;
+            for (let Bh = hh.extraParents; void 0 !== Bh; Bh = Bh.next) {
+              const xh = Bh.ref[th];
+              if (xh.isFiltered && this.isVisible(xh)) {
+                this.markVisible(hh), bh = !0;
                 break
               }
             }
-        return ek
+        return bh
       }
-      _recursiveDeleteVisibleChangeTree(kk) {
-        kk.forEachChild((kk => {
-          this.unmarkVisible(kk), this._recursiveDeleteVisibleChangeTree(kk)
+      _recursiveDeleteVisibleChangeTree(hh) {
+        hh.forEachChild((hh => {
+          this.unmarkVisible(hh), this._recursiveDeleteVisibleChangeTree(hh)
         }))
       }
-      _dropPendingEntries(kk) {
-        this.changes.delete(kk.ref[ik]), kk.forEachChild((kk => this._dropPendingEntries(kk)))
+      _dropPendingEntries(hh) {
+        this.changes.delete(hh.ref[vh]), hh.forEachChild((hh => this._dropPendingEntries(hh)))
       }
-      _removeViewField(kk, ek, Ck) {
-        const Xk = ek.get(Ck) === Sk.ADD;
-        ek.set(Ck, Sk.DELETE);
-        const Tk = kk.ref[kk.encDescriptor.names[Ck]],
-          wk = Tk?.[Jk];
-        wk && (this.unmarkVisible(wk), this._recursiveDeleteVisibleChangeTree(wk), Xk && this._dropPendingEntries(wk))
+      _removeViewField(hh, bh, Bh) {
+        const xh = bh.get(Bh) === Vh.ADD;
+        bh.set(Bh, Vh.DELETE);
+        const kh = hh.ref[hh.encDescriptor.names[Bh]],
+          Oh = kh?.[th];
+        Oh && (this.unmarkVisible(Oh), this._recursiveDeleteVisibleChangeTree(Oh), xh && this._dropPendingEntries(Oh))
       }
     }
 
-    function hX(kk) {
-      kk.structSwitchEmitted || (kk.shouldEmitSwitch && (kk.buffer[kk.it.offset++] = 255, Ce.number(kk.buffer, kk.ref[ik], kk.it)), kk.structSwitchEmitted = !0)
+    function sx(hh) {
+      hh.structSwitchEmitted || (hh.shouldEmitSwitch && (hh.buffer[hh.it.offset++] = 255, bb.number(hh.buffer, hh.ref[vh], hh.it)), hh.structSwitchEmitted = !0)
     }
 
-    function DX(kk, ek) {
-      IX(kk, ek, Sk.ADD)
+    function qx(hh, bh) {
+      Dx(hh, bh, Vh.ADD)
     }
 
-    function EX(kk, ek) {
-      if (ek._fullSyncGen === kk.gen) return;
-      ek._fullSyncGen = kk.gen;
-      if (!kk.hasView || kk.view.isChangeTreeVisible(ek)) {
-        const Ck = ek.encDescriptor;
-        kk.changeTree = ek, kk.ref = ek.ref, kk.encoder = Ck.encoder, kk.filter = Ck.filter, kk.metadata = Ck.metadata, kk.treeIsFiltered = ek.isFiltered, kk.isSchema = Ck.isSchema, kk.filterBitmask = Ck.filterBitmask, kk.tags = Ck.tags, kk.structSwitchEmitted = !1, kk.shouldEmitSwitch = kk.hasView || kk.it.offset > kk.initialOffset || ek !== kk.rootChangeTree, ek.isArray && ek.collDirty.size > 0 && (ek.flags |= 512), oC(ek, kk, DX)
+    function zx(hh, bh) {
+      if (bh._fullSyncGen === hh.gen) return;
+      bh._fullSyncGen = hh.gen;
+      if (!hh.hasView || hh.view.isChangeTreeVisible(bh)) {
+        const Bh = bh.encDescriptor;
+        hh.changeTree = bh, hh.ref = bh.ref, hh.encoder = Bh.encoder, hh.filter = Bh.filter, hh.metadata = Bh.metadata, hh.treeIsFiltered = bh.isFiltered, hh.isSchema = Bh.isSchema, hh.filterBitmask = Bh.filterBitmask, hh.tags = Bh.tags, hh.structSwitchEmitted = !1, hh.shouldEmitSwitch = hh.hasView || hh.it.offset > hh.initialOffset || bh !== hh.rootChangeTree, bh.isArray && bh.collDirty.size > 0 && (bh.flags |= 512), VB(bh, hh, qx)
       }
-      xC(ek, kk, sX)
+      XB(bh, hh, cx)
     }
 
-    function sX(kk, ek, Ck) {
-      EX(kk, ek)
+    function cx(hh, bh, Bh) {
+      zx(hh, bh)
     }
 
-    function IX(kk, ek, Ck) {
-      if (ek < 0) {
-        if (kk.treeIsFiltered !== kk.emitFiltered) return;
-        return hX(kk), void(kk.buffer[kk.it.offset++] = 255 & Math.abs(ek))
+    function Dx(hh, bh, Bh) {
+      if (bh < 0) {
+        if (hh.treeIsFiltered !== hh.emitFiltered) return;
+        return sx(hh), void(hh.buffer[hh.it.offset++] = 255 & Math.abs(bh))
       }
-      if ((kk.isSchema ? kk.treeIsFiltered || (ek < 32 ? 0 !== (kk.filterBitmask & 1 << ek) : void 0 !== kk.tags[ek]) : kk.treeIsFiltered) !== kk.emitFiltered) return;
-      const Xk = kk.isEncodeAll ? Sk.ADD : Ck;
-      void 0 !== Xk && (void 0 === kk.filter || kk.filter(kk.ref, ek, kk.view)) && (hX(kk), kk.encoder(kk.self, kk.buffer, kk.changeTree, ek, Xk, kk.it, kk.isEncodeAll, kk.hasView, kk.metadata))
+      if ((hh.isSchema ? hh.treeIsFiltered || (bh < 32 ? 0 !== (hh.filterBitmask & 1 << bh) : void 0 !== hh.tags[bh]) : hh.treeIsFiltered) !== hh.emitFiltered) return;
+      const xh = hh.isEncodeAll ? Vh.ADD : Bh;
+      void 0 !== xh && (void 0 === hh.filter || hh.filter(hh.ref, bh, hh.view)) && (sx(hh), hh.encoder(hh.self, hh.buffer, hh.changeTree, bh, xh, hh.it, hh.isEncodeAll, hh.hasView, hh.metadata))
     }
 
-    function tX(kk, ek) {
-      const Ck = new Uint8Array(kk.length + ek.length);
-      return Ck.set(kk, 0), Ck.set(ek, kk.length), Ck
+    function jx(hh, bh) {
+      const Bh = new Uint8Array(hh.length + bh.length);
+      return Bh.set(hh, 0), Bh.set(bh, hh.length), Bh
     }
-    class WX {
+    class ex {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(WX.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(ex.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(kk, ek) {
-        this.context = se.cache(kk.constructor), this.root = ek ?? new bX(this.context), this.setState(kk)
+      constructor(hh, bh) {
+        this.context = cb.cache(hh.constructor), this.root = bh ?? new Jx(this.context), this.setState(hh)
       }
-      setState(kk) {
-        this.state = kk, this.state[Jk].setRoot(this.root)
+      setState(hh) {
+        this.state = hh, this.state[th].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6306,271 +6306,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          ek = arguments.length > 1 ? arguments[1] : void 0,
-          Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kk.offset;
-        return this._encodeChannel(kk, ek, Ck, Xk, !1)
+          bh = arguments.length > 1 ? arguments[1] : void 0,
+          Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : hh.offset;
+        return this._encodeChannel(hh, bh, Bh, xh, !1)
       }
       encodeUnreliable() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          ek = arguments.length > 1 ? arguments[1] : void 0,
-          Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kk.offset;
-        return this._encodeChannel(kk, ek, Ck, Xk, !0)
+          bh = arguments.length > 1 ? arguments[1] : void 0,
+          Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : hh.offset;
+        return this._encodeChannel(hh, bh, Bh, xh, !0)
       }
-      _encodeChannel(kk, ek, Ck, Xk, Sk) {
-        this.root.pendingFilterRefresh.length > 0 && wC(this.root);
-        const Tk = void 0 !== ek,
-          wk = this.state[Jk],
-          ik = this._encodeCtx;
-        ik.self = this, ik.buffer = Ck, ik.it = kk, ik.view = ek, ik.isEncodeAll = !1, ik.hasView = Tk, ik.emitFiltered = Tk;
-        let Gk = Sk ? this.root.unreliableChanges : this.root.changes;
-        for (; Gk = Gk.next;) {
-          const Ck = Gk.changeTree;
-          if (Tk && !ek.isChangeTreeVisible(Ck)) continue;
-          const Vk = Sk ? Ck.unreliableRecorder : Ck;
-          if (!Vk || !Vk.has()) continue;
-          const Yk = Ck.encDescriptor;
-          ik.changeTree = Ck, ik.ref = Ck.ref, ik.encoder = Yk.encoder, ik.filter = Yk.filter, ik.metadata = Yk.metadata, ik.treeIsFiltered = Ck.isFiltered, ik.isSchema = Yk.isSchema, ik.filterBitmask = Yk.filterBitmask, ik.tags = Yk.tags, ik.structSwitchEmitted = !1, ik.isRootTree = Ck === wk, ik.shouldEmitSwitch = Tk || kk.offset > Xk || !ik.isRootTree, Vk.forEachWithCtx(ik, IX)
+      _encodeChannel(hh, bh, Bh, xh, Vh) {
+        this.root.pendingFilterRefresh.length > 0 && OB(this.root);
+        const kh = void 0 !== bh,
+          Oh = this.state[th],
+          vh = this._encodeCtx;
+        vh.self = this, vh.buffer = Bh, vh.it = hh, vh.view = bh, vh.isEncodeAll = !1, vh.hasView = kh, vh.emitFiltered = kh;
+        let Zh = Vh ? this.root.unreliableChanges : this.root.changes;
+        for (; Zh = Zh.next;) {
+          const Bh = Zh.changeTree;
+          if (kh && !bh.isChangeTreeVisible(Bh)) continue;
+          const Rh = Vh ? Bh.unreliableRecorder : Bh;
+          if (!Rh || !Rh.has()) continue;
+          const nh = Bh.encDescriptor;
+          vh.changeTree = Bh, vh.ref = Bh.ref, vh.encoder = nh.encoder, vh.filter = nh.filter, vh.metadata = nh.metadata, vh.treeIsFiltered = Bh.isFiltered, vh.isSchema = nh.isSchema, vh.filterBitmask = nh.filterBitmask, vh.tags = nh.tags, vh.structSwitchEmitted = !1, vh.isRootTree = Bh === Oh, vh.shouldEmitSwitch = kh || hh.offset > xh || !vh.isRootTree, Rh.forEachWithCtx(vh, Dx)
         }
-        return Sk || Tk || !this._isStreamBroadcastMode || this._emitStreamBroadcast(Ck, kk), kk.offset > Ck.byteLength ? (Ck = this._resizeBuffer(Ck, kk.offset), kk.offset = Xk, this._encodeChannel(kk, ek, Ck, Xk, Sk)) : Ck.subarray(0, kk.offset)
+        return Vh || kh || !this._isStreamBroadcastMode || this._emitStreamBroadcast(Bh, hh), hh.offset > Bh.byteLength ? (Bh = this._resizeBuffer(Bh, hh.offset), hh.offset = xh, this._encodeChannel(hh, bh, Bh, xh, Vh)) : Bh.subarray(0, hh.offset)
       }
-      encodeFullSync(kk, ek, Ck, Xk) {
-        let Sk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kk.offset;
-        this.root.pendingFilterRefresh.length > 0 && wC(this.root);
-        const Tk = void 0 !== Xk,
-          wk = this.state[Jk],
-          ik = this._encodeCtx;
-        return ik.self = this, ik.buffer = ek, ik.it = kk, ik.view = Xk, ik.isEncodeAll = !0, ik.hasView = Tk, ik.emitFiltered = Ck, ik.gen = ++this._fullSyncGen, ik.initialOffset = Sk, ik.rootChangeTree = wk, EX(ik, wk), kk.offset > ek.byteLength ? (ek = this._resizeBuffer(ek, kk.offset), kk.offset = Sk, this.encodeFullSync(kk, ek, Ck, Xk, Sk)) : ek.subarray(0, kk.offset)
+      encodeFullSync(hh, bh, Bh, xh) {
+        let Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : hh.offset;
+        this.root.pendingFilterRefresh.length > 0 && OB(this.root);
+        const kh = void 0 !== xh,
+          Oh = this.state[th],
+          vh = this._encodeCtx;
+        return vh.self = this, vh.buffer = bh, vh.it = hh, vh.view = xh, vh.isEncodeAll = !0, vh.hasView = kh, vh.emitFiltered = Bh, vh.gen = ++this._fullSyncGen, vh.initialOffset = Vh, vh.rootChangeTree = Oh, zx(vh, Oh), hh.offset > bh.byteLength ? (bh = this._resizeBuffer(bh, hh.offset), hh.offset = Vh, this.encodeFullSync(hh, bh, Bh, xh, Vh)) : bh.subarray(0, hh.offset)
       }
-      _resizeBuffer(kk, ek) {
-        const Ck = Math.ceil(ek / WX.BUFFER_SIZE) * WX.BUFFER_SIZE,
-          Xk = new Uint8Array(Ck);
-        return Xk.set(kk), kk === this.sharedBuffer && (this.sharedBuffer = Xk), Xk
+      _resizeBuffer(hh, bh) {
+        const Bh = Math.ceil(bh / ex.BUFFER_SIZE) * ex.BUFFER_SIZE,
+          xh = new Uint8Array(Bh);
+        return xh.set(hh), hh === this.sharedBuffer && (this.sharedBuffer = xh), xh
       }
       encodeAll() {
-        let kk = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(kk, ek, !1)
+          bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(hh, bh, !1)
       }
-      encodeAllView(kk, ek, Ck) {
-        let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const Sk = Ck.offset;
-        return Xk = this.encodeFullSync(Ck, Xk, !0, kk, Sk), tX(Xk.subarray(0, ek), Xk.subarray(Sk, Ck.offset))
+      encodeAllView(hh, bh, Bh) {
+        let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const Vh = Bh.offset;
+        return xh = this.encodeFullSync(Bh, xh, !0, hh, Vh), jx(xh.subarray(0, bh), xh.subarray(Vh, Bh.offset))
       }
-      ensureCapacity(kk, ek) {
-        if (ek + WX.BUFFER_SIZE <= kk.byteLength) return kk;
-        const Ck = Math.ceil((ek + WX.BUFFER_SIZE) / WX.BUFFER_SIZE) * WX.BUFFER_SIZE,
-          Xk = new Uint8Array(Ck);
-        return Xk.set(kk.subarray(0, ek)), kk === this.sharedBuffer && (this.sharedBuffer = Xk), Xk
+      ensureCapacity(hh, bh) {
+        if (bh + ex.BUFFER_SIZE <= hh.byteLength) return hh;
+        const Bh = Math.ceil((bh + ex.BUFFER_SIZE) / ex.BUFFER_SIZE) * ex.BUFFER_SIZE,
+          xh = new Uint8Array(Bh);
+        return xh.set(hh.subarray(0, bh)), hh === this.sharedBuffer && (this.sharedBuffer = xh), xh
       }
-      encodeView(kk, ek, Ck) {
-        let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          Tk = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const wk = Ck.offset;
-        this._emitStreamPriority(kk);
-        for (const Gk of kk.changes.keys()) {
-          const ek = kk.changes.get(Gk),
-            Tk = this.root.changeTrees[Gk];
-          if (void 0 === Tk) {
-            kk.changes.delete(Gk);
+      encodeView(hh, bh, Bh) {
+        let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          kh = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const Oh = Bh.offset;
+        this._emitStreamPriority(hh);
+        for (const Zh of hh.changes.keys()) {
+          const bh = hh.changes.get(Zh),
+            kh = this.root.changeTrees[Zh];
+          if (void 0 === kh) {
+            hh.changes.delete(Zh);
             continue
           }
-          if (0 === ek.size) continue;
-          const wk = Tk.encDescriptor,
-            Vk = wk.encoder,
-            Yk = wk.metadata,
-            dk = Tk.ref,
-            Kk = Tk.refTarget;
-          Xk = this.ensureCapacity(Xk, Ck.offset), Xk[Ck.offset++] = 255, Ce.number(Xk, dk[ik], Ck);
-          for (const [Gk, Qk] of ek) {
-            let ek;
-            if (-1 === Gk) {
-              const kk = Kk.tmpItems,
-                ek = Kk.deletedIndexes;
-              for (let wk = 0; wk < kk.length; wk++) void 0 !== kk[wk] && !0 !== ek[wk] && Vk(this, Xk, Tk, wk, Sk.ADD, Ck, !1, !0, Yk);
+          if (0 === bh.size) continue;
+          const Oh = kh.encDescriptor,
+            Rh = Oh.encoder,
+            nh = Oh.metadata,
+            oh = kh.ref,
+            Th = kh.refTarget;
+          xh = this.ensureCapacity(xh, Bh.offset), xh[Bh.offset++] = 255, bb.number(xh, oh[vh], Bh);
+          for (const [Zh, Hh] of bh) {
+            let bh;
+            if (-1 === Zh) {
+              const hh = Th.tmpItems,
+                bh = Th.deletedIndexes;
+              for (let Oh = 0; Oh < hh.length; Oh++) void 0 !== hh[Oh] && !0 !== bh[Oh] && Rh(this, xh, kh, Oh, Vh.ADD, Bh, !1, !0, nh);
               continue
             }
-            if ("number" === typeof Gk) ek = Gk;
+            if ("number" === typeof Zh) bh = Zh;
             else {
-              const Ck = Gk.indexInParent(dk);
-              if (void 0 === Ck) continue;
-              if (ek = Ck, Qk === Sk.ADD && Tk.getChange(ek) === Sk.DELETE) {
-                kk.changes.delete(Gk.ref[ik]);
+              const Bh = Zh.indexInParent(oh);
+              if (void 0 === Bh) continue;
+              if (bh = Bh, Hh === Vh.ADD && kh.getChange(bh) === Vh.DELETE) {
+                hh.changes.delete(Zh.ref[vh]);
                 continue
               }
             }
-            Vk(this, Xk, Tk, ek, void 0 !== Kk[uk](ek) && Qk || Sk.DELETE, Ck, !1, !0, Yk)
+            Rh(this, xh, kh, bh, void 0 !== Th[Wh](bh) && Hh || Vh.DELETE, Bh, !1, !0, nh)
           }
         }
-        return kk.changes.clear(), Xk = this.encode(Ck, kk, Xk), Tk ? tX(Xk.subarray(0, ek), Xk.subarray(wk, Ck.offset)) : Xk.subarray(wk, Ck.offset)
+        return hh.changes.clear(), xh = this.encode(Bh, hh, xh), kh ? jx(xh.subarray(0, bh), xh.subarray(Oh, Bh.offset)) : xh.subarray(Oh, Bh.offset)
       }
-      encodeUnreliableView(kk, ek, Ck) {
-        let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const Sk = Ck.offset;
-        return Xk = this.encodeUnreliable(Ck, kk, Xk, Sk), tX(Xk.subarray(0, ek), Xk.subarray(Sk, Ck.offset))
+      encodeUnreliableView(hh, bh, Bh) {
+        let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const Vh = Bh.offset;
+        return xh = this.encodeUnreliable(Bh, hh, xh, Vh), jx(xh.subarray(0, bh), xh.subarray(Vh, Bh.offset))
       }
-      _emitStreamBroadcast(kk, ek) {
-        const Ck = this.root.streamTrees;
-        for (const Xk of Ck) {
-          const Ck = Xk,
-            Tk = Ck[Jk],
-            wk = Ck[ik];
-          if (void 0 === wk) continue;
-          const Gk = Ck._stream,
-            Vk = Gk.broadcastDeletes,
-            Yk = Gk.broadcastPending,
-            dk = Gk.sentBroadcast,
-            Kk = Vk.size > 0,
-            Qk = Yk.size > 0,
-            Pk = Tk.encDescriptor,
-            xk = Pk.encoder,
-            ck = Pk.metadata;
-          if (Kk || Qk) {
-            if (kk[ek.offset++] = 255, Ce.number(kk, wk, ek), Kk) {
-              for (const Ck of Vk) xk(this, kk, Tk, Ck, Sk.DELETE, ek, !1, !1, ck);
-              Vk.clear()
+      _emitStreamBroadcast(hh, bh) {
+        const Bh = this.root.streamTrees;
+        for (const xh of Bh) {
+          const Bh = xh,
+            kh = Bh[th],
+            Oh = Bh[vh];
+          if (void 0 === Oh) continue;
+          const Zh = Bh._stream,
+            Rh = Zh.broadcastDeletes,
+            nh = Zh.broadcastPending,
+            oh = Zh.sentBroadcast,
+            Th = Rh.size > 0,
+            Hh = nh.size > 0,
+            fh = kh.encDescriptor,
+            Xh = fh.encoder,
+            Kh = fh.metadata;
+          if (Th || Hh) {
+            if (hh[bh.offset++] = 255, bb.number(hh, Oh, bh), Th) {
+              for (const Bh of Rh) Xh(this, hh, kh, Bh, Vh.DELETE, bh, !1, !1, Kh);
+              Rh.clear()
             }
-            const Xk = Gk.maxPerTick,
-              Qk = [];
-            let Pk = 0;
-            const Ak = [];
-            for (const wk of Yk) {
-              if (Pk >= Xk) break;
-              const ik = Ck[uk](wk);
-              void 0 !== ik ? (xk(this, kk, Tk, wk, Sk.ADD, ek, !1, !1, ck), dk.add(wk), Qk.push(ik), Ak.push(wk), Pk++) : Ak.push(wk)
+            const xh = Zh.maxPerTick,
+              Hh = [];
+            let fh = 0;
+            const mh = [];
+            for (const Oh of nh) {
+              if (fh >= xh) break;
+              const vh = Bh[Wh](Oh);
+              void 0 !== vh ? (Xh(this, hh, kh, Oh, Vh.ADD, bh, !1, !1, Kh), oh.add(Oh), Hh.push(vh), mh.push(Oh), fh++) : mh.push(Oh)
             }
-            for (const kk of Ak) Yk.delete(kk);
-            for (const Ck of Qk) {
-              const Xk = Ck[Jk];
-              if (void 0 === Xk) continue;
-              const Tk = Ck[ik];
-              if (void 0 === Tk) continue;
-              kk[ek.offset++] = 255, Ce.number(kk, Tk, ek);
-              const wk = Xk.encDescriptor,
-                Gk = wk.encoder,
-                Vk = wk.metadata;
-              Xk.forEachLive((Ck => {
-                Oe.hasUnreliableAtIndex(Vk, Ck) || Gk(this, kk, Xk, Ck, Sk.ADD, ek, !1, !1, Vk)
+            for (const hh of mh) nh.delete(hh);
+            for (const Bh of Hh) {
+              const xh = Bh[th];
+              if (void 0 === xh) continue;
+              const kh = Bh[vh];
+              if (void 0 === kh) continue;
+              hh[bh.offset++] = 255, bb.number(hh, kh, bh);
+              const Oh = xh.encDescriptor,
+                Zh = Oh.encoder,
+                Rh = Oh.metadata;
+              xh.forEachLive((Bh => {
+                rb.hasUnreliableAtIndex(Rh, Bh) || Zh(this, hh, xh, Bh, Vh.ADD, bh, !1, !1, Rh)
               }))
             }
           }
-          for (const Xk of dk) {
-            const Sk = Ck[uk](Xk);
-            if (void 0 === Sk) continue;
-            const Tk = Sk[Jk];
-            if (void 0 === Tk || !Tk.has()) continue;
-            const wk = Sk[ik];
-            if (void 0 === wk) continue;
-            kk[ek.offset++] = 255, Ce.number(kk, wk, ek);
-            const Gk = Tk.encDescriptor,
-              Vk = Gk.encoder,
-              Yk = Gk.metadata;
-            Tk.forEach(((Ck, Xk) => {
-              Ck < 0 || Oe.hasUnreliableAtIndex(Yk, Ck) || Vk(this, kk, Tk, Ck, Xk, ek, !1, !1, Yk)
+          for (const xh of oh) {
+            const Vh = Bh[Wh](xh);
+            if (void 0 === Vh) continue;
+            const kh = Vh[th];
+            if (void 0 === kh || !kh.has()) continue;
+            const Oh = Vh[vh];
+            if (void 0 === Oh) continue;
+            hh[bh.offset++] = 255, bb.number(hh, Oh, bh);
+            const Zh = kh.encDescriptor,
+              Rh = Zh.encoder,
+              nh = Zh.metadata;
+            kh.forEach(((Bh, xh) => {
+              Bh < 0 || rb.hasUnreliableAtIndex(nh, Bh) || Rh(this, hh, kh, Bh, xh, bh, !1, !1, nh)
             }))
           }
         }
       }
-      _emitStreamPriority(kk) {
-        const ek = this.root.streamTrees;
-        if (0 === ek.size) return;
-        const Ck = kk.id;
-        for (const Xk of ek) {
-          const ek = Xk,
-            Tk = ek._stream,
-            wk = Tk.pendingByView.get(Ck);
-          if (void 0 === wk || 0 === wk.size) continue;
-          const Gk = Tk.priorityByView?.get(Ck),
-            Vk = void 0 !== Gk,
-            Yk = Tk.priority,
-            dk = Tk.maxPerTick,
-            Kk = [],
-            Qk = [];
-          if (Vk || void 0 !== Yk) {
-            const Ck = [],
-              Xk = [];
-            let Sk = 0;
-            for (const Tk of wk) {
-              const wk = ek[uk](Tk);
-              if (void 0 === wk) {
-                Qk.push(Tk);
+      _emitStreamPriority(hh) {
+        const bh = this.root.streamTrees;
+        if (0 === bh.size) return;
+        const Bh = hh.id;
+        for (const xh of bh) {
+          const bh = xh,
+            kh = bh._stream,
+            Oh = kh.pendingByView.get(Bh);
+          if (void 0 === Oh || 0 === Oh.size) continue;
+          const Zh = kh.priorityByView?.get(Bh),
+            Rh = void 0 !== Zh,
+            nh = kh.priority,
+            oh = kh.maxPerTick,
+            Th = [],
+            Hh = [];
+          if (Rh || void 0 !== nh) {
+            const Bh = [],
+              xh = [];
+            let Vh = 0;
+            for (const kh of Oh) {
+              const Oh = bh[Wh](kh);
+              if (void 0 === Oh) {
+                Hh.push(kh);
                 continue
               }
-              const ik = Vk ? Gk(wk) : Yk(kk, wk);
-              if (Sk < dk) {
-                let kk = Sk++;
-                for (; kk > 0 && Xk[kk - 1] < ik;) Xk[kk] = Xk[kk - 1], Ck[kk] = Ck[kk - 1], kk--;
-                Xk[kk] = ik, Ck[kk] = Tk
-              } else if (ik > Xk[dk - 1]) {
-                let kk = dk - 1;
-                for (; kk > 0 && Xk[kk - 1] < ik;) Xk[kk] = Xk[kk - 1], Ck[kk] = Ck[kk - 1], kk--;
-                Xk[kk] = ik, Ck[kk] = Tk
+              const vh = Rh ? Zh(Oh) : nh(hh, Oh);
+              if (Vh < oh) {
+                let hh = Vh++;
+                for (; hh > 0 && xh[hh - 1] < vh;) xh[hh] = xh[hh - 1], Bh[hh] = Bh[hh - 1], hh--;
+                xh[hh] = vh, Bh[hh] = kh
+              } else if (vh > xh[oh - 1]) {
+                let hh = oh - 1;
+                for (; hh > 0 && xh[hh - 1] < vh;) xh[hh] = xh[hh - 1], Bh[hh] = Bh[hh - 1], hh--;
+                xh[hh] = vh, Bh[hh] = kh
               }
             }
-            for (let kk = 0; kk < Sk; kk++) Kk.push(Ck[kk])
+            for (let hh = 0; hh < Vh; hh++) Th.push(Bh[hh])
           } else
-            for (const kk of wk) {
-              if (Kk.length >= dk) break;
-              Kk.push(kk)
+            for (const hh of Oh) {
+              if (Th.length >= oh) break;
+              Th.push(hh)
             }
-          for (const kk of Qk) wk.delete(kk);
-          const Pk = Kk.length;
-          let xk = Tk.sentByView.get(Ck);
-          void 0 === xk && (xk = new Set, Tk.sentByView.set(Ck, xk));
-          for (let Ck = 0; Ck < Pk; Ck++) {
-            const Xk = Kk[Ck],
-              Tk = ek[uk](Xk);
-            if (void 0 === Tk) {
-              wk.delete(Xk);
+          for (const hh of Hh) Oh.delete(hh);
+          const fh = Th.length;
+          let Xh = kh.sentByView.get(Bh);
+          void 0 === Xh && (Xh = new Set, kh.sentByView.set(Bh, Xh));
+          for (let Bh = 0; Bh < fh; Bh++) {
+            const xh = Th[Bh],
+              kh = bh[Wh](xh);
+            if (void 0 === kh) {
+              Oh.delete(xh);
               continue
             }
-            kk._addImmediate(Tk);
-            const Gk = Tk[Jk];
-            if (void 0 !== Gk) {
-              const ek = Tk[ik];
-              let Ck = kk.changes.get(ek);
-              void 0 === Ck && (Ck = new Map, kk.changes.set(ek, Ck));
-              const Xk = Gk.metadata;
-              Gk.forEachLive((kk => {
-                Oe.hasUnreliableAtIndex(Xk, kk) || Ck.set(kk, Sk.ADD)
+            hh._addImmediate(kh);
+            const Zh = kh[th];
+            if (void 0 !== Zh) {
+              const bh = kh[vh];
+              let Bh = hh.changes.get(bh);
+              void 0 === Bh && (Bh = new Map, hh.changes.set(bh, Bh));
+              const xh = Zh.metadata;
+              Zh.forEachLive((hh => {
+                rb.hasUnreliableAtIndex(xh, hh) || Bh.set(hh, Vh.ADD)
               }))
             }
-            wk.delete(Xk), xk.add(Xk)
+            Oh.delete(xh), Xh.add(xh)
           }
         }
       }
       discardChanges() {
-        const kk = this.root.changes;
-        let ek = kk.next;
-        const Ck = this.root;
-        for (; ek;) {
-          const kk = ek.next;
-          ek.changeTree.endEncode(), Ck.releaseNode(ek), ek = kk
+        const hh = this.root.changes;
+        let bh = hh.next;
+        const Bh = this.root;
+        for (; bh;) {
+          const hh = bh.next;
+          bh.changeTree.endEncode(), Bh.releaseNode(bh), bh = hh
         }
-        kk.next = void 0, kk.tail = void 0
+        hh.next = void 0, hh.tail = void 0
       }
       discardUnreliableChanges() {
-        const kk = this.root.unreliableChanges;
-        let ek = kk.next;
-        const Ck = this.root;
-        for (; ek;) {
-          const kk = ek.next;
-          ek.changeTree.endEncodeUnreliable(), Ck.releaseNode(ek), ek = kk
+        const hh = this.root.unreliableChanges;
+        let bh = hh.next;
+        const Bh = this.root;
+        for (; bh;) {
+          const hh = bh.next;
+          bh.changeTree.endEncodeUnreliable(), Bh.releaseNode(bh), bh = hh
         }
-        kk.next = void 0, kk.tail = void 0
+        hh.next = void 0, hh.tail = void 0
       }
-      tryEncodeTypeId(kk, ek, Ck, Xk) {
-        const Sk = this.context.getTypeId(ek),
-          Tk = this.context.getTypeId(Ck);
-        void 0 !== Tk ? Sk !== Tk && (kk[Xk.offset++] = 213, Ce.number(kk, Tk, Xk)) : console.warn(`@colyseus/schema WARNING: Class "${Ck.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(hh, bh, Bh, xh) {
+        const Vh = this.context.getTypeId(bh),
+          kh = this.context.getTypeId(Bh);
+        void 0 !== kh ? Vh !== kh && (hh[xh.offset++] = 213, bb.number(hh, kh, xh)) : console.warn(`@colyseus/schema WARNING: Class "${Bh.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6579,28 +6579,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const kk = this.root;
-        if (0 === kk.streamTrees.size) return !1;
-        const ek = 0 === kk.activeViews.size;
-        for (const Ck of kk.streamTrees)
-          if (ek ? be(Ck) : qe(Ck, kk)) return !0;
+        const hh = this.root;
+        if (0 === hh.streamTrees.size) return !1;
+        const bh = 0 === hh.activeViews.size;
+        for (const Bh of hh.streamTrees)
+          if (bh ? Jb(Bh) : Ib(Bh, hh)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class HX extends Error {
-      constructor(kk) {
-        super(kk), this.name = "DecodingWarning"
+    class Gx extends Error {
+      constructor(hh) {
+        super(hh), this.name = "DecodingWarning"
       }
     }
-    const vX = {
+    const yx = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class mX {
+    class Px {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6609,1181 +6609,1181 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(kk, ek) {
-        let Ck = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(kk, ek), void 0 === ek[ik] ? (vX.value = kk, Object.defineProperty(ek, ik, vX)) : ek[ik] !== kk && (ek[ik] = kk), Ck && (this.refCount[kk] = (this.refCount[kk] || 0) + 1), this.deletedRefs.has(kk) && this.deletedRefs.delete(kk)
+      addRef(hh, bh) {
+        let Bh = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(hh, bh), void 0 === bh[vh] ? (yx.value = hh, Object.defineProperty(bh, vh, yx)) : bh[vh] !== hh && (bh[vh] = hh), Bh && (this.refCount[hh] = (this.refCount[hh] || 0) + 1), this.deletedRefs.has(hh) && this.deletedRefs.delete(hh)
       }
-      removeRef(kk) {
-        const ek = this.refCount[kk];
-        if (void 0 !== ek)
-          if (0 !== ek)(this.refCount[kk] = ek - 1) <= 0 && this.deletedRefs.add(kk);
+      removeRef(hh) {
+        const bh = this.refCount[hh];
+        if (void 0 !== bh)
+          if (0 !== bh)(this.refCount[hh] = bh - 1) <= 0 && this.deletedRefs.add(hh);
           else try {
-            const ek = this.refs.get(kk);
-            throw new HX(`trying to remove refId '${kk}' with 0 refCount (${ek.constructor.name}: ${JSON.stringify(ek)})`)
-          } catch (TS) {
-            console.warn(TS)
+            const bh = this.refs.get(hh);
+            throw new Gx(`trying to remove refId '${hh}' with 0 refCount (${bh.constructor.name}: ${JSON.stringify(bh)})`)
+          } catch (kV) {
+            console.warn(kV)
           } else try {
-            throw new HX("trying to remove refId that doesn't exist: " + kk)
-          } catch (TS) {
-            console.warn(TS)
+            throw new Gx("trying to remove refId that doesn't exist: " + hh)
+          } catch (kV) {
+            console.warn(kV)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((kk => {
-          if (this.refCount[kk] > 0) return;
-          const ek = this.refs.get(kk),
-            Ck = ek.constructor[Symbol.metadata];
-          if (null != Ck)
-            for (const Xk in Ck) {
-              const kk = ek[Ck[Xk].name];
-              if ("object" === typeof kk && kk) {
-                const ek = kk[ik];
-                void 0 === ek || this.deletedRefs.has(ek) || this.removeRef(ek)
+        this.deletedRefs.forEach((hh => {
+          if (this.refCount[hh] > 0) return;
+          const bh = this.refs.get(hh),
+            Bh = bh.constructor[Symbol.metadata];
+          if (null != Bh)
+            for (const xh in Bh) {
+              const hh = bh[Bh[xh].name];
+              if ("object" === typeof hh && hh) {
+                const bh = hh[vh];
+                void 0 === bh || this.deletedRefs.has(bh) || this.removeRef(bh)
               }
-            } else "function" === typeof ek[Pk] && Array.from(ek.values()).forEach((kk => {
-              const ek = kk[ik];
-              void 0 === ek || this.deletedRefs.has(ek) || this.removeRef(ek)
+            } else "function" === typeof bh[fh] && Array.from(bh.values()).forEach((hh => {
+              const bh = hh[vh];
+              void 0 === bh || this.deletedRefs.has(bh) || this.removeRef(bh)
             }));
-          this.refs.delete(kk), delete this.refCount[kk], delete this.callbacks[kk]
+          this.refs.delete(hh), delete this.refCount[hh], delete this.callbacks[hh]
         })), this.deletedRefs.clear()
       }
-      addCallback(kk, ek, Ck) {
-        if (void 0 === kk) {
-          const kk = "number" === typeof ek ? Sk[ek] : ek;
-          throw new Error(`Can't addCallback on '${kk}' (refId is undefined)`)
+      addCallback(hh, bh, Bh) {
+        if (void 0 === hh) {
+          const hh = "number" === typeof bh ? Vh[bh] : bh;
+          throw new Error(`Can't addCallback on '${hh}' (refId is undefined)`)
         }
-        return this.callbacks[kk] || (this.callbacks[kk] = {}), this.callbacks[kk][ek] || (this.callbacks[kk][ek] = []), this.callbacks[kk][ek].push(Ck), () => this.removeCallback(kk, ek, Ck)
+        return this.callbacks[hh] || (this.callbacks[hh] = {}), this.callbacks[hh][bh] || (this.callbacks[hh][bh] = []), this.callbacks[hh][bh].push(Bh), () => this.removeCallback(hh, bh, Bh)
       }
-      removeCallback(kk, ek, Ck) {
-        const Xk = this.callbacks?.[kk]?.[ek]?.indexOf(Ck);
-        void 0 !== Xk && -1 !== Xk && rX(this.callbacks[kk][ek], Xk)
+      removeCallback(hh, bh, Bh) {
+        const xh = this.callbacks?.[hh]?.[bh]?.indexOf(Bh);
+        void 0 !== xh && -1 !== xh && Sx(this.callbacks[hh][bh], xh)
       }
     }
-    class OX {
+    class rx {
       context;
       state;
       root;
       currentRefId = 0;
-      yE;
+      Yq;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(kk, ek) {
-        this.setState(kk), this.context = ek || new se(kk.constructor)
+      constructor(hh, bh) {
+        this.setState(hh), this.context = bh || new cb(hh.constructor)
       }
-      setState(kk) {
-        this.state = kk, this.root = new mX, this.root.addRef(0, kk)
+      setState(hh) {
+        this.state = hh, this.root = new Px, this.root.addRef(0, hh)
       }
-      decode(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          Ck = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const Sk = void 0 !== this.yE ? [] : null,
-          Tk = this.root,
-          wk = kk.byteLength;
-        let ik = Ck.constructor[Yk];
-        for (this.currentRefId = 0; ek.offset < wk;) {
-          if (kk[ek.offset] == Xk) {
-            ek.offset++, Ck[yk]?.();
-            const Xk = Ae.number(kk, ek),
-              Sk = Tk.refs.get(Xk);
-            Sk ? (Ck = Sk, ik = Ck.constructor[Yk], this.currentRefId = Xk) : (console.error(`"refId" not found: ${Xk}`, {
-              previousRef: Ck,
+          Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const Vh = void 0 !== this.Yq ? [] : null,
+          kh = this.root,
+          Oh = hh.byteLength;
+        let vh = Bh.constructor[nh];
+        for (this.currentRefId = 0; bh.offset < Oh;) {
+          if (hh[bh.offset] == xh) {
+            bh.offset++, Bh[wh]?.();
+            const xh = mb.number(hh, bh),
+              Vh = kh.refs.get(xh);
+            Vh ? (Bh = Vh, vh = Bh.constructor[nh], this.currentRefId = xh) : (console.error(`"refId" not found: ${xh}`, {
+              previousRef: Bh,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(kk, ek, wk));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(hh, bh, Oh));
             continue
-          } - 1 !== ik(this, kk, ek, Ck, Sk) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(kk, ek, wk))
+          } - 1 !== vh(this, hh, bh, Bh, Vh) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(hh, bh, Oh))
         }
-        return Ck[yk]?.(), null !== this.resyncVisited && function(kk, ek) {
-          kk.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : sC(kk, kk.state, new Set, ek)
-        }(this, Sk), null !== Sk && this.yE?.(Sk), Tk.garbageCollectDeletedRefs(), Sk
+        return Bh[wh]?.(), null !== this.resyncVisited && function(hh, bh) {
+          hh.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : cB(hh, hh.state, new Set, bh)
+        }(this, Vh), null !== Vh && this.Yq?.(Vh), kh.garbageCollectDeletedRefs(), Vh
       }
-      decodeResync(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(kk, ek)
+          return this.decode(hh, bh)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(kk, ek, Ck) {
+      skipCurrentStructure(hh, bh, Bh) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const Sk = {
-          offset: ek.offset
+        const Vh = {
+          offset: bh.offset
         };
-        for (; ek.offset < Ck && (kk[ek.offset] !== Xk || (Sk.offset = ek.offset + 1, !this.root.refs.has(Ae.number(kk, Sk))));) ek.offset++
+        for (; bh.offset < Bh && (hh[bh.offset] !== xh || (Vh.offset = bh.offset + 1, !this.root.refs.has(mb.number(hh, Vh))));) bh.offset++
       }
-      getInstanceType(kk, ek, Ck) {
-        let Xk;
-        if (213 === kk[ek.offset]) {
-          ek.offset++;
-          const Ck = Ae.number(kk, ek);
-          Xk = this.context.get(Ck)
+      getInstanceType(hh, bh, Bh) {
+        let xh;
+        if (213 === hh[bh.offset]) {
+          bh.offset++;
+          const Bh = mb.number(hh, bh);
+          xh = this.context.get(Bh)
         }
-        return Xk || Ck
+        return xh || Bh
       }
-      createInstanceOfType(kk) {
-        return kk.initializeForDecoder()
+      createInstanceOfType(hh) {
+        return hh.initializeForDecoder()
       }
-      removeChildRefs(kk, ek) {
-        const Ck = "string" !== typeof kk[Pk],
-          Xk = kk[ik];
-        kk.forEach(((Tk, wk) => {
-          ek?.push({
-            ref: kk,
-            refId: Xk,
-            op: Sk.DELETE,
-            field: wk,
+      removeChildRefs(hh, bh) {
+        const Bh = "string" !== typeof hh[fh],
+          xh = hh[vh];
+        hh.forEach(((kh, Oh) => {
+          bh?.push({
+            ref: hh,
+            refId: xh,
+            op: Vh.DELETE,
+            field: Oh,
             value: void 0,
-            previousValue: Tk
-          }), Ck && this.root.removeRef(Tk[ik])
+            previousValue: kh
+          }), Bh && this.root.removeRef(kh[vh])
         }))
       }
     }
-    const gX = fX({
-        min: KX.float64(),
-        max: KX.float64(),
-        bits: KX.uint8(),
-        mode: KX.uint8()
+    const Ux = Lx({
+        min: Tx.float64(),
+        max: Tx.float64(),
+        bits: Tx.uint8(),
+        mode: Tx.uint8()
       }, "QuantizedDescriptor"),
-      NX = fX({
-        name: KX.string(),
-        type: KX.string(),
-        referencedType: KX.number(),
-        childPrimitive: KX.string(),
-        quantized: KX.ref(gX).optional()
+      Ax = Lx({
+        name: Tx.string(),
+        type: Tx.string(),
+        referencedType: Tx.number(),
+        childPrimitive: Tx.string(),
+        quantized: Tx.ref(Ux).optional()
       }, "ReflectionField"),
-      BX = fX({
-        id: KX.number(),
-        extendsId: KX.number(),
-        fields: KX.array(NX)
+      Mx = Lx({
+        id: Tx.number(),
+        extendsId: Tx.number(),
+        fields: Tx.array(Ax)
       }, "ReflectionType"),
-      FX = fX({
-        types: KX.array(BX),
-        rootType: KX.number()
+      Ex = Lx({
+        types: Tx.array(Mx),
+        rootType: Tx.number()
       }, "Reflection");
 
-    function kS(kk) {
-      const ek = kk.root,
-        Ck = ek.callbacks,
-        Xk = new WeakMap;
-      let Tk;
+    function ux(hh) {
+      const bh = hh.root,
+        Bh = bh.callbacks,
+        xh = new WeakMap;
+      let kh;
 
-      function wk(kk, Ck) {
-        let Vk = Ck.instance?.constructor[Symbol.metadata] || kk,
-          Yk = Ck.instance && "function" === typeof Ck.instance.forEach || kk && !aX.is(kk);
-        if (Vk && !Yk) {
-          const kk = function(kk, Sk, wk, Gk) {
-            return Gk && void 0 !== Ck.instance[Sk] && !Xk.has(Tk) && wk(Ck.instance[Sk], void 0), ek.addCallback(kk[ik], Sk, wk)
+      function Oh(hh, Bh) {
+        let Rh = Bh.instance?.constructor[Symbol.metadata] || hh,
+          nh = Bh.instance && "function" === typeof Bh.instance.forEach || hh && !dx.is(hh);
+        if (Rh && !nh) {
+          const hh = function(hh, Vh, Oh, Zh) {
+            return Zh && void 0 !== Bh.instance[Vh] && !xh.has(kh) && Oh(Bh.instance[Vh], void 0), bh.addCallback(hh[vh], Vh, Oh)
           };
           return new Proxy({
-            listen: function(ek, Sk) {
-              let wk = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (Ck.instance) return kk(Ck.instance, ek, Sk, wk);
+            listen: function(bh, Vh) {
+              let Oh = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (Bh.instance) return hh(Bh.instance, bh, Vh, Oh);
               {
-                let ik = () => {};
-                return Ck.onInstanceAvailable(((Ck, Gk) => {
-                  ik = kk(Ck, ek, Sk, wk && Gk && !Xk.has(Tk))
-                })), () => ik()
+                let vh = () => {};
+                return Bh.onInstanceAvailable(((Bh, Zh) => {
+                  vh = hh(Bh, bh, Vh, Oh && Zh && !xh.has(kh))
+                })), () => vh()
               }
             },
-            onChange: function(kk) {
-              return ek.addCallback(Ck.instance[ik], Sk.REPLACE, kk)
+            onChange: function(hh) {
+              return bh.addCallback(Bh.instance[vh], Vh.REPLACE, hh)
             },
-            bindTo: function(kk, Xk) {
-              return Xk || (Xk = Object.keys(Vk).map((kk => Vk[kk].name))), ek.addCallback(Ck.instance[ik], Sk.REPLACE, (() => {
-                Xk.forEach((ek => kk[ek] = Ck.instance[ek]))
+            bindTo: function(hh, xh) {
+              return xh || (xh = Object.keys(Rh).map((hh => Rh[hh].name))), bh.addCallback(Bh.instance[vh], Vh.REPLACE, (() => {
+                xh.forEach((bh => hh[bh] = Bh.instance[bh]))
               }))
             }
           }, {
-            get(kk, ek) {
-              const Xk = Vk[Vk[ek]];
-              if (Xk) {
-                const kk = Ck.instance?.[ek],
-                  Sk = Xk => {
-                    const Sk = Gk(Ck.instance).listen(ek, ((kk, ek) => {
-                      Xk(kk, !1), Sk?.()
+            get(hh, bh) {
+              const xh = Rh[Rh[bh]];
+              if (xh) {
+                const hh = Bh.instance?.[bh],
+                  Vh = xh => {
+                    const Vh = Zh(Bh.instance).listen(bh, ((hh, bh) => {
+                      xh(hh, !1), Vh?.()
                     }), !1);
-                    void 0 !== kk?.[ik] && Xk(kk, !0)
+                    void 0 !== hh?.[vh] && xh(hh, !0)
                   };
-                return wk(Xk.type, {
-                  instance: void 0 !== kk?.[ik] && kk,
-                  parentInstance: Ck.instance,
-                  onInstanceAvailable: Sk
+                return Oh(xh.type, {
+                  instance: void 0 !== hh?.[vh] && hh,
+                  parentInstance: Bh.instance,
+                  onInstanceAvailable: Vh
                 })
               }
-              return kk[ek]
+              return hh[bh]
             },
-            has: (kk, ek) => void 0 !== Vk[ek],
-            set(kk, ek, Ck) {
+            has: (hh, bh) => void 0 !== Rh[bh],
+            set(hh, bh, Bh) {
               throw new Error("not allowed")
             },
-            deleteProperty(kk, ek) {
+            deleteProperty(hh, bh) {
               throw new Error("not allowed")
             }
           })
         } {
-          const kk = function(kk, Ck, wk) {
-              return wk && kk.forEach(((kk, ek) => Ck(kk, ek))), ek.addCallback(kk[ik], Sk.ADD, ((kk, ek) => {
-                Xk.set(Ck, !0), Tk = Ck, Ck(kk, ek), Xk.delete(Ck), Tk = void 0
+          const hh = function(hh, Bh, Oh) {
+              return Oh && hh.forEach(((hh, bh) => Bh(hh, bh))), bh.addCallback(hh[vh], Vh.ADD, ((hh, bh) => {
+                xh.set(Bh, !0), kh = Bh, Bh(hh, bh), xh.delete(Bh), kh = void 0
               }))
             },
-            wk = function(kk, Ck) {
-              return ek.addCallback(kk[ik], Sk.DELETE, Ck)
+            Oh = function(hh, Bh) {
+              return bh.addCallback(hh[vh], Vh.DELETE, Bh)
             },
-            Gk = function(kk, Ck) {
-              return ek.addCallback(kk[ik], Sk.REPLACE, Ck)
+            Zh = function(hh, Bh) {
+              return bh.addCallback(hh[vh], Vh.REPLACE, Bh)
             };
           return new Proxy({
-            YL: function(ek) {
-              let Sk = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (Ck.instance) return kk(Ck.instance, ek, Sk && !Xk.has(Tk));
-              if (Ck.onInstanceAvailable) {
-                let wk = () => {};
-                return Ck.onInstanceAvailable(((Ck, ik) => {
-                  wk = kk(Ck, ek, Sk && ik && !Xk.has(Tk))
-                })), () => wk()
+            kS: function(bh) {
+              let Vh = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (Bh.instance) return hh(Bh.instance, bh, Vh && !xh.has(kh));
+              if (Bh.onInstanceAvailable) {
+                let Oh = () => {};
+                return Bh.onInstanceAvailable(((Bh, vh) => {
+                  Oh = hh(Bh, bh, Vh && vh && !xh.has(kh))
+                })), () => Oh()
               }
             },
-            pD: function(kk) {
-              if (Ck.instance) return wk(Ck.instance, kk);
-              if (Ck.onInstanceAvailable) {
-                let ek = () => {};
-                return Ck.onInstanceAvailable((Ck => {
-                  ek = wk(Ck, kk)
-                })), () => ek()
+            JN: function(hh) {
+              if (Bh.instance) return Oh(Bh.instance, hh);
+              if (Bh.onInstanceAvailable) {
+                let bh = () => {};
+                return Bh.onInstanceAvailable((Bh => {
+                  bh = Oh(Bh, hh)
+                })), () => bh()
               }
             },
-            onChange: function(kk) {
-              if (Ck.instance) return Gk(Ck.instance, kk);
-              if (Ck.onInstanceAvailable) {
-                let ek = () => {};
-                return Ck.onInstanceAvailable((Ck => {
-                  ek = Gk(Ck, kk)
-                })), () => ek()
+            onChange: function(hh) {
+              if (Bh.instance) return Zh(Bh.instance, hh);
+              if (Bh.onInstanceAvailable) {
+                let bh = () => {};
+                return Bh.onInstanceAvailable((Bh => {
+                  bh = Zh(Bh, hh)
+                })), () => bh()
               }
             }
           }, {
-            get(kk, ek) {
-              if (!kk[ek]) throw new Error(`Can't access '${ek}' through callback proxy. access the instance directly.`);
-              return kk[ek]
+            get(hh, bh) {
+              if (!hh[bh]) throw new Error(`Can't access '${bh}' through callback proxy. access the instance directly.`);
+              return hh[bh]
             },
-            has: (kk, ek) => void 0 !== kk[ek],
-            set(kk, ek, Ck) {
+            has: (hh, bh) => void 0 !== hh[bh],
+            set(hh, bh, Bh) {
               throw new Error("not allowed")
             },
-            deleteProperty(kk, ek) {
+            deleteProperty(hh, bh) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function Gk(kk) {
-        return wk(void 0, {
-          instance: kk
+      function Zh(hh) {
+        return Oh(void 0, {
+          instance: hh
         })
       }
-      return kk.yE = function(kk) {
-        const ek = new Set;
-        for (let Xk = 0, Tk = kk.length; Xk < Tk; Xk++) {
-          const Tk = kk[Xk],
-            wk = Tk.refId,
-            Gk = Tk.ref,
-            Vk = Ck[wk];
-          if (Vk) {
-            if ((Tk.op & Sk.DELETE) === Sk.DELETE && aX.isSchema(Tk.previousValue)) {
-              const kk = Ck[Tk.previousValue[ik]]?.[Sk.DELETE];
-              for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek]()
+      return hh.Yq = function(hh) {
+        const bh = new Set;
+        for (let xh = 0, kh = hh.length; xh < kh; xh++) {
+          const kh = hh[xh],
+            Oh = kh.refId,
+            Zh = kh.ref,
+            Rh = Bh[Oh];
+          if (Rh) {
+            if ((kh.op & Vh.DELETE) === Vh.DELETE && dx.isSchema(kh.previousValue)) {
+              const hh = Bh[kh.previousValue[vh]]?.[Vh.DELETE];
+              for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh]()
             }
-            if (aX.isSchema(Gk)) {
-              if (!ek.has(wk)) {
-                const kk = Vk?.[Sk.REPLACE];
-                for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek]()
+            if (dx.isSchema(Zh)) {
+              if (!bh.has(Oh)) {
+                const hh = Rh?.[Vh.REPLACE];
+                for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh]()
               }
-              if (Vk.hasOwnProperty(Tk.field)) {
-                const kk = Vk[Tk.field];
-                for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek](Tk.value, Tk.previousValue)
+              if (Rh.hasOwnProperty(kh.field)) {
+                const hh = Rh[kh.field];
+                for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh](kh.value, kh.previousValue)
               }
             } else {
-              if ((Tk.op & Sk.DELETE) === Sk.DELETE) {
-                if (void 0 !== Tk.previousValue) {
-                  const kk = Vk[Sk.DELETE];
-                  for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek](Tk.previousValue, Tk.dynamicIndex ?? Tk.field)
+              if ((kh.op & Vh.DELETE) === Vh.DELETE) {
+                if (void 0 !== kh.previousValue) {
+                  const hh = Rh[Vh.DELETE];
+                  for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh](kh.previousValue, kh.dynamicIndex ?? kh.field)
                 }
-                if ((Tk.op & Sk.ADD) === Sk.ADD) {
-                  const kk = Vk[Sk.ADD];
-                  for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek](Tk.value, Tk.dynamicIndex ?? Tk.field)
+                if ((kh.op & Vh.ADD) === Vh.ADD) {
+                  const hh = Rh[Vh.ADD];
+                  for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh](kh.value, kh.dynamicIndex ?? kh.field)
                 }
-              } else if ((Tk.op & Sk.ADD) === Sk.ADD && Tk.previousValue !== Tk.value) {
-                const kk = Vk[Sk.ADD];
-                for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek](Tk.value, Tk.dynamicIndex ?? Tk.field)
+              } else if ((kh.op & Vh.ADD) === Vh.ADD && kh.previousValue !== kh.value) {
+                const hh = Rh[Vh.ADD];
+                for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh](kh.value, kh.dynamicIndex ?? kh.field)
               }
-              if (Tk.value !== Tk.previousValue && (void 0 !== Tk.value || void 0 !== Tk.previousValue)) {
-                const kk = Vk[Sk.REPLACE];
-                for (let ek = kk?.length - 1; ek >= 0; ek--) kk[ek](Tk.value, Tk.dynamicIndex ?? Tk.field)
+              if (kh.value !== kh.previousValue && (void 0 !== kh.value || void 0 !== kh.previousValue)) {
+                const hh = Rh[Vh.REPLACE];
+                for (let bh = hh?.length - 1; bh >= 0; bh--) hh[bh](kh.value, kh.dynamicIndex ?? kh.field)
               }
             }
-            ek.add(wk)
+            bh.add(Oh)
           }
         }
-      }, Gk
+      }, Zh
     }
 
-    function eS(kk, ek) {
-      kk.yE = ek
+    function hV(hh, bh) {
+      hh.Yq = bh
     }
-    FX.encode = function(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    Ex.encode = function(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const Ck = kk.context,
-        Xk = new FX,
-        Sk = new WX(Xk),
-        Tk = Ck.schemas.get(kk.state.constructor);
-      Tk > 0 && (Xk.rootType = Tk);
-      const wk = new Set,
-        ik = {},
-        Gk = kk => {
-          if (void 0 === kk.extendsId || wk.has(kk.extendsId)) {
-            wk.add(kk.id), Xk.types.push(kk);
-            const ek = ik[kk.id];
-            void 0 !== ek && (delete ik[kk.id], ek.forEach((kk => Gk(kk))))
-          } else void 0 === ik[kk.extendsId] && (ik[kk.extendsId] = []), ik[kk.extendsId].push(kk)
+      const Bh = hh.context,
+        xh = new Ex,
+        Vh = new ex(xh),
+        kh = Bh.schemas.get(hh.state.constructor);
+      kh > 0 && (xh.rootType = kh);
+      const Oh = new Set,
+        vh = {},
+        Zh = hh => {
+          if (void 0 === hh.extendsId || Oh.has(hh.extendsId)) {
+            Oh.add(hh.id), xh.types.push(hh);
+            const bh = vh[hh.id];
+            void 0 !== bh && (delete vh[hh.id], bh.forEach((hh => Zh(hh))))
+          } else void 0 === vh[hh.extendsId] && (vh[hh.extendsId] = []), vh[hh.extendsId].push(hh)
         };
-      Ck.schemas.forEach(((kk, ek) => {
-        const Xk = new BX;
-        Xk.id = Number(kk);
-        const Sk = Object.getPrototypeOf(ek);
-        Sk !== aX && (Xk.extendsId = Ck.schemas.get(Sk));
-        const Tk = ek[Symbol.metadata];
-        if (Tk !== Sk[Symbol.metadata]) {
-          const kk = Tk[fk] ?? -1;
-          for (let ek = 0; ek <= kk; ek++) {
-            const kk = Tk[ek];
-            if (void 0 === kk) continue;
-            const Sk = kk.name;
-            if (!Object.prototype.hasOwnProperty.call(Tk, Sk)) continue;
-            const wk = new NX;
-            let ik;
-            if (wk.name = Sk, "string" === typeof kk.type) ik = kk.type;
-            else if (ze(kk.type)) {
-              const ek = kk.type.quantized;
-              ik = "quantized";
-              const Ck = new gX;
-              Ck.min = ek.min, Ck.max = ek.max, Ck.bits = ek.bits, Ck.mode = ek.wrap ? 1 : 0, wk.quantized = Ck
+      Bh.schemas.forEach(((hh, bh) => {
+        const xh = new Mx;
+        xh.id = Number(hh);
+        const Vh = Object.getPrototypeOf(bh);
+        Vh !== dx && (xh.extendsId = Bh.schemas.get(Vh));
+        const kh = bh[Symbol.metadata];
+        if (kh !== Vh[Symbol.metadata]) {
+          const hh = kh[Lh] ?? -1;
+          for (let bh = 0; bh <= hh; bh++) {
+            const hh = kh[bh];
+            if (void 0 === hh) continue;
+            const Vh = hh.name;
+            if (!Object.prototype.hasOwnProperty.call(kh, Vh)) continue;
+            const Oh = new Ax;
+            let vh;
+            if (Oh.name = Vh, "string" === typeof hh.type) vh = hh.type;
+            else if (Fb(hh.type)) {
+              const bh = hh.type.quantized;
+              vh = "quantized";
+              const Bh = new Ux;
+              Bh.min = bh.min, Bh.max = bh.max, Bh.bits = bh.bits, Bh.mode = bh.wrap ? 1 : 0, Oh.quantized = Bh
             } else {
-              let ek;
-              aX.is(kk.type) ? (ik = "ref", ek = kk.type) : (ik = Object.keys(kk.type)[0], "string" === typeof kk.type[ik] ? wk.childPrimitive = kk.type[ik] : ek = kk.type[ik]), wk.referencedType = ek ? Ck.getTypeId(ek) : -1
+              let bh;
+              dx.is(hh.type) ? (vh = "ref", bh = hh.type) : (vh = Object.keys(hh.type)[0], "string" === typeof hh.type[vh] ? Oh.childPrimitive = hh.type[vh] : bh = hh.type[vh]), Oh.referencedType = bh ? Bh.getTypeId(bh) : -1
             }
-            wk.type = ik, Xk.fields.push(wk)
+            Oh.type = vh, xh.fields.push(Oh)
           }
         }
-        Gk(Xk)
+        Zh(xh)
       }));
-      for (const Vk in ik) ik[Vk].forEach((kk => Xk.types.push(kk)));
-      return Sk.encodeAll(ek).slice(0, ek.offset)
-    }, FX.decode = function(kk, ek) {
-      const Ck = new FX;
-      new OX(Ck).decode(kk, ek);
-      const Xk = new se;
-      Ck.types.forEach((kk => {
-        const ek = Xk.get(kk.extendsId) ?? aX,
-          Ck = class extends ek {};
-        se.register(Ck), Xk.add(Ck, kk.id)
+      for (const Rh in vh) vh[Rh].forEach((hh => xh.types.push(hh)));
+      return Vh.encodeAll(bh).slice(0, bh.offset)
+    }, Ex.decode = function(hh, bh) {
+      const Bh = new Ex;
+      new rx(Bh).decode(hh, bh);
+      const xh = new cb;
+      Bh.types.forEach((hh => {
+        const bh = xh.get(hh.extendsId) ?? dx,
+          Bh = class extends bh {};
+        cb.register(Bh), xh.add(Bh, hh.id)
       }), {});
-      Ck.types.forEach((kk => {
-        const ek = Xk.get(kk.id),
-          Sk = Oe.initialize(ek),
-          Tk = [];
-        let wk = kk;
+      Bh.types.forEach((hh => {
+        const bh = xh.get(hh.id),
+          Vh = rb.initialize(bh),
+          kh = [];
+        let Oh = hh;
         do {
-          Tk.push(wk), wk = Ck.types.find((kk => kk.id === wk.extendsId))
-        } while (wk);
-        let ik = 0;
-        Tk.reverse().forEach((kk => {
-          ((kk, ek, Ck) => {
-            ek.fields.forEach(((ek, Sk) => {
-              const Tk = Ck + Sk;
-              if (void 0 !== ek.quantized) {
-                const Ck = ek.quantized;
-                Oe.addField(kk, Tk, ek.name, {
-                  quantized: Le({
-                    min: Ck.min,
-                    max: Ck.max,
-                    bits: Ck.bits,
-                    mode: 1 === Ck.mode ? "wrap" : "clamp"
+          kh.push(Oh), Oh = Bh.types.find((hh => hh.id === Oh.extendsId))
+        } while (Oh);
+        let vh = 0;
+        kh.reverse().forEach((hh => {
+          ((hh, bh, Bh) => {
+            bh.fields.forEach(((bh, Vh) => {
+              const kh = Bh + Vh;
+              if (void 0 !== bh.quantized) {
+                const Bh = bh.quantized;
+                rb.addField(hh, kh, bh.name, {
+                  quantized: gb({
+                    min: Bh.min,
+                    max: Bh.max,
+                    bits: Bh.bits,
+                    mode: 1 === Bh.mode ? "wrap" : "clamp"
                   })
                 })
-              } else if (void 0 !== ek.referencedType) {
-                const Ck = ek.type,
-                  Sk = Xk.get(ek.referencedType) ?? ek.childPrimitive;
-                "ref" === Ck ? Oe.addField(kk, Tk, ek.name, Sk) : Oe.addField(kk, Tk, ek.name, {
-                  [Ck]: Sk
+              } else if (void 0 !== bh.referencedType) {
+                const Bh = bh.type,
+                  Vh = xh.get(bh.referencedType) ?? bh.childPrimitive;
+                "ref" === Bh ? rb.addField(hh, kh, bh.name, Vh) : rb.addField(hh, kh, bh.name, {
+                  [Bh]: Vh
                 })
-              } else Oe.addField(kk, Tk, ek.name, ek.type)
+              } else rb.addField(hh, kh, bh.name, bh.type)
             }))
-          })(Sk, kk, ik), ik += kk.fields.length
+          })(Vh, hh, vh), vh += hh.fields.length
         }))
       }));
-      const Sk = new(Xk.get(Ck.rootType || 0));
-      return new OX(Sk, Xk)
-    }, FX.makeEncodable = function(kk) {
-      const ek = kk[Symbol.metadata];
-      if (!ek) return kk;
-      const Ck = ek[fk];
-      if (void 0 === Ck) return kk;
-      for (let Xk = 0; Xk <= Ck; Xk++) {
-        const Ck = ek[Xk];
-        Ck && Oe.defineField(kk, ek, Xk, Ck.name, Ck.type)
+      const Vh = new(xh.get(Bh.rootType || 0));
+      return new rx(Vh, xh)
+    }, Ex.makeEncodable = function(hh) {
+      const bh = hh[Symbol.metadata];
+      if (!bh) return hh;
+      const Bh = bh[Lh];
+      if (void 0 === Bh) return hh;
+      for (let xh = 0; xh <= Bh; xh++) {
+        const Bh = bh[xh];
+        Bh && rb.defineField(hh, bh, xh, Bh.name, Bh.type)
       }
-      return Object.prototype.hasOwnProperty.call(kk, pk) && delete kk[pk], kk
+      return Object.prototype.hasOwnProperty.call(hh, Yh) && delete hh[Yh], hh
     };
-    class CS {
-      Vd;
+    class bV {
+      WW;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(kk) {
-        this.Vd = kk, this.Vd.yE = this.yE.bind(this)
+      constructor(hh) {
+        this.WW = hh, this.WW.Yq = this.Yq.bind(this)
       }
       get callbacks() {
-        return this.Vd.root.callbacks
+        return this.WW.root.callbacks
       }
       get state() {
-        return this.Vd.state
+        return this.WW.state
       }
-      addCallback(kk, ek, Ck) {
-        return this.Vd.root.addCallback(kk, ek, Ck)
+      addCallback(hh, bh, Bh) {
+        return this.WW.root.addCallback(hh, bh, Bh)
       }
-      addCallbackOrWaitCollectionAvailable(kk, ek, Ck, Xk) {
-        let Tk = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          wk = () => {};
-        const Gk = () => wk(),
-          Vk = kk[ek];
-        if (Vk && void 0 !== Vk[ik]) return Tk = Tk && !1 === this.isTriggering, Ck === Sk.ADD && Tk && Vk.forEach(((kk, ek) => {
-          Xk(kk, ek)
-        })), this.addCallback(Vk[ik], Ck, Xk);
+      addCallbackOrWaitCollectionAvailable(hh, bh, Bh, xh) {
+        let kh = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Oh = () => {};
+        const Zh = () => Oh(),
+          Rh = hh[bh];
+        if (Rh && void 0 !== Rh[vh]) return kh = kh && !1 === this.isTriggering, Bh === Vh.ADD && kh && Rh.forEach(((hh, bh) => {
+          xh(hh, bh)
+        })), this.addCallback(Rh[vh], Bh, xh);
         {
-          let Sk;
-          return Sk = this.addCallback(kk[ik], ek, ((kk, ek) => {
-            null !== kk && void 0 !== kk && (Sk(), wk = this.addCallback(kk[ik], Ck, Xk))
-          })), wk = Sk, Gk
+          let Vh;
+          return Vh = this.addCallback(hh[vh], bh, ((hh, bh) => {
+            null !== hh && void 0 !== hh && (Vh(), Oh = this.addCallback(hh[vh], Bh, xh))
+          })), Oh = Vh, Zh
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(kk, ek, Ck) {
-        let Xk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        Xk = Xk && !1 === this.isTriggering;
-        const Sk = kk[ek];
-        return Xk && null !== Sk && void 0 !== Sk && Ck(Sk, void 0), this.addCallback(kk[ik], ek, Ck)
+      listenInstance(hh, bh, Bh) {
+        let xh = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        xh = xh && !1 === this.isTriggering;
+        const Vh = hh[bh];
+        return xh && null !== Vh && void 0 !== Vh && Bh(Vh, void 0), this.addCallback(hh[vh], bh, Bh)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const kk = arguments.length <= 0 ? void 0 : arguments[0],
-            ek = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(kk[ik], Sk.REPLACE, ek)
+          const hh = arguments.length <= 0 ? void 0 : arguments[0],
+            bh = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(hh[vh], Vh.REPLACE, bh)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Sk.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Sk.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Vh.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Vh.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      YL() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Sk.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Sk.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      kS() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Vh.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Vh.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      pD() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Sk.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Sk.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      JN() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Vh.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Vh.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(kk, ek, Ck) {
-        let Xk = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const Tk = kk.constructor[Symbol.metadata];
-        Ck || (Ck = Object.keys(Tk).filter((kk => !isNaN(Number(kk)))).map((kk => Tk[kk].name)));
-        const wk = () => {
-          for (const Xk of Ck) {
-            const Ck = kk[Xk];
-            void 0 !== Ck && (ek[Xk] = Ck)
+      bindTo(hh, bh, Bh) {
+        let xh = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const kh = hh.constructor[Symbol.metadata];
+        Bh || (Bh = Object.keys(kh).filter((hh => !isNaN(Number(hh)))).map((hh => kh[hh].name)));
+        const Oh = () => {
+          for (const xh of Bh) {
+            const Bh = hh[xh];
+            void 0 !== Bh && (bh[xh] = Bh)
           }
         };
-        return Xk && wk(), this.addCallback(kk[ik], Sk.REPLACE, wk)
+        return xh && Oh(), this.addCallback(hh[vh], Vh.REPLACE, Oh)
       }
-      yE(kk) {
+      Yq(hh) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let ek = 0, Ck = kk.length; ek < Ck; ek++) {
-          const Ck = kk[ek],
-            Xk = Ck.refId,
-            Tk = Ck.ref,
-            wk = this.callbacks[Xk];
-          if (wk) {
-            if ((Ck.op & Sk.DELETE) === Sk.DELETE && aX.isSchema(Ck.previousValue)) {
-              const kk = Ck.previousValue[ik],
-                ek = this.callbacks[kk]?.[Sk.DELETE];
-              if (ek)
-                for (let Ck = ek.length - 1; Ck >= 0; Ck--) try {
-                  ek[Ck]()
-                } catch (TS) {
-                  console.error(TS)
+        for (let bh = 0, Bh = hh.length; bh < Bh; bh++) {
+          const Bh = hh[bh],
+            xh = Bh.refId,
+            kh = Bh.ref,
+            Oh = this.callbacks[xh];
+          if (Oh) {
+            if ((Bh.op & Vh.DELETE) === Vh.DELETE && dx.isSchema(Bh.previousValue)) {
+              const hh = Bh.previousValue[vh],
+                bh = this.callbacks[hh]?.[Vh.DELETE];
+              if (bh)
+                for (let Bh = bh.length - 1; Bh >= 0; Bh--) try {
+                  bh[Bh]()
+                } catch (kV) {
+                  console.error(kV)
                 }
             }
-            if (aX.isSchema(Tk)) {
-              if (!this.uniqueRefIds.has(Xk)) {
-                const kk = wk[Sk.REPLACE];
-                if (kk)
-                  for (let ek = kk.length - 1; ek >= 0; ek--) try {
-                    kk[ek]()
-                  } catch (TS) {
-                    console.error(TS)
+            if (dx.isSchema(kh)) {
+              if (!this.uniqueRefIds.has(xh)) {
+                const hh = Oh[Vh.REPLACE];
+                if (hh)
+                  for (let bh = hh.length - 1; bh >= 0; bh--) try {
+                    hh[bh]()
+                  } catch (kV) {
+                    console.error(kV)
                   }
               }
-              const kk = wk[Ck.field];
-              if (kk)
-                for (let ek = kk.length - 1; ek >= 0; ek--) try {
-                  kk[ek](Ck.value, Ck.previousValue)
-                } catch (TS) {
-                  console.error(TS)
+              const hh = Oh[Bh.field];
+              if (hh)
+                for (let bh = hh.length - 1; bh >= 0; bh--) try {
+                  hh[bh](Bh.value, Bh.previousValue)
+                } catch (kV) {
+                  console.error(kV)
                 }
             } else {
-              const kk = Ck.dynamicIndex ?? Ck.field;
-              if ((Ck.op & Sk.DELETE) === Sk.DELETE) {
-                if (void 0 !== Ck.previousValue) {
-                  const ek = wk[Sk.DELETE];
-                  if (ek)
-                    for (let Xk = ek.length - 1; Xk >= 0; Xk--) try {
-                      ek[Xk](Ck.previousValue, kk)
-                    } catch (TS) {
-                      console.error(TS)
+              const hh = Bh.dynamicIndex ?? Bh.field;
+              if ((Bh.op & Vh.DELETE) === Vh.DELETE) {
+                if (void 0 !== Bh.previousValue) {
+                  const bh = Oh[Vh.DELETE];
+                  if (bh)
+                    for (let xh = bh.length - 1; xh >= 0; xh--) try {
+                      bh[xh](Bh.previousValue, hh)
+                    } catch (kV) {
+                      console.error(kV)
                     }
                 }
-                if ((Ck.op & Sk.ADD) === Sk.ADD) {
-                  const ek = wk[Sk.ADD];
-                  if (ek)
-                    for (let Xk = ek.length - 1; Xk >= 0; Xk--) try {
-                      ek[Xk](Ck.value, kk)
-                    } catch (TS) {
-                      console.error(TS)
+                if ((Bh.op & Vh.ADD) === Vh.ADD) {
+                  const bh = Oh[Vh.ADD];
+                  if (bh)
+                    for (let xh = bh.length - 1; xh >= 0; xh--) try {
+                      bh[xh](Bh.value, hh)
+                    } catch (kV) {
+                      console.error(kV)
                     }
                 }
-              } else if ((Ck.op & Sk.ADD) === Sk.ADD && Ck.previousValue !== Ck.value) {
-                const ek = wk[Sk.ADD];
-                if (ek)
-                  for (let Xk = ek.length - 1; Xk >= 0; Xk--) try {
-                    ek[Xk](Ck.value, kk)
-                  } catch (TS) {
-                    console.error(TS)
+              } else if ((Bh.op & Vh.ADD) === Vh.ADD && Bh.previousValue !== Bh.value) {
+                const bh = Oh[Vh.ADD];
+                if (bh)
+                  for (let xh = bh.length - 1; xh >= 0; xh--) try {
+                    bh[xh](Bh.value, hh)
+                  } catch (kV) {
+                    console.error(kV)
                   }
               }
-              if (Ck.value !== Ck.previousValue) {
-                const ek = wk[Sk.REPLACE];
-                if (ek)
-                  for (let Xk = ek.length - 1; Xk >= 0; Xk--) try {
-                    ek[Xk](kk, Ck.value)
-                  } catch (TS) {
-                    console.error(TS)
+              if (Bh.value !== Bh.previousValue) {
+                const bh = Oh[Vh.REPLACE];
+                if (bh)
+                  for (let xh = bh.length - 1; xh >= 0; xh--) try {
+                    bh[xh](hh, Bh.value)
+                  } catch (kV) {
+                    console.error(kV)
                   }
               }
             }
-            this.uniqueRefIds.add(Xk)
+            this.uniqueRefIds.add(xh)
           }
         }
         this.isTriggering = !1
       }
     }
-    const XS = {
-      get(kk) {
-        if (kk instanceof OX) return new CS(kk);
-        if ("Vd" in kk.KJ) return new CS(kk.KJ.Vd);
+    const BV = {
+      get(hh) {
+        if (hh instanceof rx) return new bV(hh);
+        if ("WW" in hh.aK) return new bV(hh.aK.WW);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(kk) {
-        if (kk instanceof OX) return kS(kk);
-        if ("Vd" in kk.KJ) return kS(kk.KJ.Vd);
+      getLegacy(hh) {
+        if (hh instanceof rx) return ux(hh);
+        if ("WW" in hh.aK) return ux(hh.aK.WW);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (kk, ek) => eS(kk, ek)
+      getRawChanges: (hh, bh) => hV(hh, bh)
     };
-    class SS {
+    class xV {
       _free = [];
       _factory;
       _maxSize;
-      constructor(kk) {
-        let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = kk, this._maxSize = ek.maxSize ?? 1 / 0;
-        const Ck = ek.preallocate ?? 0;
-        for (let Xk = 0; Xk < Ck; Xk++) this._free.push(kk())
+      constructor(hh) {
+        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = hh, this._maxSize = bh.maxSize ?? 1 / 0;
+        const Bh = bh.preallocate ?? 0;
+        for (let xh = 0; xh < Bh; xh++) this._free.push(hh())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(kk) {
-        aX.reset(kk), this._free.length < this._maxSize && this._free.push(kk)
+      release(hh) {
+        dx.reset(hh), this._free.length < this._maxSize && this._free.push(hh)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function oS(kk) {
-      return new SS((() => new kk), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function VV(hh) {
+      return new xV((() => new hh), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    Re("map", {
-      constructor: oX
-    }), Re("array", {
-      constructor: XX
-    }), Re("set", {
-      constructor: wX
-    }), Re("collection", {
-      constructor: TX
+    Cb("map", {
+      constructor: Vx
+    }), Cb("array", {
+      constructor: Bx
+    }), Cb("set", {
+      constructor: Ox
+    }), Cb("collection", {
+      constructor: kx
     })
   },
-  14156: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      __addDisposableResource: () => zk,
-      __assign: () => Tk,
-      __asyncDelegator: () => nk,
-      __asyncGenerator: () => pk,
-      __asyncValues: () => fk,
-      __await: () => lk,
-      __awaiter: () => Qk,
-      __classPrivateFieldGet: () => Mk,
-      __classPrivateFieldIn: () => Lk,
-      __classPrivateFieldSet: () => jk,
-      __createBinding: () => Pk,
-      __decorate: () => ik,
-      __disposeResources: () => Dk,
-      __esDecorate: () => Vk,
-      __exportStar: () => xk,
-      __extends: () => Sk,
-      __generator: () => Jk,
-      __importDefault: () => rk,
-      __importStar: () => bk,
-      __makeTemplateObject: () => Zk,
-      __metadata: () => Kk,
-      __param: () => Gk,
-      __propKey: () => dk,
-      __read: () => Ak,
-      __rest: () => wk,
-      __rewriteRelativeImportExtension: () => Ek,
-      __runInitializers: () => Yk,
-      __setFunctionName: () => uk,
-      __spread: () => yk,
-      __spreadArray: () => Rk,
-      __spreadArrays: () => Uk,
-      __values: () => ck,
-      default: () => sk
+  14001: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      __addDisposableResource: () => Fh,
+      __assign: () => kh,
+      __asyncDelegator: () => Qh,
+      __asyncGenerator: () => Yh,
+      __asyncValues: () => Lh,
+      __await: () => ih,
+      __awaiter: () => Hh,
+      __classPrivateFieldGet: () => ah,
+      __classPrivateFieldIn: () => gh,
+      __classPrivateFieldSet: () => Nh,
+      __createBinding: () => fh,
+      __decorate: () => vh,
+      __disposeResources: () => qh,
+      __esDecorate: () => Rh,
+      __exportStar: () => Xh,
+      __extends: () => Vh,
+      __generator: () => th,
+      __importDefault: () => Sh,
+      __importStar: () => Jh,
+      __makeTemplateObject: () => ph,
+      __metadata: () => Th,
+      __param: () => Zh,
+      __propKey: () => oh,
+      __read: () => mh,
+      __rest: () => Oh,
+      __rewriteRelativeImportExtension: () => zh,
+      __runInitializers: () => nh,
+      __setFunctionName: () => Wh,
+      __spread: () => wh,
+      __spreadArray: () => Ch,
+      __spreadArrays: () => lh,
+      __values: () => Kh,
+      default: () => ch
     });
-    var Xk = function(kk, ek) {
-      return Xk = Object.setPrototypeOf || {
+    var xh = function(hh, bh) {
+      return xh = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(kk, ek) {
-        kk.__proto__ = ek
-      } || function(kk, ek) {
-        for (var Ck in ek) Object.prototype.hasOwnProperty.call(ek, Ck) && (kk[Ck] = ek[Ck])
-      }, Xk(kk, ek)
+      instanceof Array && function(hh, bh) {
+        hh.__proto__ = bh
+      } || function(hh, bh) {
+        for (var Bh in bh) Object.prototype.hasOwnProperty.call(bh, Bh) && (hh[Bh] = bh[Bh])
+      }, xh(hh, bh)
     };
 
-    function Sk(kk, ek) {
-      if ("function" !== typeof ek && null !== ek) throw new TypeError("Class extends value " + String(ek) + " is not a constructor or null");
+    function Vh(hh, bh) {
+      if ("function" !== typeof bh && null !== bh) throw new TypeError("Class extends value " + String(bh) + " is not a constructor or null");
 
-      function Ck() {
-        this.constructor = kk
+      function Bh() {
+        this.constructor = hh
       }
-      Xk(kk, ek), kk.prototype = null === ek ? Object.create(ek) : (Ck.prototype = ek.prototype, new Ck)
+      xh(hh, bh), hh.prototype = null === bh ? Object.create(bh) : (Bh.prototype = bh.prototype, new Bh)
     }
-    var Tk = function() {
-      return Tk = Object.assign || function(kk) {
-        for (var ek, Ck = 1, Xk = arguments.length; Ck < Xk; Ck++)
-          for (var Sk in ek = arguments[Ck]) Object.prototype.hasOwnProperty.call(ek, Sk) && (kk[Sk] = ek[Sk]);
-        return kk
-      }, Tk.apply(this, arguments)
+    var kh = function() {
+      return kh = Object.assign || function(hh) {
+        for (var bh, Bh = 1, xh = arguments.length; Bh < xh; Bh++)
+          for (var Vh in bh = arguments[Bh]) Object.prototype.hasOwnProperty.call(bh, Vh) && (hh[Vh] = bh[Vh]);
+        return hh
+      }, kh.apply(this, arguments)
     };
 
-    function wk(kk, ek) {
-      var Ck = {};
-      for (var Xk in kk) Object.prototype.hasOwnProperty.call(kk, Xk) && ek.indexOf(Xk) < 0 && (Ck[Xk] = kk[Xk]);
-      if (null != kk && "function" === typeof Object.getOwnPropertySymbols) {
-        var Sk = 0;
-        for (Xk = Object.getOwnPropertySymbols(kk); Sk < Xk.length; Sk++) ek.indexOf(Xk[Sk]) < 0 && Object.prototype.propertyIsEnumerable.call(kk, Xk[Sk]) && (Ck[Xk[Sk]] = kk[Xk[Sk]])
+    function Oh(hh, bh) {
+      var Bh = {};
+      for (var xh in hh) Object.prototype.hasOwnProperty.call(hh, xh) && bh.indexOf(xh) < 0 && (Bh[xh] = hh[xh]);
+      if (null != hh && "function" === typeof Object.getOwnPropertySymbols) {
+        var Vh = 0;
+        for (xh = Object.getOwnPropertySymbols(hh); Vh < xh.length; Vh++) bh.indexOf(xh[Vh]) < 0 && Object.prototype.propertyIsEnumerable.call(hh, xh[Vh]) && (Bh[xh[Vh]] = hh[xh[Vh]])
       }
-      return Ck
+      return Bh
     }
 
-    function ik(kk, ek, Ck, Xk) {
-      var Sk, Tk = arguments.length,
-        wk = Tk < 3 ? ek : null === Xk ? Xk = Object.getOwnPropertyDescriptor(ek, Ck) : Xk;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) wk = Reflect.decorate(kk, ek, Ck, Xk);
+    function vh(hh, bh, Bh, xh) {
+      var Vh, kh = arguments.length,
+        Oh = kh < 3 ? bh : null === xh ? xh = Object.getOwnPropertyDescriptor(bh, Bh) : xh;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) Oh = Reflect.decorate(hh, bh, Bh, xh);
       else
-        for (var ik = kk.length - 1; ik >= 0; ik--)(Sk = kk[ik]) && (wk = (Tk < 3 ? Sk(wk) : Tk > 3 ? Sk(ek, Ck, wk) : Sk(ek, Ck)) || wk);
-      return Tk > 3 && wk && Object.defineProperty(ek, Ck, wk), wk
+        for (var vh = hh.length - 1; vh >= 0; vh--)(Vh = hh[vh]) && (Oh = (kh < 3 ? Vh(Oh) : kh > 3 ? Vh(bh, Bh, Oh) : Vh(bh, Bh)) || Oh);
+      return kh > 3 && Oh && Object.defineProperty(bh, Bh, Oh), Oh
     }
 
-    function Gk(kk, ek) {
-      return function(Ck, Xk) {
-        ek(Ck, Xk, kk)
+    function Zh(hh, bh) {
+      return function(Bh, xh) {
+        bh(Bh, xh, hh)
       }
     }
 
-    function Vk(kk, ek, Ck, Xk, Sk, Tk) {
-      function wk(kk) {
-        if (void 0 !== kk && "function" !== typeof kk) throw new TypeError("Function expected");
-        return kk
+    function Rh(hh, bh, Bh, xh, Vh, kh) {
+      function Oh(hh) {
+        if (void 0 !== hh && "function" !== typeof hh) throw new TypeError("Function expected");
+        return hh
       }
-      for (var ik, Gk = Xk.kind, Vk = "getter" === Gk ? "get" : "setter" === Gk ? "set" : "value", Yk = !ek && kk ? Xk.static ? kk : kk.prototype : null, dk = ek || (Yk ? Object.getOwnPropertyDescriptor(Yk, Xk.name) : {}), uk = !1, Kk = Ck.length - 1; Kk >= 0; Kk--) {
-        var Qk = {};
-        for (var Jk in Xk) Qk[Jk] = "access" === Jk ? {} : Xk[Jk];
-        for (var Jk in Xk.access) Qk.access[Jk] = Xk.access[Jk];
-        Qk.addInitializer = function(kk) {
-          if (uk) throw new TypeError("Cannot add initializers after decoration has completed");
-          Tk.push(wk(kk || null))
+      for (var vh, Zh = xh.kind, Rh = "getter" === Zh ? "get" : "setter" === Zh ? "set" : "value", nh = !bh && hh ? xh.static ? hh : hh.prototype : null, oh = bh || (nh ? Object.getOwnPropertyDescriptor(nh, xh.name) : {}), Wh = !1, Th = Bh.length - 1; Th >= 0; Th--) {
+        var Hh = {};
+        for (var th in xh) Hh[th] = "access" === th ? {} : xh[th];
+        for (var th in xh.access) Hh.access[th] = xh.access[th];
+        Hh.addInitializer = function(hh) {
+          if (Wh) throw new TypeError("Cannot add initializers after decoration has completed");
+          kh.push(Oh(hh || null))
         };
-        var Pk = (0, Ck[Kk])("accessor" === Gk ? {
-          get: dk.get,
-          set: dk.set
-        } : dk[Vk], Qk);
-        if ("accessor" === Gk) {
-          if (void 0 === Pk) continue;
-          if (null === Pk || "object" !== typeof Pk) throw new TypeError("Object expected");
-          (ik = wk(Pk.get)) && (dk.get = ik), (ik = wk(Pk.set)) && (dk.set = ik), (ik = wk(Pk.init)) && Sk.unshift(ik)
-        } else(ik = wk(Pk)) && ("field" === Gk ? Sk.unshift(ik) : dk[Vk] = ik)
+        var fh = (0, Bh[Th])("accessor" === Zh ? {
+          get: oh.get,
+          set: oh.set
+        } : oh[Rh], Hh);
+        if ("accessor" === Zh) {
+          if (void 0 === fh) continue;
+          if (null === fh || "object" !== typeof fh) throw new TypeError("Object expected");
+          (vh = Oh(fh.get)) && (oh.get = vh), (vh = Oh(fh.set)) && (oh.set = vh), (vh = Oh(fh.init)) && Vh.unshift(vh)
+        } else(vh = Oh(fh)) && ("field" === Zh ? Vh.unshift(vh) : oh[Rh] = vh)
       }
-      Yk && Object.defineProperty(Yk, Xk.name, dk), uk = !0
+      nh && Object.defineProperty(nh, xh.name, oh), Wh = !0
     }
 
-    function Yk(kk, ek, Ck) {
-      for (var Xk = arguments.length > 2, Sk = 0; Sk < ek.length; Sk++) Ck = Xk ? ek[Sk].call(kk, Ck) : ek[Sk].call(kk);
-      return Xk ? Ck : void 0
+    function nh(hh, bh, Bh) {
+      for (var xh = arguments.length > 2, Vh = 0; Vh < bh.length; Vh++) Bh = xh ? bh[Vh].call(hh, Bh) : bh[Vh].call(hh);
+      return xh ? Bh : void 0
     }
 
-    function dk(kk) {
-      return "symbol" === typeof kk ? kk : "".concat(kk)
+    function oh(hh) {
+      return "symbol" === typeof hh ? hh : "".concat(hh)
     }
 
-    function uk(kk, ek, Ck) {
-      return "symbol" === typeof ek && (ek = ek.description ? "[".concat(ek.description, "]") : ""), Object.defineProperty(kk, "name", {
+    function Wh(hh, bh, Bh) {
+      return "symbol" === typeof bh && (bh = bh.description ? "[".concat(bh.description, "]") : ""), Object.defineProperty(hh, "name", {
         configurable: !0,
-        value: Ck ? "".concat(Ck, " ", ek) : ek
+        value: Bh ? "".concat(Bh, " ", bh) : bh
       })
     }
 
-    function Kk(kk, ek) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(kk, ek)
+    function Th(hh, bh) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(hh, bh)
     }
 
-    function Qk(kk, ek, Ck, Xk) {
-      return new(Ck || (Ck = Promise))((function(Sk, Tk) {
-        function wk(kk) {
+    function Hh(hh, bh, Bh, xh) {
+      return new(Bh || (Bh = Promise))((function(Vh, kh) {
+        function Oh(hh) {
           try {
-            Gk(Xk.next(kk))
-          } catch (ek) {
-            Tk(ek)
+            Zh(xh.next(hh))
+          } catch (bh) {
+            kh(bh)
           }
         }
 
-        function ik(kk) {
+        function vh(hh) {
           try {
-            Gk(Xk.throw(kk))
-          } catch (ek) {
-            Tk(ek)
+            Zh(xh.throw(hh))
+          } catch (bh) {
+            kh(bh)
           }
         }
 
-        function Gk(kk) {
-          var ek;
-          kk.done ? Sk(kk.value) : (ek = kk.value, ek instanceof Ck ? ek : new Ck((function(kk) {
-            kk(ek)
-          }))).then(wk, ik)
+        function Zh(hh) {
+          var bh;
+          hh.done ? Vh(hh.value) : (bh = hh.value, bh instanceof Bh ? bh : new Bh((function(hh) {
+            hh(bh)
+          }))).then(Oh, vh)
         }
-        Gk((Xk = Xk.apply(kk, ek || [])).next())
+        Zh((xh = xh.apply(hh, bh || [])).next())
       }))
     }
 
-    function Jk(kk, ek) {
-      var Ck, Xk, Sk, Tk = {
+    function th(hh, bh) {
+      var Bh, xh, Vh, kh = {
           label: 0,
           sent: function() {
-            if (1 & Sk[0]) throw Sk[1];
-            return Sk[1]
+            if (1 & Vh[0]) throw Vh[1];
+            return Vh[1]
           },
           trys: [],
           ops: []
         },
-        wk = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return wk.next = ik(0), wk.throw = ik(1), wk.return = ik(2), "function" === typeof Symbol && (wk[Symbol.iterator] = function() {
+        Oh = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return Oh.next = vh(0), Oh.throw = vh(1), Oh.return = vh(2), "function" === typeof Symbol && (Oh[Symbol.iterator] = function() {
         return this
-      }), wk;
+      }), Oh;
 
-      function ik(ik) {
-        return function(Gk) {
-          return function(ik) {
-            if (Ck) throw new TypeError("Generator is already executing.");
-            for (; wk && (wk = 0, ik[0] && (Tk = 0)), Tk;) try {
-              if (Ck = 1, Xk && (Sk = 2 & ik[0] ? Xk.return : ik[0] ? Xk.throw || ((Sk = Xk.return) && Sk.call(Xk), 0) : Xk.next) && !(Sk = Sk.call(Xk, ik[1])).done) return Sk;
-              switch (Xk = 0, Sk && (ik = [2 & ik[0], Sk.value]), ik[0]) {
+      function vh(vh) {
+        return function(Zh) {
+          return function(vh) {
+            if (Bh) throw new TypeError("Generator is already executing.");
+            for (; Oh && (Oh = 0, vh[0] && (kh = 0)), kh;) try {
+              if (Bh = 1, xh && (Vh = 2 & vh[0] ? xh.return : vh[0] ? xh.throw || ((Vh = xh.return) && Vh.call(xh), 0) : xh.next) && !(Vh = Vh.call(xh, vh[1])).done) return Vh;
+              switch (xh = 0, Vh && (vh = [2 & vh[0], Vh.value]), vh[0]) {
                 case 0:
                 case 1:
-                  Sk = ik;
+                  Vh = vh;
                   break;
                 case 4:
-                  return Tk.label++, {
-                    value: ik[1],
+                  return kh.label++, {
+                    value: vh[1],
                     done: !1
                   };
                 case 5:
-                  Tk.label++, Xk = ik[1], ik = [0];
+                  kh.label++, xh = vh[1], vh = [0];
                   continue;
                 case 7:
-                  ik = Tk.ops.pop(), Tk.trys.pop();
+                  vh = kh.ops.pop(), kh.trys.pop();
                   continue;
                 default:
-                  if (!(Sk = (Sk = Tk.trys).length > 0 && Sk[Sk.length - 1]) && (6 === ik[0] || 2 === ik[0])) {
-                    Tk = 0;
+                  if (!(Vh = (Vh = kh.trys).length > 0 && Vh[Vh.length - 1]) && (6 === vh[0] || 2 === vh[0])) {
+                    kh = 0;
                     continue
                   }
-                  if (3 === ik[0] && (!Sk || ik[1] > Sk[0] && ik[1] < Sk[3])) {
-                    Tk.label = ik[1];
+                  if (3 === vh[0] && (!Vh || vh[1] > Vh[0] && vh[1] < Vh[3])) {
+                    kh.label = vh[1];
                     break
                   }
-                  if (6 === ik[0] && Tk.label < Sk[1]) {
-                    Tk.label = Sk[1], Sk = ik;
+                  if (6 === vh[0] && kh.label < Vh[1]) {
+                    kh.label = Vh[1], Vh = vh;
                     break
                   }
-                  if (Sk && Tk.label < Sk[2]) {
-                    Tk.label = Sk[2], Tk.ops.push(ik);
+                  if (Vh && kh.label < Vh[2]) {
+                    kh.label = Vh[2], kh.ops.push(vh);
                     break
                   }
-                  Sk[2] && Tk.ops.pop(), Tk.trys.pop();
+                  Vh[2] && kh.ops.pop(), kh.trys.pop();
                   continue
               }
-              ik = ek.call(kk, Tk)
-            } catch (Gk) {
-              ik = [6, Gk], Xk = 0
+              vh = bh.call(hh, kh)
+            } catch (Zh) {
+              vh = [6, Zh], xh = 0
             } finally {
-              Ck = Sk = 0
+              Bh = Vh = 0
             }
-            if (5 & ik[0]) throw ik[1];
+            if (5 & vh[0]) throw vh[1];
             return {
-              value: ik[0] ? ik[1] : void 0,
+              value: vh[0] ? vh[1] : void 0,
               done: !0
             }
-          }([ik, Gk])
+          }([vh, Zh])
         }
       }
     }
-    var Pk = Object.create ? function(kk, ek, Ck, Xk) {
-      void 0 === Xk && (Xk = Ck);
-      var Sk = Object.getOwnPropertyDescriptor(ek, Ck);
-      Sk && !("get" in Sk ? !ek.__esModule : Sk.writable || Sk.configurable) || (Sk = {
+    var fh = Object.create ? function(hh, bh, Bh, xh) {
+      void 0 === xh && (xh = Bh);
+      var Vh = Object.getOwnPropertyDescriptor(bh, Bh);
+      Vh && !("get" in Vh ? !bh.__esModule : Vh.writable || Vh.configurable) || (Vh = {
         enumerable: !0,
         get: function() {
-          return ek[Ck]
+          return bh[Bh]
         }
-      }), Object.defineProperty(kk, Xk, Sk)
-    } : function(kk, ek, Ck, Xk) {
-      void 0 === Xk && (Xk = Ck), kk[Xk] = ek[Ck]
+      }), Object.defineProperty(hh, xh, Vh)
+    } : function(hh, bh, Bh, xh) {
+      void 0 === xh && (xh = Bh), hh[xh] = bh[Bh]
     };
 
-    function xk(kk, ek) {
-      for (var Ck in kk) "default" === Ck || Object.prototype.hasOwnProperty.call(ek, Ck) || Pk(ek, kk, Ck)
+    function Xh(hh, bh) {
+      for (var Bh in hh) "default" === Bh || Object.prototype.hasOwnProperty.call(bh, Bh) || fh(bh, hh, Bh)
     }
 
-    function ck(kk) {
-      var ek = "function" === typeof Symbol && Symbol.iterator,
-        Ck = ek && kk[ek],
-        Xk = 0;
-      if (Ck) return Ck.call(kk);
-      if (kk && "number" === typeof kk.length) return {
+    function Kh(hh) {
+      var bh = "function" === typeof Symbol && Symbol.iterator,
+        Bh = bh && hh[bh],
+        xh = 0;
+      if (Bh) return Bh.call(hh);
+      if (hh && "number" === typeof hh.length) return {
         next: function() {
-          return kk && Xk >= kk.length && (kk = void 0), {
-            value: kk && kk[Xk++],
-            done: !kk
+          return hh && xh >= hh.length && (hh = void 0), {
+            value: hh && hh[xh++],
+            done: !hh
           }
         }
       };
-      throw new TypeError(ek ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(bh ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function Ak(kk, ek) {
-      var Ck = "function" === typeof Symbol && kk[Symbol.iterator];
-      if (!Ck) return kk;
-      var Xk, Sk, Tk = Ck.call(kk),
-        wk = [];
+    function mh(hh, bh) {
+      var Bh = "function" === typeof Symbol && hh[Symbol.iterator];
+      if (!Bh) return hh;
+      var xh, Vh, kh = Bh.call(hh),
+        Oh = [];
       try {
         for (;
-          (void 0 === ek || ek-- > 0) && !(Xk = Tk.next()).done;) wk.push(Xk.value)
-      } catch (ik) {
-        Sk = {
-          error: ik
+          (void 0 === bh || bh-- > 0) && !(xh = kh.next()).done;) Oh.push(xh.value)
+      } catch (vh) {
+        Vh = {
+          error: vh
         }
       } finally {
         try {
-          Xk && !Xk.done && (Ck = Tk.return) && Ck.call(Tk)
+          xh && !xh.done && (Bh = kh.return) && Bh.call(kh)
         } finally {
-          if (Sk) throw Sk.error
+          if (Vh) throw Vh.error
         }
       }
-      return wk
+      return Oh
     }
 
-    function yk() {
-      for (var kk = [], ek = 0; ek < arguments.length; ek++) kk = kk.concat(Ak(arguments[ek]));
-      return kk
+    function wh() {
+      for (var hh = [], bh = 0; bh < arguments.length; bh++) hh = hh.concat(mh(arguments[bh]));
+      return hh
     }
 
-    function Uk() {
-      for (var kk = 0, ek = 0, Ck = arguments.length; ek < Ck; ek++) kk += arguments[ek].length;
-      var Xk = Array(kk),
-        Sk = 0;
-      for (ek = 0; ek < Ck; ek++)
-        for (var Tk = arguments[ek], wk = 0, ik = Tk.length; wk < ik; wk++, Sk++) Xk[Sk] = Tk[wk];
-      return Xk
+    function lh() {
+      for (var hh = 0, bh = 0, Bh = arguments.length; bh < Bh; bh++) hh += arguments[bh].length;
+      var xh = Array(hh),
+        Vh = 0;
+      for (bh = 0; bh < Bh; bh++)
+        for (var kh = arguments[bh], Oh = 0, vh = kh.length; Oh < vh; Oh++, Vh++) xh[Vh] = kh[Oh];
+      return xh
     }
 
-    function Rk(kk, ek, Ck) {
-      if (Ck || 2 === arguments.length)
-        for (var Xk, Sk = 0, Tk = ek.length; Sk < Tk; Sk++) !Xk && Sk in ek || (Xk || (Xk = Array.prototype.slice.call(ek, 0, Sk)), Xk[Sk] = ek[Sk]);
-      return kk.concat(Xk || Array.prototype.slice.call(ek))
+    function Ch(hh, bh, Bh) {
+      if (Bh || 2 === arguments.length)
+        for (var xh, Vh = 0, kh = bh.length; Vh < kh; Vh++) !xh && Vh in bh || (xh || (xh = Array.prototype.slice.call(bh, 0, Vh)), xh[Vh] = bh[Vh]);
+      return hh.concat(xh || Array.prototype.slice.call(bh))
     }
 
-    function lk(kk) {
-      return this instanceof lk ? (this.v = kk, this) : new lk(kk)
+    function ih(hh) {
+      return this instanceof ih ? (this.v = hh, this) : new ih(hh)
     }
 
-    function pk(kk, ek, Ck) {
+    function Yh(hh, bh, Bh) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var Xk, Sk = Ck.apply(kk, ek || []),
-        Tk = [];
-      return Xk = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), wk("next"), wk("throw"), wk("return", (function(kk) {
-        return function(ek) {
-          return Promise.resolve(ek).then(kk, Vk)
+      var xh, Vh = Bh.apply(hh, bh || []),
+        kh = [];
+      return xh = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), Oh("next"), Oh("throw"), Oh("return", (function(hh) {
+        return function(bh) {
+          return Promise.resolve(bh).then(hh, Rh)
         }
-      })), Xk[Symbol.asyncIterator] = function() {
+      })), xh[Symbol.asyncIterator] = function() {
         return this
-      }, Xk;
+      }, xh;
 
-      function wk(kk, ek) {
-        Sk[kk] && (Xk[kk] = function(ek) {
-          return new Promise((function(Ck, Xk) {
-            Tk.push([kk, ek, Ck, Xk]) > 1 || ik(kk, ek)
+      function Oh(hh, bh) {
+        Vh[hh] && (xh[hh] = function(bh) {
+          return new Promise((function(Bh, xh) {
+            kh.push([hh, bh, Bh, xh]) > 1 || vh(hh, bh)
           }))
-        }, ek && (Xk[kk] = ek(Xk[kk])))
+        }, bh && (xh[hh] = bh(xh[hh])))
       }
 
-      function ik(kk, ek) {
+      function vh(hh, bh) {
         try {
-          (Ck = Sk[kk](ek)).value instanceof lk ? Promise.resolve(Ck.value.v).then(Gk, Vk) : Yk(Tk[0][2], Ck)
-        } catch (Xk) {
-          Yk(Tk[0][3], Xk)
+          (Bh = Vh[hh](bh)).value instanceof ih ? Promise.resolve(Bh.value.v).then(Zh, Rh) : nh(kh[0][2], Bh)
+        } catch (xh) {
+          nh(kh[0][3], xh)
         }
-        var Ck
+        var Bh
       }
 
-      function Gk(kk) {
-        ik("next", kk)
+      function Zh(hh) {
+        vh("next", hh)
       }
 
-      function Vk(kk) {
-        ik("throw", kk)
+      function Rh(hh) {
+        vh("throw", hh)
       }
 
-      function Yk(kk, ek) {
-        kk(ek), Tk.shift(), Tk.length && ik(Tk[0][0], Tk[0][1])
+      function nh(hh, bh) {
+        hh(bh), kh.shift(), kh.length && vh(kh[0][0], kh[0][1])
       }
     }
 
-    function nk(kk) {
-      var ek, Ck;
-      return ek = {}, Xk("next"), Xk("throw", (function(kk) {
-        throw kk
-      })), Xk("return"), ek[Symbol.iterator] = function() {
+    function Qh(hh) {
+      var bh, Bh;
+      return bh = {}, xh("next"), xh("throw", (function(hh) {
+        throw hh
+      })), xh("return"), bh[Symbol.iterator] = function() {
         return this
-      }, ek;
+      }, bh;
 
-      function Xk(Xk, Sk) {
-        ek[Xk] = kk[Xk] ? function(ek) {
-          return (Ck = !Ck) ? {
-            value: lk(kk[Xk](ek)),
+      function xh(xh, Vh) {
+        bh[xh] = hh[xh] ? function(bh) {
+          return (Bh = !Bh) ? {
+            value: ih(hh[xh](bh)),
             done: !1
-          } : Sk ? Sk(ek) : ek
-        } : Sk
+          } : Vh ? Vh(bh) : bh
+        } : Vh
       }
     }
 
-    function fk(kk) {
+    function Lh(hh) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var ek, Ck = kk[Symbol.asyncIterator];
-      return Ck ? Ck.call(kk) : (kk = ck(kk), ek = {}, Xk("next"), Xk("throw"), Xk("return"), ek[Symbol.asyncIterator] = function() {
+      var bh, Bh = hh[Symbol.asyncIterator];
+      return Bh ? Bh.call(hh) : (hh = Kh(hh), bh = {}, xh("next"), xh("throw"), xh("return"), bh[Symbol.asyncIterator] = function() {
         return this
-      }, ek);
+      }, bh);
 
-      function Xk(Ck) {
-        ek[Ck] = kk[Ck] && function(ek) {
-          return new Promise((function(Xk, Sk) {
-            (function(kk, ek, Ck, Xk) {
-              Promise.resolve(Xk).then((function(ek) {
-                kk({
-                  value: ek,
-                  done: Ck
+      function xh(Bh) {
+        bh[Bh] = hh[Bh] && function(bh) {
+          return new Promise((function(xh, Vh) {
+            (function(hh, bh, Bh, xh) {
+              Promise.resolve(xh).then((function(bh) {
+                hh({
+                  value: bh,
+                  done: Bh
                 })
-              }), ek)
-            })(Xk, Sk, (ek = kk[Ck](ek)).done, ek.value)
+              }), bh)
+            })(xh, Vh, (bh = hh[Bh](bh)).done, bh.value)
           }))
         }
       }
     }
 
-    function Zk(kk, ek) {
-      return Object.defineProperty ? Object.defineProperty(kk, "raw", {
-        value: ek
-      }) : kk.raw = ek, kk
+    function ph(hh, bh) {
+      return Object.defineProperty ? Object.defineProperty(hh, "raw", {
+        value: bh
+      }) : hh.raw = bh, hh
     }
-    var ak = Object.create ? function(kk, ek) {
-        Object.defineProperty(kk, "default", {
+    var dh = Object.create ? function(hh, bh) {
+        Object.defineProperty(hh, "default", {
           enumerable: !0,
-          value: ek
+          value: bh
         })
-      } : function(kk, ek) {
-        kk.default = ek
+      } : function(hh, bh) {
+        hh.default = bh
       },
-      qk = function(kk) {
-        return qk = Object.getOwnPropertyNames || function(kk) {
-          var ek = [];
-          for (var Ck in kk) Object.prototype.hasOwnProperty.call(kk, Ck) && (ek[ek.length] = Ck);
-          return ek
-        }, qk(kk)
+      Ih = function(hh) {
+        return Ih = Object.getOwnPropertyNames || function(hh) {
+          var bh = [];
+          for (var Bh in hh) Object.prototype.hasOwnProperty.call(hh, Bh) && (bh[bh.length] = Bh);
+          return bh
+        }, Ih(hh)
       };
 
-    function bk(kk) {
-      if (kk && kk.__esModule) return kk;
-      var ek = {};
-      if (null != kk)
-        for (var Ck = qk(kk), Xk = 0; Xk < Ck.length; Xk++) "default" !== Ck[Xk] && Pk(ek, kk, Ck[Xk]);
-      return ak(ek, kk), ek
+    function Jh(hh) {
+      if (hh && hh.__esModule) return hh;
+      var bh = {};
+      if (null != hh)
+        for (var Bh = Ih(hh), xh = 0; xh < Bh.length; xh++) "default" !== Bh[xh] && fh(bh, hh, Bh[xh]);
+      return dh(bh, hh), bh
     }
 
-    function rk(kk) {
-      return kk && kk.__esModule ? kk : {
-        default: kk
+    function Sh(hh) {
+      return hh && hh.__esModule ? hh : {
+        default: hh
       }
     }
 
-    function Mk(kk, ek, Ck, Xk) {
-      if ("a" === Ck && !Xk) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof ek ? kk !== ek || !Xk : !ek.has(kk)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === Ck ? Xk : "a" === Ck ? Xk.call(kk) : Xk ? Xk.value : ek.get(kk)
+    function ah(hh, bh, Bh, xh) {
+      if ("a" === Bh && !xh) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof bh ? hh !== bh || !xh : !bh.has(hh)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === Bh ? xh : "a" === Bh ? xh.call(hh) : xh ? xh.value : bh.get(hh)
     }
 
-    function jk(kk, ek, Ck, Xk, Sk) {
-      if ("m" === Xk) throw new TypeError("Private method is not writable");
-      if ("a" === Xk && !Sk) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof ek ? kk !== ek || !Sk : !ek.has(kk)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === Xk ? Sk.call(kk, Ck) : Sk ? Sk.value = Ck : ek.set(kk, Ck), Ck
+    function Nh(hh, bh, Bh, xh, Vh) {
+      if ("m" === xh) throw new TypeError("Private method is not writable");
+      if ("a" === xh && !Vh) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof bh ? hh !== bh || !Vh : !bh.has(hh)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === xh ? Vh.call(hh, Bh) : Vh ? Vh.value = Bh : bh.set(hh, Bh), Bh
     }
 
-    function Lk(kk, ek) {
-      if (null === ek || "object" !== typeof ek && "function" !== typeof ek) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof kk ? ek === kk : kk.has(ek)
+    function gh(hh, bh) {
+      if (null === bh || "object" !== typeof bh && "function" !== typeof bh) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof hh ? bh === hh : hh.has(bh)
     }
 
-    function zk(kk, ek, Ck) {
-      if (null !== ek && void 0 !== ek) {
-        if ("object" !== typeof ek && "function" !== typeof ek) throw new TypeError("Object expected.");
-        var Xk, Sk;
-        if (Ck) {
+    function Fh(hh, bh, Bh) {
+      if (null !== bh && void 0 !== bh) {
+        if ("object" !== typeof bh && "function" !== typeof bh) throw new TypeError("Object expected.");
+        var xh, Vh;
+        if (Bh) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          Xk = ek[Symbol.asyncDispose]
+          xh = bh[Symbol.asyncDispose]
         }
-        if (void 0 === Xk) {
+        if (void 0 === xh) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          Xk = ek[Symbol.dispose], Ck && (Sk = Xk)
+          xh = bh[Symbol.dispose], Bh && (Vh = xh)
         }
-        if ("function" !== typeof Xk) throw new TypeError("Object not disposable.");
-        Sk && (Xk = function() {
+        if ("function" !== typeof xh) throw new TypeError("Object not disposable.");
+        Vh && (xh = function() {
           try {
-            Sk.call(this)
-          } catch (kk) {
-            return Promise.reject(kk)
+            Vh.call(this)
+          } catch (hh) {
+            return Promise.reject(hh)
           }
-        }), kk.stack.push({
-          value: ek,
-          dispose: Xk,
-          async: Ck
+        }), hh.stack.push({
+          value: bh,
+          dispose: xh,
+          async: Bh
         })
-      } else Ck && kk.stack.push({
+      } else Bh && hh.stack.push({
         async: !0
       });
-      return ek
+      return bh
     }
-    var hk = "function" === typeof SuppressedError ? SuppressedError : function(kk, ek, Ck) {
-      var Xk = new Error(Ck);
-      return Xk.name = "SuppressedError", Xk.error = kk, Xk.suppressed = ek, Xk
+    var sh = "function" === typeof SuppressedError ? SuppressedError : function(hh, bh, Bh) {
+      var xh = new Error(Bh);
+      return xh.name = "SuppressedError", xh.error = hh, xh.suppressed = bh, xh
     };
 
-    function Dk(kk) {
-      function ek(ek) {
-        kk.error = kk.hasError ? new hk(ek, kk.error, "An error was suppressed during disposal.") : ek, kk.hasError = !0
+    function qh(hh) {
+      function bh(bh) {
+        hh.error = hh.hasError ? new sh(bh, hh.error, "An error was suppressed during disposal.") : bh, hh.hasError = !0
       }
-      var Ck, Xk = 0;
-      return function Sk() {
-        for (; Ck = kk.stack.pop();) try {
-          if (!Ck.async && 1 === Xk) return Xk = 0, kk.stack.push(Ck), Promise.resolve().then(Sk);
-          if (Ck.dispose) {
-            var Tk = Ck.dispose.call(Ck.value);
-            if (Ck.async) return Xk |= 2, Promise.resolve(Tk).then(Sk, (function(kk) {
-              return ek(kk), Sk()
+      var Bh, xh = 0;
+      return function Vh() {
+        for (; Bh = hh.stack.pop();) try {
+          if (!Bh.async && 1 === xh) return xh = 0, hh.stack.push(Bh), Promise.resolve().then(Vh);
+          if (Bh.dispose) {
+            var kh = Bh.dispose.call(Bh.value);
+            if (Bh.async) return xh |= 2, Promise.resolve(kh).then(Vh, (function(hh) {
+              return bh(hh), Vh()
             }))
-          } else Xk |= 1
-        } catch (wk) {
-          ek(wk)
+          } else xh |= 1
+        } catch (Oh) {
+          bh(Oh)
         }
-        if (1 === Xk) return kk.hasError ? Promise.reject(kk.error) : Promise.resolve();
-        if (kk.hasError) throw kk.error
+        if (1 === xh) return hh.hasError ? Promise.reject(hh.error) : Promise.resolve();
+        if (hh.hasError) throw hh.error
       }()
     }
 
-    function Ek(kk, ek) {
-      return "string" === typeof kk && /^\.\.?\//.test(kk) ? kk.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(kk, Ck, Xk, Sk, Tk) {
-        return Ck ? ek ? ".jsx" : ".js" : !Xk || Sk && Tk ? Xk + Sk + "." + Tk.toLowerCase() + "js" : kk
-      })) : kk
+    function zh(hh, bh) {
+      return "string" === typeof hh && /^\.\.?\//.test(hh) ? hh.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(hh, Bh, xh, Vh, kh) {
+        return Bh ? bh ? ".jsx" : ".js" : !xh || Vh && kh ? xh + Vh + "." + kh.toLowerCase() + "js" : hh
+      })) : hh
     }
-    const sk = {
-      __extends: Sk,
-      __assign: Tk,
-      __rest: wk,
-      __decorate: ik,
-      __param: Gk,
-      __esDecorate: Vk,
-      __runInitializers: Yk,
-      __propKey: dk,
-      __setFunctionName: uk,
-      __metadata: Kk,
-      __awaiter: Qk,
-      __generator: Jk,
-      __createBinding: Pk,
-      __exportStar: xk,
-      __values: ck,
-      __read: Ak,
-      __spread: yk,
-      __spreadArrays: Uk,
-      __spreadArray: Rk,
-      __await: lk,
-      __asyncGenerator: pk,
-      __asyncDelegator: nk,
-      __asyncValues: fk,
-      __makeTemplateObject: Zk,
-      __importStar: bk,
-      __importDefault: rk,
-      __classPrivateFieldGet: Mk,
-      __classPrivateFieldSet: jk,
-      __classPrivateFieldIn: Lk,
-      __addDisposableResource: zk,
-      __disposeResources: Dk,
-      __rewriteRelativeImportExtension: Ek
+    const ch = {
+      __extends: Vh,
+      __assign: kh,
+      __rest: Oh,
+      __decorate: vh,
+      __param: Zh,
+      __esDecorate: Rh,
+      __runInitializers: nh,
+      __propKey: oh,
+      __setFunctionName: Wh,
+      __metadata: Th,
+      __awaiter: Hh,
+      __generator: th,
+      __createBinding: fh,
+      __exportStar: Xh,
+      __values: Kh,
+      __read: mh,
+      __spread: wh,
+      __spreadArrays: lh,
+      __spreadArray: Ch,
+      __await: ih,
+      __asyncGenerator: Yh,
+      __asyncDelegator: Qh,
+      __asyncValues: Lh,
+      __makeTemplateObject: ph,
+      __importStar: Jh,
+      __importDefault: Sh,
+      __classPrivateFieldGet: ah,
+      __classPrivateFieldSet: Nh,
+      __classPrivateFieldIn: gh,
+      __addDisposableResource: Fh,
+      __disposeResources: qh,
+      __rewriteRelativeImportExtension: zh
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

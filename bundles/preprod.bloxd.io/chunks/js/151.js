@@ -1,804 +1,804 @@
 export const id = 151;
 export const ids = [150, 151];
 export const modules = {
-  13869: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => ze
+  13680: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => Fb
     });
-    var Xk = Ck(2092),
-      Sk = Ck(21),
-      Tk = Ck(7920),
-      wk = Ck(62),
-      ik = Ck(1994);
-    var Gk = Ck(2756),
-      Vk = Ck(2079),
-      Yk = Ck(1874),
-      dk = Ck(1510),
-      uk = Ck(13877),
-      Kk = Ck(13884),
-      Qk = Ck(13891),
-      Jk = Ck(3259),
-      Pk = Ck(417),
-      xk = Ck(1420),
-      ck = Ck(1502),
-      Ak = Ck(26),
-      yk = Ck(1552),
-      Uk = Ck(2501),
-      Rk = Ck(116),
-      lk = Ck(814),
-      pk = Ck(3101),
-      nk = Ck(1797),
-      fk = Ck(1988),
-      Zk = Ck(6736);
+    var xh = Bh(1986),
+      Vh = Bh(19),
+      kh = Bh(7688),
+      Oh = Bh(52),
+      vh = Bh(1910);
+    var Zh = Bh(2639),
+      Rh = Bh(1974),
+      nh = Bh(1804),
+      oh = Bh(1467),
+      Wh = Bh(13687),
+      Th = Bh(13696),
+      Hh = Bh(13702),
+      th = Bh(3127),
+      fh = Bh(395),
+      Xh = Bh(1391),
+      Kh = Bh(1461),
+      mh = Bh(23),
+      wh = Bh(1508),
+      lh = Bh(2374),
+      Ch = Bh(87),
+      ih = Bh(810),
+      Yh = Bh(2973),
+      Qh = Bh(1738),
+      Lh = Bh(1901),
+      ph = Bh(6621);
 
-    function ak() {
-      (0, fk.h)();
-      const kk = () => {
-          setTimeout(fk.t, 0)
+    function dh() {
+      (0, Lh.c)();
+      const hh = () => {
+          setTimeout(Lh.n, 0)
         },
-        ek = ek => {
-          (function(kk) {
-            return !/^F\d+$/.test(kk.key) && (0, Zk.b)(kk)
-          })(ek) && kk()
+        bh = bh => {
+          (function(hh) {
+            return !/^F\d+$/.test(hh.key) && (0, ph.d)(hh)
+          })(bh) && hh()
         };
-      return window.addEventListener("click", kk), window.addEventListener("keydown", ek), () => {
-        window.removeEventListener("click", kk), window.removeEventListener("keydown", ek)
+      return window.addEventListener("click", hh), window.addEventListener("keydown", bh), () => {
+        window.removeEventListener("click", hh), window.removeEventListener("keydown", bh)
       }
     }
-    var qk = Ck(7089),
-      bk = Ck(7697),
-      rk = Ck(7490),
-      Mk = Ck(7399),
-      jk = Ck(6871),
-      Lk = Ck(3272),
-      zk = Ck(132),
-      hk = Ck(10965),
-      Dk = Ck(135),
-      Ek = Ck(747),
-      sk = Ck(149),
-      Ik = Ck(7422),
-      tk = Ck(745),
-      Wk = Ck(2058),
-      Hk = Ck(1876),
-      vk = Ck(13898),
-      mk = Ck(6653),
-      Ok = Ck(1402);
+    var Ih = Bh(6935),
+      Jh = Bh(7483),
+      Sh = Bh(7287),
+      ah = Bh(7211),
+      Nh = Bh(6757),
+      gh = Bh(3138),
+      Fh = Bh(101),
+      sh = Bh(10686),
+      qh = Bh(104),
+      zh = Bh(741),
+      ch = Bh(128),
+      Dh = Bh(7236),
+      jh = Bh(734),
+      eh = Bh(1965),
+      Gh = Bh(1806),
+      yh = Bh(13710),
+      Ph = Bh(6537),
+      rh = Bh(1364);
 
-    function gk() {
-      (0, wk.useEffect)((() => {
-        mk.g.skipPlayWait()
+    function Uh() {
+      (0, Oh.useEffect)((() => {
+        Ph.f.skipPlayWait()
       }), [])
     }
 
-    function Nk(kk) {
+    function Ah(hh) {
       let {
-        onApply: ek,
-        onSkip: Ck
-      } = kk;
+        onApply: bh,
+        onSkip: Bh
+      } = hh;
       const {
-        t: Xk
-      } = (0, dk.D)();
-      return gk(), (0, Ok.jsx)(Hk.n, {
+        t: xh
+      } = (0, oh.D)();
+      return Uh(), (0, rh.jsx)(Gh.l, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, Ok.jsxs)("div", {
+        subtitle: (0, rh.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [Xk("customTexturePack:downloadPrompt"), (0, Ok.jsx)("div", {
+          children: [xh("customTexturePack:downloadPrompt"), (0, rh.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: Xk("customTexturePack:authorWarning")
-          }), (0, Ok.jsx)("div", {
+            children: xh("customTexturePack:authorWarning")
+          }), (0, rh.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: Xk("customTexturePack:existingPackSaved")
+            children: xh("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: ek
+          onClick: bh
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Ck
+          onClick: Bh
         }
       })
     }
 
-    function Bk(kk) {
+    function Mh(hh) {
       let {
-        onRetry: ek,
-        onSkip: Ck
-      } = kk;
-      return gk(), (0, Ok.jsx)(Hk.n, {
+        onRetry: bh,
+        onSkip: Bh
+      } = hh;
+      return Uh(), (0, rh.jsx)(Gh.l, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: ek
+          onClick: bh
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Ck
+          onClick: Bh
         }
       })
     }
-    async function Fk(kk, ek) {
-      let Ck = !1;
-      const Xk = Yk.NotificationProvider.showCustomPopup({
-          body: ek => kk((() => {
-            Ck = !0, ek()
-          }), ek),
+    async function Eh(hh, bh) {
+      let Bh = !1;
+      const xh = nh.NotificationProvider.showCustomPopup({
+          body: bh => hh((() => {
+            Bh = !0, bh()
+          }), bh),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        Sk = () => {
-          Xk.tearDownNotification()
+        Vh = () => {
+          xh.tearDownNotification()
         };
-      return null === ek || void 0 === ek || ek.addEventListener("abort", Sk, {
+      return null === bh || void 0 === bh || bh.addEventListener("abort", Vh, {
         once: !0
-      }), await Xk.getResult(), null === ek || void 0 === ek || ek.removeEventListener("abort", Sk), Ck && !(null !== ek && void 0 !== ek && ek.aborted)
+      }), await xh.getResult(), null === bh || void 0 === bh || bh.removeEventListener("abort", Vh), Bh && !(null !== bh && void 0 !== bh && bh.aborted)
     }
 
-    function ke() {
-      return Fk(((kk, ek) => (0, Ok.jsx)(Nk, {
-        onApply: kk,
-        onSkip: ek
+    function uh() {
+      return Eh(((hh, bh) => (0, rh.jsx)(Ah, {
+        onApply: hh,
+        onSkip: bh
       })))
     }
-    ke.failed = (kk, ek) => {
-      return (0, Wk.e)(ek) ? Promise.resolve(!1) : Fk(((kk, ek) => (0, Ok.jsx)(Bk, {
-        onRetry: kk,
-        onSkip: ek
-      })), Ck);
-      var Ck
+    uh.failed = (hh, bh) => {
+      return (0, eh.f)(bh) ? Promise.resolve(!1) : Eh(((hh, bh) => (0, rh.jsx)(Mh, {
+        onRetry: hh,
+        onSkip: bh
+      })), Bh);
+      var Bh
     };
-    let ee = {
+    let hb = {
       wanted: !1
     };
-    let Ce = null;
+    let bb = null;
 
-    function Xe(kk) {
-      kk.setGamePackConfirm(ke), Ce = kk
+    function Bb(hh) {
+      hh.setGamePackConfirm(uh), bb = hh
     }
-    var Se = Ck(1211),
-      oe = Ck(2659),
-      Te = Ck(2637),
-      we = Ck(7386),
-      ie = Ck(2560),
-      Ge = Ck(13905),
-      Ve = Ck(2534),
-      Ye = Ck(13911),
-      de = Ck(3187),
-      ue = Ck(13914),
-      Ke = Ck(7133);
-    class Qe extends Error {
+    var xb = Bh(1173),
+      Vb = Bh(2549),
+      kb = Bh(2539),
+      Ob = Bh(7200),
+      vb = Bh(2458),
+      Zb = Bh(13719),
+      Rb = Bh(2419),
+      nb = Bh(13725),
+      ob = Bh(3046),
+      Wb = Bh(13734),
+      Tb = Bh(6961);
+    class Hb extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var Je = Ck(8049),
-      Pe = Ck(13922),
-      xe = Ck(1635),
-      ce = Ck(2495),
-      Ae = Ck(13924),
-      ye = Ck(1165),
-      Ue = Ck(13933),
-      Re = Ck(2056),
-      le = Ck(1187),
-      pe = Ck(3527),
-      ne = Ck(795);
+    var tb = Bh(7811),
+      fb = Bh(13743),
+      Xb = Bh(1594),
+      Kb = Bh(2372),
+      mb = Bh(13750),
+      wb = Bh(1109),
+      lb = Bh(13758),
+      Cb = Bh(1960),
+      ib = Bh(1139),
+      Yb = Bh(4009),
+      Qb = Bh(790);
 
-    function fe() {
-      !(0, ne.g)("portrait_fov_v1") && (0, le.g)() && ((0, ne.m)("portrait_fov_v1"), (0, pe.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Re.flushClientAnalyticsEvents)())
+    function Lb() {
+      !(0, Qb.e)("portrait_fov_v1") && (0, ib.j)() && ((0, Qb.h)("portrait_fov_v1"), (0, Yb.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Cb.flushClientAnalyticsEvents)())
     }
-    var Ze = Ck(1152);
+    var pb = Bh(1093);
 
-    function ae(kk, ek, Ck) {
-      let Xk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, hk.g)();
-      const Sk = (0, hk.e)((0, zk.d)(kk, ek), Xk);
-      return void 0 === Ck ? Sk : (0, zk.v)(Sk, Ck)
+    function db(hh, bh, Bh) {
+      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, sh.h)();
+      const Vh = (0, sh.e)((0, Fh.d)(hh, bh), xh);
+      return void 0 === Bh ? Vh : (0, Fh.m)(Vh, Bh)
     }
 
-    function qe() {
-      Gk.gameBridge.send("setLookSensitivity", (0, Ue.d)())
+    function Ib() {
+      Zh.gameBridge.send("setLookSensitivity", (0, lb.b)())
     }
-    const be = 45e3;
+    const Jb = 45e3;
 
-    function re(kk, ek) {
-      return Jk.d.setupDiscordLobby(kk, "classic").then((() => ({
+    function Sb(hh, bh) {
+      return th.e.setupDiscordLobby(hh, "classic").then((() => ({
         next: "matchmake",
-        discordContext: kk
-      }))).catch((async kk => {
-        if (console.error("Failed to setup discord lobby", kk), null !== Sk.b.get("discordContext") || !ek()) return {
+        discordContext: hh
+      }))).catch((async hh => {
+        if (console.error("Failed to setup discord lobby", hh), null !== Vh.d.get("discordContext") || !bh()) return {
           next: "back"
         };
-        const Ck = await (0, Te.c)();
-        return null === Ck ? {
+        const Bh = await (0, kb.e)();
+        return null === Bh ? {
           next: "home"
-        } : re(Ck, ek)
+        } : Sb(Bh, bh)
       }))
     }
 
-    function Me(kk) {
-      if (null === kk || void 0 === kk || !kk.isError()) return !1;
-      const ek = kk.asError();
-      return ek.code === Pk.k.REQUEST_TO_MATCHMAKING && !(0, ce.d)(ek.debugResult.error)
+    function ab(hh) {
+      if (null === hh || void 0 === hh || !hh.isError()) return !1;
+      const bh = hh.asError();
+      return bh.code === fh.j.REQUEST_TO_MATCHMAKING && !(0, Kb.b)(bh.debugResult.error)
     }
 
-    function je(kk) {
-      return !0 === (null === kk || void 0 === kk ? void 0 : kk.isError()) && !0 === kk.asError().debugResult.serverWaitEnded
+    function Nb(hh) {
+      return !0 === (null === hh || void 0 === hh ? void 0 : hh.isError()) && !0 === hh.asError().debugResult.serverWaitEnded
     }
-    async function Le(kk, ek, Ck, Xk) {
-      const wk = (0, Je.I)(ek);
-      async function ik(kk, ek, Ck, ik) {
-        if (ik.aborted) return null;
-        null === Sk.b.get("gameEntrySource") && (0, Sk.n)("directPlayUrl"), (0, vk.loadWasmPlay)().catch((() => {})), Sk.b.set({
+    async function gb(hh, bh, Bh, xh) {
+      const Oh = (0, tb.H)(bh);
+      async function vh(hh, bh, Bh, vh) {
+        if (vh.aborted) return null;
+        null === Vh.d.get("gameEntrySource") && (0, Vh.l)("directPlayUrl"), (0, yh.loadWasmPlay)().catch((() => {})), Vh.d.set({
           gameState: "findingLobby"
-        }), Ak.k.Xd("loadingScreenState", "loadingPage:findingLobby");
-        const Vk = await xk.userContextManager.getCurrentUserContext();
-        Vk.markTrafficCodeWanted(), Vk.playerHasRank("admin") || Gk.gameBridge.send("setRequestedReview", null), Gk.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: ek,
-          discordContext: kk instanceof Ek.f ? kk.getSerialisableParams() : null
+        }), mh.i.OW("loadingScreenState", "loadingPage:findingLobby");
+        const Rh = await Xh.userContextManager.getCurrentUserContext();
+        Rh.markTrafficCodeWanted(), Rh.playerHasRank("admin") || Zh.gameBridge.send("setRequestedReview", null), Zh.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: bh,
+          discordContext: hh instanceof zh.i ? hh.getSerialisableParams() : null
         });
-        const Yk = mk.g.playInputAt();
-        (0, ie.h)(null !== Yk && void 0 !== Yk ? Yk : performance.now()), Xk.fromTap = null !== Yk, Xk.mark("phase_join_started");
-        const dk = await async function(kk, ek, Ck, Xk, Sk, wk, ik) {
+        const nh = Ph.f.playInputAt();
+        (0, vb.i)(null !== nh && void 0 !== nh ? nh : performance.now()), xh.fromTap = null !== nh, xh.mark("phase_join_started");
+        const oh = await async function(hh, bh, Bh, xh, Vh, Oh, vh) {
           try {
-            await (0, Ze.g)(Tk.reqLibsLoadedPromise, be, "Required libraries timed out")
-          } catch (Gk) {
-            const kk = Gk instanceof Ze.e ? `Required libraries still loading after ${be/1e3} s: ${(0,Tk.requiredLibsPending)().join(", ")}` : Gk.toString();
-            return yk.d.errorWithCode(kk, Pk.k.LOAD_REQUIRED_LIBS, {
-              error: Gk,
+            await (0, pb.k)(kh.reqLibsLoadedPromise, Jb, "Required libraries timed out")
+          } catch (Zh) {
+            const hh = Zh instanceof pb.f ? `Required libraries still loading after ${Jb/1e3} s: ${(0,kh.requiredLibsPending)().join(", ")}` : Zh.toString();
+            return wh.c.errorWithCode(hh, fh.j.LOAD_REQUIRED_LIBS, {
+              error: Zh,
               severity: "medium"
             })
           }
-          return Ak.k.Xd("matchmakeAndPlayStepCompleted", {
-            step: Pk.k.LOAD_REQUIRED_LIBS,
+          return mh.i.OW("matchmakeAndPlayStepCompleted", {
+            step: fh.j.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), ik.mark("phase_libs"), (0, Tk.matchmakeAndPlayMaybeUnloaded)(kk, ek, Ck, Xk, Sk, wk, ik)
-        }(kk, ek, Ck, Vk, ik, wk, Xk), uk = dk.isError() ? dk.asError() : null;
-        if (ik.aborted) return uk && (0, Ye.d)(dk), Gk.gameBridge.send("leaveGame", {
+          }), vh.mark("phase_libs"), (0, kh.matchmakeAndPlayMaybeUnloaded)(hh, bh, Bh, xh, Vh, Oh, vh)
+        }(hh, bh, Bh, Rh, vh, Oh, xh), Wh = oh.isError() ? oh.asError() : null;
+        if (vh.aborted) return Wh && (0, nb.c)(oh), Zh.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== uk && void 0 !== uk && uk.debugResult.ik) return console.log("Join cancelled:", uk.message), null;
-        if (uk) return dk;
+        if (null !== Wh && void 0 !== Wh && Wh.debugResult.Zh) return console.log("Join cancelled:", Wh.message), null;
+        if (Wh) return oh;
         const {
-          gameNameWithVariation: Kk,
-          lobbyName: Qk
-        } = dk.getValue();
-        return qe(), (0, xe.sb)().setGameViewShown(!0), Vk.recordJoin(Kk, Qk), (0, Ik.d)(Kk), (0, nk.Y)(), dk
+          gameNameWithVariation: Th,
+          lobbyName: Hh
+        } = oh.getValue();
+        return Ib(), (0, Xb.Jb)().setGameViewShown(!0), Rh.recordJoin(Th, Hh), (0, Dh.f)(Th), (0, Qh.L)(), oh
       }
-      return wk && (0, Sk.n)("updateRejoin"), (0, de.k)((async Sk => {
-        Xk.mark("phase_prepared");
-        const Tk = ck.i.waitOnCheckFromPlay();
+      return Oh && (0, Vh.l)("updateRejoin"), (0, ob.k)((async Vh => {
+        xh.mark("phase_prepared");
+        const kh = Kh.m.waitOnCheckFromPlay();
         try {
-          var Vk;
-          let Xk = kk,
-            Tk = await ik(Xk, ek, Ck, Sk);
-          for (let kk = 0; wk && kk < Je.m; kk++) {
-            if (je(Tk)) {
-              if ("string" !== typeof Xk || !(0, tk.B)(Xk)) break;
-              kk = Je.m - 1, (0, Pe.j)(Sk)
+          var Rh;
+          let xh = hh,
+            kh = await vh(xh, bh, Bh, Vh);
+          for (let hh = 0; Oh && hh < tb.h; hh++) {
+            if (Nb(kh)) {
+              if ("string" !== typeof xh || !(0, jh.t)(xh)) break;
+              hh = tb.h - 1, (0, fb.k)(Vh)
             }
-            if (!Me(Tk) || !await (0, Je.J)((0, Je.v)(kk), Sk)) break;
-            Xk = (0, Je.w)(Xk, kk + 1, "string" === typeof Xk && (0, tk.B)(Xk)), Tk = await ik(Xk, ek, Ck, Sk)
+            if (!ab(kh) || !await (0, tb.L)((0, tb.p)(hh), Vh)) break;
+            xh = (0, tb.t)(xh, hh + 1, "string" === typeof xh && (0, jh.t)(xh)), kh = await vh(xh, bh, Bh, Vh)
           }
-          return null !== (Vk = Tk) && void 0 !== Vk && Vk.isError() && (0, Ye.d)(Tk), Tk
-        } catch (Yk) {
-          if ((0, Ve.reportClientError)("matchmake_failed", Yk, "unexpected"), Gk.gameBridge.send("leaveGame", {
-              reloadPath: Sk.aborted ? null : "/"
-            }), Sk.aborted) return null;
-          throw Yk
+          return null !== (Rh = kh) && void 0 !== Rh && Rh.isError() && (0, nb.c)(kh), kh
+        } catch (nh) {
+          if ((0, Rb.reportClientError)("matchmake_failed", nh, "unexpected"), Zh.gameBridge.send("leaveGame", {
+              reloadPath: Vh.aborted ? null : "/"
+            }), Vh.aborted) return null;
+          throw nh
         } finally {
-          Tk()
+          kh()
         }
-      }), (async kk => {
-        var Ck;
-        if (wk) return;
-        const Xk = (0, nk.F)();
-        null !== Xk && (await Xk, kk.aborted) || (null !== (Ck = Dk.b[ek]) && void 0 !== Ck && Ck.playAdBeforeMatchmaking ? (mk.g.skipPlayWait(), await new Promise((kk => {
-          (0, nk.ob)((() => {
-            kk(!0)
+      }), (async hh => {
+        var Bh;
+        if (Oh) return;
+        const xh = (0, Qh.z)();
+        null !== xh && (await xh, hh.aborted) || (null !== (Bh = qh.e[bh]) && void 0 !== Bh && Bh.playAdBeforeMatchmaking ? (Ph.f.skipPlayWait(), await new Promise((hh => {
+          (0, Qh.bb)((() => {
+            hh(!0)
           }), "video_start")
-        }))) : (0, nk.ob)((() => {}), "video_start"))
+        }))) : (0, Qh.bb)((() => {}), "video_start"))
       }))
     }
 
-    function ze() {
+    function Fb() {
       const {
-        t: kk
-      } = (0, dk.D)(), ek = (0, Vk.useNavigatePreserveSearch)(), Ck = (0, Xk.x)(), Jk = (0, Xk.F)(), ck = (0, wk.useRef)({
-        t: kk,
-        navigate: ek
+        t: hh
+      } = (0, oh.D)(), bh = (0, Rh.useNavigatePreserveSearch)(), Bh = (0, xh.q)(), th = (0, xh.t)(), Kh = (0, Oh.useRef)({
+        t: hh,
+        navigate: bh
       });
-      ck.current = {
-        t: kk,
-        navigate: ek
+      Kh.current = {
+        t: hh,
+        navigate: bh
       };
-      const Zk = (0, wk.useRef)("");
-      Zk.current = Ck.pathname + Ck.search;
+      const ph = (0, Oh.useRef)("");
+      ph.current = Bh.pathname + Bh.search;
       const {
-        gameState: zk,
-        clientEscMenuOptions: Ek
-      } = (0, Sk.r)(["gameState", "clientEscMenuOptions"]), Ik = (0, wk.useRef)(null), Wk = (0, wk.useRef)(!1), Hk = (0, wk.useRef)(!1), [gk, Nk] = (0, wk.useState)(0);
-      (0, ik.h)(xe.d, (() => {
-        Hk.current = !0, Nk((kk => kk + 1))
-      })), (0, wk.useEffect)((() => () => {
-        Ak.k.Xd("leftPlayPage")
-      }), []), (0, de.l)(), (0, de.o)(), (0, wk.useEffect)((() => {
-        let kk = !0;
-        return (0, vk.loadWasmPlay)().then((ek => {
-          kk && Xe(ek)
+        gameState: Fh,
+        clientEscMenuOptions: zh
+      } = (0, Vh.m)(["gameState", "clientEscMenuOptions"]), Dh = (0, Oh.useRef)(null), eh = (0, Oh.useRef)(!1), Gh = (0, Oh.useRef)(!1), [Uh, Ah] = (0, Oh.useState)(0);
+      (0, vh.h)(Xb.d, (() => {
+        Gh.current = !0, Ah((hh => hh + 1))
+      })), (0, Oh.useEffect)((() => () => {
+        mh.i.OW("leftPlayPage")
+      }), []), (0, ob.o)(), (0, ob.s)(), (0, Oh.useEffect)((() => {
+        let hh = !0;
+        return (0, yh.loadWasmPlay)().then((bh => {
+          hh && Bb(bh)
         })).catch((() => {})), () => {
-          var ek;
-          kk = !1, ee.wanted = !1, null === (ek = Ce) || void 0 === ek || ek.setGamePackConfirm(null), Ce = null
+          var bh;
+          hh = !1, hb.wanted = !1, null === (bh = bb) || void 0 === bh || bh.setGamePackConfirm(null), bb = null
         }
-      }), []), (0, wk.useEffect)((() => {
-        var kk, ek, Xk, wk;
-        const ik = Hk.current;
-        Hk.current = !1;
+      }), []), (0, Oh.useEffect)((() => {
+        var hh, bh, xh, Oh;
+        const vh = Gh.current;
+        Gh.current = !1;
         const {
-          t: dk,
-          navigate: fk
-        } = ck.current, ak = (0, Se.m)(Jk, Ck.search);
-        if (Jk.lobbyName && !new URLSearchParams(Ck.search).has("lobby")) return void fk(ae(ak.gameNameWithVariation, ak.lobbyName, ak.review), {
+          t: oh,
+          navigate: Lh
+        } = Kh.current, dh = (0, xb.r)(th, Bh.search);
+        if (th.lobbyName && !new URLSearchParams(Bh.search).has("lobby")) return void Lh(db(dh.gameNameWithVariation, dh.lobbyName, dh.review), {
           replace: !0
         });
-        let qk = Promise.resolve({
+        let Ih = Promise.resolve({
           next: "matchmake"
         });
-        const zk = (0, Se.g)(Ck.pathname, ak.lobbyName, Sk.b.get("discordContext"));
-        if (Ck.pathname === Se.e) {
-          if (null === zk) return void fk("/")
-        } else if (!ak.gameNameWithVariation || !(0, tk.y)(ak.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${ak.gameNameWithVariation}`), void fk(-1);
-        const Ek = Ik.current;
-        if (!ik && null !== Ek && ak.gameNameWithVariation === Ek.gameNameWithVariation && ak.lobbyName === Ek.lobbyName) return;
-        if (Gk.gameBridge.latest("connectedGame").replay) return void(0, de.g)(null);
-        if ("releaseCountdown" === (null === (kk = (0, Lk.l)(ak.gameNameWithVariation)) || void 0 === kk ? void 0 : kk.type)) return console.error(`Game hasn't been released yet: ${ak.gameNameWithVariation}`), void fk(-1);
-        let gk = !1;
-        const Nk = Ck.pathname + Ck.search,
-          Bk = () => !gk && Zk.current === Nk;
-        null !== zk ? qk = re(zk, Bk) : (0, lk.isDiscordClient)() && (0, Se.i)(ak.lobbyName) && (qk = (0, Se.j)(ak.lobbyName, {
-          getActivitySdk: () => nk.bloxdSdkManager.discordActivity(),
-          getUserContext: () => xk.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: oe.c,
-          activityDiscordContextByLoggingInAgain: async () => Bk() ? await (0, Te.c)() : null
-        }).then((kk => function(kk, ek) {
-          switch (kk.next) {
+        const Fh = (0, xb.g)(Bh.pathname, dh.lobbyName, Vh.d.get("discordContext"));
+        if (Bh.pathname === xb.d) {
+          if (null === Fh) return void Lh("/")
+        } else if (!dh.gameNameWithVariation || !(0, jh.r)(dh.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${dh.gameNameWithVariation}`), void Lh(-1);
+        const zh = Dh.current;
+        if (!vh && null !== zh && dh.gameNameWithVariation === zh.gameNameWithVariation && dh.lobbyName === zh.lobbyName) return;
+        if (Zh.gameBridge.latest("connectedGame").replay) return void(0, ob.j)(null);
+        if ("releaseCountdown" === (null === (hh = (0, gh.p)(dh.gameNameWithVariation)) || void 0 === hh ? void 0 : hh.type)) return console.error(`Game hasn't been released yet: ${dh.gameNameWithVariation}`), void Lh(-1);
+        let Uh = !1;
+        const Ah = Bh.pathname + Bh.search,
+          Mh = () => !Uh && ph.current === Ah;
+        null !== Fh ? Ih = Sb(Fh, Mh) : (0, ih.isDiscordClient)() && (0, xb.k)(dh.lobbyName) && (Ih = (0, xb.n)(dh.lobbyName, {
+          getActivitySdk: () => Qh.bloxdSdkManager.discordActivity(),
+          getUserContext: () => Xh.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: Vb.c,
+          activityDiscordContextByLoggingInAgain: async () => Mh() ? await (0, kb.e)() : null
+        }).then((hh => function(hh, bh) {
+          switch (hh.next) {
             case "joinWithContext":
-              return re(kk.discordContext, ek);
+              return Sb(hh.discordContext, bh);
             case "discordLogin":
             case "home":
               return {
-                next: kk.next
+                next: hh.next
               };
             case "joinByName":
               return {
                 next: "matchmake"
               }
           }
-        }(kk, Bk)), (() => ({
+        }(hh, Mh)), (() => ({
           next: "matchmake"
         }))));
-        const Fk = Wk.current;
-        Wk.current = !1, (0, nk.R)(), Gk.gameBridge.send("setRequestedReview", null !== (ek = ak.review) && void 0 !== ek ? ek : null), Sk.b.set({
+        const Eh = eh.current;
+        eh.current = !1, (0, Qh.H)(), Zh.gameBridge.send("setRequestedReview", null !== (bh = dh.review) && void 0 !== bh ? bh : null), Vh.d.set({
           gameState: "loadingScreen"
         });
-        const ke = function() {
-            ee.wanted = !1;
-            const kk = {
+        const uh = function() {
+            hb.wanted = !1;
+            const hh = {
               wanted: !0
             };
-            return ee = kk, () => kk.wanted
+            return hb = hh, () => hh.wanted
           }(),
-          Ce = new Ge.e,
-          Ve = ak.gameNameWithVariation,
-          Ye = void 0 !== Ve && (0, sk.k)(Ve);
-        let Je = Promise.resolve();
-        if (Ve) {
-          const kk = Promise.all([(0, vk.loadWasmPlay)(), xk.userContextManager.getCurrentUserContext()]).then((kk => {
-            let [ek, Ck] = kk;
-            if (Ce.mark("phase_pack_begin"), ke()) return (0, Ae.h)(), Xe(ek), ek.packForGame(Ve, Ck, ke)
-          })).catch((kk => {
-            console.error("Failed to check for custom texture pack", kk)
+          bb = new Zb.b,
+          Rb = dh.gameNameWithVariation,
+          nb = void 0 !== Rb && (0, ch.i)(Rb);
+        let tb = Promise.resolve();
+        if (Rb) {
+          const hh = Promise.all([(0, yh.loadWasmPlay)(), Xh.userContextManager.getCurrentUserContext()]).then((hh => {
+            let [bh, Bh] = hh;
+            if (bb.mark("phase_pack_begin"), uh()) return (0, mb.j)(), Bb(bh), bh.packForGame(Rb, Bh, uh)
+          })).catch((hh => {
+            console.error("Failed to check for custom texture pack", hh)
           })).then((() => {
-            Ce.mark("phase_pack")
+            bb.mark("phase_pack")
           }));
-          Je = kk;
-          const ek = Ye ? kk : (0, vk.loadWasmPlay)().catch((() => {})),
-            Ck = qk;
-          qk = ek.then((() => Ck))
-        }(0, Ae.j)(Je);
-        const Pe = {
-          game: ak.gameNameWithVariation,
-          custom: Ye,
-          lobbyName: null !== (Xk = ak.lobbyName) && void 0 !== Xk ? Xk : null,
-          direct: null !== ak.directJoinVmUrl && void 0 !== ak.directJoinVmUrl,
-          discord: null !== zk || (0, Se.i)(ak.lobbyName),
-          adBeforeMatchmaking: void 0 !== Ve && !0 === (null === (wk = Dk.b[Ve]) || void 0 === wk ? void 0 : wk.playAdBeforeMatchmaking),
-          afterAnother: null !== Ik.current || (0, de.b)()
+          tb = hh;
+          const bh = nb ? hh : (0, yh.loadWasmPlay)().catch((() => {})),
+            Bh = Ih;
+          Ih = bh.then((() => Bh))
+        }(0, mb.l)(tb);
+        const fb = {
+          game: dh.gameNameWithVariation,
+          custom: nb,
+          lobbyName: null !== (xh = dh.lobbyName) && void 0 !== xh ? xh : null,
+          direct: null !== dh.directJoinVmUrl && void 0 !== dh.directJoinVmUrl,
+          discord: null !== Fh || (0, xb.k)(dh.lobbyName),
+          adBeforeMatchmaking: void 0 !== Rb && !0 === (null === (Oh = qh.e[Rb]) || void 0 === Oh ? void 0 : Oh.playAdBeforeMatchmaking),
+          afterAnother: null !== Dh.current || (0, ob.c)()
         };
-        (0, ue.n)(null), (0, Ke.c)();
-        const xe = void 0 === (ye = Pe).game || ye.custom || ye.direct || ye.discord || ye.adBeforeMatchmaking || ye.afterAnother ? null : () => {
-          (0, ie.f)(function() {
-            var kk;
-            return null !== (kk = mk.g.playInputAt()) && void 0 !== kk ? kk : performance.now()
+        (0, Wb.j)(null), (0, Tb.b)();
+        const Xb = void 0 === (wb = fb).game || wb.custom || wb.direct || wb.discord || wb.adBeforeMatchmaking || wb.afterAnother ? null : () => {
+          (0, vb.g)(function() {
+            var hh;
+            return null !== (hh = Ph.f.playInputAt()) && void 0 !== hh ? hh : performance.now()
           }()),
-          function(kk, ek, Ck, Xk) {
-            const Sk = (0, ue.m)();
-            Tk.matchmakingLibrariesPromise.then((kk => {
-              kk.loadGameAheadOfCode(ek, Xk)
-            })).catch((() => {})), (0, ue.n)({
-              key: (0, ue.i)(kk, ek),
-              settled: Promise.all([Tk.matchmakingLibrariesPromise, xk.userContextManager.getCurrentUserContext()]).then((Xk => {
-                let [Tk, wk] = Xk;
-                if ((0, ue.m)() !== Sk) throw new Qe;
-                return Ck.mark("phase_ahead_sent"), Tk.matchmakeForAhead(kk, ek, wk).then((kk => (Ck.markAnswer("ahead", kk), kk)))
-              })).catch((kk => ({
-                result: kk instanceof Qe ? yk.d.errorWithCode(kk.message, Pk.k.REQUEST_TO_MATCHMAKING, {
+          function(hh, bh, Bh, xh) {
+            const Vh = (0, Wb.f)();
+            kh.matchmakingLibrariesPromise.then((hh => {
+              hh.loadGameAheadOfCode(bh, xh)
+            })).catch((() => {})), (0, Wb.j)({
+              key: (0, Wb.c)(hh, bh),
+              settled: Promise.all([kh.matchmakingLibrariesPromise, Xh.userContextManager.getCurrentUserContext()]).then((xh => {
+                let [kh, Oh] = xh;
+                if ((0, Wb.f)() !== Vh) throw new Hb;
+                return Bh.mark("phase_ahead_sent"), kh.matchmakeForAhead(hh, bh, Oh).then((hh => (Bh.markAnswer("ahead", hh), hh)))
+              })).catch((hh => ({
+                result: hh instanceof Hb ? wh.c.errorWithCode(hh.message, fh.j.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  ik: !0
-                }) : yk.d.errorWithCode(String(kk), Pk.k.REQUEST_TO_MATCHMAKING, {
-                  error: kk,
+                  Zh: !0
+                }) : wh.c.errorWithCode(String(hh), fh.j.REQUEST_TO_MATCHMAKING, {
+                  error: hh,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(Pe.lobbyName, Pe.game, Ce, Bk)
+          }(fb.lobbyName, fb.game, bb, Mh)
         };
-        var ye;
-        const Ue = null !== Ik.current;
-        Ik.current = null, (0, de.g)(null);
-        const Re = () => {
-          Fk || Gk.gameBridge.latest("connectedGame").review ? (0, Vk.navigateToHomePage)() : (Wk.current = Ue, fk(-1))
+        var wb;
+        const lb = null !== Dh.current;
+        Dh.current = null, (0, ob.j)(null);
+        const Cb = () => {
+          Eh || Zh.gameBridge.latest("connectedGame").review ? (0, Rh.navigateToHomePage)() : (eh.current = lb, Lh(-1))
         };
-        return (0, ue.e)(qk, xe, (kk => {
+        return (0, Wb.b)(Ih, Xb, (hh => {
           let {
-            next: ek,
-            discordContext: Ck
-          } = kk;
-          Bk() && (Ce.mark("phase_gate"), "matchmake" === ek ? Le(null !== Ck && void 0 !== Ck ? Ck : ak.lobbyName, Ck ? "classic" : ak.gameNameWithVariation, ak.directJoinVmUrl, Ce).then((kk => {
-            if (null !== kk && Bk())
-              if (kk.isError()) {
-                var ek, Ck;
-                const Xk = kk.asError(),
-                  Tk = null !== (ek = Xk.debugResult.severity) && void 0 !== ek ? ek : "high";
-                if (Ak.k.Xd("joinFailed", {
-                    step: null !== (Ck = Xk.code) && void 0 !== Ck ? Ck : null,
-                    severity: Tk
-                  }), (0, ce.d)(Xk.debugResult.error)) return void ce.h.reload();
-                if (Xk.code === Pk.k.SHADER_PACK) return void(0, we.d)(Xk.message, fk);
-                const wk = Sk.b.get("gameEntrySource"),
-                  ik = (0, hk.g)(),
-                  Vk = Xk.code === Pk.k.INITIALISE_WEBGL ? (0, rk.c)() : null,
+            next: bh,
+            discordContext: Bh
+          } = hh;
+          Mh() && (bb.mark("phase_gate"), "matchmake" === bh ? gb(null !== Bh && void 0 !== Bh ? Bh : dh.lobbyName, Bh ? "classic" : dh.gameNameWithVariation, dh.directJoinVmUrl, bb).then((hh => {
+            if (null !== hh && Mh())
+              if (hh.isError()) {
+                var bh, Bh;
+                const xh = hh.asError(),
+                  kh = null !== (bh = xh.debugResult.severity) && void 0 !== bh ? bh : "high";
+                if (mh.i.OW("joinFailed", {
+                    step: null !== (Bh = xh.code) && void 0 !== Bh ? Bh : null,
+                    severity: kh
+                  }), (0, Kb.b)(xh.debugResult.error)) return void Kb.e.reload();
+                if (xh.code === fh.j.SHADER_PACK) return void(0, Ob.e)(xh.message, Lh);
+                const Oh = Vh.d.get("gameEntrySource"),
+                  vh = (0, sh.h)(),
+                  Rh = xh.code === fh.j.INITIALISE_WEBGL ? (0, Sh.b)() : null,
                   {
-                    error: Jk
-                  } = Xk.debugResult;
-                let xk;
-                if ((0, Qk.d)(dk, Xk)) xk = Promise.resolve(!1);
-                else if (null !== Vk) xk = (0, rk.h)(Vk);
-                else if (Jk instanceof jk.j) xk = (0, Mk.h)(Jk);
+                    error: th
+                  } = xh.debugResult;
+                let Xh;
+                if ((0, Hh.c)(oh, xh)) Xh = Promise.resolve(!1);
+                else if (null !== Rh) Xh = (0, Sh.f)(Rh);
+                else if (th instanceof Nh.o) Xh = (0, ah.f)(th);
                 else {
-                  let kk;
-                  switch (Tk) {
+                  let hh;
+                  switch (kh) {
                     case "low":
-                      kk = "face-diagonal-mouth";
+                      hh = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      kk = "face-worried";
+                      hh = "face-worried";
                       break;
                     case "high":
-                      kk = "face-dizzy"
+                      hh = "face-dizzy"
                   }
-                  const ek = Jk instanceof Ze.e;
-                  let Ck = (0, uk.i)(Xk.message);
-                  ek ? Ck = dk("general:gameFilesStalled") : Xk.debugResult.gameServerUnreachable ? Ck = dk((0, Rk.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Kk.g)(Xk.debugResult.joinFailure) && (Ck = dk((0, Kk.i)()));
-                  xk = Yk.NotificationProvider.showPromptPopup({
-                    icon: kk,
-                    title: Pk.E[Xk.code],
-                    subtitle: (0, Ok.jsxs)(Ok.Fragment, {
-                      children: [Ck, Jk instanceof Error && !ek && (0, Ok.jsx)("div", {
+                  const bh = th instanceof pb.f;
+                  let Bh = (0, Wh.c)(xh.message);
+                  bh ? Bh = oh("general:gameFilesStalled") : xh.debugResult.gameServerUnreachable ? Bh = oh((0, Ch.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Th.e)(xh.debugResult.joinFailure) && (Bh = oh((0, Th.j)()));
+                  Xh = nh.NotificationProvider.showPromptPopup({
+                    icon: hh,
+                    title: fh.N[xh.code],
+                    subtitle: (0, rh.jsxs)(rh.Fragment, {
+                      children: [Bh, th instanceof Error && !bh && (0, rh.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, Ok.jsx)(bk.e, {
-                          errorString: Jk.stack
+                        children: (0, rh.jsx)(Jh.c, {
+                          errorString: th.stack
                         })
                       })]
                     }),
-                    confirmText: dk("general:tryAgain"),
-                    cancelText: dk("general:cancel")
-                  }).getResult().then((kk => !0 === kk))
+                    confirmText: oh("general:tryAgain"),
+                    cancelText: oh("general:cancel")
+                  }).getResult().then((hh => !0 === hh))
                 }
-                xk.then((kk => {
-                  if (kk) {
-                    (0, Sk.n)(wk);
-                    const kk = ae(ak.gameNameWithVariation, ak.lobbyName, ak.review, ik);
-                    "low" === Tk ? fk(kk) : (0, Uk.reloadBloxd)(kk)
+                Xh.then((hh => {
+                  if (hh) {
+                    (0, Vh.l)(Oh);
+                    const hh = db(dh.gameNameWithVariation, dh.lobbyName, dh.review, vh);
+                    "low" === kh ? Lh(hh) : (0, lh.reloadBloxd)(hh)
                   }
-                })), Gk.gameBridge.send("leaveGame", {
+                })), Zh.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), Re()
+                }), Cb()
               } else {
                 const {
-                  gameNameWithVariation: ek,
-                  lobbyName: Ck
-                } = kk.getValue();
-                Ik.current = {
-                  gameNameWithVariation: ek,
-                  lobbyName: Ck
+                  gameNameWithVariation: bh,
+                  lobbyName: Bh
+                } = hh.getValue();
+                Dh.current = {
+                  gameNameWithVariation: bh,
+                  lobbyName: Bh
                 };
-                const Xk = ae(ek, Ck, ak.review);
-                fk(Xk, {
+                const xh = db(bh, Bh, dh.review);
+                Lh(xh, {
                   replace: !0
                 })
               }
-          })).catch((kk => {
-            if (!Bk()) return;
-            Ak.k.Xd("joinFailed", {
+          })).catch((hh => {
+            if (!Mh()) return;
+            mh.i.OW("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const ek = (0, hk.g)();
-            Yk.NotificationProvider.showPromptPopup({
+            const bh = (0, sh.h)();
+            nh.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, Ok.jsxs)(Ok.Fragment, {
-                children: [dk("homePage:pleaseCopyError"), (0, Ok.jsx)("div", {
+              subtitle: (0, rh.jsxs)(rh.Fragment, {
+                children: [oh("homePage:pleaseCopyError"), (0, rh.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, Ok.jsx)(bk.e, {
-                    errorString: kk.stack
+                  children: (0, rh.jsx)(Jh.c, {
+                    errorString: hh.stack
                   })
                 })]
               }),
-              confirmText: dk("general:tryAgain"),
-              cancelText: dk("general:cancel")
-            }).getResult().then((kk => {
-              !0 === kk && (0, Uk.reloadBloxd)(ae(ak.gameNameWithVariation, ak.lobbyName, ak.review, ek))
-            })), Re()
-          })) : "discordLogin" === ek ? ((0, pk.c)(), (0, Vk.navigateToHomePage)()) : "home" === ek ? (0, Vk.navigateToHomePage)() : fk(-1))
-        }), Bk), () => {
-          gk = !0
+              confirmText: oh("general:tryAgain"),
+              cancelText: oh("general:cancel")
+            }).getResult().then((hh => {
+              !0 === hh && (0, lh.reloadBloxd)(db(dh.gameNameWithVariation, dh.lobbyName, dh.review, bh))
+            })), Cb()
+          })) : "discordLogin" === bh ? ((0, Yh.d)(), (0, Rh.navigateToHomePage)()) : "home" === bh ? (0, Rh.navigateToHomePage)() : Lh(-1))
+        }), Mh), () => {
+          Uh = !0
         }
-      }), [Jk, Ck.search, Ck.pathname, gk]), (0, wk.useEffect)((() => {
-        const kk = "inGame" === zk && (0, qk.l)();
-        Ek.disableFullscreen && (0, fk.i)() ? (0, fk.n)() : Ek.disableFullscreen || !(0, fk.j)() || kk || (0, fk.v)({
+      }), [th, Bh.search, Bh.pathname, Uh]), (0, Oh.useEffect)((() => {
+        const hh = "inGame" === Fh && (0, Ih.k)();
+        zh.disableFullscreen && (0, Lh.e)() ? (0, Lh.i)() : zh.disableFullscreen || !(0, Lh.f)() || hh || (0, Lh.q)({
           automatic: !0
         })
-      }), [zk, Ek]), (0, wk.useEffect)((() => {
-        if ("inGame" === zk && !Ek.disableFullscreen && !(0, Rk.isMobile)()) return ak()
-      }), [zk, Ek.disableFullscreen]), (0, wk.useEffect)((() => {
-        "inGame" === zk && qe()
-      }), [zk, Ek]), (0, wk.useEffect)((() => {
-        if ("inGame" !== zk) return;
-        const kk = (0, ye.y)(qe),
-          ek = (0, Ak.l)("appManagerUpdated|isTouchScreen", qe),
-          Ck = ((0, ye.r)() && fe(), (0, ye.y)((kk => {
-            kk && fe()
+      }), [Fh, zh]), (0, Oh.useEffect)((() => {
+        if ("inGame" === Fh && !zh.disableFullscreen && !(0, Ch.isMobile)()) return dh()
+      }), [Fh, zh.disableFullscreen]), (0, Oh.useEffect)((() => {
+        "inGame" === Fh && Ib()
+      }), [Fh, zh]), (0, Oh.useEffect)((() => {
+        if ("inGame" !== Fh) return;
+        const hh = (0, wb.y)(Ib),
+          bh = (0, mh.m)("appManagerUpdated|isTouchScreen", Ib),
+          Bh = ((0, wb.r)() && Lb(), (0, wb.y)((hh => {
+            hh && Lb()
           })));
         return () => {
-          kk(), ek(), Ck()
+          hh(), bh(), Bh()
         }
-      }), [zk]);
-      const Bk = function(kk) {
-          const ek = (0, Sk.j)(kk),
-            [Ck, Xk] = (0, wk.useState)(0),
-            [Tk, Gk] = (0, wk.useState)(!1);
-          (0, ik.h)("gameJoined", (() => {
-            (0, Sk.j)(Sk.b.get("gameState")) && (Xk((kk => kk + 1)), Gk(!0))
-          })), (0, wk.useEffect)((() => {
-            ek || Gk(!1)
-          }), [ek]);
-          const Vk = "inGame" === kk;
+      }), [Fh]);
+      const Mh = function(hh) {
+          const bh = (0, Vh.i)(hh),
+            [Bh, xh] = (0, Oh.useState)(0),
+            [kh, Zh] = (0, Oh.useState)(!1);
+          (0, vh.h)("gameJoined", (() => {
+            (0, Vh.i)(Vh.d.get("gameState")) && (xh((hh => hh + 1)), Zh(!0))
+          })), (0, Oh.useEffect)((() => {
+            bh || Zh(!1)
+          }), [bh]);
+          const Rh = "inGame" === hh;
           return {
-            mounted: Vk || ek && Tk,
-            shown: Vk,
-            key: Ck
+            mounted: Rh || bh && kh,
+            shown: Rh,
+            key: Bh
           }
-        }(zk),
-        Fk = function() {
-          const [, kk] = (0, wk.useState)(0);
-          return (0, wk.useEffect)((() => {
-            if (void 0 !== Tk.JoinWaitPrewarm) return;
-            let ek = !0;
-            return Tk.inGameUiLibrariesPromise.then((() => {
-              ek && kk((kk => kk + 1))
+        }(Fh),
+        Eh = function() {
+          const [, hh] = (0, Oh.useState)(0);
+          return (0, Oh.useEffect)((() => {
+            if (void 0 !== kh.JoinWaitPrewarm) return;
+            let bh = !0;
+            return kh.inGameUiLibrariesPromise.then((() => {
+              bh && hh((hh => hh + 1))
             }), (() => {})), () => {
-              ek = !1
+              bh = !1
             }
-          }), []), Tk.JoinWaitPrewarm
+          }), []), kh.JoinWaitPrewarm
         }();
-      return (0, Ok.jsxs)(Ok.Fragment, {
-        children: [(0, Sk.j)(zk) && void 0 !== Fk && (0, Ok.jsx)(Fk, {}), Bk.mounted && (0, Ok.jsx)(Tk.InGameUi, {
-          shown: Bk.shown
-        }, Bk.key)]
+      return (0, rh.jsxs)(rh.Fragment, {
+        children: [(0, Vh.i)(Fh) && void 0 !== Eh && (0, rh.jsx)(Eh, {}), Mh.mounted && (0, rh.jsx)(kh.InGameUi, {
+          shown: Mh.shown
+        }, Mh.key)]
       })
     }
   },
-  13891: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => Pk,
-      g: () => xk
+  13702: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => fh,
+      g: () => Xh
     });
-    var Xk = Ck(417),
-      Sk = Ck(900),
-      Tk = Ck(149),
-      wk = Ck(1340),
-      ik = Ck(745),
-      Gk = Ck(2756),
-      Vk = Ck(3272),
-      Yk = Ck(2058),
-      dk = Ck(1874),
-      uk = Ck(1420),
-      Kk = Ck(13884),
-      Qk = Ck(2079),
-      Jk = Ck(2102);
+    var xh = Bh(395),
+      Vh = Bh(889),
+      kh = Bh(128),
+      Oh = Bh(1305),
+      vh = Bh(734),
+      Zh = Bh(2639),
+      Rh = Bh(3138),
+      nh = Bh(1965),
+      oh = Bh(1804),
+      Wh = Bh(1391),
+      Th = Bh(13696),
+      Hh = Bh(1974),
+      th = Bh(2007);
 
-    function Pk(kk, ek) {
-      const Ck = !0 === ek.debugResult.gameRefused,
-        Tk = Ck || ek.code === Xk.k.REQUEST_TO_MATCHMAKING ? (0, Kk.k)(ek.message) : null;
-      if (null !== Tk) return Uk(kk, kk((0, Kk.q)(Tk)), kk(Kk.n[Tk])), !0;
-      if (Ck) return async function(kk) {
+    function fh(hh, bh) {
+      const Bh = !0 === bh.debugResult.gameRefused,
+        kh = Bh || bh.code === xh.j.REQUEST_TO_MATCHMAKING ? (0, Th.m)(bh.message) : null;
+      if (null !== kh) return lh(hh, hh((0, Th.p)(kh)), hh(Th.o[kh])), !0;
+      if (Bh) return async function(hh) {
         const {
-          gameNameWithVariation: ek,
-          lobbyName: Ck,
-          shownLobbyName: Xk
-        } = Gk.gameBridge.latest("connectedGame"), Sk = "classic" === ek && (0, ik.w)(Ck) ? Xk : await (0, Vk.i)(kk, ek, Ck);
-        return "" !== Sk ? kk("general:cantJoinGame", {
-          game: Sk
-        }) : kk("general:cantJoinThisGame")
-      }(kk).then((Ck => {
-        Uk(kk, Ck, ek.message)
+          gameNameWithVariation: bh,
+          lobbyName: Bh,
+          shownLobbyName: xh
+        } = Zh.gameBridge.latest("connectedGame"), Vh = "classic" === bh && (0, vh.o)(Bh) ? xh : await (0, Rh.l)(hh, bh, Bh);
+        return "" !== Vh ? hh("general:cantJoinGame", {
+          game: Vh
+        }) : hh("general:cantJoinThisGame")
+      }(hh).then((Bh => {
+        lh(hh, Bh, bh.message)
       })), !0;
       const {
-        joinFailure: wk
-      } = ek.debugResult, Yk = "refused" === (null === wk || void 0 === wk ? void 0 : wk.at) ? wk.code : null;
-      return Yk === Sk.e.reviewLobbyEmpty.code ? (Uk(kk, kk("general:cantJoinThisGame"), Sk.e.reviewLobbyEmpty.text), !0) : Yk === Sk.e.schematicNotPublished.code ? (async function(kk, ek) {
-        const Ck = ck(),
-          Xk = await yk(Ck);
-        if (null === Xk || Xk.gamePublished || !await async function(kk) {
-            const ek = await uk.userContextManager.getCurrentUserContext();
-            return !ek.playerHasRank("developer") || ek.getPlayerName() === kk.owner.name
-          }(Xk)) return void Uk(kk, kk("general:cantJoinThisGame"), ek);
-        await Ak(kk, "rocket-launch", kk("studio:gameNotPublishedTitle", {
-          game: Xk.name
-        }), kk("studio:publishInStudio"), Ck)
-      }(kk, ek.message), !0) : (Yk === Sk.e.schematicBanned.code || Yk === Sk.e.customGameTakenDown.code) && (yk(ck()).then((ek => {
-        xk(kk, ek)
+        joinFailure: Oh
+      } = bh.debugResult, nh = "refused" === (null === Oh || void 0 === Oh ? void 0 : Oh.at) ? Oh.code : null;
+      return nh === Vh.e.reviewLobbyEmpty.code ? (lh(hh, hh("general:cantJoinThisGame"), Vh.e.reviewLobbyEmpty.text), !0) : nh === Vh.e.schematicNotPublished.code ? (async function(hh, bh) {
+        const Bh = Kh(),
+          xh = await wh(Bh);
+        if (null === xh || xh.gamePublished || !await async function(hh) {
+            const bh = await Wh.userContextManager.getCurrentUserContext();
+            return !bh.playerHasRank("developer") || bh.getPlayerName() === hh.owner.name
+          }(xh)) return void lh(hh, hh("general:cantJoinThisGame"), bh);
+        await mh(hh, "rocket-launch", hh("studio:gameNotPublishedTitle", {
+          game: xh.name
+        }), hh("studio:publishInStudio"), Bh)
+      }(hh, bh.message), !0) : (nh === Vh.e.schematicBanned.code || nh === Vh.e.customGameTakenDown.code) && (wh(Kh()).then((bh => {
+        Xh(hh, bh)
       })), !0)
     }
 
-    function xk(kk, ek) {
-      !0 !== (null === ek || void 0 === ek ? void 0 : ek.takenDown) ? Uk(kk, kk("general:cantJoinThisGame"), Sk.e.customGameTakenDown.text) : Ak(kk, "lock", kk("studio:gameTakenDownTitle", {
-        game: ek.name
-      }), kk("studio:viewInStudio"), ek.schematicId)
+    function Xh(hh, bh) {
+      !0 !== (null === bh || void 0 === bh ? void 0 : bh.takenDown) ? lh(hh, hh("general:cantJoinThisGame"), Vh.e.customGameTakenDown.text) : mh(hh, "lock", hh("studio:gameTakenDownTitle", {
+        game: bh.name
+      }), hh("studio:viewInStudio"), bh.schematicId)
     }
 
-    function ck() {
-      return (0, Tk.u)(Gk.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function Kh() {
+      return (0, kh.s)(Zh.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function Ak(kk, ek, Ck, Xk, Sk) {
-      !0 === await dk.NotificationProvider.showPromptPopup({
-        icon: ek,
-        title: Ck,
-        confirmText: Xk,
-        cancelText: kk("general:cancel")
-      }).getResult() && (0, Qk.navigatePreserveSearch)((0, Jk.s)((0, wk.b)(Sk), "manage"))
+    async function mh(hh, bh, Bh, xh, Vh) {
+      !0 === await oh.NotificationProvider.showPromptPopup({
+        icon: bh,
+        title: Bh,
+        confirmText: xh,
+        cancelText: hh("general:cancel")
+      }).getResult() && (0, Hh.navigatePreserveSearch)((0, th.l)((0, Oh.e)(Vh), "manage"))
     }
-    async function yk(kk) {
+    async function wh(hh) {
       try {
-        return await Yk.c.getGame(await uk.userContextManager.getCurrentUserContext(), kk, !0)
-      } catch (ek) {
-        return (0, Yk.e)(ek) || console.error(`Failed to get game ${kk}`, ek), null
+        return await nh.c.getGame(await Wh.userContextManager.getCurrentUserContext(), hh, !0)
+      } catch (bh) {
+        return (0, nh.f)(bh) || console.error(`Failed to get game ${hh}`, bh), null
       }
     }
 
-    function Uk(kk, ek, Ck) {
-      dk.NotificationProvider.showPromptPopup({
+    function lh(hh, bh, Bh) {
+      oh.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: ek,
-        subtitle: Ck,
-        confirmText: kk("general:ok"),
+        title: bh,
+        subtitle: Bh,
+        confirmText: hh("general:ok"),
         cancelText: ""
       })
     }
   },
-  10965: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Jk,
-      e: () => Qk,
-      g: () => Kk,
-      k: () => dk,
-      o: () => uk
+  10686: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => th,
+      e: () => Hh,
+      h: () => Th,
+      l: () => oh,
+      o: () => Wh
     });
-    var Xk = Ck(10978),
-      Sk = Ck(417),
-      Tk = Ck(2058),
-      wk = Ck(129),
-      ik = Ck(1420),
-      Gk = Ck(10969);
-    const Vk = "~potg",
-      Yk = "~start";
+    var xh = Bh(10690),
+      Vh = Bh(395),
+      kh = Bh(1965),
+      Oh = Bh(93),
+      vh = Bh(1391),
+      Zh = Bh(10688);
+    const Rh = "~potg",
+      nh = "~start";
 
-    function dk(kk, ek) {
+    function oh(hh, bh) {
       const {
-        from: Ck,
-        followEntityId: Sk
-      } = ek, Tk = null !== Sk && Xk.b.test(Sk) ? `~${Sk}` : "";
-      return "start" === Ck ? "" === Tk ? kk : `${kk}${Yk}${Tk}` : `${kk}${Vk}${Tk}`
+        from: Bh,
+        followEntityId: Vh
+      } = bh, kh = null !== Vh && xh.e.test(Vh) ? `~${Vh}` : "";
+      return "start" === Bh ? "" === kh ? hh : `${hh}${nh}${kh}` : `${hh}${Rh}${kh}`
     }
 
-    function uk() {
-      const kk = wk.currentUrl.getSearchParam(wk.MATCH_REPLAY_PARAM);
-      return null === kk ? null : (wk.currentUrl.removeSearchParam(wk.MATCH_REPLAY_PARAM), function(kk) {
-        const ek = kk.includes(Yk),
-          Ck = ek ? Yk : Vk,
-          Sk = kk.indexOf(Ck),
-          Tk = Sk < 0 ? kk : kk.slice(0, Sk);
-        if (!(0, Xk.j)(Tk)) return null;
-        if (Sk < 0) return {
-          key: Tk,
+    function Wh() {
+      const hh = Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM);
+      return null === hh ? null : (Oh.currentUrl.removeSearchParam(Oh.MATCH_REPLAY_PARAM), function(hh) {
+        const bh = hh.includes(nh),
+          Bh = bh ? nh : Rh,
+          Vh = hh.indexOf(Bh),
+          kh = Vh < 0 ? hh : hh.slice(0, Vh);
+        if (!(0, xh.k)(kh)) return null;
+        if (Vh < 0) return {
+          key: kh,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const wk = kk.slice(Sk + Ck.length);
-        return "" === wk || wk.startsWith("~") ? {
-          key: Tk,
+        const Oh = hh.slice(Vh + Bh.length);
+        return "" === Oh || Oh.startsWith("~") ? {
+          key: kh,
           start: {
-            from: ek ? "start" : "playOfTheGame",
-            followEntityId: Xk.b.test(wk.slice(1)) ? wk.slice(1) : null
+            from: bh ? "start" : "playOfTheGame",
+            followEntityId: xh.e.test(Oh.slice(1)) ? Oh.slice(1) : null
           }
         } : null
-      }(kk))
+      }(hh))
     }
 
-    function Kk() {
-      return wk.currentUrl.getSearchParam(wk.MATCH_REPLAY_PARAM)
+    function Th() {
+      return Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM)
     }
 
-    function Qk(kk) {
-      let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kk();
-      if (null === ek) return kk;
-      const Ck = new URL(kk, window.location.origin);
-      return Ck.searchParams.set(wk.MATCH_REPLAY_PARAM, ek), Ck.pathname + Ck.search + Ck.hash
+    function Hh(hh) {
+      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Th();
+      if (null === bh) return hh;
+      const Bh = new URL(hh, window.location.origin);
+      return Bh.searchParams.set(Oh.MATCH_REPLAY_PARAM, bh), Bh.pathname + Bh.search + Bh.hash
     }
-    async function Jk(kk) {
-      (0, Gk.l)(Gk.d.matchDownloading);
+    async function th(hh) {
+      (0, Zh.j)(Zh.d.matchDownloading);
       try {
         return {
-          bytes: await Tk.c.getMatchReplay(await ik.userContextManager.getCurrentUserContext(), kk),
+          bytes: await kh.c.getMatchReplay(await vh.userContextManager.getCurrentUserContext(), hh),
           source: {
-            fileName: kk.slice(kk.lastIndexOf("/") + 1),
-            matchKey: kk
+            fileName: hh.slice(hh.lastIndexOf("/") + 1),
+            matchKey: hh
           }
         }
-      } catch (ek) {
-        const kk = ek instanceof Sk.b && 435 === ek.httpCode && (0, Xk.f)(ek.responseBody) ? Gk.d.matchNotKept : Gk.d.matchDownloadFailed;
-        throw new Error(kk.text, {
-          cause: ek
+      } catch (bh) {
+        const hh = bh instanceof Vh.d && 435 === bh.httpCode && (0, xh.j)(bh.responseBody) ? Zh.d.matchNotKept : Zh.d.matchDownloadFailed;
+        throw new Error(hh.text, {
+          cause: bh
         })
       } finally {
-        (0, Gk.h)(Gk.d.matchDownloading)
+        (0, Zh.h)(Zh.d.matchDownloading)
       }
     }
   },
-  10969: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => wk,
-      h: () => Vk,
-      l: () => Yk,
-      o: () => Gk
+  10688: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Oh,
+      h: () => Rh,
+      j: () => nh,
+      l: () => Zh
     });
-    var Xk = Ck(26);
-    const Sk = 1500,
-      Tk = 1e3,
-      wk = {
+    var xh = Bh(23);
+    const Vh = 1500,
+      kh = 1e3,
+      Oh = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -907,228 +907,228 @@ export const modules = {
           type: "Error"
         }
       },
-      ik = new Set(Object.values(wk).filter((kk => "Error" === kk.type)).map((kk => kk.text)));
+      vh = new Set(Object.values(Oh).filter((hh => "Error" === hh.type)).map((hh => hh.text)));
 
-    function Gk(kk) {
-      return kk instanceof Error && ik.has(kk.message) ? kk.message : void 0
+    function Zh(hh) {
+      return hh instanceof Error && vh.has(hh.message) ? hh.message : void 0
     }
 
-    function Vk(kk) {
-      Xk.k.Xd("hideBottomMessage", kk.text)
+    function Rh(hh) {
+      xh.i.OW("hideBottomMessage", hh.text)
     }
 
-    function Yk(kk) {
-      var ek;
-      const Ck = null !== (ek = kk.timeoutMs) && void 0 !== ek ? ek : "Error" === kk.type ? Sk : Tk;
-      Xk.k.Xd("showBottomMessage", {
-        message: kk.text,
-        timeoutLength: Ck,
-        type: kk.type
+    function nh(hh) {
+      var bh;
+      const Bh = null !== (bh = hh.timeoutMs) && void 0 !== bh ? bh : "Error" === hh.type ? Vh : kh;
+      xh.i.OW("showBottomMessage", {
+        message: hh.text,
+        timeoutLength: Bh,
+        type: hh.type
       })
     }
   },
-  13924: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Gk,
-      e: () => wk,
-      h: () => ik,
-      j: () => Tk
+  13750: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      d: () => Zh,
+      h: () => Oh,
+      j: () => vh,
+      l: () => kh
     });
-    let Xk = Promise.resolve(),
-      Sk = !1;
+    let xh = Promise.resolve(),
+      Vh = !1;
 
-    function Tk(kk) {
-      Xk = kk, Sk = !1;
-      const ek = () => {
-        Xk === kk && (Sk = !1)
+    function kh(hh) {
+      xh = hh, Vh = !1;
+      const bh = () => {
+        xh === hh && (Vh = !1)
       };
-      kk.then(ek, ek)
+      hh.then(bh, bh)
     }
 
-    function wk() {
-      return Xk
+    function Oh() {
+      return xh
     }
 
-    function ik() {
-      Sk = !0
+    function vh() {
+      Vh = !0
     }
 
-    function Gk() {
-      return Sk
+    function Zh() {
+      return Vh
     }
   },
-  13884: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      c: () => Tk,
-      g: () => Gk,
-      h: () => wk,
-      i: () => Yk,
-      k: () => dk,
-      n: () => Kk,
-      q: () => uk
+  13696: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      c: () => kh,
+      e: () => Zh,
+      i: () => Oh,
+      j: () => nh,
+      m: () => oh,
+      o: () => Th,
+      p: () => Wh
     });
-    var Xk = Ck(900),
-      Sk = Ck(8779);
+    var xh = Bh(889),
+      Vh = Bh(8533);
 
-    function Tk(kk) {
-      return wk(kk) === Xk.e.gameOrPluginOnPlayerAuthRejected.code
+    function kh(hh) {
+      return Oh(hh) === xh.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function wk(kk) {
-      return "object" === typeof kk && null !== kk ? kk.code : void 0
+    function Oh(hh) {
+      return "object" === typeof hh && null !== hh ? hh.code : void 0
     }
-    const ik = new Set([Xk.e.failedConnectionArgs.code, Xk.e.failedConnectionArgs2.code, Xk.e.failedConnectionArgs4.code, Xk.e.failedConnectionArgs5.code]);
+    const vh = new Set([xh.e.failedConnectionArgs.code, xh.e.failedConnectionArgs2.code, xh.e.failedConnectionArgs4.code, xh.e.failedConnectionArgs5.code]);
 
-    function Gk(kk) {
-      return "refused" === (null === kk || void 0 === kk ? void 0 : kk.at) && ik.has(kk.code)
+    function Zh(hh) {
+      return "refused" === (null === hh || void 0 === hh ? void 0 : hh.at) && vh.has(hh.code)
     }
-    let Vk = 0;
+    let Rh = 0;
 
-    function Yk() {
-      return Vk++, 1 === Vk ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function dk(kk) {
-      var ek;
-      return null !== (ek = Object.keys(Sk.b).find((ek => Sk.b[ek] === kk))) && void 0 !== ek ? ek : null
+    function nh() {
+      return Rh++, 1 === Rh ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function uk(kk) {
-      return "notWhitelisted" === kk ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function oh(hh) {
+      var bh;
+      return null !== (bh = Object.keys(Vh.b).find((bh => Vh.b[bh] === hh))) && void 0 !== bh ? bh : null
     }
-    const Kk = {
+
+    function Wh(hh) {
+      return "notWhitelisted" === hh ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Th = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  13933: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      d: () => wk
+  13758: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Oh
     });
-    var Xk = Ck(21),
-      Sk = Ck(1165),
-      Tk = Ck(116);
+    var xh = Bh(19),
+      Vh = Bh(1109),
+      kh = Bh(87);
 
-    function wk() {
-      const kk = Xk.b.get("clientEscMenuOptions");
-      return Xk.b.get("isTouchScreen") || (0, Tk.isMobile)() ? (0, Sk.u)(kk) : kk.mouseSensitivity
+    function Oh() {
+      const hh = xh.d.get("clientEscMenuOptions");
+      return xh.d.get("isTouchScreen") || (0, kh.isMobile)() ? (0, Vh.v)(hh) : hh.mouseSensitivity
     }
   },
-  13877: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => Vk,
-      i: () => Gk
+  13687: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => Rh,
+      c: () => Zh
     });
-    var Xk = Ck(156);
+    var xh = Bh(133);
 
-    function Sk(kk) {
-      if (!kk.startsWith("{")) return kk;
-      let ek;
+    function Vh(hh) {
+      if (!hh.startsWith("{")) return hh;
+      let bh;
       try {
-        ek = JSON.parse(kk)
+        bh = JSON.parse(hh)
       } catch {
-        return kk
+        return hh
       }
-      return function(kk) {
-        if (null === (0, Xk.ud)(kk)) return !1;
+      return function(hh) {
+        if (null === (0, xh.nd)(hh)) return !1;
         const {
-          params: ek
-        } = kk;
-        return void 0 === ek || "object" === typeof ek && null !== ek && Object.values(ek).every((kk => "string" === typeof kk))
-      }(ek) ? ek : kk
+          params: bh
+        } = hh;
+        return void 0 === bh || "object" === typeof bh && null !== bh && Object.values(bh).every((hh => "string" === typeof hh))
+      }(bh) ? bh : hh
     }
-    var Tk = Ck(1510),
-      wk = Ck(1554);
+    var kh = Bh(1467),
+      Oh = Bh(1514);
 
-    function ik(kk) {
-      return (0, Tk.x)(wk.e.get().getCurrentLanguageCode(), kk.translationKey, kk.params)
-    }
-
-    function Gk(kk) {
-      const ek = Sk(kk);
-      return "string" === typeof ek ? ek : ik(ek)
+    function vh(hh) {
+      return (0, kh.w)(Oh.f.get().getCurrentLanguageCode(), hh.translationKey, hh.params)
     }
 
-    function Vk(kk) {
-      const ek = Sk(kk);
-      return "string" === typeof ek ? ek : ik({
+    function Zh(hh) {
+      const bh = Vh(hh);
+      return "string" === typeof bh ? bh : vh(bh)
+    }
+
+    function Rh(hh) {
+      const bh = Vh(hh);
+      return "string" === typeof bh ? bh : vh({
         translationKey: "moderation:kicked",
         params: {
-          reason: ik(ek)
+          reason: vh(bh)
         }
       })
     }
   },
-  10978: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      b: () => Yk,
-      d: () => wk,
-      f: () => Sk,
-      j: () => uk
+  10690: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      e: () => nh,
+      g: () => Oh,
+      j: () => Vh,
+      k: () => Wh
     });
-    const Xk = {
+    const xh = {
       reason: "matchNotKept"
     };
 
-    function Sk(kk) {
-      return "object" === typeof kk && null !== kk && kk.reason === Xk.reason
+    function Vh(hh) {
+      return "object" === typeof hh && null !== hh && hh.reason === xh.reason
     }
-    const Tk = "replays/m/",
-      wk = 7776e6,
-      ik = "A-Za-z0-9_",
-      Gk = new RegExp(`^${Tk.replace(/\//g,"\\/")}\\d{8}\\/[${ik}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const kh = "replays/m/",
+      Oh = 7776e6,
+      vh = "A-Za-z0-9_",
+      Zh = new RegExp(`^${kh.replace(/\//g,"\\/")}\\d{8}\\/[${vh}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Vk(kk) {
-      return "string" === typeof kk && Gk.test(kk)
+    function Rh(hh) {
+      return "string" === typeof hh && Zh.test(hh)
     }
-    const Yk = /^[0-9A-Za-z_-]{1,24}$/;
-    const dk = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Gk.source})|(${dk.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const nh = /^[0-9A-Za-z_-]{1,24}$/;
+    const oh = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Zh.source})|(${oh.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function uk(kk) {
-      return Vk(kk) || function(kk) {
-        return "string" === typeof kk && dk.test(kk)
-      }(kk)
+    function Wh(hh) {
+      return Rh(hh) || function(hh) {
+        return "string" === typeof hh && oh.test(hh)
+      }(hh)
     }
   },
-  8779: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      A: () => Tk,
-      D: () => ik,
-      F: () => Vk,
-      b: () => wk,
-      e: () => Sk,
-      f: () => dk,
-      h: () => uk,
-      i: () => Pk,
-      l: () => Gk,
-      p: () => Xk,
-      t: () => Kk,
-      v: () => Qk,
-      x: () => Jk
+  8533: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      B: () => Hh,
+      C: () => th,
+      D: () => kh,
+      E: () => vh,
+      H: () => Rh,
+      b: () => Oh,
+      f: () => Vh,
+      j: () => oh,
+      l: () => Wh,
+      p: () => fh,
+      q: () => Zh,
+      u: () => xh,
+      y: () => Th
     });
-    const Xk = ["public", "unlisted", "private"],
-      Sk = {
+    const xh = ["public", "unlisted", "private"],
+      Vh = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      Tk = 20,
-      wk = {
+      kh = 20,
+      Oh = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      ik = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Gk = ["default", "customSchematic"],
-      Vk = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Yk = ["survival", "peaceful", "creative"],
-      dk = ["default", "flat", "twoDimensions", "skyGrid"],
-      uk = ["dayNight", "fallDamage", "survivalGuns"],
-      Kk = {
+      vh = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Zh = ["default", "customSchematic"],
+      Rh = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      nh = ["survival", "peaceful", "creative"],
+      oh = ["default", "flat", "twoDimensions", "skyGrid"],
+      Wh = ["dayNight", "fallDamage", "survivalGuns"],
+      Th = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -1138,15 +1138,15 @@ export const modules = {
         }
       };
 
-    function Qk(kk) {
-      return Yk.includes(kk)
+    function Hh(hh) {
+      return nh.includes(hh)
     }
 
-    function Jk(kk) {
-      return dk.includes(kk)
+    function th(hh) {
+      return oh.includes(hh)
     }
-    const Pk = ["global", "perLobby", "none"]
+    const fh = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

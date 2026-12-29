@@ -1,36 +1,36 @@
 export const id = 196;
 export const ids = [196];
 export const modules = {
-  11093: (kk, ek, Ck) => {
-    Ck.r(ek), Ck.d(ek, {
-      default: () => Vk
+  10807: (hh, bh, Bh) => {
+    Bh.r(bh), Bh.d(bh, {
+      default: () => Rh
     });
-    var Xk = Ck(2019),
-      Sk = Ck(62),
-      Tk = Ck(129),
-      wk = Ck(2092),
-      ik = Ck(2622),
-      Gk = Ck(1402);
+    var xh = Bh(1937),
+      Vh = Bh(52),
+      kh = Bh(93),
+      Oh = Bh(1986),
+      vh = Bh(2521),
+      Zh = Bh(1364);
 
-    function Vk() {
-      const kk = (0, wk.F)();
-      return (0, Sk.useEffect)((() => {
-        const ek = Tk.currentUrl.getSearchParam("code");
-        Tk.currentUrl.removeSearchParam("code"), null === ek && (console.error("No authorization code found in the URL"), window.close());
-        const Ck = {
-          type: `oauth_authentication_${kk.providerName}`,
-          code: ek
+    function Rh() {
+      const hh = (0, Oh.t)();
+      return (0, Vh.useEffect)((() => {
+        const bh = kh.currentUrl.getSearchParam("code");
+        kh.currentUrl.removeSearchParam("code"), null === bh && (console.error("No authorization code found in the URL"), window.close());
+        const Bh = {
+          type: `oauth_authentication_${hh.providerName}`,
+          code: bh
         };
-        for (const kk of (0, ik.e)(window.location.origin)) {
-          var Xk;
-          null === (Xk = window.opener) || void 0 === Xk || Xk.postMessage(Ck, kk)
+        for (const hh of (0, vh.h)(window.location.origin)) {
+          var xh;
+          null === (xh = window.opener) || void 0 === xh || xh.postMessage(Bh, hh)
         }
         setTimeout((() => {
           window.close()
         }), 1e3)
-      }), [kk.providerName]), (0, Gk.jsx)("div", {
+      }), [hh.providerName]), (0, Zh.jsx)("div", {
         className: "AuthCallback",
-        children: (0, Gk.jsx)(Xk.b, {
+        children: (0, Zh.jsx)(xh.c, {
           showFace: !0,
           loading: !0
         })
@@ -39,4 +39,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

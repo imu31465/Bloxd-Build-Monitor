@@ -1,95 +1,46 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  39980: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => dk,
-      h: () => uk,
-      j: () => Yk,
-      k: () => Qk
+  42716: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      b: () => vh,
+      d: () => Oh,
+      f: () => Zh,
+      h: () => Rh
     });
-    var Xk = Ck(62),
-      Sk = Ck(6262),
-      Tk = Ck(21),
-      wk = Ck(2756),
-      ik = Ck(1797),
-      Gk = Ck(1843),
-      Vk = Ck(1994);
+    let xh = 0;
+    const Vh = new Set;
 
-    function Yk() {
-      const [kk, ek] = (0, Xk.useState)(ik.w);
-      return (0, Xk.useEffect)((() => {
-        const kk = () => {
-          ek((0, ik.w)())
-        };
-        return kk(), (0, Gk.e)(kk)
-      }), []), kk
+    function kh() {
+      for (const hh of [...Vh]) hh()
     }
 
-    function dk() {
-      return null === (0, ik.w)() && Tk.b.get("clientEscMenuOptions").showChat
-    }
-
-    function uk() {
-      return (0, Tk.r)(["clientEscMenuOptions"]), Yk(), dk()
-    }
-
-    function Kk(kk) {
-      wk.gameBridge.send("setServerCookie", {
-        key: Sk.c,
-        value: String(kk)
-      })
-    }
-
-    function Qk() {
-      const kk = !uk();
-      (0, Xk.useEffect)((() => {
-        Kk(kk)
-      }), [kk]), (0, Vk.h)("gameConnectionResumed", (() => {
-        Kk(kk)
-      }))
-    }
-  },
-  42922: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      e: () => ik,
-      h: () => wk,
-      i: () => Gk,
-      k: () => Vk
-    });
-    let Xk = 0;
-    const Sk = new Set;
-
-    function Tk() {
-      for (const kk of [...Sk]) kk()
-    }
-
-    function wk(kk) {
-      let ek = !0;
-      Xk++, 1 === Xk && Tk();
-      const Ck = () => {
-        ek && (ek = !1, null === kk || void 0 === kk || kk.removeEventListener("abort", Ck), Xk--, 0 === Xk && Tk())
+    function Oh(hh) {
+      let bh = !0;
+      xh++, 1 === xh && kh();
+      const Bh = () => {
+        bh && (bh = !1, null === hh || void 0 === hh || hh.removeEventListener("abort", Bh), xh--, 0 === xh && kh())
       };
-      return null !== kk && void 0 !== kk && kk.aborted ? Ck() : null === kk || void 0 === kk || kk.addEventListener("abort", Ck, {
+      return null !== hh && void 0 !== hh && hh.aborted ? Bh() : null === hh || void 0 === hh || hh.addEventListener("abort", Bh, {
         once: !0
-      }), Ck
+      }), Bh
     }
 
-    function ik(kk, ek) {
-      const Ck = wk(ek);
-      return kk.then(Ck, Ck), kk
+    function vh(hh, bh) {
+      const Bh = Oh(bh);
+      return hh.then(Bh, Bh), hh
     }
 
-    function Gk() {
-      return Xk > 0
+    function Zh() {
+      return xh > 0
     }
 
-    function Vk(kk) {
-      return Sk.add(kk), () => {
-        Sk.delete(kk)
+    function Rh(hh) {
+      return Vh.add(hh), () => {
+        Vh.delete(hh)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

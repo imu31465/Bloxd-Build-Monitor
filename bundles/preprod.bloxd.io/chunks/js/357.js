@@ -1,68 +1,68 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  46014: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      reportOffGameLoss: () => Qk
+  45762: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      reportOffGameLoss: () => Hh
     });
-    var Xk = Ck(2554),
-      Sk = Ck(7577),
-      Tk = Ck(7568),
-      wk = Ck(34),
-      ik = Ck(1227),
-      Gk = Ck(6897),
-      Vk = Ck(2534),
-      Yk = Ck(946);
-    const dk = 5,
-      uk = "offGameLosses";
-    const Kk = {
+    var xh = Bh(2450),
+      Vh = Bh(7378),
+      kh = Bh(7361),
+      Oh = Bh(34),
+      vh = Bh(1189),
+      Zh = Bh(6785),
+      Rh = Bh(2419),
+      nh = Bh(933);
+    const oh = 5,
+      Wh = "offGameLosses";
+    const Th = {
       rust_webgpu: "WebGPU",
       rust_webgl2: "WebGL",
       rust_webgl1: "older WebGL"
     };
 
-    function Qk(kk) {
-      var ek;
-      const Ck = (0, ik.u)(),
-        Tk = function() {
-          const kk = wk.g.getItem(uk);
-          return "string" === typeof(null === kk || void 0 === kk ? void 0 : kk.visit) && "number" === typeof kk.losses ? {
-            visit: kk.visit,
-            losses: kk.losses
+    function Hh(hh) {
+      var bh;
+      const Bh = (0, vh.B)(),
+        kh = function() {
+          const hh = Oh.g.getItem(Wh);
+          return "string" === typeof(null === hh || void 0 === hh ? void 0 : hh.visit) && "number" === typeof hh.losses ? {
+            visit: hh.visit,
+            losses: hh.losses
           } : null
         }(),
-        Qk = "lost" === kk.what,
-        Pk = Qk ? Ck : null !== (ek = null === Tk || void 0 === Tk ? void 0 : Tk.visit) && void 0 !== ek ? ek : null;
-      if (null === Pk) return;
-      const xk = ((null === Tk || void 0 === Tk ? void 0 : Tk.visit) === Pk ? Tk.losses : 0) + (Qk ? 1 : 0);
-      if (Qk && wk.g.setItem(uk, {
-          visit: Pk,
-          losses: xk
-        }), xk > dk) return;
-      const ck = Pk === Ck ? null : Pk,
-        Ak = ek => {
-          var Ck;
-          const Xk = {
-            gpuFamily: null !== (Ck = (0, Yk.h)()) && void 0 !== Ck ? Ck : "",
-            lossCause: Jk(kk)
+        Hh = "lost" === hh.what,
+        fh = Hh ? Bh : null !== (bh = null === kh || void 0 === kh ? void 0 : kh.visit) && void 0 !== bh ? bh : null;
+      if (null === fh) return;
+      const Xh = ((null === kh || void 0 === kh ? void 0 : kh.visit) === fh ? kh.losses : 0) + (Hh ? 1 : 0);
+      if (Hh && Oh.g.setItem(Wh, {
+          visit: fh,
+          losses: Xh
+        }), Xh > oh) return;
+      const Kh = fh === Bh ? null : fh,
+        mh = bh => {
+          var Bh;
+          const xh = {
+            gpuFamily: null !== (Bh = (0, nh.i)()) && void 0 !== Bh ? Bh : "",
+            lossCause: th(hh)
           };
-          (0, Vk.reportClientError)("render_lost", function(kk) {
-            const ek = null === kk.backend ? "3D graphics" : Kk[kk.backend],
-              Ck = "lost" === kk.what && "hidden" === kk.page ? ", page hidden" : "";
-            return `${ek} ${kk.what} ${"home"===kk.place?"at home":"on the loading screen"}${Ck}${!0===kk.idle?", tab idle":""}${(0,Gk.e)()}${(0,Gk.p)()}`
-          }(kk), `offgame_${kk.place}_${ek}_n${xk}`, !1, 1 / 0, {
-            context: Xk
-          }, ck)
+          (0, Rh.reportClientError)("render_lost", function(hh) {
+            const bh = null === hh.backend ? "3D graphics" : Th[hh.backend],
+              Bh = "lost" === hh.what && "hidden" === hh.page ? ", page hidden" : "";
+            return `${bh} ${hh.what} ${"home"===hh.place?"at home":"on the loading screen"}${Bh}${!0===hh.idle?", tab idle":""}${(0,Zh.e)()}${(0,Zh.r)()}`
+          }(hh), `offgame_${hh.place}_${bh}_n${Xh}`, !1, 1 / 0, {
+            context: xh
+          }, Kh)
         };
-      Qk ? Ak("lost") : (0, Xk.d)((() => {
-        Ak(`restored_${(0,Sk.p)(kk.afterMs)}`)
+      Hh ? mh("lost") : (0, xh.d)((() => {
+        mh(`restored_${(0,Vh.k)(hh.afterMs)}`)
       }))
     }
 
-    function Jk(kk) {
-      return "lost" === kk.what && void 0 !== kk.browserMessage ? (0, Tk.o)(!1, kk.browserMessage, "destroyed" === kk.reason) : ""
+    function th(hh) {
+      return "lost" === hh.what && void 0 !== hh.browserMessage ? (0, kh.q)(!1, hh.browserMessage, "destroyed" === hh.reason) : ""
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);

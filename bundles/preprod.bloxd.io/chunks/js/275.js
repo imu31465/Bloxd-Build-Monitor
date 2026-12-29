@@ -1,427 +1,427 @@
 export const id = 275;
 export const ids = [275];
 export const modules = {
-  39776: (kk, ek, Ck) => {
-    Ck.d(ek, {
-      encode: () => Lk
+  39435: (hh, bh, Bh) => {
+    Bh.d(bh, {
+      encode: () => gh
     });
-    var Xk = (kk => (kk[kk.Border = -1] = "Border", kk[kk.Data = 0] = "Data", kk[kk.Function = 1] = "Function", kk[kk.Position = 2] = "Position", kk[kk.Timing = 3] = "Timing", kk[kk.Alignment = 4] = "Alignment", kk))(Xk || {});
-    const Sk = [1, 0],
-      Tk = [2, 3],
-      wk = [3, 2],
-      ik = {
+    var xh = (hh => (hh[hh.Border = -1] = "Border", hh[hh.Data = 0] = "Data", hh[hh.Function = 1] = "Function", hh[hh.Position = 2] = "Position", hh[hh.Timing = 3] = "Timing", hh[hh.Alignment = 4] = "Alignment", hh))(xh || {});
+    const Vh = [1, 0],
+      kh = [2, 3],
+      Oh = [3, 2],
+      vh = {
         L: [0, 1],
-        M: Sk,
-        Q: Tk,
-        H: wk
+        M: Vh,
+        Q: kh,
+        H: Oh
       },
-      Gk = /^\d*$/,
-      Vk = /^[A-Z0-9 $%*+./:-]*$/,
-      Yk = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      dk = 1,
-      uk = 40,
-      Kk = [
+      Zh = /^\d*$/,
+      Rh = /^[A-Z0-9 $%*+./:-]*$/,
+      nh = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      oh = 1,
+      Wh = 40,
+      Th = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      Qk = [
+      Hh = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class Jk {
-      constructor(kk, ek, Ck, Xk) {
-        if (this.version = kk, this.ecc = ek, kk < dk || kk > uk) throw new RangeError("Version value out of range");
-        if (Xk < -1 || Xk > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * kk + 17;
-        const Sk = Array.from({
+    class th {
+      constructor(hh, bh, Bh, xh) {
+        if (this.version = hh, this.ecc = bh, hh < oh || hh > Wh) throw new RangeError("Version value out of range");
+        if (xh < -1 || xh > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * hh + 17;
+        const Vh = Array.from({
           length: this.size
         }).fill(!1);
-        for (let wk = 0; wk < this.size; wk++) this.modules.push(Sk.slice()), this.types.push(Sk.map((() => 0)));
+        for (let Oh = 0; Oh < this.size; Oh++) this.modules.push(Vh.slice()), this.types.push(Vh.map((() => 0)));
         this.drawFunctionPatterns();
-        const Tk = this.addEccAndInterleave(Ck);
-        if (this.drawCodewords(Tk), -1 === Xk) {
-          let kk = 1e9;
-          for (let ek = 0; ek < 8; ek++) {
-            this.applyMask(ek), this.drawFormatBits(ek);
-            const Ck = this.getPenaltyScore();
-            Ck < kk && (Xk = ek, kk = Ck), this.applyMask(ek)
+        const kh = this.addEccAndInterleave(Bh);
+        if (this.drawCodewords(kh), -1 === xh) {
+          let hh = 1e9;
+          for (let bh = 0; bh < 8; bh++) {
+            this.applyMask(bh), this.drawFormatBits(bh);
+            const Bh = this.getPenaltyScore();
+            Bh < hh && (xh = bh, hh = Bh), this.applyMask(bh)
           }
         }
-        this.mask = Xk, this.applyMask(Xk), this.drawFormatBits(Xk)
+        this.mask = xh, this.applyMask(xh), this.drawFormatBits(xh)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(kk, ek) {
-        return kk >= 0 && kk < this.size && ek >= 0 && ek < this.size && this.modules[ek][kk]
+      getModule(hh, bh) {
+        return hh >= 0 && hh < this.size && bh >= 0 && bh < this.size && this.modules[bh][hh]
       }
       drawFunctionPatterns() {
-        for (let Ck = 0; Ck < this.size; Ck++) this.setFunctionModule(6, Ck, Ck % 2 === 0, Xk.Timing), this.setFunctionModule(Ck, 6, Ck % 2 === 0, Xk.Timing);
+        for (let Bh = 0; Bh < this.size; Bh++) this.setFunctionModule(6, Bh, Bh % 2 === 0, xh.Timing), this.setFunctionModule(Bh, 6, Bh % 2 === 0, xh.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const kk = this.getAlignmentPatternPositions(),
-          ek = kk.length;
-        for (let Ck = 0; Ck < ek; Ck++)
-          for (let Xk = 0; Xk < ek; Xk++) 0 === Ck && 0 === Xk || 0 === Ck && Xk === ek - 1 || Ck === ek - 1 && 0 === Xk || this.drawAlignmentPattern(kk[Ck], kk[Xk]);
+        const hh = this.getAlignmentPatternPositions(),
+          bh = hh.length;
+        for (let Bh = 0; Bh < bh; Bh++)
+          for (let xh = 0; xh < bh; xh++) 0 === Bh && 0 === xh || 0 === Bh && xh === bh - 1 || Bh === bh - 1 && 0 === xh || this.drawAlignmentPattern(hh[Bh], hh[xh]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(kk) {
-        const ek = this.ecc[1] << 3 | kk;
-        let Ck = ek;
-        for (let Sk = 0; Sk < 10; Sk++) Ck = Ck << 1 ^ 1335 * (Ck >>> 9);
-        const Xk = 21522 ^ (ek << 10 | Ck);
-        for (let Sk = 0; Sk <= 5; Sk++) this.setFunctionModule(8, Sk, xk(Xk, Sk));
-        this.setFunctionModule(8, 7, xk(Xk, 6)), this.setFunctionModule(8, 8, xk(Xk, 7)), this.setFunctionModule(7, 8, xk(Xk, 8));
-        for (let Sk = 9; Sk < 15; Sk++) this.setFunctionModule(14 - Sk, 8, xk(Xk, Sk));
-        for (let Sk = 0; Sk < 8; Sk++) this.setFunctionModule(this.size - 1 - Sk, 8, xk(Xk, Sk));
-        for (let Sk = 8; Sk < 15; Sk++) this.setFunctionModule(8, this.size - 15 + Sk, xk(Xk, Sk));
+      drawFormatBits(hh) {
+        const bh = this.ecc[1] << 3 | hh;
+        let Bh = bh;
+        for (let Vh = 0; Vh < 10; Vh++) Bh = Bh << 1 ^ 1335 * (Bh >>> 9);
+        const xh = 21522 ^ (bh << 10 | Bh);
+        for (let Vh = 0; Vh <= 5; Vh++) this.setFunctionModule(8, Vh, Xh(xh, Vh));
+        this.setFunctionModule(8, 7, Xh(xh, 6)), this.setFunctionModule(8, 8, Xh(xh, 7)), this.setFunctionModule(7, 8, Xh(xh, 8));
+        for (let Vh = 9; Vh < 15; Vh++) this.setFunctionModule(14 - Vh, 8, Xh(xh, Vh));
+        for (let Vh = 0; Vh < 8; Vh++) this.setFunctionModule(this.size - 1 - Vh, 8, Xh(xh, Vh));
+        for (let Vh = 8; Vh < 15; Vh++) this.setFunctionModule(8, this.size - 15 + Vh, Xh(xh, Vh));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let kk = this.version;
-        for (let Ck = 0; Ck < 12; Ck++) kk = kk << 1 ^ 7973 * (kk >>> 11);
-        const ek = this.version << 12 | kk;
-        for (let Ck = 0; Ck < 18; Ck++) {
-          const kk = xk(ek, Ck),
-            Xk = this.size - 11 + Ck % 3,
-            Sk = Math.floor(Ck / 3);
-          this.setFunctionModule(Xk, Sk, kk), this.setFunctionModule(Sk, Xk, kk)
+        let hh = this.version;
+        for (let Bh = 0; Bh < 12; Bh++) hh = hh << 1 ^ 7973 * (hh >>> 11);
+        const bh = this.version << 12 | hh;
+        for (let Bh = 0; Bh < 18; Bh++) {
+          const hh = Xh(bh, Bh),
+            xh = this.size - 11 + Bh % 3,
+            Vh = Math.floor(Bh / 3);
+          this.setFunctionModule(xh, Vh, hh), this.setFunctionModule(Vh, xh, hh)
         }
       }
-      drawFinderPattern(kk, ek) {
-        for (let Ck = -4; Ck <= 4; Ck++)
-          for (let Sk = -4; Sk <= 4; Sk++) {
-            const Tk = Math.max(Math.abs(Sk), Math.abs(Ck)),
-              wk = kk + Sk,
-              ik = ek + Ck;
-            wk >= 0 && wk < this.size && ik >= 0 && ik < this.size && this.setFunctionModule(wk, ik, 2 !== Tk && 4 !== Tk, Xk.Position)
+      drawFinderPattern(hh, bh) {
+        for (let Bh = -4; Bh <= 4; Bh++)
+          for (let Vh = -4; Vh <= 4; Vh++) {
+            const kh = Math.max(Math.abs(Vh), Math.abs(Bh)),
+              Oh = hh + Vh,
+              vh = bh + Bh;
+            Oh >= 0 && Oh < this.size && vh >= 0 && vh < this.size && this.setFunctionModule(Oh, vh, 2 !== kh && 4 !== kh, xh.Position)
           }
       }
-      drawAlignmentPattern(kk, ek) {
-        for (let Ck = -2; Ck <= 2; Ck++)
-          for (let Sk = -2; Sk <= 2; Sk++) this.setFunctionModule(kk + Sk, ek + Ck, 1 !== Math.max(Math.abs(Sk), Math.abs(Ck)), Xk.Alignment)
+      drawAlignmentPattern(hh, bh) {
+        for (let Bh = -2; Bh <= 2; Bh++)
+          for (let Vh = -2; Vh <= 2; Vh++) this.setFunctionModule(hh + Vh, bh + Bh, 1 !== Math.max(Math.abs(Vh), Math.abs(Bh)), xh.Alignment)
       }
-      setFunctionModule(kk, ek, Ck) {
-        let Sk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Xk.Function;
-        this.modules[ek][kk] = Ck, this.types[ek][kk] = Sk
+      setFunctionModule(hh, bh, Bh) {
+        let Vh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xh.Function;
+        this.modules[bh][hh] = Bh, this.types[bh][hh] = Vh
       }
-      addEccAndInterleave(kk) {
-        const ek = this.version,
-          Ck = this.ecc;
-        if (kk.length !== rk(ek, Ck)) throw new RangeError("Invalid argument");
-        const Xk = Qk[Ck[0]][ek],
-          Sk = Kk[Ck[0]][ek],
-          Tk = Math.floor(bk(ek) / 8),
-          wk = Xk - Tk % Xk,
-          ik = Math.floor(Tk / Xk),
-          Gk = [],
-          Vk = function(kk) {
-            if (kk < 1 || kk > 255) throw new RangeError("Degree out of range");
-            const ek = [];
-            for (let Xk = 0; Xk < kk - 1; Xk++) ek.push(0);
-            ek.push(1);
-            let Ck = 1;
-            for (let Xk = 0; Xk < kk; Xk++) {
-              for (let kk = 0; kk < ek.length; kk++) ek[kk] = jk(ek[kk], Ck), kk + 1 < ek.length && (ek[kk] ^= ek[kk + 1]);
-              Ck = jk(Ck, 2)
+      addEccAndInterleave(hh) {
+        const bh = this.version,
+          Bh = this.ecc;
+        if (hh.length !== Sh(bh, Bh)) throw new RangeError("Invalid argument");
+        const xh = Hh[Bh[0]][bh],
+          Vh = Th[Bh[0]][bh],
+          kh = Math.floor(Jh(bh) / 8),
+          Oh = xh - kh % xh,
+          vh = Math.floor(kh / xh),
+          Zh = [],
+          Rh = function(hh) {
+            if (hh < 1 || hh > 255) throw new RangeError("Degree out of range");
+            const bh = [];
+            for (let xh = 0; xh < hh - 1; xh++) bh.push(0);
+            bh.push(1);
+            let Bh = 1;
+            for (let xh = 0; xh < hh; xh++) {
+              for (let hh = 0; hh < bh.length; hh++) bh[hh] = Nh(bh[hh], Bh), hh + 1 < bh.length && (bh[hh] ^= bh[hh + 1]);
+              Bh = Nh(Bh, 2)
             }
-            return ek
-          }(Sk);
-        for (let dk = 0, uk = 0; dk < Xk; dk++) {
-          const ek = kk.slice(uk, uk + ik - Sk + (dk < wk ? 0 : 1));
-          uk += ek.length;
-          const Ck = Mk(ek, Vk);
-          dk < wk && ek.push(0), Gk.push(ek.concat(Ck))
+            return bh
+          }(Vh);
+        for (let oh = 0, Wh = 0; oh < xh; oh++) {
+          const bh = hh.slice(Wh, Wh + vh - Vh + (oh < Oh ? 0 : 1));
+          Wh += bh.length;
+          const Bh = ah(bh, Rh);
+          oh < Oh && bh.push(0), Zh.push(bh.concat(Bh))
         }
-        const Yk = [];
-        for (let dk = 0; dk < Gk[0].length; dk++) Gk.forEach(((kk, ek) => {
-          (dk !== ik - Sk || ek >= wk) && Yk.push(kk[dk])
+        const nh = [];
+        for (let oh = 0; oh < Zh[0].length; oh++) Zh.forEach(((hh, bh) => {
+          (oh !== vh - Vh || bh >= Oh) && nh.push(hh[oh])
         }));
-        return Yk
+        return nh
       }
-      drawCodewords(kk) {
-        if (kk.length !== Math.floor(bk(this.version) / 8)) throw new RangeError("Invalid argument");
-        let ek = 0;
-        for (let Ck = this.size - 1; Ck >= 1; Ck -= 2) {
-          6 === Ck && (Ck = 5);
-          for (let Xk = 0; Xk < this.size; Xk++)
-            for (let Sk = 0; Sk < 2; Sk++) {
-              const Tk = Ck - Sk,
-                wk = 0 === (Ck + 1 & 2) ? this.size - 1 - Xk : Xk;
-              !this.types[wk][Tk] && ek < 8 * kk.length && (this.modules[wk][Tk] = xk(kk[ek >>> 3], 7 - (7 & ek)), ek++)
+      drawCodewords(hh) {
+        if (hh.length !== Math.floor(Jh(this.version) / 8)) throw new RangeError("Invalid argument");
+        let bh = 0;
+        for (let Bh = this.size - 1; Bh >= 1; Bh -= 2) {
+          6 === Bh && (Bh = 5);
+          for (let xh = 0; xh < this.size; xh++)
+            for (let Vh = 0; Vh < 2; Vh++) {
+              const kh = Bh - Vh,
+                Oh = 0 === (Bh + 1 & 2) ? this.size - 1 - xh : xh;
+              !this.types[Oh][kh] && bh < 8 * hh.length && (this.modules[Oh][kh] = Xh(hh[bh >>> 3], 7 - (7 & bh)), bh++)
             }
         }
       }
-      applyMask(kk) {
-        if (kk < 0 || kk > 7) throw new RangeError("Mask value out of range");
-        for (let ek = 0; ek < this.size; ek++)
-          for (let Ck = 0; Ck < this.size; Ck++) {
-            let Xk;
-            switch (kk) {
+      applyMask(hh) {
+        if (hh < 0 || hh > 7) throw new RangeError("Mask value out of range");
+        for (let bh = 0; bh < this.size; bh++)
+          for (let Bh = 0; Bh < this.size; Bh++) {
+            let xh;
+            switch (hh) {
               case 0:
-                Xk = (Ck + ek) % 2 === 0;
+                xh = (Bh + bh) % 2 === 0;
                 break;
               case 1:
-                Xk = ek % 2 === 0;
+                xh = bh % 2 === 0;
                 break;
               case 2:
-                Xk = Ck % 3 === 0;
+                xh = Bh % 3 === 0;
                 break;
               case 3:
-                Xk = (Ck + ek) % 3 === 0;
+                xh = (Bh + bh) % 3 === 0;
                 break;
               case 4:
-                Xk = (Math.floor(Ck / 3) + Math.floor(ek / 2)) % 2 === 0;
+                xh = (Math.floor(Bh / 3) + Math.floor(bh / 2)) % 2 === 0;
                 break;
               case 5:
-                Xk = Ck * ek % 2 + Ck * ek % 3 === 0;
+                xh = Bh * bh % 2 + Bh * bh % 3 === 0;
                 break;
               case 6:
-                Xk = (Ck * ek % 2 + Ck * ek % 3) % 2 === 0;
+                xh = (Bh * bh % 2 + Bh * bh % 3) % 2 === 0;
                 break;
               case 7:
-                Xk = ((Ck + ek) % 2 + Ck * ek % 3) % 2 === 0;
+                xh = ((Bh + bh) % 2 + Bh * bh % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[ek][Ck] && Xk && (this.modules[ek][Ck] = !this.modules[ek][Ck])
+            }!this.types[bh][Bh] && xh && (this.modules[bh][Bh] = !this.modules[bh][Bh])
           }
       }
       getPenaltyScore() {
-        let kk = 0;
-        for (let Xk = 0; Xk < this.size; Xk++) {
-          let ek = !1,
-            Ck = 0;
-          const Sk = [0, 0, 0, 0, 0, 0, 0];
-          for (let Tk = 0; Tk < this.size; Tk++) this.modules[Xk][Tk] === ek ? (Ck++, 5 === Ck ? kk += 3 : Ck > 5 && kk++) : (this.finderPenaltyAddHistory(Ck, Sk), ek || (kk += 40 * this.finderPenaltyCountPatterns(Sk)), ek = this.modules[Xk][Tk], Ck = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(ek, Ck, Sk)
+        let hh = 0;
+        for (let xh = 0; xh < this.size; xh++) {
+          let bh = !1,
+            Bh = 0;
+          const Vh = [0, 0, 0, 0, 0, 0, 0];
+          for (let kh = 0; kh < this.size; kh++) this.modules[xh][kh] === bh ? (Bh++, 5 === Bh ? hh += 3 : Bh > 5 && hh++) : (this.finderPenaltyAddHistory(Bh, Vh), bh || (hh += 40 * this.finderPenaltyCountPatterns(Vh)), bh = this.modules[xh][kh], Bh = 1);
+          hh += 40 * this.finderPenaltyTerminateAndCount(bh, Bh, Vh)
         }
-        for (let Xk = 0; Xk < this.size; Xk++) {
-          let ek = !1,
-            Ck = 0;
-          const Sk = [0, 0, 0, 0, 0, 0, 0];
-          for (let Tk = 0; Tk < this.size; Tk++) this.modules[Tk][Xk] === ek ? (Ck++, 5 === Ck ? kk += 3 : Ck > 5 && kk++) : (this.finderPenaltyAddHistory(Ck, Sk), ek || (kk += 40 * this.finderPenaltyCountPatterns(Sk)), ek = this.modules[Tk][Xk], Ck = 1);
-          kk += 40 * this.finderPenaltyTerminateAndCount(ek, Ck, Sk)
+        for (let xh = 0; xh < this.size; xh++) {
+          let bh = !1,
+            Bh = 0;
+          const Vh = [0, 0, 0, 0, 0, 0, 0];
+          for (let kh = 0; kh < this.size; kh++) this.modules[kh][xh] === bh ? (Bh++, 5 === Bh ? hh += 3 : Bh > 5 && hh++) : (this.finderPenaltyAddHistory(Bh, Vh), bh || (hh += 40 * this.finderPenaltyCountPatterns(Vh)), bh = this.modules[kh][xh], Bh = 1);
+          hh += 40 * this.finderPenaltyTerminateAndCount(bh, Bh, Vh)
         }
-        for (let Xk = 0; Xk < this.size - 1; Xk++)
-          for (let ek = 0; ek < this.size - 1; ek++) {
-            const Ck = this.modules[Xk][ek];
-            Ck === this.modules[Xk][ek + 1] && Ck === this.modules[Xk + 1][ek] && Ck === this.modules[Xk + 1][ek + 1] && (kk += 3)
+        for (let xh = 0; xh < this.size - 1; xh++)
+          for (let bh = 0; bh < this.size - 1; bh++) {
+            const Bh = this.modules[xh][bh];
+            Bh === this.modules[xh][bh + 1] && Bh === this.modules[xh + 1][bh] && Bh === this.modules[xh + 1][bh + 1] && (hh += 3)
           }
-        let ek = 0;
-        for (const Xk of this.modules) ek = Xk.reduce(((kk, ek) => kk + (ek ? 1 : 0)), ek);
-        const Ck = this.size * this.size;
-        return kk += 10 * (Math.ceil(Math.abs(20 * ek - 10 * Ck) / Ck) - 1), kk
+        let bh = 0;
+        for (const xh of this.modules) bh = xh.reduce(((hh, bh) => hh + (bh ? 1 : 0)), bh);
+        const Bh = this.size * this.size;
+        return hh += 10 * (Math.ceil(Math.abs(20 * bh - 10 * Bh) / Bh) - 1), hh
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const kk = Math.floor(this.version / 7) + 2,
-            ek = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * kk - 2)),
-            Ck = [6];
-          for (let Xk = this.size - 7; Ck.length < kk; Xk -= ek) Ck.splice(1, 0, Xk);
-          return Ck
+          const hh = Math.floor(this.version / 7) + 2,
+            bh = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * hh - 2)),
+            Bh = [6];
+          for (let xh = this.size - 7; Bh.length < hh; xh -= bh) Bh.splice(1, 0, xh);
+          return Bh
         }
       }
-      finderPenaltyCountPatterns(kk) {
-        const ek = kk[1],
-          Ck = ek > 0 && kk[2] === ek && kk[3] === 3 * ek && kk[4] === ek && kk[5] === ek;
-        return (Ck && kk[0] >= 4 * ek && kk[6] >= ek ? 1 : 0) + (Ck && kk[6] >= 4 * ek && kk[0] >= ek ? 1 : 0)
+      finderPenaltyCountPatterns(hh) {
+        const bh = hh[1],
+          Bh = bh > 0 && hh[2] === bh && hh[3] === 3 * bh && hh[4] === bh && hh[5] === bh;
+        return (Bh && hh[0] >= 4 * bh && hh[6] >= bh ? 1 : 0) + (Bh && hh[6] >= 4 * bh && hh[0] >= bh ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(kk, ek, Ck) {
-        return kk && (this.finderPenaltyAddHistory(ek, Ck), ek = 0), ek += this.size, this.finderPenaltyAddHistory(ek, Ck), this.finderPenaltyCountPatterns(Ck)
+      finderPenaltyTerminateAndCount(hh, bh, Bh) {
+        return hh && (this.finderPenaltyAddHistory(bh, Bh), bh = 0), bh += this.size, this.finderPenaltyAddHistory(bh, Bh), this.finderPenaltyCountPatterns(Bh)
       }
-      finderPenaltyAddHistory(kk, ek) {
-        0 === ek[0] && (kk += this.size), ek.pop(), ek.unshift(kk)
+      finderPenaltyAddHistory(hh, bh) {
+        0 === bh[0] && (hh += this.size), bh.pop(), bh.unshift(hh)
       }
     }
 
-    function Pk(kk, ek, Ck) {
-      if (ek < 0 || ek > 31 || kk >>> ek !== 0) throw new RangeError("Value out of range");
-      for (let Xk = ek - 1; Xk >= 0; Xk--) Ck.push(kk >>> Xk & 1)
+    function fh(hh, bh, Bh) {
+      if (bh < 0 || bh > 31 || hh >>> bh !== 0) throw new RangeError("Value out of range");
+      for (let xh = bh - 1; xh >= 0; xh--) Bh.push(hh >>> xh & 1)
     }
 
-    function xk(kk, ek) {
-      return 0 !== (kk >>> ek & 1)
+    function Xh(hh, bh) {
+      return 0 !== (hh >>> bh & 1)
     }
-    class ck {
-      constructor(kk, ek, Ck) {
-        if (this.mode = kk, this.numChars = ek, this.bitData = Ck, ek < 0) throw new RangeError("Invalid argument");
-        this.bitData = Ck.slice()
+    class Kh {
+      constructor(hh, bh, Bh) {
+        if (this.mode = hh, this.numChars = bh, this.bitData = Bh, bh < 0) throw new RangeError("Invalid argument");
+        this.bitData = Bh.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const Ak = [1, 10, 12, 14],
-      yk = [2, 9, 11, 13],
-      Uk = [4, 8, 16, 16];
+    const mh = [1, 10, 12, 14],
+      wh = [2, 9, 11, 13],
+      lh = [4, 8, 16, 16];
 
-    function Rk(kk, ek) {
-      return kk[Math.floor((ek + 7) / 17) + 1]
+    function Ch(hh, bh) {
+      return hh[Math.floor((bh + 7) / 17) + 1]
     }
 
-    function lk(kk) {
-      const ek = [];
-      for (const Ck of kk) Pk(Ck, 8, ek);
-      return new ck(Uk, kk.length, ek)
+    function ih(hh) {
+      const bh = [];
+      for (const Bh of hh) fh(Bh, 8, bh);
+      return new Kh(lh, hh.length, bh)
     }
 
-    function pk(kk) {
-      if (!fk(kk)) throw new RangeError("String contains non-numeric characters");
-      const ek = [];
-      for (let Ck = 0; Ck < kk.length;) {
-        const Xk = Math.min(kk.length - Ck, 3);
-        Pk(Number.parseInt(kk.substring(Ck, Ck + Xk), 10), 3 * Xk + 1, ek), Ck += Xk
+    function Yh(hh) {
+      if (!Lh(hh)) throw new RangeError("String contains non-numeric characters");
+      const bh = [];
+      for (let Bh = 0; Bh < hh.length;) {
+        const xh = Math.min(hh.length - Bh, 3);
+        fh(Number.parseInt(hh.substring(Bh, Bh + xh), 10), 3 * xh + 1, bh), Bh += xh
       }
-      return new ck(Ak, kk.length, ek)
+      return new Kh(mh, hh.length, bh)
     }
 
-    function nk(kk) {
-      if (!Zk(kk)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const ek = [];
-      let Ck;
-      for (Ck = 0; Ck + 2 <= kk.length; Ck += 2) {
-        let Xk = 45 * Yk.indexOf(kk.charAt(Ck));
-        Xk += Yk.indexOf(kk.charAt(Ck + 1)), Pk(Xk, 11, ek)
+    function Qh(hh) {
+      if (!ph(hh)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const bh = [];
+      let Bh;
+      for (Bh = 0; Bh + 2 <= hh.length; Bh += 2) {
+        let xh = 45 * nh.indexOf(hh.charAt(Bh));
+        xh += nh.indexOf(hh.charAt(Bh + 1)), fh(xh, 11, bh)
       }
-      return Ck < kk.length && Pk(Yk.indexOf(kk.charAt(Ck)), 6, ek), new ck(yk, kk.length, ek)
+      return Bh < hh.length && fh(nh.indexOf(hh.charAt(Bh)), 6, bh), new Kh(wh, hh.length, bh)
     }
 
-    function fk(kk) {
-      return Gk.test(kk)
+    function Lh(hh) {
+      return Zh.test(hh)
     }
 
-    function Zk(kk) {
-      return Vk.test(kk)
+    function ph(hh) {
+      return Rh.test(hh)
     }
 
-    function ak(kk, ek) {
-      let Ck = 0;
-      for (const Xk of kk) {
-        const kk = Rk(Xk.mode, ek);
-        if (Xk.numChars >= 1 << kk) return Number.POSITIVE_INFINITY;
-        Ck += 4 + kk + Xk.bitData.length
+    function dh(hh, bh) {
+      let Bh = 0;
+      for (const xh of hh) {
+        const hh = Ch(xh.mode, bh);
+        if (xh.numChars >= 1 << hh) return Number.POSITIVE_INFINITY;
+        Bh += 4 + hh + xh.bitData.length
       }
-      return Ck
+      return Bh
     }
 
-    function qk(kk) {
-      kk = encodeURI(kk);
-      const ek = [];
-      for (let Ck = 0; Ck < kk.length; Ck++) "%" !== kk.charAt(Ck) ? ek.push(kk.charCodeAt(Ck)) : (ek.push(Number.parseInt(kk.substring(Ck + 1, Ck + 3), 16)), Ck += 2);
-      return ek
+    function Ih(hh) {
+      hh = encodeURI(hh);
+      const bh = [];
+      for (let Bh = 0; Bh < hh.length; Bh++) "%" !== hh.charAt(Bh) ? bh.push(hh.charCodeAt(Bh)) : (bh.push(Number.parseInt(hh.substring(Bh + 1, Bh + 3), 16)), Bh += 2);
+      return bh
     }
 
-    function bk(kk) {
-      if (kk < dk || kk > uk) throw new RangeError("Version number out of range");
-      let ek = (16 * kk + 128) * kk + 64;
-      if (kk >= 2) {
-        const Ck = Math.floor(kk / 7) + 2;
-        ek -= (25 * Ck - 10) * Ck - 55, kk >= 7 && (ek -= 36)
+    function Jh(hh) {
+      if (hh < oh || hh > Wh) throw new RangeError("Version number out of range");
+      let bh = (16 * hh + 128) * hh + 64;
+      if (hh >= 2) {
+        const Bh = Math.floor(hh / 7) + 2;
+        bh -= (25 * Bh - 10) * Bh - 55, hh >= 7 && (bh -= 36)
       }
-      return ek
+      return bh
     }
 
-    function rk(kk, ek) {
-      return Math.floor(bk(kk) / 8) - Kk[ek[0]][kk] * Qk[ek[0]][kk]
+    function Sh(hh, bh) {
+      return Math.floor(Jh(hh) / 8) - Th[bh[0]][hh] * Hh[bh[0]][hh]
     }
 
-    function Mk(kk, ek) {
-      const Ck = ek.map((kk => 0));
-      for (const Xk of kk) {
-        const kk = Xk ^ Ck.shift();
-        Ck.push(0), ek.forEach(((ek, Xk) => Ck[Xk] ^= jk(ek, kk)))
+    function ah(hh, bh) {
+      const Bh = bh.map((hh => 0));
+      for (const xh of hh) {
+        const hh = xh ^ Bh.shift();
+        Bh.push(0), bh.forEach(((bh, xh) => Bh[xh] ^= Nh(bh, hh)))
       }
-      return Ck
+      return Bh
     }
 
-    function jk(kk, ek) {
-      if (kk >>> 8 !== 0 || ek >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Ck = 0;
-      for (let Xk = 7; Xk >= 0; Xk--) Ck = Ck << 1 ^ 285 * (Ck >>> 7), Ck ^= (ek >>> Xk & 1) * kk;
-      return Ck
+    function Nh(hh, bh) {
+      if (hh >>> 8 !== 0 || bh >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let Bh = 0;
+      for (let xh = 7; xh >= 0; xh--) Bh = Bh << 1 ^ 285 * (Bh >>> 7), Bh ^= (bh >>> xh & 1) * hh;
+      return Bh
     }
 
-    function Lk(kk, ek) {
+    function gh(hh, bh) {
       const {
-        ecc: Ck = "L",
-        boostEcc: Gk = !1,
-        minVersion: Vk = 1,
-        maxVersion: Yk = 40,
-        maskPattern: Kk = -1,
-        border: Qk = 1
-      } = ek || {}, xk = "string" === typeof kk ? "" === (ck = kk) ? [] : fk(ck) ? [pk(ck)] : Zk(ck) ? [nk(ck)] : [lk(qk(ck))] : Array.isArray(kk) ? [lk(kk)] : void 0;
-      var ck;
-      if (!xk) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof kk);
-      const Ak = function(kk, ek) {
-          let Ck, Xk, ik = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Gk = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            Vk = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Yk = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(dk <= ik && ik <= Gk && Gk <= uk) || Vk < -1 || Vk > 7) throw new RangeError("Invalid value");
-          for (Ck = ik;; Ck++) {
-            const Sk = 8 * rk(Ck, ek),
-              Tk = ak(kk, Ck);
-            if (Tk <= Sk) {
-              Xk = Tk;
+        ecc: Bh = "L",
+        boostEcc: Zh = !1,
+        minVersion: Rh = 1,
+        maxVersion: nh = 40,
+        maskPattern: Th = -1,
+        border: Hh = 1
+      } = bh || {}, Xh = "string" === typeof hh ? "" === (Kh = hh) ? [] : Lh(Kh) ? [Yh(Kh)] : ph(Kh) ? [Qh(Kh)] : [ih(Ih(Kh))] : Array.isArray(hh) ? [ih(hh)] : void 0;
+      var Kh;
+      if (!Xh) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof hh);
+      const mh = function(hh, bh) {
+          let Bh, xh, vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            Zh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            Rh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            nh = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(oh <= vh && vh <= Zh && Zh <= Wh) || Rh < -1 || Rh > 7) throw new RangeError("Invalid value");
+          for (Bh = vh;; Bh++) {
+            const Vh = 8 * Sh(Bh, bh),
+              kh = dh(hh, Bh);
+            if (kh <= Vh) {
+              xh = kh;
               break
             }
-            if (Ck >= Gk) throw new RangeError("Data too long")
+            if (Bh >= Zh) throw new RangeError("Data too long")
           }
-          for (const dk of [Sk, Tk, wk]) Yk && Xk <= 8 * rk(Ck, dk) && (ek = dk);
-          const Kk = [];
-          for (const Sk of kk) {
-            Pk(Sk.mode[0], 4, Kk), Pk(Sk.numChars, Rk(Sk.mode, Ck), Kk);
-            for (const kk of Sk.getData()) Kk.push(kk)
+          for (const oh of [Vh, kh, Oh]) nh && xh <= 8 * Sh(Bh, oh) && (bh = oh);
+          const Th = [];
+          for (const Vh of hh) {
+            fh(Vh.mode[0], 4, Th), fh(Vh.numChars, Ch(Vh.mode, Bh), Th);
+            for (const hh of Vh.getData()) Th.push(hh)
           }
-          const Qk = 8 * rk(Ck, ek);
-          Pk(0, Math.min(4, Qk - Kk.length), Kk), Pk(0, (8 - Kk.length % 8) % 8, Kk);
-          for (let Sk = 236; Kk.length < Qk; Sk ^= 253) Pk(Sk, 8, Kk);
-          const xk = Array.from({
-            length: Math.ceil(Kk.length / 8)
+          const Hh = 8 * Sh(Bh, bh);
+          fh(0, Math.min(4, Hh - Th.length), Th), fh(0, (8 - Th.length % 8) % 8, Th);
+          for (let Vh = 236; Th.length < Hh; Vh ^= 253) fh(Vh, 8, Th);
+          const Xh = Array.from({
+            length: Math.ceil(Th.length / 8)
           }, (() => 0));
-          return Kk.forEach(((kk, ek) => xk[ek >>> 3] |= kk << 7 - (7 & ek))), new Jk(Ck, ek, xk, Vk)
-        }(xk, ik[Ck], Vk, Yk, Kk, Gk),
-        yk = function(kk) {
-          let ek = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!ek) return kk;
+          return Th.forEach(((hh, bh) => Xh[bh >>> 3] |= hh << 7 - (7 & bh))), new th(Bh, bh, Xh, Rh)
+        }(Xh, vh[Bh], Rh, nh, Th, Zh),
+        wh = function(hh) {
+          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!bh) return hh;
           const {
-            size: Ck
-          } = kk, Sk = Ck + 2 * ek;
-          kk.size = Sk, kk.data.forEach((kk => {
-            for (let Ck = 0; Ck < ek; Ck++) kk.unshift(!1), kk.push(!1)
+            size: Bh
+          } = hh, Vh = Bh + 2 * bh;
+          hh.size = Vh, hh.data.forEach((hh => {
+            for (let Bh = 0; Bh < bh; Bh++) hh.unshift(!1), hh.push(!1)
           }));
-          for (let Xk = 0; Xk < ek; Xk++) kk.data.unshift(Array.from({
-            length: Sk
-          }, (kk => !1))), kk.data.push(Array.from({
-            length: Sk
-          }, (kk => !1)));
-          const Tk = Xk.Border;
-          kk.types.forEach((kk => {
-            for (let Ck = 0; Ck < ek; Ck++) kk.unshift(Tk), kk.push(Tk)
+          for (let xh = 0; xh < bh; xh++) hh.data.unshift(Array.from({
+            length: Vh
+          }, (hh => !1))), hh.data.push(Array.from({
+            length: Vh
+          }, (hh => !1)));
+          const kh = xh.Border;
+          hh.types.forEach((hh => {
+            for (let Bh = 0; Bh < bh; Bh++) hh.unshift(kh), hh.push(kh)
           }));
-          for (let Xk = 0; Xk < ek; Xk++) kk.types.unshift(Array.from({
-            length: Sk
-          }, (kk => Tk))), kk.types.push(Array.from({
-            length: Sk
-          }, (kk => Tk)));
-          return kk
+          for (let xh = 0; xh < bh; xh++) hh.types.unshift(Array.from({
+            length: Vh
+          }, (hh => kh))), hh.types.push(Array.from({
+            length: Vh
+          }, (hh => kh)));
+          return hh
         }({
-          version: Ak.version,
-          maskPattern: Ak.mask,
-          size: Ak.size,
-          data: Ak.modules,
-          types: Ak.types
-        }, Qk);
-      return ek?.invert && (yk.data = yk.data.map((kk => kk.map((kk => !kk))))), ek?.onEncoded?.(yk), yk
+          version: mh.version,
+          maskPattern: mh.mask,
+          size: mh.size,
+          data: mh.modules,
+          types: mh.types
+        }, Hh);
+      return bh?.invert && (wh.data = wh.data.map((hh => hh.map((hh => !hh))))), bh?.onEncoded?.(wh), wh
     }
   }
 };
 Object.freeze(modules);
-for (const kk in modules) Object.freeze(modules[kk]);
+for (const hh in modules) Object.freeze(modules[hh]);
